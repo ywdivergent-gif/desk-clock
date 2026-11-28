@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T21:22:47.799067+00:00",
+ "updated": "2026-11-28T21:27:47.947139+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+    "date": "2026-11-28T21:25:53+00:00"
+   },
+   {
     "title": "Supreme Court will decide whether assault weapons bans violate the Second Amendment",
     "date": "2026-11-28T16:25:40+00:00"
    },
@@ -145,13 +149,25 @@
    {
     "title": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
     "date": "2026-11-28T06:00:01+00:00"
-   },
-   {
-    "title": "OpenAI countersues Apple for stealing trade secrets",
-    "date": "2026-11-27T23:07:13+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
+    "date": "2026-11-28T21:23:30+00:00"
+   },
+   {
+    "title": "Amazon's Fire TV Sticks, tablets and more are up to 60% off for Cyber Week",
+    "date": "2026-11-28T21:23:11+00:00"
+   },
+   {
+    "title": "49ers' Brock Purdy attacked by LGBTQ activists for supporting Christian organization feeding starving children",
+    "date": "2026-11-28T21:21:56+00:00"
+   },
+   {
+    "title": "Kentucky Wildcats nail clutch 50-yard field goal as time expires to sink rival Louisville",
+    "date": "2026-11-28T21:20:02+00:00"
+   },
    {
     "title": "‘Romantasy’ books are helping women reignite intimacy in the bedroom, experts say",
     "date": "2026-11-28T21:03:49+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "Democratic Socialists leader says group is willing to work with Trump to pass Medicare for all",
     "date": "2026-11-28T19:23:54+00:00"
-   },
-   {
-    "title": "Melania Trump urges Democratic governors to put 'children above politics' on foster care initiative",
-    "date": "2026-11-28T19:16:35+00:00"
-   },
-   {
-    "title": "Magnitude 5.0 earthquake rocks Southern California Saturday morning ahead of USC-UCLA showdown",
-    "date": "2026-11-28T19:01:23+00:00"
-   },
-   {
-    "title": "Ukrainian strongwoman who ‘lost everything’ in war now fighting to stay in America",
-    "date": "2026-11-28T19:00:52+00:00"
-   },
-   {
-    "title": "‘Chicago Fire’ star Anthony Ferraris was nearly killed battling a blaze in real life",
-    "date": "2026-11-28T19:00:05+00:00"
    }
   ]
  }
