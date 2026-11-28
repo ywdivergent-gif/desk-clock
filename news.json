@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-28T22:27:55.891770+00:00",
+ "updated": "2026-11-28T22:32:55.898661+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "כוכב רשת מוכר נדקר בדירת הפאר שלו",
+    "date": "2026-11-28T22:25:07+00:00"
+   },
+   {
+    "title": "הכדור עדיין אצל איזנקוט: ההודעה שטרפה את הקלפים - וההישג של נתניהו",
+    "date": "2026-11-28T22:22:50+00:00"
+   },
    {
     "title": "זכות הציבור לדעת",
     "date": "2026-11-28T22:08:00+00:00"
@@ -27,16 +35,8 @@
     "date": "2026-11-28T21:35:09+00:00"
    },
    {
-    "title": "הכדור עדיין אצל איזנקוט: ההודעה שטרפה את הקלפים - וההישג של נתניהו",
-    "date": "2026-11-28T21:11:24+00:00"
-   },
-   {
     "title": "רצף רעידות אדמה ב-LA, רסיסים נפלו בנמל התעופה, מטוס ביטל נחיתה: \"זה גדול!\" | תיעוד",
     "date": "2026-11-28T21:03:36+00:00"
-   },
-   {
-    "title": "כוכב רשת מוכר נדקר בדירת הפאר שלו",
-    "date": "2026-11-28T20:39:53+00:00"
    },
    {
     "title": "צה\"ל: קצין נפצע בינוני מירי בניסיון חטיפת נשק בשומרון; הפלסטינים: החשוד נהרג",
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024",
+    "date": "2026-11-28T22:28:03+00:00"
+   },
+   {
     "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
     "date": "2026-11-28T22:06:55+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
     "date": "2026-11-28T10:50:44+00:00"
-   },
-   {
-    "title": "Defense company Chemring protects NATO fleets. Here's why an activist investor wants it to break up",
-    "date": "2026-11-28T06:15:09+00:00"
    }
   ],
   "fox": [
