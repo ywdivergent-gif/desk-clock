@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:22:56.043136+00:00",
+ "updated": "2026-11-28T23:27:55.905683+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+    "date": "2026-11-28T23:25:57+00:00"
+   },
+   {
     "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
     "date": "2026-11-28T22:40:57+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
     "date": "2026-11-28T13:46:46+00:00"
-   },
-   {
-    "title": "The doctor, the patient and the smartwatch: What physicians think of the third voice at your appointment",
-    "date": "2026-11-28T13:00:02+00:00"
    }
   ],
   "fox": [
