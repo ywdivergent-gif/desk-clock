@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-28T22:02:55.908377+00:00",
+ "updated": "2026-11-28T22:07:56.067618+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ההצעה של נתניהו: אין זוג לטנגו",
+    "date": "2026-11-28T22:04:00+00:00"
+   },
+   {
+    "title": "לעצור את חוק הנאשם",
+    "date": "2026-11-28T22:02:00+00:00"
+   },
    {
     "title": "המחאה המערבית נגד אבו מאזן: \"שולל מהציבור הפלסטיני את זכותו להצביע\"",
     "date": "2026-11-28T21:35:09+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "איזנקוט ייפגש עם נתניהו מחר בבוקר: \"נבחן את מידת הרצינות שלך\"",
     "date": "2026-11-28T17:54:02+00:00"
-   },
-   {
-    "title": "פיצול ביהדות התורה: עקיצות לנתניהו מול \"אחדות - האפשרות המועדפת\"",
-    "date": "2026-11-28T17:35:11+00:00"
-   },
-   {
-    "title": "האלוף בלוט, גם באהבה לא עושים אפרטהייד",
-    "date": "2026-11-28T16:59:32+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+    "date": "2026-11-28T22:06:55+00:00"
+   },
+   {
     "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
     "date": "2026-11-28T21:25:53+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Defense company Chemring protects NATO fleets. Here's why an activist investor wants it to break up",
     "date": "2026-11-28T06:15:09+00:00"
-   },
-   {
-    "title": "Saudi Arabia shifts Vision 2030 spending amid economic and security pressure",
-    "date": "2026-11-28T06:00:01+00:00"
    }
   ],
   "fox": [
