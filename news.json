@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-28T20:37:47.945151+00:00",
+ "updated": "2026-11-28T20:42:47.714191+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "צה\"ל: קצין נפצע בינוני מירי בניסיון חטיפת נשק בשומרון; הפלסטינים: החשוד נהרג",
+    "date": "2026-11-28T20:35:02+00:00"
+   },
    {
     "title": "המפכ\"ל טס ללא אישור בן גביר, ששלח מכתב לאינטרפול: \"לא מייצג את ישראל\"",
     "date": "2026-11-28T19:40:04+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מנסור עבאס צפוי להכריז: חמאס הוא ארגון טרור | המתווה המתגבש מול רע\"מ וסגלוביץ'",
     "date": "2026-11-28T15:57:58+00:00"
-   },
-   {
-    "title": "\"הטרור היהודי ממיט חורבן כלכלי. אין לפלסטינים מס רכוש\" | עוד מחיר לתג מחיר",
-    "date": "2026-11-28T15:33:47+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Harvard chaplain sees 'Holy Spirit' at work as Catholic conversions surge among students, faculty",
+    "date": "2026-11-28T20:32:18+00:00"
+   },
+   {
     "title": "Falcons release Pro Bowl quarterback Tua Tagovailoa nearly nine months after signing him",
     "date": "2026-11-28T20:14:58+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Former Bond girl Madeline Smith says she turned down advances from Sean Connery and a naked Warren Beatty",
     "date": "2026-11-28T18:00:01+00:00"
-   },
-   {
-    "title": "A data breach is only the beginning. Here's what criminals may do next",
-    "date": "2026-11-28T16:57:00+00:00"
    }
   ]
  }
