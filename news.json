@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-28T21:37:48.235627+00:00",
+ "updated": "2026-11-28T21:42:47.839673+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המחאה המערבית נגד אבו מאזן: \"שולל מהציבור הפלסטיני את זכותו להצביע\"",
+    "date": "2026-11-28T21:35:09+00:00"
+   },
    {
     "title": "הכדור עדיין אצל איזנקוט: ההודעה שטרפה את הקלפים - וההישג של נתניהו",
     "date": "2026-11-28T21:11:24+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "האלוף בלוט, גם באהבה לא עושים אפרטהייד",
     "date": "2026-11-28T16:59:32+00:00"
-   },
-   {
-    "title": "בנט מציב עקרונות לממשלת אחדות: \"כבדהו וחשדהו, ושוב חשדהו\" | התגובות להודעת נתניהו",
-    "date": "2026-11-28T16:24:56+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Tim McGraw calls '1883' the 'hardest job' he's ever done after grueling 14-hour shoot days",
+    "date": "2026-11-28T21:35:24+00:00"
+   },
+   {
     "title": "Trump admin sued over bid to unmask ICE critics, including one who wrote 'I want to kill ICE'",
     "date": "2026-11-28T21:28:33+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Feeling lonely in a marriage or shared home raises dementia risk by 38%, study finds",
     "date": "2026-11-28T19:48:43+00:00"
-   },
-   {
-    "title": "US Army courts data center developers to keep military bases powered during potential grid outages",
-    "date": "2026-11-28T19:33:40+00:00"
    }
   ]
  }
