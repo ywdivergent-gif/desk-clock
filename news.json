@@ -1,9 +1,13 @@
 {
- "updated": "2026-11-28T21:07:47.679007+00:00",
+ "updated": "2026-11-28T21:12:47.828180+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "המשטרה חוקרת: כוכב רשת מוכר נדקר ברמת גן",
+    "title": "בהלה מרעידת אדמה בלוס אנג'לס, רסיסים נפלו בנמל התעופה, מטוס ביטל נחיתה: \"זה גדול!\" | תיעוד",
+    "date": "2026-11-28T21:03:36+00:00"
+   },
+   {
+    "title": "כוכב רשת מוכר נדקר בדירת הפאר שלו",
     "date": "2026-11-28T20:39:53+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "נתניהו: אסכים לרוטציה שבה גדי איזנקוט יכהן ראשון כראש ממשלה",
     "date": "2026-11-28T16:14:16+00:00"
-   },
-   {
-    "title": "נעצרו 9 חשודים בתקיפת עובדי החשמל, חיילים בחופשה חשודים בירי בפלסטיני",
-    "date": "2026-11-28T16:02:23+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "‘Romantasy’ books are helping women reignite intimacy in the bedroom, experts say",
+    "date": "2026-11-28T21:03:49+00:00"
+   },
+   {
     "title": "Social Media was freaked out after it looked like a loaded body bag was carried across NFL field",
     "date": "2026-11-28T20:45:07+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "‘Chicago Fire’ star Anthony Ferraris was nearly killed battling a blaze in real life",
     "date": "2026-11-28T19:00:05+00:00"
-   },
-   {
-    "title": "Thanksgiving flight disruptions could persist through Tuesday with 50,000-plus daily flights ahead",
-    "date": "2026-11-28T18:26:30+00:00"
    }
   ]
  }
