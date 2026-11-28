@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:02:56.035777+00:00",
+ "updated": "2026-11-28T23:07:55.679678+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Colorado drops dominant performance as questions swirl about Deion Sanders' future with the program",
+    "date": "2026-11-28T22:58:03+00:00"
+   },
+   {
     "title": "Fort Hood terrorist fights Texas transfer as feds call last-minute execution challenge 'meritless'",
     "date": "2026-11-28T22:39:51+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "49ers' Brock Purdy attacked by LGBTQ activists for supporting Christian organization feeding starving children",
     "date": "2026-11-28T21:21:56+00:00"
-   },
-   {
-    "title": "Kentucky Wildcats nail clutch 50-yard field goal as time expires to sink rival Louisville",
-    "date": "2026-11-28T21:20:02+00:00"
    }
   ]
  }
