@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:47:47.772066+00:00",
+ "updated": "2026-11-28T19:52:47.738148+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Feeling lonely in a marriage or shared home raises dementia risk by 38%, study finds",
+    "date": "2026-11-28T19:48:43+00:00"
+   },
+   {
     "title": "US Army courts data center developers to keep military bases powered during potential grid outages",
     "date": "2026-11-28T19:33:40+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Kentucky head coach Mark Pope does it again, takes full responsibility for bizarre inbounds play in OT loss",
     "date": "2026-11-28T16:51:14+00:00"
-   },
-   {
-    "title": "Mississippi high school phenom breaks state scoring record with an absurd amount of touchdowns",
-    "date": "2026-11-28T16:38:14+00:00"
    }
   ]
  }
