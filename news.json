@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:22:48.224756+00:00",
+ "updated": "2026-11-28T19:27:47.709945+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Melania Trump urges Democratic governors to put 'children above politics' on foster care initiative",
+    "date": "2026-11-28T19:16:35+00:00"
+   },
+   {
     "title": "Magnitude 5.0 earthquake rocks Southern California Saturday morning ahead of USC-UCLA showdown",
     "date": "2026-11-28T19:01:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "TSA agent spots strange detail on scanner, finds dangerous object inside Sharpie",
     "date": "2026-11-28T16:03:45+00:00"
-   },
-   {
-    "title": "Stephen Baldwin says Hollywood is seeing 'mind-blowing' shift as more celebrities embrace Christianity",
-    "date": "2026-11-28T16:00:46+00:00"
    }
   ]
  }
