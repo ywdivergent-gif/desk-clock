@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T19:27:47.709945+00:00",
+ "updated": "2026-11-28T19:32:48.169590+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Democratic Socialists leader says group is willing to work with Trump to pass Medicare for all",
+    "date": "2026-11-28T19:23:54+00:00"
+   },
+   {
     "title": "Melania Trump urges Democratic governors to put 'children above politics' on foster care initiative",
     "date": "2026-11-28T19:16:35+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "College Football Rivalry Week Betting Promos: $2,000+ to be Claimed Before USC-UCLA and More",
     "date": "2026-11-28T16:29:20+00:00"
-   },
-   {
-    "title": "TSA agent spots strange detail on scanner, finds dangerous object inside Sharpie",
-    "date": "2026-11-28T16:03:45+00:00"
    }
   ]
  }
