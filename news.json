@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-29T07:28:03.572483+00:00",
+ "updated": "2026-11-29T07:33:04.174361+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בגלל סכסוך עם הגרוש: מאפרת מוכרת חשודה במעורבות בירי ובהשלכת רימון ביפו",
+    "date": "2026-11-29T07:24:58+00:00"
+   },
    {
     "title": "מול המצלמות: יהודי תקף כתבת ספרדייה ביריחו | תיעוד",
     "date": "2026-11-29T06:53:06+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הכטב\"מים שהקפיצו אלפי חיילים בבריטניה - והשימוש האיראני בלוויינים של מאסק",
     "date": "2026-11-29T03:16:51+00:00"
-   },
-   {
-    "title": "מי באמת מנהל את המאבק במשבר האקלים?",
-    "date": "2026-11-29T03:00:00+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Netanyahu offers to temporarily relinquish power in proposed unity government deal",
+    "date": "2026-11-29T07:19:21+00:00"
+   },
+   {
     "title": "Auburn ends Alabama’s 91-game streak and leaves the Crimson Tide begging for a CFP bid, as Big Ten goes crazy",
     "date": "2026-11-29T05:33:54+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Macy’s Thanksgiving Day Parade sparks backlash over ‘Rocky Horror’ performance in lingerie-style costumes",
     "date": "2026-11-29T00:54:38+00:00"
-   },
-   {
-    "title": "Wake Forest all but secures College Football Playoff berth with win over Duke, sets up ACC clash with Miami",
-    "date": "2026-11-29T00:43:55+00:00"
    }
   ]
  }
