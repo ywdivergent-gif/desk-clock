@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-29T17:13:20.668780+00:00",
+ "updated": "2026-11-29T17:18:20.630470+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "48 מ\"מ גשם בשעה: גבר תועד שוחה ברחוב במרכז - ומתי צפוי שיא המערכת העוצמתית",
+    "date": "2026-11-29T17:10:18+00:00"
+   },
    {
     "title": "תנו לכפר עזה לחיות בצל הזיכרון",
     "date": "2026-11-29T17:02:57+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מיעד לתקיפות לזירת השקעות: המהפך בשדות תעופה בסוריה",
     "date": "2026-11-29T14:59:47+00:00"
-   },
-   {
-    "title": "בשעות השיא: תוגבר קו הרכבת העמוס מירושלים למרכז",
-    "date": "2026-11-29T14:54:21+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Rex Ryan rips coach Mike McCarthy on ESPN for neglecting half the Steelers roster: 'That's a disgrace'",
+    "date": "2026-11-29T17:07:46+00:00"
+   },
+   {
     "title": "Pizzeria ditches 'tip obligation' for $20 living wage and wins over burned-out diners",
     "date": "2026-11-29T16:59:11+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash for the 11-Game NFL Sunday Slate",
     "date": "2026-11-29T15:55:54+00:00"
-   },
-   {
-    "title": "Banks warn AI agents could leave you paying for mistakes",
-    "date": "2026-11-29T15:52:32+00:00"
    }
   ]
  }
