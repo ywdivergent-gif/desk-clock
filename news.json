@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T10:08:13.070362+00:00",
+ "updated": "2026-11-29T10:13:13.193200+00:00",
  "feeds": {
   "ynet": [
    {
@@ -47,7 +47,7 @@
     "date": "2026-11-29T08:14:09+00:00"
    },
    {
-    "title": "איזנקוט ונתניהו נפגשים בקריה, גם דרמר הגיע: \"מתחילים בעדכון ביטחוני\"",
+    "title": "איזנקוט ונתניהו נפגשו בקריה, גם דרמר הגיע: \"התחילו בעדכון ביטחוני\"",
     "date": "2026-11-29T08:09:38+00:00"
    }
   ],
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "American Culture Quiz: Test yourself on wrestling warriors and harvest history",
+    "date": "2026-11-29T10:00:07+00:00"
+   },
+   {
     "title": "Netanyahu offers to temporarily relinquish power in proposed unity government deal",
     "date": "2026-11-29T07:19:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Wyoming linebacker levels on-field official in what should become a blooper reel mainstay",
     "date": "2026-11-29T01:24:13+00:00"
-   },
-   {
-    "title": "Macy’s Thanksgiving Day Parade sparks backlash over ‘Rocky Horror’ performance in lingerie-style costumes",
-    "date": "2026-11-29T00:54:38+00:00"
    }
   ]
  }
