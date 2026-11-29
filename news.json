@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-29T18:48:20.828290+00:00",
+ "updated": "2026-11-29T18:53:20.716910+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"מלחמת אזרחים קרה\": הארגון החדש של אנשי טראמפ - שיכשיר את דור ההמשך של MAGA",
+    "date": "2026-11-29T18:47:17+00:00"
+   },
    {
     "title": "מטוס שב על עקבותיו - בגלל איש צוות ממדינה שאין לישראל יחסים עימה",
     "date": "2026-11-29T18:42:04+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "במשאל עם, אחרי כ-200 שנות ניטרליות: שווייץ מקלה את ההגבלות על ייצוא נשק",
     "date": "2026-11-29T16:01:02+00:00"
-   },
-   {
-    "title": "\"תיגרם פגיעה בביטחון המדינה\": המכתב החריג של המפכ\"ל לנתניהו - נגד בן גביר",
-    "date": "2026-11-29T15:47:06+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Golfer's confrontation with a snake on the course takes a turn when the feisty serpent puts up a fight",
+    "date": "2026-11-29T18:34:16+00:00"
+   },
+   {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 FanCash Promo Before 49ers-Seahawks",
     "date": "2026-11-29T18:26:43+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "BetMGM Bonus Code FOXNEWS: Cover Your First 49ers-Seahawks Bet up to $1500",
     "date": "2026-11-29T16:27:07+00:00"
-   },
-   {
-    "title": "558-pound swordfish caught off Ocean City won't count as Maryland record because of one rule",
-    "date": "2026-11-29T16:25:46+00:00"
    }
   ]
  }
