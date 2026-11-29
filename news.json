@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:03:03.297160+00:00",
+ "updated": "2026-11-29T05:08:03.402578+00:00",
  "feeds": {
   "ynet": [
    {
@@ -19,7 +19,7 @@
     "date": "2026-11-29T04:12:56+00:00"
    },
    {
-    "title": "צה\"ל ידע ש\"אוהלי חיזבאללה\" הם מוצב מבוצר בשטח ישראל - אך נתניהו בלם את פינויו | חשיפה",
+    "title": "גורמים בצה\"ל: \"ידענו מה חיזבאללה בונה בשטח ישראל - ולא קיבלנו אור ירוק\"",
     "date": "2026-11-29T04:12:40+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Washington stuns Oregon in double-overtime instant classic, knocks rival out of Big Ten title game and CFP",
+    "date": "2026-11-29T04:54:11+00:00"
+   },
+   {
     "title": "Beach Boys co-founder and legendary singer Mike Love dead at 85",
     "date": "2026-11-29T04:49:16+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "UCLA had the College Football Playoff in sight. USC made sure the Bruins felt every bit of the collapse",
     "date": "2026-11-28T23:59:17+00:00"
-   },
-   {
-    "title": "Clemson, South Carolina get into benches clearing brawl and every single player is assessed a penalty",
-    "date": "2026-11-28T23:47:58+00:00"
    }
   ]
  }
