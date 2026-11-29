@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-29T17:28:20.705059+00:00",
+ "updated": "2026-11-29T17:33:20.831137+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הקבינט מתכנס לאישור פריסת הכוח הבינ\"ל בעזה, העיכוב יוצג לטראמפ",
+    "date": "2026-11-29T17:26:54+00:00"
+   },
    {
     "title": "48 מ\"מ גשם בשעה: גבר תועד שוחה ברחוב במרכז - ומתי צפוי שיא המערכת העוצמתית",
     "date": "2026-11-29T17:10:18+00:00"
@@ -41,10 +45,6 @@
    {
     "title": "\"נתתם תקווה ל-3 יתומים\": חודש אחרי הרצח - בנה של יאנה עבר לסבא וסבתא",
     "date": "2026-11-29T15:07:34+00:00"
-   },
-   {
-    "title": "הקבינט יתכנס לאישור פריסת הכוח הבינ\"ל בעזה, העיכוב יוצג לטראמפ",
-    "date": "2026-11-29T15:04:37+00:00"
    },
    {
     "title": "מיעד לתקיפות לזירת השקעות: המהפך בשדות תעופה בסוריה",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Netanyahu's push for unity government collapses in Israel",
+    "date": "2026-11-29T17:22:39+00:00"
+   },
+   {
+    "title": "Los Angeles mom's split-second maternal instinct caught on camera during 5.0 earthquake",
+    "date": "2026-11-29T17:19:33+00:00"
+   },
+   {
     "title": "Rex Ryan rips coach Mike McCarthy on ESPN for neglecting half the Steelers roster: 'That's a disgrace'",
     "date": "2026-11-29T17:07:46+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Why the Patriots giving points could be the right play against a struggling Chargers team",
     "date": "2026-11-29T15:58:43+00:00"
-   },
-   {
-    "title": "Kirk Cousins and the Vikings look to exact revenge on the Falcons in Week 12",
-    "date": "2026-11-29T15:58:41+00:00"
-   },
-   {
-    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash for the 11-Game NFL Sunday Slate",
-    "date": "2026-11-29T15:55:54+00:00"
    }
   ]
  }
