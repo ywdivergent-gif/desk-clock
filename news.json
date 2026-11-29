@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-29T04:58:03.374770+00:00",
+ "updated": "2026-11-29T05:03:03.297160+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איראן לא נשברת: כל עוד הנר דולק",
+    "date": "2026-11-29T04:55:02+00:00"
+   },
    {
     "title": "\"מיליי הצרפתי\": ראש העיר שמזנק בסקרים - ומאיים על לה פן במרוץ לנשיאות",
     "date": "2026-11-29T04:13:10+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"הקשר הישראלי\" בהפצצת הגשר של פוטין. זלנסקי המום מטראמפ: \"כמו להגיד שהיטלר חבר\"",
     "date": "2026-11-28T22:06:31+00:00"
-   },
-   {
-    "title": "ועכשיו: תחתמו",
-    "date": "2026-11-28T22:06:00+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Beach Boys co-founder and legendary singer Mike Love dead at 85",
+    "date": "2026-11-29T04:49:16+00:00"
+   },
+   {
     "title": "Michigan's day went from bad to worse when their post-game Chick-fil-A caught on fire",
     "date": "2026-11-29T03:25:40+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Clemson, South Carolina get into benches clearing brawl and every single player is assessed a penalty",
     "date": "2026-11-28T23:47:58+00:00"
-   },
-   {
-    "title": "WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death",
-    "date": "2026-11-28T23:13:34+00:00"
    }
   ]
  }
