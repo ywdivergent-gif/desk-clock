@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:38:20.528909+00:00",
+ "updated": "2026-11-29T17:43:20.638175+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Chick-fil-A recently unveiled its holiday menu for this year, and fans are feeling merry",
+    "date": "2026-11-29T17:35:07+00:00"
+   },
+   {
     "title": "Netanyahu's push for unity government collapses in Israel",
     "date": "2026-11-29T17:22:39+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ethel Kennedy had a 'wild streak,' fooled dinner guest with Judy Garland place-card prank: memoir",
     "date": "2026-11-29T16:00:30+00:00"
-   },
-   {
-    "title": "Why the Patriots giving points could be the right play against a struggling Chargers team",
-    "date": "2026-11-29T15:58:43+00:00"
    }
   ]
  }
