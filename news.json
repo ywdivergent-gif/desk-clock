@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T23:57:56.085562+00:00",
+ "updated": "2026-11-29T00:02:55.830453+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Clemson, South Carolina get into benches clearing brawl and every single player is assessed a penalty",
+    "date": "2026-11-28T23:47:58+00:00"
+   },
+   {
     "title": "WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death",
     "date": "2026-11-28T23:13:34+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump admin sued over bid to unmask ICE critics, including one who wrote 'I want to kill ICE'",
     "date": "2026-11-28T21:28:33+00:00"
-   },
-   {
-    "title": "Los Angeles residents, travelers react to 5.0 magnitude earthquake near LAX amid post-Thanksgiving rush",
-    "date": "2026-11-28T21:23:30+00:00"
    }
   ]
  }
