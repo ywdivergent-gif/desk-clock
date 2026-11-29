@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:08:13.163404+00:00",
+ "updated": "2026-11-29T13:13:13.176252+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Alabama makes College Football Playoff pitch after third loss and hope running thin",
+    "date": "2026-11-29T13:07:02+00:00"
+   },
+   {
     "title": "Brittany Aldean says Christmas Eve task leaves husband Jason questioning her holiday shopping",
     "date": "2026-11-29T13:00:42+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
     "date": "2026-11-29T11:11:54+00:00"
-   },
-   {
-    "title": "Pritzker and an unlikely group of allies fueled one of the biggest political flips of 2026: disclosures",
-    "date": "2026-11-29T11:00:52+00:00"
    }
   ]
  }
