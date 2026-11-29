@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:02:56.157053+00:00",
+ "updated": "2026-11-29T02:07:55.822870+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "WWE star Charlotte Flair emerges as MVP of Women's WarGames match after high-risk moonsault in team's win",
+    "date": "2026-11-29T01:58:23+00:00"
+   },
+   {
     "title": "US forces reportedly repel suspected Iranian drone incursion at British air base",
     "date": "2026-11-29T01:35:09+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Virginia sheriff's ICE partnership halted by court ruling after 330 inmate transfers this year",
     "date": "2026-11-28T22:39:08+00:00"
-   },
-   {
-    "title": "Ryan Day drops hammer on Michigan with epic NSFW postgame interview after Ohio State's historic rout",
-    "date": "2026-11-28T22:32:43+00:00"
    }
   ]
  }
