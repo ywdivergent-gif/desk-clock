@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T05:43:03.374797+00:00",
+ "updated": "2026-11-29T05:48:03.668177+00:00",
  "feeds": {
   "ynet": [
    {
@@ -19,7 +19,7 @@
     "date": "2026-11-29T04:13:04+00:00"
    },
    {
-    "title": "המהפכה מתקרבת: איזו צפירה תזכה אתכם בקנס, ואיפה יוצבו המצלמות?",
+    "title": "המהפכה מתקרבת: איזו צפירה תעלה לכם בקנס, ואיפה יוצבו המצלמות?",
     "date": "2026-11-29T04:12:56+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Auburn ends Alabama’s 91-game streak and leaves the Crimson Tide begging for a CFP bid, as Big Ten goes crazy",
+    "date": "2026-11-29T05:33:54+00:00"
+   },
+   {
     "title": "Washington stuns Oregon in double-overtime instant classic, knocks rival out of Big Ten title game and CFP",
     "date": "2026-11-29T04:54:11+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Wake Forest all but secures College Football Playoff berth with win over Duke, sets up ACC clash with Miami",
     "date": "2026-11-29T00:43:55+00:00"
-   },
-   {
-    "title": "UCLA had the College Football Playoff in sight. USC made sure the Bruins felt every bit of the collapse",
-    "date": "2026-11-28T23:59:17+00:00"
    }
   ]
  }
