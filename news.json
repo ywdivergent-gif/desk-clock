@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:33:13.114680+00:00",
+ "updated": "2026-11-29T11:38:13.134682+00:00",
  "feeds": {
   "ynet": [
    {
@@ -23,7 +23,7 @@
     "date": "2026-11-29T09:53:31+00:00"
    },
    {
-    "title": "ההוראה בגוש השינוי: \"היערכות מיוחדת\" השבוע בכנסת, בלי קיזוזים והיעדרויות",
+    "title": "התקדמות לחתימה בין בנט לאיזנקוט, שביקש \"היערכות מיוחדת\" בכנסת",
     "date": "2026-11-29T09:40:02+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling the Russian president a 'friend'",
+    "date": "2026-11-29T11:33:53+00:00"
+   },
+   {
     "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
     "date": "2026-11-29T09:49:53+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
     "date": "2026-11-28T23:25:57+00:00"
-   },
-   {
-    "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
-    "date": "2026-11-28T22:40:57+00:00"
    },
    {
     "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024",
