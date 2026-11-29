@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:43:30.575496+00:00",
+ "updated": "2026-11-29T23:48:30.047694+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "date": "2026-11-29T23:43:42+00:00"
+   },
+   {
     "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
     "date": "2026-11-29T23:41:02+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
     "date": "2026-11-29T20:22:01+00:00"
-   },
-   {
-    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-    "date": "2026-11-29T20:10:34+00:00"
    },
    {
     "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
