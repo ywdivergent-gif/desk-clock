@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-29T20:08:20.696383+00:00",
+ "updated": "2026-11-29T20:13:20.828495+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"האסימון נפל לי. תפרו לך תיק\": נצ\"מ מועלם חשף את גרסתו לשיחה עם המפכ\"ל ולעימות עם השב\"כ",
+    "date": "2026-11-29T20:03:54+00:00"
+   },
    {
     "title": "אחרי הלחץ האמריקני הכבד: הקבינט החליט לאפשר לכוח הבינ\"ל להיכנס לעזה",
     "date": "2026-11-29T19:54:17+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הקבינט מתכנס לאישור פריסת הכוח הבינ\"ל בעזה, העיכוב יוצג לטראמפ",
     "date": "2026-11-29T17:26:54+00:00"
-   },
-   {
-    "title": "48 מ\"מ גשם בשעה: גבר תועד שוחה ברחוב במרכז - ומתי צפוי שיא המערכת העוצמתית",
-    "date": "2026-11-29T17:10:18+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
-    "date": "2026-11-29T20:05:52+00:00"
+    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "date": "2026-11-29T20:10:34+00:00"
    },
    {
-    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-    "date": "2026-11-29T18:46:46+00:00"
+    "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
+    "date": "2026-11-29T20:09:11+00:00"
+   },
+   {
+    "title": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
+    "date": "2026-11-29T20:05:52+00:00"
    },
    {
     "title": "I’m a psychologist who studies couples: Stop saying ‘I’m sorry if that upset you’—how to apologize to your partner",
@@ -133,10 +137,6 @@
    {
     "title": "The AI trade is faltering. Analysts like these stocks that don't depend on the technology",
     "date": "2026-11-29T12:22:40+00:00"
-   },
-   {
-    "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
-    "date": "2026-11-29T12:06:03+00:00"
    },
    {
     "title": "Mike Love, Beach Boys' founder and vocalist on classic hits of endless summer, dies at 85",
