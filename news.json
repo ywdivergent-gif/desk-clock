@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:38:03.314292+00:00",
+ "updated": "2026-11-29T07:43:03.633941+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Mike Love, Beach Boys' founder and vocalist on classic hits of endless summer, dies at 85",
+    "date": "2026-11-29T07:41:20+00:00"
+   },
+   {
+    "title": "K-beauty’s global boom draws investors — but can the growth last?",
+    "date": "2026-11-29T06:00:02+00:00"
+   },
+   {
+    "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
+    "date": "2026-11-29T06:00:02+00:00"
+   },
+   {
     "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
     "date": "2026-11-28T23:25:57+00:00"
    },
@@ -137,18 +149,6 @@
    {
     "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
     "date": "2026-11-28T14:06:43+00:00"
-   },
-   {
-    "title": "AI data center boom strains construction labor across the U.S.",
-    "date": "2026-11-28T14:00:01+00:00"
-   },
-   {
-    "title": "Jefferies says this dip is a rare tech buying opportunity. 5 stocks to pick up now",
-    "date": "2026-11-28T13:56:15+00:00"
-   },
-   {
-    "title": "Billions on the line for Berkshire utility as Oregon's high court reviews wildfire claims",
-    "date": "2026-11-28T13:46:46+00:00"
    }
   ],
   "fox": [
