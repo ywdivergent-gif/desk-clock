@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-29T15:03:21.471851+00:00",
+ "updated": "2026-11-29T15:08:20.498120+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מיעד לתקיפות לזירת השקעות: המהפך בשדות תעופה בסוריה",
+    "date": "2026-11-29T14:59:47+00:00"
+   },
    {
     "title": "המו\"מ מתחיל: דרישות הפתיחה של יהדות התורה - ומתקפת הח\"כ המקורב לנתניהו",
     "date": "2026-11-29T14:55:49+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מבחן הגנרלים והתקדים של מורסי",
     "date": "2026-11-29T12:10:19+00:00"
-   },
-   {
-    "title": "אגם צרפי ושילת חוטה ישוחררו לביתן עם אזיק אלקטרוני, הפרקליטות תערער",
-    "date": "2026-11-29T12:08:24+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Christian sentenced to death over workplace conversation in Pakistan as US group fights to save him",
+    "date": "2026-11-29T15:01:38+00:00"
+   },
+   {
+    "title": "Exhaustion lingers after 2026 midterms — but the 2028 White House race is already underway",
+    "date": "2026-11-29T15:00:17+00:00"
+   },
+   {
     "title": "The Rock hints his in-ring career is over with intriguing appearance at WWE Survivor Series: WarGames",
     "date": "2026-11-29T14:15:12+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Dem gov urges families to open Trump accounts: 'A very good idea'",
     "date": "2026-11-29T12:28:17+00:00"
-   },
-   {
-    "title": "Uber Kids lets 10-year-olds ride alone. Would you?",
-    "date": "2026-11-29T12:10:47+00:00"
-   },
-   {
-    "title": "Did the Mafia kill JFK? Assassination theories dredge up tales of oil drums, basement hits and mob murders",
-    "date": "2026-11-29T12:00:33+00:00"
    }
   ]
  }
