@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:08:29.760524+00:00",
+ "updated": "2026-11-29T23:13:29.539523+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
-    "date": "2026-11-29T23:03:40+00:00"
+    "date": "2026-11-29T23:13:12+00:00"
    },
    {
     "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Russell Brand is 'praying' daily and reading Bible to birds in prison, wife Laura reveals",
+    "date": "2026-11-29T23:05:37+00:00"
+   },
+   {
+    "title": "Jets rookie David Bailey makes NFL and franchise history, but limps off field in win over Dolphins",
+    "date": "2026-11-29T23:02:54+00:00"
+   },
+   {
     "title": "Spanish PM Pedro Sanchez concedes defeat as conservatives secure majority in parliamentary election",
     "date": "2026-11-29T22:38:29+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Best Sportsbook Promos for Sunday Night Football: Browns vs Raiders Offers",
     "date": "2026-11-29T20:28:07+00:00"
-   },
-   {
-    "title": "Police SUV smashes into California bar as questions swirl over cruiser’s possible link to 2023 wreck",
-    "date": "2026-11-29T20:25:54+00:00"
-   },
-   {
-    "title": "EPA chief Zeldin reveals why Iowa explosives detonation couldn't wait until after Thanksgiving",
-    "date": "2026-11-29T20:13:03+00:00"
    }
   ]
  }
