@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:48:13.346004+00:00",
+ "updated": "2026-11-29T12:53:13.179881+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Built from Scratch: How Casey Webber took Heavenly Hunks from plastic-wrapped cookies to 16,000 stores",
+    "date": "2026-11-29T12:39:34+00:00"
+   },
+   {
     "title": "Dem gov urges families to open Trump accounts: 'A very good idea'",
     "date": "2026-11-29T12:28:17+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Netanyahu offers to temporarily relinquish power in proposed unity government deal",
     "date": "2026-11-29T07:19:21+00:00"
-   },
-   {
-    "title": "Auburn ends Alabama’s 91-game streak and leaves the Crimson Tide begging for a CFP bid, as Big Ten goes crazy",
-    "date": "2026-11-29T05:33:54+00:00"
    }
   ]
  }
