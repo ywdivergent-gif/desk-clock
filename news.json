@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-29T13:23:13.083330+00:00",
+ "updated": "2026-11-29T13:28:13.221101+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "זה הזמן לשביתת נשק חוקתית",
+    "date": "2026-11-29T13:17:58+00:00"
+   },
    {
     "title": "התרגיל של בנט",
     "date": "2026-11-29T13:00:42+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "M-16 בתקרת המסגד: כלי נשק ותחמושת בלתי חוקיים נתפסו בדרום",
     "date": "2026-11-29T09:56:49+00:00"
-   },
-   {
-    "title": "משפט נתניהו ייעצר לשבוע, נציגי נתניהו והיועמ\"שית ייפגשו בבית הנשיא לשיחות על סיומו",
-    "date": "2026-11-29T09:53:31+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Qatar Grand Prix betting guide: Mercedes owns the front row",
+    "date": "2026-11-29T13:21:00+00:00"
+   },
+   {
     "title": "Alabama makes College Football Playoff pitch after third loss and hope running thin",
     "date": "2026-11-29T13:07:02+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "As a student athlete, I need the Protect College Sports Act to become law",
     "date": "2026-11-29T12:00:27+00:00"
-   },
-   {
-    "title": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
-    "date": "2026-11-29T11:11:54+00:00"
    }
   ]
  }
