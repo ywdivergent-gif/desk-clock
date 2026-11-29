@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:03:21.281935+00:00",
+ "updated": "2026-11-29T20:08:20.696383+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
+    "date": "2026-11-29T20:05:52+00:00"
+   },
+   {
     "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
     "date": "2026-11-29T18:46:46+00:00"
    },
@@ -143,15 +147,19 @@
     "date": "2026-11-29T11:33:53+00:00"
    },
    {
-    "title": "Voting underway in Spain’s election that could pull Madrid closer to Trump’s Washington",
-    "date": "2026-11-29T09:49:53+00:00"
-   },
-   {
     "title": "K-beauty’s global boom draws investors — but can the growth last?",
     "date": "2026-11-29T06:00:02+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "JONATHAN TURLEY: NFL must protect free speech after woke critics target Brock Purdy",
+    "date": "2026-11-29T19:56:24+00:00"
+   },
+   {
+    "title": "Marlon Humphrey, back from suspension after saying Baltimore produces 'criminals,' still paying a price",
+    "date": "2026-11-29T19:53:15+00:00"
+   },
    {
     "title": "Skip the Christmas tree lot: How to cut your own tree on public lands for as little as $1",
     "date": "2026-11-29T19:40:55+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 FanCash Promo Before 49ers-Seahawks",
     "date": "2026-11-29T18:26:43+00:00"
-   },
-   {
-    "title": "WWE legend Rey Mysterio shares date for his final match after Survivor Series: WarGames",
-    "date": "2026-11-29T18:12:19+00:00"
-   },
-   {
-    "title": "Wild brawl breaks out at ski lift on opening weekend as punches fly on the slopes",
-    "date": "2026-11-29T18:09:46+00:00"
    }
   ]
  }
