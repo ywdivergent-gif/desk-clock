@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:48:30.298226+00:00",
+ "updated": "2026-11-29T20:53:29.384611+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
+    "date": "2026-11-29T20:51:15+00:00"
+   },
+   {
     "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
     "date": "2026-11-29T20:22:01+00:00"
    },
@@ -145,15 +149,11 @@
    {
     "title": "Mike Love, Beach Boys' founder and vocalist on classic hits of endless summer, dies at 85",
     "date": "2026-11-29T11:50:43+00:00"
-   },
-   {
-    "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling the Russian president a 'friend'",
-    "date": "2026-11-29T11:33:53+00:00"
    }
   ],
   "fox": [
    {
-    "title": "Alabama's stunning 'Iron Bowl' loss to Auburn leads on Crimson Tide fan inconsolable: 'It's my last game'",
+    "title": "Alabama's stunning 'Iron Bowl' loss to Auburn leads one Crimson Tide fan inconsolable: 'It's my last game'",
     "date": "2026-11-29T20:30:01+00:00"
    },
    {
