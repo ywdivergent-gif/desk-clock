@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:42:55.720741+00:00",
+ "updated": "2026-11-29T00:47:56.592206+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Wake Forest all but secures College Football Playoff berth with win over Duke, sets up ACC clash with Miami",
+    "date": "2026-11-29T00:43:55+00:00"
+   },
+   {
     "title": "UCLA had the College Football Playoff in sight. USC made sure the Bruins felt every bit of the collapse",
     "date": "2026-11-28T23:59:17+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Jenny McCarthy says she 'punched a guy in the nose' when Hollywood exec crossed the line",
     "date": "2026-11-28T21:48:29+00:00"
-   },
-   {
-    "title": "Tim McGraw calls '1883' the 'hardest job' he's ever done after grueling 14-hour shoot days",
-    "date": "2026-11-28T21:35:24+00:00"
    }
   ]
  }
