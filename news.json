@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:13:29.539523+00:00",
+ "updated": "2026-11-29T23:18:29.746269+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
+    "date": "2026-11-29T23:17:06+00:00"
+   },
+   {
     "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
     "date": "2026-11-29T23:13:12+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
     "date": "2026-11-29T21:37:56+00:00"
-   },
-   {
-    "title": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
-    "date": "2026-11-29T20:51:15+00:00"
    },
    {
     "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead",
