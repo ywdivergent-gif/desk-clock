@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-29T16:03:21.645995+00:00",
+ "updated": "2026-11-29T16:08:20.659800+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "במשאל עם, אחרי כ-200 שנות ניטרליות: שווייץ מקלה את ההגבלות על ייצוא נשק",
+    "date": "2026-11-29T16:01:02+00:00"
+   },
    {
     "title": "\"תיגרם פגיעה בביטחון המדינה\": המכתב החריג של המפכ\"ל לנתניהו - נגד בן גביר",
     "date": "2026-11-29T15:47:06+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "לוין על מחנה השינוי: \"הם רוצים מדינת כל אזרחיה. זה איום קיומי\"",
     "date": "2026-11-29T13:24:25+00:00"
-   },
-   {
-    "title": "זה הזמן לשביתת נשק חוקתית",
-    "date": "2026-11-29T13:17:58+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash for the 11-Game NFL Sunday Slate",
+    "date": "2026-11-29T15:55:54+00:00"
+   },
+   {
     "title": "Banks warn AI agents could leave you paying for mistakes",
     "date": "2026-11-29T15:52:32+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Exhaustion lingers after 2026 midterms — but the 2028 White House race is already underway",
     "date": "2026-11-29T15:00:17+00:00"
-   },
-   {
-    "title": "The Rock hints his in-ring career is over with intriguing appearance at WWE Survivor Series: WarGames",
-    "date": "2026-11-29T14:15:12+00:00"
    }
   ]
  }
