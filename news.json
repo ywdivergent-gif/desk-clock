@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T13:38:13.105262+00:00",
+ "updated": "2026-11-29T13:43:13.078983+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
+    "date": "2026-11-29T13:36:33+00:00"
+   },
+   {
     "title": "Netflix's gaming strategy is maturing. Will it pay off?",
     "date": "2026-11-29T13:00:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
     "date": "2026-11-28T23:25:57+00:00"
-   },
-   {
-    "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024",
-    "date": "2026-11-28T22:28:03+00:00"
    }
   ],
   "fox": [
