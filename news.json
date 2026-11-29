@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:13:29.522174+00:00",
+ "updated": "2026-11-29T22:18:29.630773+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+    "date": "2026-11-29T22:13:37+00:00"
+   },
+   {
     "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
     "date": "2026-11-29T21:37:56+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
     "date": "2026-11-29T20:09:11+00:00"
-   },
-   {
-    "title": "Polls close in Spain’s election that could pull Madrid closer to Trump’s Washington",
-    "date": "2026-11-29T20:05:52+00:00"
    },
    {
     "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
