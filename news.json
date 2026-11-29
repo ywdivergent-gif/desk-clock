@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:58:13.118746+00:00",
+ "updated": "2026-11-29T13:03:13.195323+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "EPA releases latest test results after Iowa detonation, says no rise in lead levels in water",
+    "date": "2026-11-29T12:56:40+00:00"
+   },
+   {
+    "title": "I played against a man. Women's sports won at the ballot box, but we can't stop there",
+    "date": "2026-11-29T12:50:05+00:00"
+   },
+   {
     "title": "Built from Scratch: How Casey Webber took Heavenly Hunks from plastic-wrapped cookies to 16,000 stores",
     "date": "2026-11-29T12:39:34+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Buried church even bigger than White House unearthed in ancient Christian city",
     "date": "2026-11-29T11:00:36+00:00"
-   },
-   {
-    "title": "American Culture Quiz: Test yourself on wrestling warriors and harvest history",
-    "date": "2026-11-29T10:00:07+00:00"
-   },
-   {
-    "title": "Netanyahu offers to temporarily relinquish power in proposed unity government deal",
-    "date": "2026-11-29T07:19:21+00:00"
    }
   ]
  }
