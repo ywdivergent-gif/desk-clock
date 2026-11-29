@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:07:56.303427+00:00",
+ "updated": "2026-11-29T00:12:55.762763+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "UCLA had the College Football Playoff in sight. USC made sure the Bruins felt every bit of the collapse",
+    "date": "2026-11-28T23:59:17+00:00"
+   },
+   {
     "title": "Clemson, South Carolina get into benches clearing brawl and every single player is assessed a penalty",
     "date": "2026-11-28T23:47:58+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Tim McGraw calls '1883' the 'hardest job' he's ever done after grueling 14-hour shoot days",
     "date": "2026-11-28T21:35:24+00:00"
-   },
-   {
-    "title": "Trump admin sued over bid to unmask ICE critics, including one who wrote 'I want to kill ICE'",
-    "date": "2026-11-28T21:28:33+00:00"
    }
   ]
  }
