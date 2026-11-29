@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-29T19:13:20.617001+00:00",
+ "updated": "2026-11-29T19:18:20.609422+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נסגרו הקלפיות בספרד: קרב צמוד מהצפוי, רה\"מ האנטי-ישראלי יישאר בשלטון?",
+    "date": "2026-11-29T19:11:01+00:00"
+   },
    {
     "title": "גרסת כוכב הרשת שנדקר במגדל היוקרה: \"הם רצו את השעון, זו רשלנות של האבטחה\"",
     "date": "2026-11-29T18:52:30+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "יו\"ר הכנסת כ\"פיקדון\": מו\"מ מרתוני עם יהדות התורה - והסיכום היחיד שכבר יש",
     "date": "2026-11-29T16:33:02+00:00"
-   },
-   {
-    "title": "ההודעה החריפה של הרמטכ\"ל, וההנחיה: \"כל חייל שמעורב בפשיעה לאומנית - יושעה מיידית\"",
-    "date": "2026-11-29T16:10:24+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Returning House Republican shares minority survival playbook, questions 'Petro friends' on gas drop",
+    "date": "2026-11-29T19:00:42+00:00"
+   },
+   {
+    "title": "‘Charlie’s Angels’ sex symbol Jaclyn Smith says she refused to embrace Hollywood’s wild side",
+    "date": "2026-11-29T19:00:33+00:00"
+   },
+   {
     "title": "Underdog Promo Code FOXNEWS: Play $10, Get $50 on Browns-Raiders Sunday Night Football",
     "date": "2026-11-29T18:55:05+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Chick-fil-A recently unveiled its holiday menu for this year, and fans are feeling merry",
     "date": "2026-11-29T17:35:07+00:00"
-   },
-   {
-    "title": "Netanyahu's push for unity government collapses in Israel",
-    "date": "2026-11-29T17:22:39+00:00"
-   },
-   {
-    "title": "Los Angeles mom's split-second maternal instinct caught on camera during 5.0 earthquake",
-    "date": "2026-11-29T17:19:33+00:00"
    }
   ]
  }
