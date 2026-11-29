@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T00:57:56.038648+00:00",
+ "updated": "2026-11-29T01:02:56.321699+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Macy’s Thanksgiving Day Parade sparks backlash over ‘Rocky Horror’ performance in lingerie-style costumes",
+    "date": "2026-11-29T00:54:38+00:00"
+   },
+   {
     "title": "Wake Forest all but secures College Football Playoff berth with win over Duke, sets up ACC clash with Miami",
     "date": "2026-11-29T00:43:55+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Christian social worker wins UK appeal after losing job offer over Bible-based posts on homosexuality",
     "date": "2026-11-28T21:50:25+00:00"
-   },
-   {
-    "title": "Jenny McCarthy says she 'punched a guy in the nose' when Hollywood exec crossed the line",
-    "date": "2026-11-28T21:48:29+00:00"
    }
   ]
  }
