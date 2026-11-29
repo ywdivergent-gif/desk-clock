@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-29T16:13:20.664801+00:00",
+ "updated": "2026-11-29T16:18:20.633716+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ההודעה החריפה של הרמטכ\"ל, וההנחיה: \"כל חייל שמעורב בפשיעה לאומנית - יושעה מיידית\"",
+    "date": "2026-11-29T16:10:24+00:00"
+   },
    {
     "title": "במשאל עם, אחרי כ-200 שנות ניטרליות: שווייץ מקלה את ההגבלות על ייצוא נשק",
     "date": "2026-11-29T16:01:02+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"ראיתי את המוות. הם הרביצו לי במקלות ואבנים\" | עדות מתקיפת הפורעים היהודים",
     "date": "2026-11-29T13:35:22+00:00"
-   },
-   {
-    "title": "לוין על מחנה השינוי: \"הם רוצים מדינת כל אזרחיה. זה איום קיומי\"",
-    "date": "2026-11-29T13:24:25+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "FedEx executive warns 'patients die' without modernized air traffic infrastructure as busiest season kicks off",
+    "date": "2026-11-29T16:10:29+00:00"
+   },
+   {
     "title": "946 stand tall after loss to Bloodline at Survivor Series: WarGames, leaving destruction in their wake",
     "date": "2026-11-29T16:07:59+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Major brain emergency could impact 20 million Americans by 2050, experts warn",
     "date": "2026-11-29T15:23:46+00:00"
-   },
-   {
-    "title": "Cyber Monday home and kitchen deals: Up to 84% off Ninja, Bissell, Eddie Bauer and more",
-    "date": "2026-11-29T15:15:29+00:00"
    }
   ]
  }
