@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:23:13.505999+00:00",
+ "updated": "2026-11-29T12:28:13.233009+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The AI trade is faltering. Analysts like these stocks that don't depend on the technology",
+    "date": "2026-11-29T12:22:40+00:00"
+   },
+   {
     "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
     "date": "2026-11-29T12:06:03+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Supreme Court will decide whether assault weapons bans violate the Second Amendment",
     "date": "2026-11-28T16:25:40+00:00"
-   },
-   {
-    "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
-    "date": "2026-11-28T14:34:57+00:00"
    }
   ],
   "fox": [
