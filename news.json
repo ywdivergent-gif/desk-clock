@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:03:29.413126+00:00",
+ "updated": "2026-11-29T23:08:29.760524+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
+    "date": "2026-11-29T23:03:40+00:00"
+   },
+   {
     "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
     "date": "2026-11-29T22:26:45+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Stocks have struggled in November. History shows these names could do well in December",
     "date": "2026-11-29T12:28:36+00:00"
-   },
-   {
-    "title": "Mike Love, Beach Boys' founder and vocalist on classic hits of endless summer, dies at 85",
-    "date": "2026-11-29T11:50:43+00:00"
    }
   ],
   "fox": [
