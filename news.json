@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:53:21.013886+00:00",
+ "updated": "2026-11-29T15:58:20.586130+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "4 big things we're watching in the stock market in the week ahead",
+    "date": "2026-11-29T15:49:19+00:00"
+   },
+   {
     "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
     "date": "2026-11-29T14:28:45+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "K-beauty’s global boom draws investors — but can the growth last?",
     "date": "2026-11-29T06:00:02+00:00"
-   },
-   {
-    "title": "AI is tackling one of healthcare’s least glamorous problems: The staff rota",
-    "date": "2026-11-29T06:00:02+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "NFL Sunday picks and best bets: Backup quarterbacks everywhere, and the lines that have moved too far",
+    "date": "2026-11-29T15:47:48+00:00"
+   },
    {
     "title": "Lane Kiffin complains about programs tampering with LSU players in wildly hypocritical scene given his history",
     "date": "2026-11-29T15:35:27+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Qatar Grand Prix betting guide: Mercedes owns the front row",
     "date": "2026-11-29T13:21:00+00:00"
-   },
-   {
-    "title": "Alabama makes College Football Playoff pitch after third loss and hope running thin",
-    "date": "2026-11-29T13:07:02+00:00"
    }
   ]
  }
