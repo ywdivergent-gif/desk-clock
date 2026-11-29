@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T09:13:03.374420+00:00",
+ "updated": "2026-11-29T09:18:13.527873+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Voting begins in Spain’s election that could pull Madrid closer to Trump’s Washington",
+    "date": "2026-11-29T08:38:09+00:00"
+   },
+   {
     "title": "Mike Love, Beach Boys' founder and vocalist on classic hits of endless summer, dies at 85",
     "date": "2026-11-29T07:41:20+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
     "date": "2026-11-28T14:34:51+00:00"
-   },
-   {
-    "title": "U.S. denies Iran claims over USS Abraham Lincoln strike and Hormuz tolls",
-    "date": "2026-11-28T14:06:43+00:00"
    }
   ],
   "fox": [
