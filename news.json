@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:07:55.802591+00:00",
+ "updated": "2026-11-29T03:12:55.950530+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "British government confirms cyberattack on welfare department, systems pulled offline as precaution",
+    "date": "2026-11-29T02:56:12+00:00"
+   },
+   {
     "title": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
     "date": "2026-11-29T02:15:54+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Lainey Wilson says 'it ain't me' as she and husband Duck Hodges struggle with dance move",
     "date": "2026-11-28T23:11:34+00:00"
-   },
-   {
-    "title": "Colorado drops dominant performance as questions swirl about Deion Sanders' future with the program",
-    "date": "2026-11-28T22:58:03+00:00"
    }
   ]
  }
