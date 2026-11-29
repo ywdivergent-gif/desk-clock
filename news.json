@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:33:04.244046+00:00",
+ "updated": "2026-11-29T03:38:03.313009+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Michigan's day went from bad to worse when their post-game Chick-fil-A caught on fire",
+    "date": "2026-11-29T03:25:40+00:00"
+   },
+   {
     "title": "British government confirms cyberattack on welfare department, systems pulled offline as precaution",
     "date": "2026-11-29T02:56:12+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "WWE pays tribute to Bronson Reed before Survivor Series: WarGames as new details emerge about his death",
     "date": "2026-11-28T23:13:34+00:00"
-   },
-   {
-    "title": "Lainey Wilson says 'it ain't me' as she and husband Duck Hodges struggle with dance move",
-    "date": "2026-11-28T23:11:34+00:00"
    }
   ]
  }
