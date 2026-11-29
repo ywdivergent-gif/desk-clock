@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-29T18:43:20.731808+00:00",
+ "updated": "2026-11-29T18:48:20.828290+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מטוס שב על עקבותיו - בגלל איש צוות ממדינה שאין לישראל יחסים עימה",
+    "date": "2026-11-29T18:42:04+00:00"
+   },
    {
     "title": "דרישות בנט - וההערכה: עוד \"יום-יומיים\" לפני שאיזנקוט יוכל לומר \"עלה בידי\"",
     "date": "2026-11-29T18:19:55+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"תיגרם פגיעה בביטחון המדינה\": המכתב החריג של המפכ\"ל לנתניהו - נגד בן גביר",
     "date": "2026-11-29T15:47:06+00:00"
-   },
-   {
-    "title": "\"יצאת ליצן\": שוטר הכניס אמן קרקס לניידת - והוריד אותו בשכונה אחרת באמצע הלילה",
-    "date": "2026-11-29T15:38:27+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "date": "2026-11-29T18:46:46+00:00"
+   },
+   {
     "title": "I’m a psychologist who studies couples: Stop saying ‘I’m sorry if that upset you’—how to apologize to your partner",
     "date": "2026-11-29T17:54:57+00:00"
    },
    {
     "title": "4 big things we're watching in the stock market in the week ahead",
     "date": "2026-11-29T15:49:19+00:00"
-   },
-   {
-    "title": "Saudi-led coalition strikes Houthi targets as the Iran-backed group vows to hit key ports",
-    "date": "2026-11-29T14:28:45+00:00"
    },
    {
     "title": "Netflix's gaming strategy is maturing. Will it pay off?",
