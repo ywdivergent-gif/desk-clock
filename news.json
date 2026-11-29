@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T12:18:13.707703+00:00",
+ "updated": "2026-11-29T12:23:13.505999+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Uber Kids lets 10-year-olds ride alone. Would you?",
+    "date": "2026-11-29T12:10:47+00:00"
+   },
+   {
     "title": "Did the Mafia kill JFK? Assassination theories dredge up tales of oil drums, basement hits and mob murders",
     "date": "2026-11-29T12:00:33+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Washington stuns Oregon in double-overtime instant classic, knocks rival out of Big Ten title game and CFP",
     "date": "2026-11-29T04:54:11+00:00"
-   },
-   {
-    "title": "Beach Boys co-founder and legendary singer Mike Love dead at 85",
-    "date": "2026-11-29T04:49:16+00:00"
    }
   ]
  }
