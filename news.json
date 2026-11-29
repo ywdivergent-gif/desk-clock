@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-29T15:08:20.498120+00:00",
+ "updated": "2026-11-29T15:13:20.733369+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"נתתם תקווה ל-3 יתומים\": חודש אחרי הרצח - בנה של יאנה עבר לסבא וסבתא",
+    "date": "2026-11-29T15:07:34+00:00"
+   },
+   {
+    "title": "אחרי הלחץ: הקבינט יתכנס לאישור פריסת הכוח הבינ\"ל בעזה - ויציאת אלפים למצרים",
+    "date": "2026-11-29T15:04:37+00:00"
+   },
    {
     "title": "מיעד לתקיפות לזירת השקעות: המהפך בשדות תעופה בסוריה",
     "date": "2026-11-29T14:59:47+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "הדרך לשינוי באיראן עוד ארוכה",
     "date": "2026-11-29T12:12:04+00:00"
-   },
-   {
-    "title": "פיצוץ במגעים לאחדות, איזנקוט לנתניהו: \"מחויב לגוש השינוי\"",
-    "date": "2026-11-29T12:11:10+00:00"
-   },
-   {
-    "title": "מבחן הגנרלים והתקדים של מורסי",
-    "date": "2026-11-29T12:10:19+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Cowboys cheerleader Abby Summers enjoys Rivalry Week, Marcus Freeman's wife locked in & more Bigfoot stories",
+    "date": "2026-11-29T15:04:53+00:00"
+   },
+   {
     "title": "Christian sentenced to death over workplace conversation in Pakistan as US group fights to save him",
     "date": "2026-11-29T15:01:38+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Built from Scratch: How Casey Webber took Heavenly Hunks from plastic-wrapped cookies to 16,000 stores",
     "date": "2026-11-29T12:39:34+00:00"
-   },
-   {
-    "title": "Dem gov urges families to open Trump accounts: 'A very good idea'",
-    "date": "2026-11-29T12:28:17+00:00"
    }
   ]
  }
