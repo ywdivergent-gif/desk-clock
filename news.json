@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-29T13:03:13.195323+00:00",
+ "updated": "2026-11-29T13:08:13.163404+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "התרגיל של בנט",
+    "date": "2026-11-29T13:00:42+00:00"
+   },
    {
     "title": "הדרך לשינוי באיראן עוד ארוכה",
     "date": "2026-11-29T12:12:04+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "משפט נתניהו ייעצר לשבוע, נציגי נתניהו והיועמ\"שית ייפגשו בבית הנשיא לשיחות על סיומו",
     "date": "2026-11-29T09:53:31+00:00"
-   },
-   {
-    "title": "התקדמות לחתימה בין בנט לאיזנקוט, שביקש \"היערכות מיוחדת\" בכנסת",
-    "date": "2026-11-29T09:40:02+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Netflix's gaming strategy is maturing. Will it pay off?",
+    "date": "2026-11-29T13:00:01+00:00"
+   },
+   {
+    "title": "How to limit kids’ smartphone use at home—and raise happier, more successful children, from a psychiatrist",
+    "date": "2026-11-29T13:00:01+00:00"
+   },
+   {
     "title": "Stocks have struggled in November. History shows these names could do well in December",
     "date": "2026-11-29T12:28:36+00:00"
    },
@@ -141,17 +149,17 @@
    {
     "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024",
     "date": "2026-11-28T22:28:03+00:00"
-   },
-   {
-    "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
-    "date": "2026-11-28T22:06:55+00:00"
-   },
-   {
-    "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-    "date": "2026-11-28T21:25:53+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Brittany Aldean says Christmas Eve task leaves husband Jason questioning her holiday shopping",
+    "date": "2026-11-29T13:00:42+00:00"
+   },
+   {
+    "title": "5-minute walking habit beats a 45-minute workout if you sit all day, study finds",
+    "date": "2026-11-29T13:00:38+00:00"
+   },
    {
     "title": "EPA releases latest test results after Iowa detonation, says no rise in lead levels in water",
     "date": "2026-11-29T12:56:40+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Pritzker and an unlikely group of allies fueled one of the biggest political flips of 2026: disclosures",
     "date": "2026-11-29T11:00:52+00:00"
-   },
-   {
-    "title": "Family outraged after bride-to-be killed in suspected DUI crash by repeat offender: ‘It’s just so wrong’",
-    "date": "2026-11-29T11:00:46+00:00"
-   },
-   {
-    "title": "Buried church even bigger than White House unearthed in ancient Christian city",
-    "date": "2026-11-29T11:00:36+00:00"
    }
   ]
  }
