@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T02:07:55.822870+00:00",
+ "updated": "2026-11-29T02:12:56.075583+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Melee breaks out on the field after Penn State pulls off massive comeback over Maryland",
+    "date": "2026-11-29T02:02:40+00:00"
+   },
+   {
     "title": "WWE star Charlotte Flair emerges as MVP of Women's WarGames match after high-risk moonsault in team's win",
     "date": "2026-11-29T01:58:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fort Hood terrorist fights Texas transfer, and feds call last-minute execution challenge 'meritless'",
     "date": "2026-11-28T22:39:51+00:00"
-   },
-   {
-    "title": "Virginia sheriff's ICE partnership halted by court ruling after 330 inmate transfers this year",
-    "date": "2026-11-28T22:39:08+00:00"
    }
   ]
  }
