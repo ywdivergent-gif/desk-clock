@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-29T11:58:13.062119+00:00",
+ "updated": "2026-11-29T12:03:13.141819+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הציוץ של ליברמן נגד בנט: \"למה אתה מאמין לנתניהו?!\"",
+    "date": "2026-11-29T11:57:18+00:00"
+   },
    {
     "title": "5 פעוטות אותרו ברחוב: \"יצאו מהגן ומסתובבים בכביש, אני בשוק\"",
     "date": "2026-11-29T11:00:33+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "העימות בכביש הסתיים בירייה: דיון ראשון במשפטו של יוסף חדאד, שכופר בהאשמות",
     "date": "2026-11-29T08:18:30+00:00"
-   },
-   {
-    "title": "הלום קרב התבקש לעזוב סופרמרקט בגלל כלב השירות. הרשת: \"הוא ליקק מזון\"",
-    "date": "2026-11-29T08:14:09+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "OPEC+ set to keep oil output unchanged as Iran war, capacity rifts persist",
+    "date": "2026-11-29T12:01:42+00:00"
+   },
+   {
     "title": "Mike Love, Beach Boys' founder and vocalist on classic hits of endless summer, dies at 85",
     "date": "2026-11-29T11:50:43+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "He fought the Education Department — and won back his student loan forgiveness credit. What other borrowers can learn",
     "date": "2026-11-28T14:34:57+00:00"
-   },
-   {
-    "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months",
-    "date": "2026-11-28T14:34:51+00:00"
    }
   ],
   "fox": [
