@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T14:18:13.690571+00:00",
+ "updated": "2026-11-29T14:23:13.101502+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "The Rock hints his in-ring career is over with intriguing appearance at WWE Survivor Series: WarGames",
+    "date": "2026-11-29T14:15:12+00:00"
+   },
+   {
     "title": "CM Punk, Seth Rollins consumes Team USA as Penta's heroics delivers Mexico win at Survivor Series: WarGames",
     "date": "2026-11-29T14:07:00+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Did the Mafia kill JFK? Assassination theories dredge up tales of oil drums, basement hits and mob murders",
     "date": "2026-11-29T12:00:33+00:00"
-   },
-   {
-    "title": "Veteran who fought to preserve America's history warns of growing fight over how it's remembered",
-    "date": "2026-11-29T12:00:31+00:00"
    }
   ]
  }
