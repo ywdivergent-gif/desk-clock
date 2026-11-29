@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-29T12:08:13.168805+00:00",
+ "updated": "2026-11-29T12:13:13.266855+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"הם בפאניקה\": השפל ההיסטורי החדש באיראן הנצורה",
+    "date": "2026-11-29T12:06:42+00:00"
+   },
    {
     "title": "הציוץ של ליברמן נגד בנט: \"למה אתה מאמין לנתניהו?!\"",
     "date": "2026-11-29T11:57:18+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הגיע לבית הרב לנדו ו\"התלהם באופן מאיים\": תושב ירושלים עוכב לחקירה",
     "date": "2026-11-29T08:30:23+00:00"
-   },
-   {
-    "title": "העימות בכביש הסתיים בירייה: דיון ראשון במשפטו של יוסף חדאד, שכופר בהאשמות",
-    "date": "2026-11-29T08:18:30+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Did the Mafia kill JFK? Assassination theories dredge up tales of oil drums, basement hits and mob murders",
+    "date": "2026-11-29T12:00:33+00:00"
+   },
+   {
+    "title": "Veteran who fought to preserve America's history warns of growing fight over how it's remembered",
+    "date": "2026-11-29T12:00:31+00:00"
+   },
+   {
+    "title": "As a student athlete, I need the Protect College Sports Act to become law",
+    "date": "2026-11-29T12:00:27+00:00"
+   },
+   {
     "title": "Spain's right eyes election victory to end Socialist PM Sánchez's eight-year rule",
     "date": "2026-11-29T11:11:54+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Beach Boys co-founder and legendary singer Mike Love dead at 85",
     "date": "2026-11-29T04:49:16+00:00"
-   },
-   {
-    "title": "Michigan's day went from bad to worse when their post-game Chick-fil-A caught on fire",
-    "date": "2026-11-29T03:25:40+00:00"
-   },
-   {
-    "title": "British government confirms cyberattack on welfare department, systems pulled offline as precaution",
-    "date": "2026-11-29T02:56:12+00:00"
-   },
-   {
-    "title": "College Board hacked as cyberattack exposes user data, disrupts financial aid service",
-    "date": "2026-11-29T02:15:54+00:00"
    }
   ]
  }
