@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:59:08.999874+00:00",
+ "updated": "2026-11-30T21:04:09.141479+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq rises more than 1% Monday, but index posts back-to-back monthly losses: Live updates",
+    "date": "2026-11-30T21:02:53+00:00"
+   },
+   {
+    "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+    "date": "2026-11-30T21:01:27+00:00"
+   },
+   {
     "title": "Netflix taps seasoned WBD execs for new film label",
     "date": "2026-11-30T20:58:36+00:00"
    },
    {
-    "title": "Nasdaq rises as Tesla and Anthropic help build on last week’s tech comeback: Live updates",
-    "date": "2026-11-30T20:52:24+00:00"
+    "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
+    "date": "2026-11-30T20:53:28+00:00"
    },
    {
-    "title": "House intelligence panel leadership dropped from Huang interview",
-    "date": "2026-11-30T20:27:54+00:00"
+    "title": "Tesla-SpaceX merger talks: 3 key questions for investors",
+    "date": "2026-11-30T20:27:23+00:00"
    },
    {
     "title": "U.S. crude oil posts biggest monthly loss since March 2020",
@@ -139,19 +147,15 @@
     "date": "2026-11-30T19:31:33+00:00"
    },
    {
-    "title": "What's behind the surge in cybersecurity stocks. Plus, chip names extend their rebound",
-    "date": "2026-11-30T19:25:53+00:00"
-   },
-   {
     "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
     "date": "2026-11-30T18:52:15+00:00"
-   },
-   {
-    "title": "Obamacare subsidies could return in 2027 as Democrats take Congress",
-    "date": "2026-11-30T18:26:38+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Texas college defends 'artistic expression' after display of severed head resembling Trump",
+    "date": "2026-11-30T21:00:00+00:00"
+   },
    {
     "title": "High school football fake punt leaves the internet stunned, CFP playoff drama & MLB WAG's pre-lockout party",
     "date": "2026-11-30T20:35:21+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "The NFL is ruining Sundays in pursuit of insatiable demand for streaming money | Bobby Burack",
     "date": "2026-11-30T19:51:15+00:00"
-   },
-   {
-    "title": "DSA chapter turns on Mayor Mamdani for 'Zionist' ties, NYPD response to ICE protests",
-    "date": "2026-11-30T19:50:36+00:00"
    }
   ]
  }
