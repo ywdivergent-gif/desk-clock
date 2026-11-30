@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-30T12:48:47.207207+00:00",
+ "updated": "2026-11-30T12:53:46.963225+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עשרות עצורים פונו: שריפה בחניון בית המשפט המחוזי בתל אביב",
+    "date": "2026-11-30T12:49:25+00:00"
+   },
    {
     "title": "חיילים זרים על אדמת עזה - \"כבר מינואר\" | דיווח: אלה המדינות שישלחו כוחות לרצועה",
     "date": "2026-11-30T12:28:04+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "עימות קולני בין שני ח\"כים בוועדה בראשות מנסור עבאס, מאבטח נאלץ להפריד | תיעוד המהומה",
     "date": "2026-11-30T10:09:45+00:00"
-   },
-   {
-    "title": "המערכה על התודעה בישראל",
-    "date": "2026-11-30T10:03:54+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "SpaceX denies 'patently false' Wash Post report claiming Iran used Starlink in attacks against US",
+    "date": "2026-11-30T12:45:40+00:00"
+   },
+   {
     "title": "Browns' Deshaun Watson reportedly hospitalized after suffering 'significant' knee injury in loss to Raiders",
     "date": "2026-11-30T12:30:41+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Melania Trump decks out White House for Christmas, revealing the inspiration behind this year's display",
     "date": "2026-11-30T11:44:45+00:00"
-   },
-   {
-    "title": "iRestore’s face masks and helmets are up to 59% off for Cyber Monday",
-    "date": "2026-11-30T11:23:11+00:00"
    }
   ]
  }
