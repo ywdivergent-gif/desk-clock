@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:38:29.593432+00:00",
+ "updated": "2026-11-30T01:43:29.591440+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "China's factory activity expectedly contracts for a second month in November",
+    "date": "2026-11-30T01:40:44+00:00"
+   },
+   {
     "title": "Bank of Japan flags core inflation could exceed 3% in 2027",
     "date": "2026-11-30T01:37:13+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "I’m a psychologist who studies couples: Stop saying ‘I’m sorry if that upset you’—how to apologize to your partner",
     "date": "2026-11-29T17:54:57+00:00"
-   },
-   {
-    "title": "Netflix's gaming strategy is maturing. Will it pay off?",
-    "date": "2026-11-29T13:00:01+00:00"
    }
   ],
   "fox": [
