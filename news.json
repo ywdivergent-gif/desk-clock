@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:08:38.067409+00:00",
+ "updated": "2026-11-30T07:13:37.840506+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
-    "date": "2026-11-30T06:43:14+00:00"
+    "title": "Chinese banks to cut rate on interbank demand deposits: Reuters",
+    "date": "2026-11-30T07:11:55+00:00"
    },
    {
     "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates",
-    "date": "2026-11-30T06:42:15+00:00"
+    "date": "2026-11-30T07:10:34+00:00"
+   },
+   {
+    "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
+    "date": "2026-11-30T06:43:14+00:00"
    },
    {
     "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
@@ -145,10 +149,6 @@
    {
     "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
     "date": "2026-11-29T22:26:45+00:00"
-   },
-   {
-    "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
-    "date": "2026-11-29T21:37:56+00:00"
    }
   ],
   "fox": [
