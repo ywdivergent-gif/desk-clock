@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-30T18:13:55.835519+00:00",
+ "updated": "2026-11-30T18:18:55.623300+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ישיר מהכנסת: גוש איזנקוט ממשיך לבטל את חוקי המהפכה המשפטית",
+    "date": "2026-11-30T18:10:21+00:00"
+   },
    {
     "title": "התוכנית של איזנקוט למקרה של כישלון המו\"מ עם החרדים",
     "date": "2026-11-30T17:56:48+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אחרי שנדקר בדירת הפאר, אשר בן עוז שינה גרסה: \"החלקתי על זכוכיות\"",
     "date": "2026-11-30T15:21:59+00:00"
-   },
-   {
-    "title": "אולמרט סייע למשפחות פלסטיניות במסיק זיתים: \"לבלום את הטרור היהודי\"",
-    "date": "2026-11-30T15:15:40+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Chilean surfer conquers monster wave only to have fake AI footage of her ride go viral",
+    "date": "2026-11-30T18:10:02+00:00"
+   },
+   {
+    "title": "Bill Maher, Jim Norton decry Mamdani's 'stupid' city-run grocery store idea, say capitalism critics are 'fake'",
+    "date": "2026-11-30T18:08:54+00:00"
+   },
+   {
     "title": "FanDuel Cyber Monday Promo Code: Get a $250 Bonus to Celebrate the Holidays",
     "date": "2026-11-30T17:55:28+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Rihanna says bullet left hole ‘right by my temple’ with her three children inside during LA home shooting",
     "date": "2026-11-30T16:58:35+00:00"
-   },
-   {
-    "title": "Tennessee's offense takes hit as freshman standout quarterback lost for season as CFP looms",
-    "date": "2026-11-30T16:57:03+00:00"
-   },
-   {
-    "title": "American chocolate entrepreneur, friend executed in Panama as police probe possible murder-for-hire plot",
-    "date": "2026-11-30T16:56:31+00:00"
    }
   ]
  }
