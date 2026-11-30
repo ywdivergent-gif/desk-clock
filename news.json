@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-30T12:23:46.926649+00:00",
+ "updated": "2026-11-30T12:28:47.159353+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ליברמן: \"נתניהו נזכר באחדות רק כשהצד השני מקים ממשלה. מעריך שבנט יצטרף אלינו\"",
+    "date": "2026-11-30T12:20:17+00:00"
+   },
    {
     "title": "נדחתה העתירה נגד בניית שני בניינים ליהודים בשוק הסיטונאי בחברון",
     "date": "2026-11-30T12:12:45+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "העיתונאית שהותקפה בריאיון ל-ynet: \"המתנחל חבט בי. אני קטנה, הוא שני מטר\"",
     "date": "2026-11-30T09:19:03+00:00"
-   },
-   {
-    "title": "גוש איזנקוט מתקדם בביטול מהפכת לוין | החוקים שיעלו, והחרם של הקואליציה",
-    "date": "2026-11-30T08:47:55+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates",
-    "date": "2026-11-30T12:23:34+00:00"
+    "date": "2026-11-30T12:27:04+00:00"
+   },
+   {
+    "title": "A potential SpaceX merger makes Tesla a buy, says CLSA",
+    "date": "2026-11-30T12:25:40+00:00"
    },
    {
     "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
@@ -117,10 +121,6 @@
    {
     "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
     "date": "2026-11-30T11:06:32+00:00"
-   },
-   {
-    "title": "What Jensen Huang tells Congress is pivotal for the AI trade. Here's what's ahead",
-    "date": "2026-11-30T11:01:14+00:00"
    },
    {
     "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Iran confirms troops positioned on islands, southern coast and more top headlines",
+    "date": "2026-11-30T12:24:05+00:00"
+   },
    {
     "title": "Olympic hero Brandon Slay speaks out on anti-Christian sports media bias, midterms fallout, Lia Thomas scandal",
     "date": "2026-11-30T12:04:04+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "EXCLUSIVE: Trump’s DC crime crackdown tops 20,000 arrests as more Americans say capital is safe",
     "date": "2026-11-30T11:00:47+00:00"
-   },
-   {
-    "title": "Holiday porch pirates scout delivery habits and travel posts to plunder doorsteps, former police captain warns",
-    "date": "2026-11-30T11:00:35+00:00"
    }
   ]
  }
