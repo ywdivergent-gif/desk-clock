@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T02:23:29.449762+00:00",
+ "updated": "2026-11-30T02:28:29.559484+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
-    "date": "2026-11-30T02:19:30+00:00"
+    "date": "2026-11-30T02:24:51+00:00"
+   },
+   {
+    "title": "Trump, Meloni hail Sánchez defeat as Spain's conservative party wins election",
+    "date": "2026-11-30T02:24:45+00:00"
    },
    {
     "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
@@ -145,13 +149,21 @@
    {
     "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
     "date": "2026-11-29T20:09:11+00:00"
-   },
-   {
-    "title": "'Hunger Games' feasts at lackluster Thanksgiving box office",
-    "date": "2026-11-29T19:55:37+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Iran says troops positioned on strategic islands, along coast: 'We are awaiting the order'",
+    "date": "2026-11-30T02:20:15+00:00"
+   },
+   {
+    "title": "After Seahawks and 49ers face off in middle of the field, Seahawks signal QB battle between Darnold and Lock",
+    "date": "2026-11-30T02:16:20+00:00"
+   },
+   {
+    "title": "'Home Alone' director says he quit 'Christmas Vacation' over Chevy Chase rift: 'So much anger'",
+    "date": "2026-11-30T02:15:38+00:00"
+   },
    {
     "title": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
     "date": "2026-11-30T02:06:35+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Dave Chappelle defends Charlie Kirk joke, calls show leakers 'real' enemies of free speech",
     "date": "2026-11-30T00:00:10+00:00"
-   },
-   {
-    "title": "Yankees sign Luis Arraez, 3-time batting champion, to $45M deal before likely MLB lockout",
-    "date": "2026-11-29T23:51:07+00:00"
-   },
-   {
-    "title": "Orange County weighs renaming John Wayne Airport after famed actor's Hall of Fame rejection",
-    "date": "2026-11-29T23:15:31+00:00"
-   },
-   {
-    "title": "Russell Brand is 'praying' daily and reading Bible to birds in prison, wife Laura reveals",
-    "date": "2026-11-29T23:05:37+00:00"
    }
   ]
  }
