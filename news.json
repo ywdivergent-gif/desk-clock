@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-30T07:53:37.899212+00:00",
+ "updated": "2026-11-30T07:58:37.992603+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הפרקליטות מתנגדת לשחרור אגם צרפי ושילת חוטה: \"היו הרוח החיה\" לפני הרצח",
+    "date": "2026-11-30T07:50:40+00:00"
+   },
    {
     "title": "גם עיתונאים גרמנים הותקפו ע\"י מתנחלים: \"הכו אותם במוט, גנבו מצלמה\"",
     "date": "2026-11-30T07:47:17+00:00"
@@ -23,7 +27,7 @@
     "date": "2026-11-30T06:10:49+00:00"
    },
    {
-    "title": "פרשה מזעזעת בחולון: 9 נערים נעצרו בחשד לאונס קבוצתי של בת 14",
+    "title": "פרשה מזעזעת בחולון: 11 נערים נעצרו בחשד לאונס קבוצתי של בת 14",
     "date": "2026-11-30T05:53:29+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "התחזית: גשמים ירדו, חשש משיטפונות - ומתי צפוי שלג בחרמון?",
     "date": "2026-11-30T03:17:49+00:00"
-   },
-   {
-    "title": "ארה\"ב: השמדנו כלי שיט איראני שניסה להטמין מוקשים במצר הורמוז",
-    "date": "2026-11-30T03:08:56+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Texas man accused of shooting ex to death in front of their kids as she was making food for Thanksgiving",
+    "date": "2026-11-30T07:45:59+00:00"
+   },
+   {
     "title": "Don't miss Amazon's best Cyber Monday deals – up to 71% off",
     "date": "2026-11-30T06:30:16+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Israel greenlights troop deployment to disarm Hamas in major step for Trump Gaza plan",
     "date": "2026-11-30T02:06:35+00:00"
-   },
-   {
-    "title": "Beach Boys co-founder Mike Love went into cardiac arrest before his death at 85",
-    "date": "2026-11-30T01:53:43+00:00"
    }
   ]
  }
