@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:38:47.246572+00:00",
+ "updated": "2026-11-30T13:43:47.064325+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Bill Ackman sees a ‘bull run’ to end 2026",
+    "date": "2026-11-30T13:39:19+00:00"
+   },
+   {
     "title": "Nasdaq futures rise led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
     "date": "2026-11-30T13:38:12+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
     "date": "2026-11-30T12:22:25+00:00"
-   },
-   {
-    "title": "Iraq considers suspending OPEC membership amid capacity clash: Reuters",
-    "date": "2026-11-30T12:17:42+00:00"
    }
   ],
   "fox": [
