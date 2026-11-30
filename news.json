@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:09:09.124592+00:00",
+ "updated": "2026-11-30T21:14:09.248896+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Nasdaq rises more than 1% Monday, but index posts back-to-back monthly losses: Live updates",
-    "date": "2026-11-30T21:04:54+00:00"
+    "title": "Nasdaq rises more than 1% Monday, but index posts back-to-back monthly losses",
+    "date": "2026-11-30T21:13:39+00:00"
    },
    {
     "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
-    "date": "2026-11-30T21:01:27+00:00"
+    "date": "2026-11-30T21:11:33+00:00"
    },
    {
     "title": "Netflix taps seasoned WBD execs for new film label",
@@ -143,8 +143,8 @@
     "date": "2026-11-30T19:45:30+00:00"
    },
    {
-    "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-    "date": "2026-11-30T18:52:15+00:00"
+    "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
+    "date": "2026-11-30T19:31:33+00:00"
    },
    {
     "title": "Obamacare subsidies could return in 2027 as Democrats take Congress",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Heartbreak hits BYU as tight end Walker Lyons and 'DWTS' girlfriend Rylee Arnold announce they've broken up",
+    "date": "2026-11-30T21:10:21+00:00"
+   },
+   {
+    "title": "Former NBA All-Star shames 49ers Kyle Juszczyk for exposing opponent's vile comments about his wife | Jon Root",
+    "date": "2026-11-30T21:09:07+00:00"
+   },
    {
     "title": "Texas college defends 'artistic expression' after display of severed head resembling Trump",
     "date": "2026-11-30T21:00:00+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Hackers steal credit card numbers and CVV codes in major breach",
     "date": "2026-11-30T19:56:48+00:00"
-   },
-   {
-    "title": "Falcons to sign failed starting QB Daniel Jones days after releasing failed starting QB Tua Tagovailoa",
-    "date": "2026-11-30T19:56:13+00:00"
-   },
-   {
-    "title": "The NFL is ruining Sundays in pursuit of insatiable demand for streaming money | Bobby Burack",
-    "date": "2026-11-30T19:51:15+00:00"
    }
   ]
  }
