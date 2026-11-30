@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:38:37.850104+00:00",
+ "updated": "2026-11-30T03:43:37.978549+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
-    "date": "2026-11-30T03:36:44+00:00"
+    "date": "2026-11-30T03:40:26+00:00"
    },
    {
     "title": "North Korea’s Kim Jong Un to visit China at Xi’s invitation, state media report",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "San Diego Padres spend big ahead of possible lockout: keep Michael King, add Seiya Suzuki and Shane Bieber",
+    "date": "2026-11-30T03:30:04+00:00"
+   },
+   {
+    "title": "Toronto police make arrests, shut down conference allegedly organized by designated terrorist group",
+    "date": "2026-11-30T03:29:24+00:00"
+   },
+   {
     "title": "Cal football parts ways with Tosh Lupoi after defensive collapse, public rift with Ron Rivera",
     "date": "2026-11-30T03:20:11+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port",
     "date": "2026-11-30T01:08:58+00:00"
-   },
-   {
-    "title": "Tennessee Titans fired Mike Vrabel after a six-win season and have won seven of 45 games since",
-    "date": "2026-11-30T00:52:32+00:00"
-   },
-   {
-    "title": "Lainey Wilson says one country star jumped off golf cart to chase armadillos at her wedding",
-    "date": "2026-11-30T00:00:14+00:00"
    }
   ]
  }
