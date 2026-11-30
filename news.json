@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:38:47.131262+00:00",
+ "updated": "2026-11-30T12:43:46.920931+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nasdaq futures jump 1% led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
-    "date": "2026-11-30T12:38:37+00:00"
+    "date": "2026-11-30T12:40:32+00:00"
    },
    {
     "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
@@ -119,12 +119,16 @@
     "date": "2026-11-30T12:28:47+00:00"
    },
    {
-    "title": "A potential SpaceX merger makes Tesla a buy, says CLSA",
-    "date": "2026-11-30T12:25:40+00:00"
-   },
-   {
     "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
     "date": "2026-11-30T12:22:25+00:00"
+   },
+   {
+    "title": "Iraq considers suspending OPEC membership amid capacity clash: Reuters",
+    "date": "2026-11-30T12:17:42+00:00"
+   },
+   {
+    "title": "Targa to buy Kinetik in $13.3 billion deal to expand Permian gas footprint",
+    "date": "2026-11-30T12:06:39+00:00"
    },
    {
     "title": "This beaten-down payment stock has strong fundamentals. Buy it now, UBS says",
@@ -145,10 +149,6 @@
    {
     "title": "United Fidelity Bank shut in biggest U.S. bank failure in 2 years, First Citizens buys assets",
     "date": "2026-11-30T10:32:59+00:00"
-   },
-   {
-    "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
-    "date": "2026-11-30T10:30:01+00:00"
    }
   ],
   "fox": [
