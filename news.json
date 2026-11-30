@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:33:29.474735+00:00",
+ "updated": "2026-11-30T01:38:29.593432+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Bank of Japan flags core inflation could exceed 3% in 2027",
+    "date": "2026-11-30T01:37:13+00:00"
+   },
+   {
     "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
     "date": "2026-11-30T00:10:09+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Netflix's gaming strategy is maturing. Will it pay off?",
     "date": "2026-11-29T13:00:01+00:00"
-   },
-   {
-    "title": "How to limit kids’ smartphone use at home—and raise happier, more successful children, from a psychiatrist",
-    "date": "2026-11-29T13:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "'Rocky Horror' star mocks MAGA 'outrage spiral' after Thanksgiving Parade performance",
+    "date": "2026-11-30T01:22:44+00:00"
+   },
    {
     "title": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port",
     "date": "2026-11-30T01:08:58+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "WWE's Dragon Lee shares his thoughts about Dominik Mysterio after he was left out of Survivor Series match",
     "date": "2026-11-29T22:10:17+00:00"
-   },
-   {
-    "title": "Upfront cruise costs and bundled meals lure record 22.4M Americans to sail in 2027",
-    "date": "2026-11-29T21:59:58+00:00"
    }
   ]
  }
