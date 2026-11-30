@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T10:23:47.298723+00:00",
+ "updated": "2026-11-30T10:28:47.135822+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates",
+    "date": "2026-11-30T10:21:35+00:00"
+   },
+   {
     "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
     "date": "2026-11-30T10:12:49+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "China's factory activity contracts for a second month in November as economy falters",
     "date": "2026-11-30T02:47:28+00:00"
-   },
-   {
-    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-    "date": "2026-11-29T23:43:42+00:00"
    }
   ],
   "fox": [
