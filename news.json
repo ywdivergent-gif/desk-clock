@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:08:37.780376+00:00",
+ "updated": "2026-11-30T05:13:38.096444+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates",
-    "date": "2026-11-30T05:06:28+00:00"
+    "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
+    "date": "2026-11-30T05:11:28+00:00"
    },
    {
-    "title": "'Big Modi fan': Trump praises Indian prime minister for economy after calling it ‘dead’ last year",
-    "date": "2026-11-30T04:57:33+00:00"
+    "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates",
+    "date": "2026-11-30T05:06:28+00:00"
    },
    {
     "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Medvedev suggests Boris Johnson should be hanged, warns of NATO war over Ukraine troop proposal",
+    "date": "2026-11-30T05:00:29+00:00"
+   },
+   {
+    "title": "Deshaun Watson exits on cart with 'significant' knee injury as Las Vegas Raiders stun Cleveland Browns",
+    "date": "2026-11-30T04:59:32+00:00"
+   },
+   {
     "title": "49ers fullback Kyle Juszczyk details vulgarity Seahawks players directed at wife that caused postgame argument",
     "date": "2026-11-30T03:40:28+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Suspect in fatal Thanksgiving crash that killed Florida detective received green card during Obama, DHS says",
     "date": "2026-11-30T01:44:22+00:00"
-   },
-   {
-    "title": "Curt Cignetti roasts SEC, says Big Ten teams deserve more spots in College Football Playoff",
-    "date": "2026-11-30T01:34:53+00:00"
-   },
-   {
-    "title": "'Rocky Horror' star mocks MAGA 'outrage spiral' after Thanksgiving Parade performance",
-    "date": "2026-11-30T01:22:44+00:00"
    }
   ]
  }
