@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-30T17:33:55.542563+00:00",
+ "updated": "2026-11-30T17:38:55.392876+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "תיעוד חריג: שוטר איים במכוש על אזרחים בזמן פשיטה משטרתית",
+    "date": "2026-11-30T17:34:23+00:00"
+   },
+   {
+    "title": "ארה\"ב: אסירה בהיריון שנכלאה בגין גניבת רכבים השתלטה על ניידת - ונמלטה ל-4 ימים",
+    "date": "2026-11-30T17:33:22+00:00"
+   },
    {
     "title": "עדות מחקירת האונס הקבוצתי בחולון: \"בת 14 לא צריכה להתמודד עם זה לבד\"",
     "date": "2026-11-30T17:16:11+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "הראשון שיוצא להורג? כתב אישום תקדימי הוגש נגד המחבל, מהומה בבית המשפט",
     "date": "2026-11-30T15:01:22+00:00"
-   },
-   {
-    "title": "מדינה יהודית ודמוקרטית",
-    "date": "2026-11-30T14:57:28+00:00"
-   },
-   {
-    "title": "\"תפרו לי תיק\": עימות חריף בין מנדלבליט לפרקליט של נתניהו",
-    "date": "2026-11-30T14:56:31+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
-    "date": "2026-11-30T17:28:51+00:00"
+    "title": "Stocks making the biggest moves Monday: Anthropic, CrowdStrike, Netlist, Bath & Body Works and more",
+    "date": "2026-11-30T17:34:02+00:00"
    },
    {
-    "title": "Stocks making the biggest moves midday: Anthropic, CrowdStrike, Netlist, Bath & Body Works and more",
-    "date": "2026-11-30T17:26:22+00:00"
+    "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
+    "date": "2026-11-30T17:28:51+00:00"
    },
    {
     "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Colorado giving Deion Sanders a fifth season, amid $25 million buyout. But, the Coach Prime honeymoon is over",
+    "date": "2026-11-30T17:29:52+00:00"
+   },
+   {
+    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash on Cyber Monday",
+    "date": "2026-11-30T17:28:01+00:00"
+   },
+   {
+    "title": "Spain's shift to the right sets the stage for Europe's 2027 election battles",
+    "date": "2026-11-30T17:27:52+00:00"
+   },
+   {
     "title": "Betr Promo Code FOXNEWS: Get a $200 Bonus and 4x Free Picks on Cyber Monday",
     "date": "2026-11-30T17:22:04+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Kate Spade Outlet Cyber Monday deals include crossbody bags and totes starting at just $25",
     "date": "2026-11-30T16:31:11+00:00"
-   },
-   {
-    "title": "Kim Jong Un makes rare diplomatic move with top US rival weeks before major summit in Trump's backyard",
-    "date": "2026-11-30T16:29:29+00:00"
-   },
-   {
-    "title": "Ex-NFL star criticizes 49ers' Kyle Juszczyk for airing out vulgarity directed at wife with reporters",
-    "date": "2026-11-30T16:15:34+00:00"
-   },
-   {
-    "title": "Panthers look to avenge 30-point loss as they face Buccaneers on Monday Night Football",
-    "date": "2026-11-30T16:14:52+00:00"
    }
   ]
  }
