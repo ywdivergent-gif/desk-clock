@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-30T13:28:47.332002+00:00",
+ "updated": "2026-11-30T13:33:47.122707+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"יש לנו הרבה חברים\": היעדים שמסמנים בישראל אחרי המהפך בספרד - וההסתייגות",
+    "date": "2026-11-30T13:31:14+00:00"
+   },
    {
     "title": "הורשעה בהאדרת טרור: רימא חסן תמכה בטבח בנתב\"ג - ותישאר בפרלמנט האירופי",
     "date": "2026-11-30T13:09:14+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "התעלל בה 22 שנה: נאשם שדקר את אשתו יותר מ-30 פעמים - ואז חנק למוות",
     "date": "2026-11-30T10:36:48+00:00"
-   },
-   {
-    "title": "מדינה יהודית אין  פירושה עליונות יהודית",
-    "date": "2026-11-30T10:34:53+00:00"
    }
   ],
   "ynetnews": [
@@ -107,6 +107,10 @@
     "date": "2026-11-30T13:22:09+00:00"
    },
    {
+    "title": "Here are Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Roblox, Goldman Sachs & more",
+    "date": "2026-11-30T13:21:54+00:00"
+   },
+   {
     "title": "Medicare open enrollment ends Dec. 7. What to check before choosing a 2027 plan",
     "date": "2026-11-30T13:15:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Iraq considers suspending OPEC membership amid capacity clash: Reuters",
     "date": "2026-11-30T12:17:42+00:00"
-   },
-   {
-    "title": "This beaten-down payment stock has strong fundamentals. Buy it now, UBS says",
-    "date": "2026-11-30T11:39:11+00:00"
    }
   ],
   "fox": [
