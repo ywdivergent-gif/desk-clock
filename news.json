@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30T11:38:47.048618+00:00",
+ "updated": "2026-11-30T11:43:46.986061+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "\"לא יודע אנגלית, אבל יודע לנהל\": רה\"מ הבא של ספרד - ו\"ממליך המלכים\" הפרו-ישראלי",
+    "title": "\"לא יודע אנגלית, אבל יודע איך למשול\": רה\"מ הבא של ספרד - ו\"ממליך המלכים\" הפרו-ישראלי",
     "date": "2026-11-30T11:32:01+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "This beaten-down payment stock has strong fundamentals. Buy it now, UBS says",
+    "date": "2026-11-30T11:39:11+00:00"
+   },
+   {
     "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
     "date": "2026-11-30T11:24:39+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
     "date": "2026-11-30T07:27:33+00:00"
-   },
-   {
-    "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
-    "date": "2026-11-30T07:20:26+00:00"
    }
   ],
   "fox": [
