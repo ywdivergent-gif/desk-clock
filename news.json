@@ -1,7 +1,15 @@
 {
- "updated": "2026-11-30T14:33:55.373796+00:00",
+ "updated": "2026-11-30T14:38:55.389983+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בנט שומע? נתניהו וסמוטריץ׳ מסכנים את עתיד המדינה",
+    "date": "2026-11-30T14:31:13+00:00"
+   },
+   {
+    "title": "אבנים יודו בפנימייה בדרום, לצד איומי רצח בטיקטוק: \"מפחיד מה שקורה שם\"",
+    "date": "2026-11-30T14:30:57+00:00"
+   },
    {
     "title": "פלסטיני נעצר בחשד ששלף את איבר מינו מול נער יהודי שרעה צאן",
     "date": "2026-11-30T14:11:45+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "נדחתה העתירה נגד בניית שני בניינים ליהודים בשוק הסיטונאי בחברון",
     "date": "2026-11-30T12:12:45+00:00"
-   },
-   {
-    "title": "\"לא יודע אנגלית, אבל יודע איך למשול\": רה\"מ הבא של ספרד - ו\"ממליך המלכים\" הפרו-ישראלי",
-    "date": "2026-11-30T11:32:01+00:00"
-   },
-   {
-    "title": "8 עצורים בחשד להסתה ביו\"ש: הפיצו שבח לפשיעה לאומנית במסווה \"דיווחי חדשות\"",
-    "date": "2026-11-30T11:31:41+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
-    "date": "2026-11-30T14:32:47+00:00"
+    "date": "2026-11-30T14:35:38+00:00"
+   },
+   {
+    "title": "Summit shares soar more than 60% after lung cancer drug cuts risk of disease progression in late-stage trial",
+    "date": "2026-11-30T14:34:44+00:00"
    },
    {
     "title": "The S&P 500 is in a correction. Why Tom Lee sees the index surging to 8,900",
@@ -131,10 +135,6 @@
     "date": "2026-11-30T13:35:59+00:00"
    },
    {
-    "title": "Summit shares soar more than 70% after lung cancer drug cuts risk of disease progression in late-stage trial",
-    "date": "2026-11-30T13:22:09+00:00"
-   },
-   {
     "title": "Here are Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Roblox, Goldman Sachs & more",
     "date": "2026-11-30T13:21:54+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Trump compares Nvidia's Jensen Huang to baseball great: 'We wanna protect our geniuses'",
+    "date": "2026-11-30T14:33:13+00:00"
+   },
    {
     "title": "NASCAR's most hated driver called a 'hack' and 'moron' after controversial offseason move & Hooters Gianna!",
     "date": "2026-11-30T14:27:21+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "SpaceX denies 'patently false' Wash Post report claiming Iran used Starlink in attacks against US",
     "date": "2026-11-30T12:45:40+00:00"
-   },
-   {
-    "title": "Browns' Deshaun Watson reportedly hospitalized after suffering 'significant' knee injury in loss to Raiders",
-    "date": "2026-11-30T12:30:41+00:00"
    }
   ]
  }
