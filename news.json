@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:48:30.040715+00:00",
+ "updated": "2026-11-30T01:53:29.487262+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
+    "date": "2026-11-30T01:51:05+00:00"
+   },
+   {
     "title": "China's factory activity expectedly contracts for a second month in November",
     "date": "2026-11-30T01:40:44+00:00"
    },
    {
     "title": "Bank of Japan flags core inflation could exceed 3% in 2027",
     "date": "2026-11-30T01:37:13+00:00"
-   },
-   {
-    "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
-    "date": "2026-11-30T00:10:09+00:00"
    },
    {
     "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Suspect in fatal Thanksgiving crash that killed Florida detective received green card during Obama, DHS says",
+    "date": "2026-11-30T01:44:22+00:00"
+   },
+   {
+    "title": "Curt Cignetti roasts SEC, says Big Ten teams deserve more spots in College Football Playoff",
+    "date": "2026-11-30T01:34:53+00:00"
+   },
+   {
     "title": "'Rocky Horror' star mocks MAGA 'outrage spiral' after Thanksgiving Parade performance",
     "date": "2026-11-30T01:22:44+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Trump celebrates as Spanish voters boot longtime Socialist PM Sanchez: 'He deserves to lose'",
     "date": "2026-11-29T22:38:29+00:00"
-   },
-   {
-    "title": "Donny Osmond saves neighbor's home from blazing barbecue fire while still in his church suit",
-    "date": "2026-11-29T22:32:10+00:00"
-   },
-   {
-    "title": "WWE's Dragon Lee shares his thoughts about Dominik Mysterio after he was left out of Survivor Series match",
-    "date": "2026-11-29T22:10:17+00:00"
    }
   ]
  }
