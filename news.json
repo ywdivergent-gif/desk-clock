@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:58:29.635332+00:00",
+ "updated": "2026-11-30T01:03:29.532483+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Tennessee Titans fired Mike Vrabel after a six-win season and have won seven of 45 games since",
+    "date": "2026-11-30T00:52:32+00:00"
+   },
+   {
     "title": "Lainey Wilson says one country star jumped off golf cart to chase armadillos at her wedding",
     "date": "2026-11-30T00:00:14+00:00"
    },
@@ -177,7 +181,7 @@
     "date": "2026-11-29T23:02:54+00:00"
    },
    {
-    "title": "Spanish PM Pedro Sanchez concedes defeat as conservatives secure majority in parliamentary election",
+    "title": "Trump celebrates as Spanish voters boot longtime Socialist PM Sanchez: 'He deserves to lose'",
     "date": "2026-11-29T22:38:29+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Shapiro vows to put abortion rights in Pennsylvania’s Constitution as critics push back",
     "date": "2026-11-29T21:57:13+00:00"
-   },
-   {
-    "title": "Week 13 AP Top 25 Poll features a reshuffle after Alabama and Oregon fall and reason for Auburn fans to scream",
-    "date": "2026-11-29T21:13:49+00:00"
    }
   ]
  }
