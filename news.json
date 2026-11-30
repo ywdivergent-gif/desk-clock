@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T15:13:55.542473+00:00",
+ "updated": "2026-11-30T15:18:55.712616+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Summit shares soar more than 70% after lung cancer drug cuts risk of disease progression in late-stage trial",
+    "date": "2026-11-30T15:17:21+00:00"
+   },
+   {
     "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
     "date": "2026-11-30T15:11:12+00:00"
    },
    {
+    "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
+    "date": "2026-11-30T15:01:51+00:00"
+   },
+   {
     "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
     "date": "2026-11-30T15:00:21+00:00"
+   },
+   {
+    "title": "The workplace benefits Gen Z values more than older generations—'Pretty soon, they're going to be the managers in the room'",
+    "date": "2026-11-30T15:00:01+00:00"
    },
    {
     "title": "Stocks making the biggest moves Monday: Tesla, Logitech, Summit Therapeutics, Anthropic & more",
@@ -121,10 +133,6 @@
    {
     "title": "The S&P 500 is in a correction. Why Tom Lee sees the index surging to 8,900",
     "date": "2026-11-30T14:39:57+00:00"
-   },
-   {
-    "title": "Summit shares soar more than 60% after lung cancer drug cuts risk of disease progression in late-stage trial",
-    "date": "2026-11-30T14:34:44+00:00"
    },
    {
     "title": "We're making a second buy in our other chip stock",
@@ -141,14 +149,6 @@
    {
     "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
     "date": "2026-11-30T13:35:59+00:00"
-   },
-   {
-    "title": "Here are Monday's biggest analyst calls: Nvidia, Tesla, SpaceX, Broadcom, Roblox, Goldman Sachs & more",
-    "date": "2026-11-30T13:21:54+00:00"
-   },
-   {
-    "title": "Medicare open enrollment ends Dec. 7. What to check before choosing a 2027 plan",
-    "date": "2026-11-30T13:15:01+00:00"
    }
   ],
   "fox": [
