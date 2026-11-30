@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-30T11:03:47.224136+00:00",
+ "updated": "2026-11-30T11:08:47.697951+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מאחורי הדלתיים הסגורות: כך מתנהל גישור פלילי - ומה קורה אם לא מגיעים להסכמה?",
+    "date": "2026-11-30T11:05:21+00:00"
+   },
    {
     "title": "טראמפ במסר ברור לנתניהו: אל תתקוף באיראן לפני השבעת ממשלה חדשה",
     "date": "2026-11-30T10:41:55+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "5 שעות של מו\"מ חשאי: כך מתגבש מתווה הפטור מגיוס בין ישר לחרדים, בלי חוק ביד",
     "date": "2026-11-30T07:28:25+00:00"
-   },
-   {
-    "title": "בדרך למערכת חורפית חריגה: חשש מהצפות באיילון | מתי יגיע השיא - וכמה גשם ירד",
-    "date": "2026-11-30T07:26:13+00:00"
    }
   ],
   "ynetnews": [
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
+    "date": "2026-11-30T11:08:28+00:00"
+   },
+   {
+    "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+    "date": "2026-11-30T11:06:32+00:00"
+   },
+   {
     "title": "What Jensen Huang tells Congress is pivotal for the AI trade. Here's what's ahead",
     "date": "2026-11-30T11:01:14+00:00"
    },
    {
     "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
     "date": "2026-11-30T11:00:01+00:00"
-   },
-   {
-    "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
-    "date": "2026-11-30T10:56:06+00:00"
-   },
-   {
-    "title": "India’s economy expands 7.9% in the second quarter, beating estimates",
-    "date": "2026-11-30T10:48:17+00:00"
    },
    {
     "title": "United Fidelity Bank shut in biggest U.S. bank failure in 2 years, First Citizens buys assets",
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "EXCLUSIVE: Trump’s DC crime crackdown tops 20,000 arrests as more Americans say capital is safe",
+    "date": "2026-11-30T11:00:47+00:00"
+   },
+   {
+    "title": "Holiday porch pirates scout delivery habits and travel posts to plunder doorsteps, former police captain warns",
+    "date": "2026-11-30T11:00:35+00:00"
+   },
+   {
+    "title": "Study of humans' closest living relatives uncovers major twist on female hunting behavior",
+    "date": "2026-11-30T11:00:16+00:00"
+   },
+   {
     "title": "Congress needs to work together to protect America and keep our tech lead against China",
     "date": "2026-11-30T10:00:42+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Deshaun Watson exits on cart with 'significant' knee injury as Las Vegas Raiders stun Cleveland Browns",
     "date": "2026-11-30T04:59:32+00:00"
-   },
-   {
-    "title": "49ers fullback Kyle Juszczyk details vulgarity Seahawks players directed at wife that caused postgame argument",
-    "date": "2026-11-30T03:40:28+00:00"
-   },
-   {
-    "title": "San Diego Padres spend big ahead of possible lockout: keep Michael King, add Seiya Suzuki and Shane Bieber",
-    "date": "2026-11-30T03:30:04+00:00"
-   },
-   {
-    "title": "Toronto police make arrests, shut down conference allegedly organized by designated terrorist group",
-    "date": "2026-11-30T03:29:24+00:00"
    }
   ]
  }
