@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:59:09.050879+00:00",
+ "updated": "2026-11-30T22:04:09.296941+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
+    "date": "2026-11-30T22:00:35+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Monday: Bloom Energy, Anthropic, CrowdStrike, Netlist, Bath & Body Works and more",
     "date": "2026-11-30T21:48:38+00:00"
    },
@@ -143,15 +147,23 @@
     "date": "2026-11-30T19:55:38+00:00"
    },
    {
-    "title": "Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties",
-    "date": "2026-11-30T19:51:29+00:00"
-   },
-   {
     "title": "CNBC Points Pro: How do credit cards affect your credit?",
     "date": "2026-11-30T19:45:30+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Bill Maher criticizes ‘Queers for Palestine’ shirts, claims activists have ‘not done the work’",
+    "date": "2026-11-30T22:00:46+00:00"
+   },
+   {
+    "title": "Troy Aikman implies that Joe Buck has the power to stop him from calling ESPN Super Bowl",
+    "date": "2026-11-30T22:00:27+00:00"
+   },
+   {
+    "title": "Eighth rape report since September rattles students at California college",
+    "date": "2026-11-30T21:58:44+00:00"
+   },
    {
     "title": "San Diego Padres obliterate case for looming MLB lockout by signing every free agent in sight | Ian Miller",
     "date": "2026-11-30T21:53:11+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "High school football fake punt leaves the internet stunned, CFP playoff drama & MLB WAG's pre-lockout party",
     "date": "2026-11-30T20:35:21+00:00"
-   },
-   {
-    "title": "Spanish socialism's fall credited to Rubio's foreign aid cuts as Republicans hail rejection of far-left rule",
-    "date": "2026-11-30T20:28:02+00:00"
-   },
-   {
-    "title": "Deshaun Watson out for season, adding another chapter in injury-riddled tenure with Browns",
-    "date": "2026-11-30T20:27:08+00:00"
-   },
-   {
-    "title": "Authorities rule Detroit house fire that killed 7-year-old boy arson as hunt for his killer intensifies",
-    "date": "2026-11-30T20:24:45+00:00"
    }
   ]
  }
