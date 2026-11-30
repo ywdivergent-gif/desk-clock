@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:23:55.887428+00:00",
+ "updated": "2026-11-30T17:28:55.367979+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves midday: Anthropic, CrowdStrike, Netlist, Bath & Body Works and more",
+    "date": "2026-11-30T17:26:22+00:00"
+   },
+   {
     "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
     "date": "2026-11-30T17:20:49+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Summit shares soar more than 70% after lung cancer drug cuts risk of disease progression in late-stage trial",
     "date": "2026-11-30T15:17:21+00:00"
-   },
-   {
-    "title": "Overwhelmed cyber firms turn away hack victims as AI-powered attacks surge",
-    "date": "2026-11-30T15:01:51+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Betr Promo Code FOXNEWS: Get a $200 Bonus and 4x Free Picks on Cyber Monday",
+    "date": "2026-11-30T17:22:04+00:00"
+   },
    {
     "title": "Underdog Promo Code FOXNEWS: New Users Grab a $50 Bonus on Cyber Monday",
     "date": "2026-11-30T17:11:39+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Panthers look to avenge 30-point loss as they face Buccaneers on Monday Night Football",
     "date": "2026-11-30T16:14:52+00:00"
-   },
-   {
-    "title": "New Mexico State Police nab pregnant inmate on the run for days after allegedly hijacking corrections vehicle",
-    "date": "2026-11-30T16:13:40+00:00"
    }
   ]
  }
