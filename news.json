@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:18:55.783904+00:00",
+ "updated": "2026-11-30T19:23:55.782326+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "House intelligence panel leadership dropped from Huang interview",
-    "date": "2026-11-30T19:13:05+00:00"
+    "title": "Nasdaq rises as Tesla and Anthropic help build on last week’s tech comeback: Live updates",
+    "date": "2026-11-30T19:19:28+00:00"
    },
    {
-    "title": "Nasdaq rises as Tesla and Anthropic help build on last week’s tech comeback: Live updates",
-    "date": "2026-11-30T18:59:29+00:00"
+    "title": "House intelligence panel leadership dropped from Huang interview",
+    "date": "2026-11-30T19:13:05+00:00"
    },
    {
     "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "LSU stops talking with Greg Sankey ahead of Thursday expulsion vote and hires the lawyer who took on NASCAR",
+    "date": "2026-11-30T19:20:19+00:00"
+   },
+   {
+    "title": "WWE's Logan Paul has another former NFL star looking for a match",
+    "date": "2026-11-30T19:18:43+00:00"
+   },
+   {
     "title": "Underdog Promo Code FOXNEWS: Play $10, Get $50 on Monday Night Football - Panthers vs Buccaneers",
     "date": "2026-11-30T19:00:35+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Bill Maher, Jim Norton decry Mamdani's 'stupid' city-run grocery store idea, say capitalism critics are 'fake'",
     "date": "2026-11-30T18:08:54+00:00"
-   },
-   {
-    "title": "FanDuel Cyber Monday Promo Code: Get a $250 Bonus to Celebrate the Holidays",
-    "date": "2026-11-30T17:55:28+00:00"
-   },
-   {
-    "title": "Budget airline unleashes $399 ‘all-you-can-fly’ pass with one big catch",
-    "date": "2026-11-30T17:52:55+00:00"
    }
   ]
  }
