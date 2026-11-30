@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-30T07:18:38.180926+00:00",
+ "updated": "2026-11-30T07:23:38.035175+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המזימה לרצוח את אשתו נחשפה, אחרי ששיתף את ה-AI: \"תמחק את זה\"",
+    "date": "2026-11-30T07:19:07+00:00"
+   },
    {
     "title": "בלון הרחיפה שנחת כנראה בטעות בבסיס רמון - וממחיש את האתגר של צה\"ל",
     "date": "2026-11-30T06:10:49+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מהפך דרמטי בספרד: רה\"מ האנטי-ישראלי הודח, התחזקות היסטורית לימין הקיצוני",
     "date": "2026-11-29T22:17:24+00:00"
-   },
-   {
-    "title": "מדינה יהודית אין  פירושה עליונות יהודית",
-    "date": "2026-11-29T22:03:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia-backed Sakana AI CEO says foundation models are among history’s fastest-depreciating assets",
+    "date": "2026-11-30T07:20:26+00:00"
+   },
+   {
+    "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+    "date": "2026-11-30T07:18:06+00:00"
+   },
+   {
     "title": "Chinese banks to cut rate on interbank demand deposits: Reuters",
     "date": "2026-11-30T07:11:55+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
     "date": "2026-11-29T23:17:06+00:00"
-   },
-   {
-    "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
-    "date": "2026-11-29T23:03:44+00:00"
-   },
-   {
-    "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
-    "date": "2026-11-29T22:26:45+00:00"
    }
   ],
   "fox": [
