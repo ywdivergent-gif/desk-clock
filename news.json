@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T00:03:29.585221+00:00",
+ "updated": "2026-11-30T00:08:29.637924+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Yankees sign Luis Arraez, 3-time batting champion, to $45M deal before likely MLB lockout",
+    "date": "2026-11-29T23:51:07+00:00"
+   },
+   {
     "title": "Orange County weighs renaming John Wayne Airport after famed actor's Hall of Fame rejection",
     "date": "2026-11-29T23:15:31+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Lincoln Riley makes his playoff pitch for USC: 'I don't believe there's 12 better teams'",
     "date": "2026-11-29T20:58:08+00:00"
-   },
-   {
-    "title": "Alabama's stunning 'Iron Bowl' loss to Auburn leads one Crimson Tide fan inconsolable: 'It's my last game'",
-    "date": "2026-11-29T20:30:01+00:00"
    }
   ]
  }
