@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:38:55.392876+00:00",
+ "updated": "2026-11-30T17:43:55.776821+00:00",
  "feeds": {
   "ynet": [
    {
@@ -11,7 +11,7 @@
     "date": "2026-11-30T17:33:22+00:00"
    },
    {
-    "title": "עדות מחקירת האונס הקבוצתי בחולון: \"בת 14 לא צריכה להתמודד עם זה לבד\"",
+    "title": "9 חשודים באונס הקבוצתי בחולון יישארו במעצר, החוקרת: \"חוויתי אירועים קשים - זה חריג\"",
     "date": "2026-11-30T17:16:11+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Mike Khouw: Costco has returned more than 700% in the past 10 years. I’m buying it into next week’s earnings",
+    "date": "2026-11-30T17:37:30+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Monday: Anthropic, CrowdStrike, Netlist, Bath & Body Works and more",
     "date": "2026-11-30T17:34:02+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
     "date": "2026-11-30T15:26:52+00:00"
-   },
-   {
-    "title": "Summit shares soar more than 70% after lung cancer drug cuts risk of disease progression in late-stage trial",
-    "date": "2026-11-30T15:17:21+00:00"
    }
   ],
   "fox": [
