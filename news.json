@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:23:55.782326+00:00",
+ "updated": "2026-11-30T19:28:55.700768+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+    "date": "2026-11-30T19:25:19+00:00"
+   },
+   {
     "title": "Nasdaq rises as Tesla and Anthropic help build on last week’s tech comeback: Live updates",
     "date": "2026-11-30T19:19:28+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Cramer likes this transport stock and sees knock-on benefits from Anthropic's comeback",
     "date": "2026-11-30T17:15:29+00:00"
-   },
-   {
-    "title": "Don’t make yourself indispensable at work, says expert: You’ll ‘accidentally trap yourself’",
-    "date": "2026-11-30T17:05:01+00:00"
    }
   ],
   "fox": [
