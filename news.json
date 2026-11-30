@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:14:09.490574+00:00",
+ "updated": "2026-11-30T20:19:09.234728+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "John Wayne’s son fires back as California county weighs stripping icon’s name from airport",
+    "date": "2026-11-30T20:06:55+00:00"
+   },
+   {
     "title": "Washington Post ridiculed for touting Afghan boys' fashion without mentioning possible Bacha bazi abuse",
     "date": "2026-11-30T20:00:13+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "LSU stops talking with Greg Sankey ahead of Thursday expulsion vote and hires the lawyer who took on NASCAR",
     "date": "2026-11-30T19:20:19+00:00"
-   },
-   {
-    "title": "WWE's Logan Paul has another former NFL star looking for a match",
-    "date": "2026-11-30T19:18:43+00:00"
    }
   ]
  }
