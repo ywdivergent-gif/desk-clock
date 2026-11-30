@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T08:08:37.908423+00:00",
+ "updated": "2026-11-30T08:13:37.800320+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates",
+    "date": "2026-11-30T08:13:22+00:00"
+   },
+   {
     "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
     "date": "2026-11-30T07:27:33+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Chinese banks to cut rate on interbank demand deposits: Reuters",
     "date": "2026-11-30T07:11:55+00:00"
-   },
-   {
-    "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates",
-    "date": "2026-11-30T07:10:34+00:00"
    },
    {
     "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027, raising rate hike expectations",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Shopping with Friends: Cyber Monday picks include Fox News merch, a Shark vacuum and more",
+    "date": "2026-11-30T08:00:03+00:00"
+   },
    {
     "title": "US forces destroy Iranian sea drone attempting to lay mines in Strait of Hormuz, military says",
     "date": "2026-11-30T07:50:08+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "After Seahawks and 49ers face off in middle of the field, Seahawks signal QB battle between Darnold and Lock",
     "date": "2026-11-30T02:16:20+00:00"
-   },
-   {
-    "title": "'Home Alone' director says he quit 'Christmas Vacation' over Chevy Chase rift: 'So much anger'",
-    "date": "2026-11-30T02:15:38+00:00"
    }
   ]
  }
