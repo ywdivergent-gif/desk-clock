@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:23:47.183004+00:00",
+ "updated": "2026-11-30T11:28:47.015534+00:00",
  "feeds": {
   "ynet": [
    {
@@ -11,7 +11,7 @@
     "date": "2026-11-30T11:05:21+00:00"
    },
    {
-    "title": "טראמפ במסר ברור לנתניהו: אל תתקוף באיראן לפני השבעת ממשלה חדשה",
+    "title": "נתניהו ביקש את הסכמת איזנקוט לתקיפה באיראן, טראמפ: אל תעשה זאת לפני הקמת ממשלה",
     "date": "2026-11-30T10:41:55+00:00"
    },
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
-    "date": "2026-11-30T11:08:28+00:00"
+    "date": "2026-11-30T11:24:39+00:00"
    },
    {
     "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "iRestore’s face masks and helmets are up to 59% off for Cyber Monday",
+    "date": "2026-11-30T11:23:11+00:00"
+   },
+   {
     "title": "EXCLUSIVE: Trump’s DC crime crackdown tops 20,000 arrests as more Americans say capital is safe",
     "date": "2026-11-30T11:00:47+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Medvedev suggests Boris Johnson should be hanged, warns of NATO war over Ukraine troop proposal",
     "date": "2026-11-30T05:00:29+00:00"
-   },
-   {
-    "title": "Deshaun Watson exits on cart with 'significant' knee injury as Las Vegas Raiders stun Cleveland Browns",
-    "date": "2026-11-30T04:59:32+00:00"
    }
   ]
  }
