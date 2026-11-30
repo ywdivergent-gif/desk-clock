@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:33:46.999525+00:00",
+ "updated": "2026-11-30T12:38:47.131262+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-11-30T12:28:04+00:00"
    },
    {
-    "title": "גולן: \"קרובים מתמיד להקמת ממשלה\". ליברמן: \"מעריך שבנט יצטרף אלינו\"",
+    "title": "גולן: \"איזנקוט, הכרז 'עלה בידי'\". ליברמן: \"מעריך שבנט יצטרף אלינו\"",
     "date": "2026-11-30T12:20:17+00:00"
    },
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
-    "date": "2026-11-30T12:28:47+00:00"
+    "title": "Nasdaq futures jump 1% led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
+    "date": "2026-11-30T12:38:37+00:00"
    },
    {
-    "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates",
-    "date": "2026-11-30T12:27:04+00:00"
+    "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+    "date": "2026-11-30T12:36:13+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves premarket: Tesla, Logitech, Rio Tinto, Anthropic & more",
+    "date": "2026-11-30T12:31:49+00:00"
+   },
+   {
+    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
+    "date": "2026-11-30T12:28:47+00:00"
    },
    {
     "title": "A potential SpaceX merger makes Tesla a buy, says CLSA",
@@ -141,17 +149,13 @@
    {
     "title": "Jensen Huang faces Congress this week. The embattled CEO is in for a rough ride",
     "date": "2026-11-30T10:30:01+00:00"
-   },
-   {
-    "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-    "date": "2026-11-30T10:12:49+00:00"
-   },
-   {
-    "title": "The U.S. shut a chip loophole. Could China’s AI momentum stall?",
-    "date": "2026-11-30T09:51:29+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Browns' Deshaun Watson reportedly hospitalized after suffering 'significant' knee injury in loss to Raiders",
+    "date": "2026-11-30T12:30:41+00:00"
+   },
    {
     "title": "Iran confirms troops positioned on islands, southern coast and more top headlines",
     "date": "2026-11-30T12:24:05+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "iRestore’s face masks and helmets are up to 59% off for Cyber Monday",
     "date": "2026-11-30T11:23:11+00:00"
-   },
-   {
-    "title": "EXCLUSIVE: Trump’s DC crime crackdown tops 20,000 arrests as more Americans say capital is safe",
-    "date": "2026-11-30T11:00:47+00:00"
    }
   ]
  }
