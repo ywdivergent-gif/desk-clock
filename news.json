@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-30T14:38:55.389983+00:00",
+ "updated": "2026-11-30T14:43:55.568141+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"אהב ג'יהאד מגיל צעיר\": הדוח שחושף 800 מחבלים מתים שעבדו או למדו באונר\"א",
+    "date": "2026-11-30T14:36:02+00:00"
+   },
    {
     "title": "בנט שומע? נתניהו וסמוטריץ׳ מסכנים את עתיד המדינה",
     "date": "2026-11-30T14:31:13+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "גולן: \"איזנקוט, הכרז 'עלה בידי'\". ליברמן: \"מעריך שבנט יצטרף אלינו\"",
     "date": "2026-11-30T12:20:17+00:00"
-   },
-   {
-    "title": "נדחתה העתירה נגד בניית שני בניינים ליהודים בשוק הסיטונאי בחברון",
-    "date": "2026-11-30T12:12:45+00:00"
    }
   ],
   "ynetnews": [
@@ -104,15 +104,19 @@
   "cnbc": [
    {
     "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
-    "date": "2026-11-30T14:35:38+00:00"
+    "date": "2026-11-30T14:42:50+00:00"
+   },
+   {
+    "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+    "date": "2026-11-30T14:40:45+00:00"
+   },
+   {
+    "title": "The S&P 500 is in a correction. Why Tom Lee sees the index surging to 8,900",
+    "date": "2026-11-30T14:39:57+00:00"
    },
    {
     "title": "Summit shares soar more than 60% after lung cancer drug cuts risk of disease progression in late-stage trial",
     "date": "2026-11-30T14:34:44+00:00"
-   },
-   {
-    "title": "The S&P 500 is in a correction. Why Tom Lee sees the index surging to 8,900",
-    "date": "2026-11-30T14:32:04+00:00"
    },
    {
     "title": "Stocks making the biggest moves Monday: Tesla, Logitech, Summit Therapeutics, Anthropic & more",
@@ -145,13 +149,13 @@
    {
     "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
     "date": "2026-11-30T13:10:12+00:00"
-   },
-   {
-    "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
-    "date": "2026-11-30T12:36:13+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "'You don't fake anything on a Taylor Sheridan set': Michelle Randolph on cowboy camp demands",
+    "date": "2026-11-30T14:37:14+00:00"
+   },
    {
     "title": "Trump compares Nvidia's Jensen Huang to baseball great: 'We wanna protect our geniuses'",
     "date": "2026-11-30T14:33:13+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Blue states’ fight with ICE has put local versus national control on a collision course, experts explain",
     "date": "2026-11-30T13:00:14+00:00"
-   },
-   {
-    "title": "SpaceX denies 'patently false' Wash Post report claiming Iran used Starlink in attacks against US",
-    "date": "2026-11-30T12:45:40+00:00"
    }
   ]
  }
