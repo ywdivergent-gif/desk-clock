@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T21:34:09.450382+00:00",
+ "updated": "2026-11-30T21:39:09.218123+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Analytics saw Vanderbilt's rise coming, but the human preseason polls had a better read on Tennessee",
+    "date": "2026-11-30T21:35:30+00:00"
+   },
+   {
     "title": "New York Knicks reportedly plan to skip White House visit during December trip to Washington",
     "date": "2026-11-30T21:16:40+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "John Wayne’s son fires back as California county weighs stripping icon’s name from airport",
     "date": "2026-11-30T20:06:55+00:00"
-   },
-   {
-    "title": "Washington Post ridiculed for touting Afghan boys' fashion without mentioning possible Bacha bazi abuse",
-    "date": "2026-11-30T20:00:13+00:00"
    }
   ]
  }
