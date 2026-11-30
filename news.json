@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:03:55.587109+00:00",
+ "updated": "2026-11-30T17:08:55.384979+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nasdaq rises led by Tesla and Anthropic, building on last week’s tech comeback: Live updates",
-    "date": "2026-11-30T17:03:16+00:00"
+    "date": "2026-11-30T17:04:33+00:00"
    },
    {
     "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Rihanna says bullet left hole ‘right by my temple’ with her three children inside during LA home shooting",
+    "date": "2026-11-30T16:58:35+00:00"
+   },
+   {
+    "title": "Tennessee's offense takes hit as freshman standout quarterback lost for season as CFP looms",
+    "date": "2026-11-30T16:57:03+00:00"
+   },
+   {
     "title": "American chocolate entrepreneur, friend executed in Panama as police probe possible murder-for-hire plot",
     "date": "2026-11-30T16:56:31+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Ro Khanna, Pelosi on notice as Republican pushes harshest possible punishment for insider trading in Congress",
     "date": "2026-11-30T16:00:55+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Fort Hood gunman revives rejected Taliban defense with days left before scheduled execution",
-    "date": "2026-11-30T15:52:34+00:00"
-   },
-   {
-    "title": "AI can spot hidden changes in the way you walk",
-    "date": "2026-11-30T15:51:02+00:00"
    }
   ]
  }
