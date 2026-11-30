@@ -1,7 +1,11 @@
 {
- "updated": "2026-11-30T13:08:47.260690+00:00",
+ "updated": "2026-11-30T13:13:47.263305+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הורשעה בהאדרת טרור: רימא חסן תמכה בטבח בנתב\"ג - ותישאר בפרלמנט האירופי",
+    "date": "2026-11-30T13:09:14+00:00"
+   },
    {
     "title": "עשרות עצורים פונו: שריפה בחניון בית המשפט המחוזי בתל אביב",
     "date": "2026-11-30T12:49:25+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מדינה יהודית אין  פירושה עליונות יהודית",
     "date": "2026-11-30T10:34:53+00:00"
-   },
-   {
-    "title": "עימות קולני בין שני ח\"כים בוועדה בראשות מנסור עבאס, מאבטח נאלץ להפריד | תיעוד המהומה",
-    "date": "2026-11-30T10:09:45+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Monday: Tesla, Logitech, Summit Therapeutics, Anthropic & more",
-    "date": "2026-11-30T13:04:55+00:00"
+    "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+    "date": "2026-11-30T13:10:12+00:00"
    },
    {
-    "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-    "date": "2026-11-30T13:01:13+00:00"
+    "title": "Stocks making the biggest moves Monday: Tesla, Logitech, Summit Therapeutics, Anthropic & more",
+    "date": "2026-11-30T13:04:55+00:00"
    },
    {
     "title": "Targa to buy Kinetik in $13.3 billion deal to expand Permian gas footprint",
