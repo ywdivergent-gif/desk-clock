@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T03:48:37.867746+00:00",
+ "updated": "2026-11-30T03:53:38.137613+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "49ers fullback Kyle Juszczyk details vulgarity Seahawks players directed at wife that caused postgame argument",
+    "date": "2026-11-30T03:40:28+00:00"
+   },
+   {
     "title": "San Diego Padres spend big ahead of possible lockout: keep Michael King, add Seiya Suzuki and Shane Bieber",
     "date": "2026-11-30T03:30:04+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "'Rocky Horror' star mocks MAGA 'outrage spiral' after Thanksgiving Parade performance",
     "date": "2026-11-30T01:22:44+00:00"
-   },
-   {
-    "title": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port",
-    "date": "2026-11-30T01:08:58+00:00"
    }
   ]
  }
