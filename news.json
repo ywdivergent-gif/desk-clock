@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T12:18:46.958444+00:00",
+ "updated": "2026-11-30T12:23:46.926649+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,15 +104,15 @@
   "cnbc": [
    {
     "title": "Nasdaq futures rise as Wall Street tries to build on last week’s bounce: Live updates",
-    "date": "2026-11-30T11:55:22+00:00"
+    "date": "2026-11-30T12:23:34+00:00"
+   },
+   {
+    "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
+    "date": "2026-11-30T12:22:25+00:00"
    },
    {
     "title": "This beaten-down payment stock has strong fundamentals. Buy it now, UBS says",
     "date": "2026-11-30T11:39:11+00:00"
-   },
-   {
-    "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
-    "date": "2026-11-30T11:24:39+00:00"
    },
    {
     "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
@@ -125,6 +125,10 @@
    {
     "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
     "date": "2026-11-30T11:00:01+00:00"
+   },
+   {
+    "title": "Third tanker hits naval mine in Strait of Hormuz, IRGC claims",
+    "date": "2026-11-30T10:58:32+00:00"
    },
    {
     "title": "United Fidelity Bank shut in biggest U.S. bank failure in 2 years, First Citizens buys assets",
@@ -145,10 +149,6 @@
    {
     "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
     "date": "2026-11-30T08:01:01+00:00"
-   },
-   {
-    "title": "Trump family-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
-    "date": "2026-11-30T07:27:33+00:00"
    }
   ],
   "fox": [
