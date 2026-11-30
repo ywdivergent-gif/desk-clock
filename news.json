@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T20:04:09.090703+00:00",
+ "updated": "2026-11-30T20:09:09.231231+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq rises as Tesla and Anthropic help build on last week’s tech comeback: Live updates",
+    "date": "2026-11-30T20:04:57+00:00"
+   },
+   {
     "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
     "date": "2026-11-30T19:55:38+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "CNBC Points Pro: How do credit cards affect your credit?",
     "date": "2026-11-30T19:45:30+00:00"
-   },
-   {
-    "title": "Nasdaq rises as Tesla and Anthropic help build on last week’s tech comeback: Live updates",
-    "date": "2026-11-30T19:34:21+00:00"
    },
    {
     "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
