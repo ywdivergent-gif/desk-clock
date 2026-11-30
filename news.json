@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:48:47.327833+00:00",
+ "updated": "2026-11-30T13:53:47.093379+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Reddit users reveal the telltale signs your coworker is secretly rich and just working for fun",
+    "date": "2026-11-30T13:50:51+00:00"
+   },
+   {
     "title": "Anthony Kim opens up about his change in appearance and the autoimmune disease that has taken his eyesight",
     "date": "2026-11-30T13:25:33+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Small Oklahoma city goes 48 days without a police officer after department collapses and state agents leave",
     "date": "2026-11-30T12:00:41+00:00"
-   },
-   {
-    "title": "A timeline of Nvidia CEO Jensen Huang's alleged China spy scandal and the fallout",
-    "date": "2026-11-30T12:00:37+00:00"
    }
   ]
  }
