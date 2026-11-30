@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:13:29.459008+00:00",
+ "updated": "2026-11-30T01:18:29.917414+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Russia warns of Ukrainian strike from NATO soil as military convoy reverses, Libya blockades port",
+    "date": "2026-11-30T01:08:58+00:00"
+   },
+   {
     "title": "Tennessee Titans fired Mike Vrabel after a six-win season and have won seven of 45 games since",
     "date": "2026-11-30T00:52:32+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Upfront cruise costs and bundled meals lure record 22.4M Americans to sail in 2027",
     "date": "2026-11-29T21:59:58+00:00"
-   },
-   {
-    "title": "Shapiro vows to put abortion rights in Pennsylvania’s Constitution as critics push back",
-    "date": "2026-11-29T21:57:13+00:00"
    }
   ]
  }
