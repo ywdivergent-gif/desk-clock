@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:24:45.576669+00:00",
+ "updated": "2026-12-01T16:29:45.326713+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,7 +153,11 @@
   ],
   "fox": [
    {
-    "title": "Grand Theft Auto VI referenced by suspects in North Carolina double murder and DC crime spree, police say",
+    "title": "Trump’s immigration crackdown puts US on brink of historic population reversal: Study",
+    "date": "2026-12-01T16:18:33+00:00"
+   },
+   {
+    "title": "'Grand Theft Auto VI' referenced by suspects in North Carolina double murder and DC crime spree, police say",
     "date": "2026-12-01T16:13:58+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Beach Boys singer Mike Love battled cousin Brian Wilson in multimillion-dollar lawsuits before death",
     "date": "2026-12-01T15:00:05+00:00"
-   },
-   {
-    "title": "Germany battles new 'Gen-Z Mafia' linked to migrant backgrounds amid shootings, arson attacks",
-    "date": "2026-12-01T14:48:22+00:00"
    }
   ]
  }
