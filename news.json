@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:35:00.257732+00:00",
+ "updated": "2026-12-01T21:40:02.451024+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Tuesday: Bloom Energy, Marvell Technology, Cardinal Health, Nvidia & more",
+    "date": "2026-12-01T21:36:16+00:00"
+   },
+   {
     "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
     "date": "2026-12-01T21:33:05+00:00"
    },
@@ -145,13 +149,21 @@
    {
     "title": "Salesforce options are doing something unusual ahead of earnings",
     "date": "2026-12-01T19:15:14+00:00"
-   },
-   {
-    "title": "Regeneron has three growth engines, a $17 billion war chest and a pipeline full of promise",
-    "date": "2026-12-01T19:05:09+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "John Wayne Airport to be renamed after Orange County board vote",
+    "date": "2026-12-01T21:31:13+00:00"
+   },
+   {
+    "title": "Child calls 911 with heartbreaking food request, Oklahoma City police didn't hesitate",
+    "date": "2026-12-01T21:29:02+00:00"
+   },
+   {
+    "title": "Russia warns diplomats to flee Kyiv as deadly daylight strike damages UK ambassador's home",
+    "date": "2026-12-01T21:28:28+00:00"
+   },
    {
     "title": "Vance accuses AI developers of pushing 'extremely' progressive and secular views on chatbot users",
     "date": "2026-12-01T21:23:31+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Troy Aikman is a hypocrite for criticizing Aaron Rodgers for not keeping drama 'in house'",
     "date": "2026-12-01T20:29:31+00:00"
-   },
-   {
-    "title": "FBI Director Kash Patel gets shoutout from American hockey legend in US Hockey Hall of Fame speech",
-    "date": "2026-12-01T20:20:09+00:00"
-   },
-   {
-    "title": "Vance declares GOP lawmakers 'should have listened to the American people' on key issue",
-    "date": "2026-12-01T20:15:20+00:00"
-   },
-   {
-    "title": "SPEAK UP! Popular GLP-1 weight loss drugs linked to unexpected doctor visits",
-    "date": "2026-12-01T19:54:38+00:00"
    }
   ]
  }
