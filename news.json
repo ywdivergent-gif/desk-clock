@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T08:29:30.622501+00:00",
+ "updated": "2026-12-01T08:34:30.690328+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+    "date": "2026-12-01T08:33:20+00:00"
+   },
+   {
     "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-    "date": "2026-12-01T07:30:47+00:00"
+    "date": "2026-12-01T08:33:15+00:00"
+   },
+   {
+    "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+    "date": "2026-12-01T08:30:14+00:00"
+   },
+   {
+    "title": "South Korea exports more than double in November as chip shipments surge 265%",
+    "date": "2026-12-01T08:27:32+00:00"
    },
    {
     "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
@@ -137,18 +149,6 @@
    {
     "title": "China restricts exports of humanoid robots — and underlying tech",
     "date": "2026-12-01T02:56:04+00:00"
-   },
-   {
-    "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
-    "date": "2026-12-01T02:39:40+00:00"
-   },
-   {
-    "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
-    "date": "2026-11-30T23:27:29+00:00"
-   },
-   {
-    "title": "CNBC's The China Connection newsletter: World after Nvidia",
-    "date": "2026-11-30T23:00:01+00:00"
    }
   ],
   "fox": [
