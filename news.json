@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T11:49:31.403901+00:00",
+ "updated": "2026-12-01T11:54:30.422582+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הפרדוקס: מה הופך אדם לציוני",
+    "date": "2026-12-01T11:51:28+00:00"
+   },
    {
     "title": "בקשת מערכת הביטחון בחקירת הצתת הכנסיות: \"זו פגיעה מכוונת ביחסים עם ארה\"ב\"",
     "date": "2026-12-01T11:39:55+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "דוח של האו\"ם טוען שישראל ביצעה פשעי מלחמה בדרום לבנון: \"הרגה אזרחים במכוון\"",
     "date": "2026-12-01T09:41:03+00:00"
-   },
-   {
-    "title": "מה אנחנו כחברה מוכנים לעשות כדי למנוע את האונס הבא?",
-    "date": "2026-12-01T09:05:39+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+    "date": "2026-12-01T11:53:11+00:00"
+   },
+   {
     "title": "Bernstein says Palantir is primed to jump 60%. Here's why",
     "date": "2026-12-01T11:41:57+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
     "date": "2026-12-01T11:00:01+00:00"
-   },
-   {
-    "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-    "date": "2026-12-01T10:15:18+00:00"
    },
    {
     "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Customers ordering shrimp get new menu protections as state threatens $5,000 fines",
+    "date": "2026-12-01T11:44:49+00:00"
+   },
    {
     "title": "Pilot’s plane was seized over Budweiser beer – now he’s in Supreme Court fight ‘about what’s right and wrong’",
     "date": "2026-12-01T11:00:44+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Children's YouTube star Ms Rachel doubles down on cursing on behalf of Gaza after podcast appearance",
     "date": "2026-12-01T03:00:20+00:00"
-   },
-   {
-    "title": "Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age 42",
-    "date": "2026-12-01T02:43:50+00:00"
    }
   ]
  }
