@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:45:00.915756+00:00",
+ "updated": "2026-12-01T20:50:00.079522+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,10 +103,6 @@
   ],
   "cnbc": [
    {
-    "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
-    "date": "2026-12-01T20:42:28+00:00"
-   },
-   {
     "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
     "date": "2026-12-01T20:00:22+00:00"
    },
@@ -149,6 +145,10 @@
    {
     "title": "Stocks making the biggest moves Tuesday: Bloom Energy, Marvell Technology, Cardinal Health, Nvidia & more",
     "date": "2026-12-01T19:00:52+00:00"
+   },
+   {
+    "title": "Constellation’s new CEO is going outside the brewer’s sweet spot for the next leg of growth",
+    "date": "2026-12-01T18:42:31+00:00"
    }
   ],
   "fox": [
