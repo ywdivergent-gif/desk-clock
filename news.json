@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:05:00.025378+00:00",
+ "updated": "2026-12-01T19:10:01.934820+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
+    "date": "2026-12-01T19:06:25+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Tuesday: Bloom Energy, Marvell Technology, Cardinal Health, Nvidia & more",
     "date": "2026-12-01T19:00:52+00:00"
    },
@@ -127,10 +131,6 @@
     "date": "2026-12-01T18:34:13+00:00"
    },
    {
-    "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
-    "date": "2026-12-01T18:20:55+00:00"
-   },
-   {
     "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
     "date": "2026-12-01T18:16:10+00:00"
    },
@@ -152,6 +152,18 @@
    }
   ],
   "fox": [
+   {
+    "title": "Top Republican warns foreign adversaries are invading America from an unlikely place",
+    "date": "2026-12-01T19:00:22+00:00"
+   },
+   {
+    "title": "Paul Revere and Ben Franklin put up valiant effort to stop fight at SoFi, but couldn’t stop a big right hand",
+    "date": "2026-12-01T18:59:55+00:00"
+   },
+   {
+    "title": "Tiger Woods gives rough outline for future playing schedule, says he wants to play senior circuit",
+    "date": "2026-12-01T18:59:54+00:00"
+   },
    {
     "title": "Sleepy Michigan town rocked after four women's bodies found all linked to homicides",
     "date": "2026-12-01T18:57:23+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Macron sends Trump pointed warning as Europe’s political winds shift to the right",
     "date": "2026-12-01T17:55:45+00:00"
-   },
-   {
-    "title": "BetMGM Bonus Code FOXNEWS: Unlock $1500 in First Bet Cover for Tuesday's NBA Slate, Including Knicks-Bulls",
-    "date": "2026-12-01T17:51:27+00:00"
-   },
-   {
-    "title": "'Save Women's Sports' movement scores win in Washington as major group allowed to intervene in legal battle",
-    "date": "2026-12-01T17:49:24+00:00"
-   },
-   {
-    "title": "WATCH: Ilhan Omar brushes off Comer's prediction of looming indictment",
-    "date": "2026-12-01T17:41:24+00:00"
    }
   ]
  }
