@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:24:59.920431+00:00",
+ "updated": "2026-12-01T20:30:00.493101+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "FBI Director Kash Patel gets shoutout from American hockey legend in US Hockey Hall of Fame speech",
+    "date": "2026-12-01T20:20:09+00:00"
+   },
+   {
     "title": "Vance declares GOP lawmakers 'should have listened to the American people' on key issue",
     "date": "2026-12-01T20:15:20+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Sleepy Michigan town rocked after four women's bodies found all linked to homicides",
     "date": "2026-12-01T18:57:23+00:00"
-   },
-   {
-    "title": "GOP senator airs frustration, calls for colleagues to 'get the job done'",
-    "date": "2026-12-01T18:56:27+00:00"
    }
   ]
  }
