@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:29:45.333127+00:00",
+ "updated": "2026-12-01T13:34:45.087680+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+    "date": "2026-12-01T13:33:33+00:00"
+   },
+   {
+    "title": "Bidding for commercial real estate weakens, despite ample credit. Here's why",
+    "date": "2026-12-01T13:32:24+00:00"
+   },
+   {
+    "title": "The Devil Wears… 1913 Group? Prada fashion group changes its name",
+    "date": "2026-12-01T13:30:21+00:00"
+   },
+   {
     "title": "Here are Tuesday's biggest analyst calls: SpaceX, Tesla, Anthropic, Meta, Teva, Palantir, Block, Synchrony & more",
     "date": "2026-12-01T13:26:53+00:00"
    },
@@ -119,10 +131,6 @@
     "date": "2026-12-01T13:19:09+00:00"
    },
    {
-    "title": "Property Play: Bidding for commercial real estate weakens, despite ample credit. Here's why",
-    "date": "2026-12-01T13:18:22+00:00"
-   },
-   {
     "title": "Stocks making the biggest moves premarket: Robinhood, GSK, Nvidia & more",
     "date": "2026-12-01T13:18:12+00:00"
    },
@@ -135,14 +143,6 @@
     "date": "2026-12-01T13:11:51+00:00"
    },
    {
-    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-    "date": "2026-12-01T13:11:26+00:00"
-   },
-   {
-    "title": "The Devil Wears… ‘1913 Group’? Prada fashion group changes its name",
-    "date": "2026-12-01T13:04:07+00:00"
-   },
-   {
     "title": "Gen Z is more likely to bet on sports than invest, poll finds",
     "date": "2026-12-01T13:03:57+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Former Nevada funeral director hit with federal charges after discovery on public lands",
+    "date": "2026-12-01T13:22:40+00:00"
+   },
    {
     "title": "President Trump nominates former House Republican for US attorney post",
     "date": "2026-12-01T13:15:53+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Nearly 2 billion login credentials exposed online",
     "date": "2026-12-01T12:28:08+00:00"
-   },
-   {
-    "title": "Washington voters spoke loud and clear on protecting girls' sports, but a judge could silence them Thursday",
-    "date": "2026-12-01T12:05:34+00:00"
    }
   ]
  }
