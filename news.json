@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:14:19.688892+00:00",
+ "updated": "2026-12-01T05:19:19.576859+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year",
+    "date": "2026-12-01T05:06:58+00:00"
+   },
+   {
     "title": "Chuba Hubbard's 198-yard, 3-touchdown night puts Panthers in control of NFC South race",
     "date": "2026-12-01T04:28:57+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "EPA reveals test results for Iowa soil after controlled Army blast sparks lead fears",
     "date": "2026-12-01T01:47:12+00:00"
-   },
-   {
-    "title": "RFK Jr. names new acting FDA chief and picks oncologist to lead drug division in push for MAHA agenda",
-    "date": "2026-12-01T01:41:25+00:00"
    }
   ]
  }
