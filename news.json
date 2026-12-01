@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T17:09:45.593486+00:00",
+ "updated": "2026-12-01T17:14:45.904610+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המערכת החורפית תתחיל הלילה: חשש להצפות במישור החוף ושיטפונות בדרום",
+    "date": "2026-12-01T17:09:04+00:00"
+   },
    {
     "title": "הנאשמות ברצח בניהו רזי יישארו בינתיים במעצר: \"חלב על השפתיים? דם על הידיים\"",
     "date": "2026-12-01T16:44:17+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "טראמפ בבית הלבן: \"איזנקוט איבד בן, זה נורא. עמדותינו זהות, אוכל לעבוד איתו\"",
     "date": "2026-12-01T14:13:40+00:00"
-   },
-   {
-    "title": "מנכ\"ל אנבידיה מעיד בקונגרס: \"בגדתי באשתי, טעיתי. לא האמנתי שהיא מרגלת סינית\"",
-    "date": "2026-12-01T14:02:55+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
+    "date": "2026-12-01T17:11:03+00:00"
+   },
+   {
+    "title": "Gen Z is more likely to bet on sports than invest, poll finds",
+    "date": "2026-12-01T17:09:44+00:00"
+   },
+   {
     "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
     "date": "2026-12-01T17:04:11+00:00"
    },
@@ -117,10 +125,6 @@
    {
     "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
     "date": "2026-12-01T16:57:54+00:00"
-   },
-   {
-    "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
-    "date": "2026-12-01T16:55:45+00:00"
    },
    {
     "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
@@ -145,10 +149,6 @@
    {
     "title": "TD Cowen says Cava is a top idea for the new year. Here's why",
     "date": "2026-12-01T16:00:01+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves early Tuesday: Infleqtion, Hut 8, Robinhood, Nvidia & more",
-    "date": "2026-12-01T15:42:10+00:00"
    }
   ],
   "fox": [
