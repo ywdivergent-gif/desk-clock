@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T03:09:19.819862+00:00",
+ "updated": "2026-12-01T03:14:19.376545+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נקבע מותו של הצעיר שנלקח מביה\"ח לתחנת משטרה כשהוא סובל מדימום מוחי",
+    "date": "2026-12-01T03:10:08+00:00"
+   },
    {
     "title": "הכוח הבינלאומי שייכנס לעזה - והספקות לגבי מה שהוא מסוגל לעשות",
     "date": "2026-12-01T03:00:00+00:00"
@@ -44,10 +48,6 @@
    },
    {
     "title": "מתחת לרדאר: ההברחות משתכללות, וצה\"ל משחק ב\"חתול ועכבר\" עם בלוני הרחיפה",
-    "date": "2026-11-30T22:00:00+00:00"
-   },
-   {
-    "title": "\"יש פה משקע אישי\": משבר האמון בין בנט לאיזנקוט שמאיים על הרכבת ממשלה",
     "date": "2026-11-30T22:00:00+00:00"
    }
   ],
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Children's YouTube star Ms Rachel doubles down on cursing on behalf of Gaza after podcast appearance",
+    "date": "2026-12-01T03:00:20+00:00"
+   },
+   {
     "title": "Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age 42",
     "date": "2026-12-01T02:43:50+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Candace Cameron Bure says 'The View' promised less politics before she joined as co-host",
     "date": "2026-12-01T01:30:53+00:00"
-   },
-   {
-    "title": "Vikings cut Jauan Jennings weeks after he killed 49ers trade as WR fires back at 'haters'",
-    "date": "2026-12-01T01:15:46+00:00"
    }
   ]
  }
