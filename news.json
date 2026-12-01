@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T14:29:45.355743+00:00",
+ "updated": "2026-12-01T14:34:45.914120+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ארוכה הדרך לגרדום: כל המשוכות בדרך להטלת עונש מוות על המחבל הפלסטיני",
+    "date": "2026-12-01T14:26:09+00:00"
+   },
    {
     "title": "\"איש טוב\": ההתייחסות הראשונה של טראמפ לשיחה עם איזנקוט - והסיוע מקושנר",
     "date": "2026-12-01T14:13:40+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בקשת מערכת הביטחון בחקירת הצתת הכנסיות: \"זו פגיעה מכוונת ביחסים עם ארה\"ב\"",
     "date": "2026-12-01T11:39:55+00:00"
-   },
-   {
-    "title": "עוד במה לטענות פוליטיות: הבייגלה הירושלמי בדרך להכרה כמורשת פלסטינית",
-    "date": "2026-12-01T11:20:11+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves early Tuesday: Robinhood, GSK, Nvidia & more",
+    "date": "2026-12-01T14:34:12+00:00"
+   },
+   {
+    "title": "Stocks rise as December trading kicks off on a positive note for AI trade: Live updates",
+    "date": "2026-12-01T14:33:31+00:00"
+   },
+   {
+    "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+    "date": "2026-12-01T14:32:54+00:00"
+   },
+   {
     "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
     "date": "2026-12-01T14:27:22+00:00"
    },
@@ -123,10 +135,6 @@
     "date": "2026-12-01T14:14:37+00:00"
    },
    {
-    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-    "date": "2026-12-01T14:13:11+00:00"
-   },
-   {
     "title": "North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit",
     "date": "2026-12-01T14:10:44+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Here are Tuesday's biggest analyst calls: SpaceX, Tesla, Anthropic, Meta, Teva, Palantir, Block, Synchrony & more",
     "date": "2026-12-01T13:26:53+00:00"
-   },
-   {
-    "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-    "date": "2026-12-01T13:24:03+00:00"
-   },
-   {
-    "title": "Anthropic has room to run even as AI sentiment sours, Baird says",
-    "date": "2026-12-01T13:20:17+00:00"
    }
   ],
   "fox": [
