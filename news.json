@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:29:30.486448+00:00",
+ "updated": "2026-12-01T09:34:30.886215+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+    "date": "2026-12-01T09:32:00+00:00"
+   },
+   {
     "title": "Treasury yields inch higher as investors await jobs data",
     "date": "2026-12-01T08:56:44+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "What 200 years of market history foretells about the AI trade, according to Deutsche Bank",
     "date": "2026-12-01T03:51:05+00:00"
-   },
-   {
-    "title": "Morgan Stanley calls the bottom in Chinese stocks after Beijing’s market support pledge",
-    "date": "2026-12-01T03:28:22+00:00"
    }
   ],
   "fox": [
