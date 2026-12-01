@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:19:45.186477+00:00",
+ "updated": "2026-12-01T14:24:45.619739+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
+    "date": "2026-12-01T14:20:23+00:00"
+   },
+   {
     "title": "NATO member Estonia closes road border with Russia, says other countries may follow",
     "date": "2026-12-01T14:17:56+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
     "date": "2026-12-01T13:19:09+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves premarket: Robinhood, GSK, Nvidia & more",
-    "date": "2026-12-01T13:18:12+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "NFL fans are confused by Cowboys cheerleader dating Eagles' Cooper DeJean, stunned Spears & fan fights",
+    "date": "2026-12-01T14:16:16+00:00"
+   },
    {
     "title": "'Choosin' Texas' extends Billboard Hot 100 record to 30 weeks as Langley domination continues",
     "date": "2026-12-01T14:08:16+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Paul Finebaum jumps off the Alabama bandwagon for College Football Playoff: Would be an 'absolute travesty'",
     "date": "2026-12-01T13:00:06+00:00"
-   },
-   {
-    "title": "'The View' host reacts to Steelers drama, calls Aaron Rodgers anti-vaxxer who 'could have killed' teammates",
-    "date": "2026-12-01T12:56:14+00:00"
    }
   ]
  }
