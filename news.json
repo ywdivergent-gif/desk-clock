@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T23:30:00.399427+00:00",
+ "updated": "2026-12-01T23:35:00.355062+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המיליארדר וורן באפט הלך לעולמו בגיל 96",
+    "date": "2026-12-01T23:30:02+00:00"
+   },
    {
     "title": "ראשי גוש השינוי נפגשו, ההחלטה: מחכים להכרעת רבני יהדות התורה",
     "date": "2026-12-01T22:50:41+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "טראמפ: \"נספק לטורקיה מטוסי F-35, הם הסכימו להיפטר ממערכות ההגנה הרוסיות\"",
     "date": "2026-12-01T16:29:45+00:00"
-   },
-   {
-    "title": "באירופה לא מסתפקים בגינויים - וקוראים להרחבת הסנקציות: \"זו אחריות הממשלה\"",
-    "date": "2026-12-01T16:19:52+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-    "date": "2026-12-01T23:17:42+00:00"
+    "date": "2026-12-01T23:33:59+00:00"
    },
    {
     "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Sam Darnold's grip on Seahawks starting role tightens as backup Drew Lock hits injured reserve",
+    "date": "2026-12-01T23:18:34+00:00"
+   },
+   {
     "title": "The NFL moves Chiefs-Bengals to 1pm and gives Sunday afternoon fans a game worth planning around",
     "date": "2026-12-01T23:05:46+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Newsom's bid to spare 548 death row inmates faces court hearing as White House fires back",
     "date": "2026-12-01T21:43:18+00:00"
-   },
-   {
-    "title": "All-Star pitcher Shota Imanaga has epic opening line during Rangers introductory press conference",
-    "date": "2026-12-01T21:35:01+00:00"
    }
   ]
  }
