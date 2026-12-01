@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:39:45.486878+00:00",
+ "updated": "2026-12-01T13:44:45.360159+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "WEIGH IN: John Wayne's name may get erased from California airport",
+    "date": "2026-12-01T13:34:29+00:00"
+   },
+   {
     "title": "Former Nevada funeral director hit with federal charges after discovery on public lands",
     "date": "2026-12-01T13:22:40+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Spain's right-wing victory could reshape ties with Trump after years of clashes over NATO, Iran",
     "date": "2026-12-01T12:30:08+00:00"
-   },
-   {
-    "title": "Nearly 2 billion login credentials exposed online",
-    "date": "2026-12-01T12:28:08+00:00"
    }
   ]
  }
