@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T05:59:19.298021+00:00",
+ "updated": "2026-12-01T06:04:19.697087+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איזנקוט שוחח לראשונה עם טראמפ: \"מצפה לעבוד איתך\"",
+    "date": "2026-12-01T06:01:11+00:00"
+   },
    {
     "title": "טראמפ אירח את בכירי מועצת השלום: \"עומדת בפנינו הזדמנות יוצאת דופן\"",
     "date": "2026-12-01T05:57:46+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אחרי פיליבסטר: בוטלו בקריאה ראשונה שני חוקי המהפכה המשפטית",
     "date": "2026-12-01T01:12:31+00:00"
-   },
-   {
-    "title": "\"לא מלחמה בסמים - טבח באזרחים\": נפתח משפטו של \"המעניש\" מהפיליפינים בהאג",
-    "date": "2026-11-30T22:35:31+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
+    "date": "2026-12-01T06:00:01+00:00"
+   },
+   {
     "title": "Firm blamed for U.S. air-traffic stoppage last month points to router failure",
     "date": "2026-12-01T05:50:51+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "CNBC's The China Connection newsletter: World after Nvidia",
     "date": "2026-11-30T23:00:01+00:00"
-   },
-   {
-    "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
-    "date": "2026-11-30T22:34:10+00:00"
    }
   ],
   "fox": [
