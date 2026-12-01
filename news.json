@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:09:30.563652+00:00",
+ "updated": "2026-12-01T09:14:30.472402+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "DeSantis urges Texas conservatives to stay put as fellow GOP governors pitch relocation after midterm losses",
+    "date": "2026-12-01T09:03:38+00:00"
+   },
+   {
     "title": "Stephen Miller calls on Republicans to work nights, weekends to advance GOP priorities before end of year",
     "date": "2026-12-01T05:06:58+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Former Colorado State football players' letter triggers administrative leave for coach Jim Mora and others",
     "date": "2026-12-01T01:49:10+00:00"
-   },
-   {
-    "title": "EPA reveals test results for Iowa soil after controlled Army blast sparks lead fears",
-    "date": "2026-12-01T01:47:12+00:00"
    }
   ]
  }
