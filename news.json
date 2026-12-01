@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:50:00.079522+00:00",
+ "updated": "2026-12-01T20:55:02.610139+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
-    "date": "2026-12-01T20:00:22+00:00"
+    "title": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
+    "date": "2026-12-01T20:48:11+00:00"
    },
    {
-    "title": "Amazon showcases its AI prowess. Plus, why Cardinal Health is having its worst day of 2026",
-    "date": "2026-12-01T19:57:43+00:00"
+    "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
+    "date": "2026-12-01T20:00:22+00:00"
    },
    {
     "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Iran-backed attacks on Saudi Arabia take new turn as nuclear-armed nation sends troops",
+    "date": "2026-12-01T20:45:34+00:00"
+   },
+   {
+    "title": "AEW's Maya World recalls ringing world champion at 2 am to tell her she signed with the company",
+    "date": "2026-12-01T20:44:01+00:00"
+   },
+   {
     "title": "Transgender sex offender beats decades-old assault charge ahead of girls' locker room trial",
     "date": "2026-12-01T20:32:02+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Dog the Bounty Hunter says most bounty money came from TV show despite catching over 10K felons",
     "date": "2026-12-01T19:08:59+00:00"
-   },
-   {
-    "title": "Top Republican warns foreign adversaries are invading America from an unlikely place",
-    "date": "2026-12-01T19:00:22+00:00"
-   },
-   {
-    "title": "Paul Revere and Ben Franklin put up valiant effort to stop fight at SoFi, but couldn’t stop a big right hand",
-    "date": "2026-12-01T18:59:55+00:00"
    }
   ]
  }
