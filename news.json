@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:49:45.291224+00:00",
+ "updated": "2026-12-01T15:54:45.510560+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "El-Sayed, Vance meet for 'polite' conversation after bruising campaign attacks",
+    "date": "2026-12-01T15:44:29+00:00"
+   },
+   {
     "title": "Jimmy Kimmel taunts FCC chair Brendan Carr in victory lap over ABC lawsuit",
     "date": "2026-12-01T15:36:37+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "'Choosin' Texas' extends Billboard Hot 100 record to 30 weeks as Langley domination continues",
     "date": "2026-12-01T14:08:16+00:00"
-   },
-   {
-    "title": "Gavin Newsom faces growing takedown blitz before he's even entered the 2028 race",
-    "date": "2026-12-01T14:00:40+00:00"
    }
   ]
  }
