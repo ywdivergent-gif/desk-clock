@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:04:19.657882+00:00",
+ "updated": "2026-12-01T02:09:19.504267+00:00",
  "feeds": {
   "ynet": [
    {
@@ -43,7 +43,7 @@
     "date": "2026-11-30T22:00:00+00:00"
    },
    {
-    "title": "זול, שקט, ועובר מתחת לרדאר: ההברחות רק משתכללות, וצה\"ל משחק בחתול ועכבר",
+    "title": "מתחת לרדאר: ההברחות משתכללות, וצה\"ל משחק ב\"חתול ועכבר\" עם בלוני הרחיפה",
     "date": "2026-11-30T22:00:00+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "John Cena Classic matchups announced as wrestling showcase looms",
+    "date": "2026-12-01T02:01:06+00:00"
+   },
+   {
     "title": "Former Colorado State football players' letter triggers administrative leave for coach Jim Mora and others",
     "date": "2026-12-01T01:49:10+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Gaudreau family 'heartbroken' as man who drunkenly killed NHL star and brother enters guilty plea before trial",
     "date": "2026-12-01T00:00:17+00:00"
-   },
-   {
-    "title": "25-year-old Philly Marathon runner dies from rare muscle condition, echoing recent NYC case",
-    "date": "2026-11-30T23:59:46+00:00"
    }
   ]
  }
