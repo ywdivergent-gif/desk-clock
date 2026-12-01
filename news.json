@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T12:34:31.004384+00:00",
+ "updated": "2026-12-01T12:39:30.684498+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הושגו הסכמים עם כל מפלגות הגוש. איזנקוט: נשביע ממשלה בהקדם - ונפעל להרחיבה",
+    "date": "2026-12-01T12:37:25+00:00"
+   },
    {
     "title": "\"מקלדת אל מקלדת\": AI שולב לראשונה בתרגיל הסייבר בבסיס ליד וושינגטון",
     "date": "2026-12-01T12:26:31+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מתקרבים לממשלה, עם כוכבית: איזנקוט ובנט הגיעו להסכם קואליציוני | אלה התיקים של ביחד",
     "date": "2026-12-01T10:47:35+00:00"
-   },
-   {
-    "title": "מתעלם מטראמפ, זוכה לשטיח אדום בסין: קים בביקור מפואר בבייג'ינג",
-    "date": "2026-12-01T10:24:11+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Spain's right-wing victory could reshape ties with Trump after years of clashes over NATO, Iran",
+    "date": "2026-12-01T12:30:08+00:00"
+   },
+   {
+    "title": "Nearly 2 billion login credentials exposed online",
+    "date": "2026-12-01T12:28:08+00:00"
+   },
+   {
     "title": "Washington voters spoke loud and clear on protecting girls' sports, but a judge could silence them Thursday",
     "date": "2026-12-01T12:05:34+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "SIMON HANKINSON: Nidal Hasan flew terror red flags for years before Fort Hood attack",
     "date": "2026-12-01T10:00:42+00:00"
-   },
-   {
-    "title": "LIZ PEEK: Democrats stumble over how to pay for their socialist agenda",
-    "date": "2026-12-01T10:00:36+00:00"
-   },
-   {
-    "title": "Dems accused of putting illegal immigrants first after suing Trump’s HUD over taxpayer-funded housing",
-    "date": "2026-12-01T10:00:26+00:00"
    }
   ]
  }
