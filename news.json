@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T14:54:45.185983+00:00",
+ "updated": "2026-12-01T14:59:45.415956+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"ציד העריקים\" יצא לדרך: מתי ניתן להכריז על ח\"כ כפורש? | כל התרחישים",
+    "date": "2026-12-01T14:54:00+00:00"
+   },
    {
     "title": "\"נתניהו וידא שצה\"ל והמוסד מוכנים לתקיפה, איזנקוט מעריך שהוא יעשה כמעט הכול כדי למנוע ממשלה\"",
     "date": "2026-12-01T14:33:42+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"ציונים הורגים ילדים\": מתקפת סייבר ענקית על אתרים יהודיים בגרמניה",
     "date": "2026-12-01T11:55:49+00:00"
-   },
-   {
-    "title": "הפרדוקס: מה הופך אדם לציוני",
-    "date": "2026-12-01T11:51:28+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks rise as December trading kicks off on a positive note for AI trade: Live updates",
-    "date": "2026-12-01T14:51:51+00:00"
+    "title": "December has historically been a strong month for stocks. That may not save Wall Street this time",
+    "date": "2026-12-01T14:55:02+00:00"
    },
    {
-    "title": "December has historically been a strong month for stocks. That may not save Wall Street this time",
-    "date": "2026-12-01T14:50:35+00:00"
+    "title": "Stocks rise as December trading kicks off on a positive note for AI trade: Live updates",
+    "date": "2026-12-01T14:51:51+00:00"
    },
    {
     "title": "Stocks making the biggest moves early Tuesday: Robinhood, GSK, Nvidia & more",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Germany battles new 'Gen-Z Mafia' linked to migrant backgrounds amid shootings, arson attacks",
+    "date": "2026-12-01T14:48:22+00:00"
+   },
+   {
     "title": "WWE avoids outright Bronson Reed tribute on 'Raw' as stars subtly remember late wrestler",
     "date": "2026-12-01T14:44:40+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Cowboys are 'an entertainment organization' not built to win games, Rob Gronkowski says",
     "date": "2026-12-01T13:10:53+00:00"
-   },
-   {
-    "title": "Customs officials bust smugglers packing nearly 700 venomous creatures in luggage",
-    "date": "2026-12-01T13:00:54+00:00"
    }
   ]
  }
