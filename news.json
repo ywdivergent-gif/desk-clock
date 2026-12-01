@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T10:09:30.599244+00:00",
+ "updated": "2026-12-01T10:14:30.628940+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "העברת הלפיד האמריקני: שיחת טראמפ-איזנקוט - והמשמעות האסטרטגית",
+    "date": "2026-12-01T10:07:53+00:00"
+   },
    {
     "title": "מחפשים עריקים: חברי הכנסת שסומנו בשני הגושים - והקמפיין האגרסיבי ברחוב החרדי",
     "date": "2026-12-01T10:00:43+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "תאילנד על סירוב הכניסה לישראלי: \"לא הסביר את תוכנית הטיול\" | נחשף ב-ynet",
     "date": "2026-12-01T07:31:04+00:00"
-   },
-   {
-    "title": "\"רעש, ריח, ופצועים מדממים שצועקים\": כך השתנתה הכשרת חטיבת החילוץ",
-    "date": "2026-12-01T06:41:55+00:00"
    }
   ],
   "ynetnews": [
@@ -103,7 +103,15 @@
   ],
   "cnbc": [
    {
+    "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
+    "date": "2026-12-01T10:08:09+00:00"
+   },
+   {
     "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
+    "date": "2026-12-01T10:00:01+00:00"
+   },
+   {
+    "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
     "date": "2026-12-01T10:00:01+00:00"
    },
    {
@@ -141,14 +149,6 @@
    {
     "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
     "date": "2026-12-01T05:07:54+00:00"
-   },
-   {
-    "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-    "date": "2026-12-01T04:06:48+00:00"
-   },
-   {
-    "title": "What 200 years of market history foretells about the AI trade, according to Deutsche Bank",
-    "date": "2026-12-01T03:51:05+00:00"
    }
   ],
   "fox": [
