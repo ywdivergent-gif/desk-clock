@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T12:09:30.671657+00:00",
+ "updated": "2026-12-01T12:14:30.771547+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "החלה חקירתו הנגדית של מנדלבליט: \"קיוויתי וגם האמנתי שלא יהיה כתב אישום\"",
+    "date": "2026-12-01T12:07:11+00:00"
+   },
    {
     "title": "\"ציונים הורגים ילדים\": מתקפת סייבר ענקית על אתרים יהודיים בגרמניה",
     "date": "2026-12-01T11:55:49+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מחפשים עריקים: חברי הכנסת שסומנו בשני הגושים - והקמפיין האגרסיבי ברחוב החרדי",
     "date": "2026-12-01T10:00:43+00:00"
-   },
-   {
-    "title": "כך נדע אם מקדמים חוק גיוס אמיתי",
-    "date": "2026-12-01T09:51:47+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Washington voters spoke loud and clear on protecting girls' sports, but a judge could silence them Thursday",
+    "date": "2026-12-01T12:05:34+00:00"
+   },
+   {
     "title": "Drinking alcohol could quietly sabotage major cancer treatment, study finds",
     "date": "2026-12-01T12:00:59+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Dems accused of putting illegal immigrants first after suing Trump’s HUD over taxpayer-funded housing",
     "date": "2026-12-01T10:00:26+00:00"
-   },
-   {
-    "title": "Rise from the ashes, Republicans. A new class of winners awaits in 2028",
-    "date": "2026-12-01T09:50:38+00:00"
    }
   ]
  }
