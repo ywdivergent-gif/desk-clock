@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:29:45.509241+00:00",
+ "updated": "2026-12-01T15:34:45.495062+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves early Tuesday: Robinhood, GSK, Nvidia & more",
+    "date": "2026-12-01T15:34:23+00:00"
+   },
+   {
     "title": "Job openings rose in October to highest level in more than two years",
     "date": "2026-12-01T15:28:35+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "December has historically been a strong month for stocks. That may not save Wall Street this time",
     "date": "2026-12-01T14:55:02+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves early Tuesday: Robinhood, GSK, Nvidia & more",
-    "date": "2026-12-01T14:39:31+00:00"
    },
    {
     "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
