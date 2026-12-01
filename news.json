@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T04:04:19.670053+00:00",
+ "updated": "2026-12-01T04:09:19.387531+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+    "date": "2026-12-01T04:06:48+00:00"
+   },
+   {
     "title": "What 200 years of market history foretells about the AI trade, according to Deutsche Bank",
     "date": "2026-12-01T03:51:05+00:00"
    },
@@ -127,10 +131,6 @@
     "date": "2026-12-01T01:12:25+00:00"
    },
    {
-    "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-    "date": "2026-11-30T23:39:36+00:00"
-   },
-   {
     "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
     "date": "2026-11-30T23:27:29+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Indiana Fever permit coach Stephanie White to interview for Liberty job over staying with Caitlin Clark",
+    "date": "2026-12-01T03:56:02+00:00"
+   },
    {
     "title": "Children's YouTube star Ms Rachel doubles down on cursing on behalf of Gaza after podcast appearance",
     "date": "2026-12-01T03:00:20+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Cal football expected to hire Ron Rivera, their GM, as head coach after Tosh Lupoi's 4-8 debut season",
     "date": "2026-12-01T01:33:44+00:00"
-   },
-   {
-    "title": "Candace Cameron Bure says 'The View' promised less politics before she joined as co-host",
-    "date": "2026-12-01T01:30:53+00:00"
    }
   ]
  }
