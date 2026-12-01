@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:19:45.410634+00:00",
+ "updated": "2026-12-01T13:24:45.233272+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
+    "date": "2026-12-01T13:24:03+00:00"
+   },
+   {
+    "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
+    "date": "2026-12-01T13:19:09+00:00"
+   },
+   {
     "title": "Property Play: Bidding for commercial real estate weakens, despite ample credit. Here's why",
     "date": "2026-12-01T13:18:22+00:00"
    },
@@ -141,17 +149,17 @@
    {
     "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
     "date": "2026-12-01T11:53:11+00:00"
-   },
-   {
-    "title": "Bernstein says Palantir is primed to jump 60%. Here's why",
-    "date": "2026-12-01T11:41:57+00:00"
-   },
-   {
-    "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
-    "date": "2026-12-01T11:23:18+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "President Trump nominates former House Republican for US attorney post",
+    "date": "2026-12-01T13:15:53+00:00"
+   },
+   {
+    "title": "Chris Van Hollen says some Senate Democrats fear being 'retaliated against' for opposing Schumer",
+    "date": "2026-12-01T13:14:17+00:00"
+   },
    {
     "title": "Cowboys are 'an entertainment organization' not built to win games, Rob Gronkowski says",
     "date": "2026-12-01T13:10:53+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Washington voters spoke loud and clear on protecting girls' sports, but a judge could silence them Thursday",
     "date": "2026-12-01T12:05:34+00:00"
-   },
-   {
-    "title": "Drinking alcohol could quietly sabotage major cancer treatment, study finds",
-    "date": "2026-12-01T12:00:59+00:00"
-   },
-   {
-    "title": "Corporate exec drunkenly made 911 kidnapping call, kicked cop in front of child in wealthy enclave: police",
-    "date": "2026-12-01T12:00:29+00:00"
    }
   ]
  }
