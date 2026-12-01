@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:45:00.287940+00:00",
+ "updated": "2026-12-01T19:49:59.890118+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Kagan invokes deadly risks of beer as pilot fights to reclaim plane seized by state: 'Even a drop'",
+    "date": "2026-12-01T19:40:51+00:00"
+   },
+   {
     "title": "Police drone network could beat deputies to 911 calls",
     "date": "2026-12-01T19:30:40+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "MICHAEL RUIZ: Chef in coma after Thanksgiving Eve attack, young suspects, 12 and 17, arrested",
     "date": "2026-12-01T18:48:06+00:00"
-   },
-   {
-    "title": "NFL great defends Kyle Juszczyk after Seahawks player takes trash talk into the gutter",
-    "date": "2026-12-01T18:37:07+00:00"
    }
   ]
  }
