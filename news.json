@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T10:24:30.843906+00:00",
+ "updated": "2026-12-01T10:29:31.795243+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מתעלם מטראמפ, זוכה לשטיח אדום בסין: קים בביקור מפואר בבייג'ינג",
+    "date": "2026-12-01T10:24:11+00:00"
+   },
    {
     "title": "העברת הלפיד האמריקני: שיחת טראמפ-איזנקוט - והמשמעות האסטרטגית",
     "date": "2026-12-01T10:07:53+00:00"
@@ -45,66 +49,66 @@
    {
     "title": "האיום שחוצה כל גבול: אסור לחכות ליום שבו בלון עם חומר נפץ יפגע במטוס קרב",
     "date": "2026-12-01T07:35:40+00:00"
-   },
-   {
-    "title": "תאילנד על סירוב הכניסה לישראלי: \"לא הסביר את תוכנית הטיול\" | נחשף ב-ynet",
-    "date": "2026-12-01T07:31:04+00:00"
    }
   ],
   "ynetnews": [
    {
-    "title": "Israel’s chief justice likens settler rioters to militias, demands answers from IDF and police",
-    "date": "2026-11-24T10:29:12+00:00"
+    "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
+    "date": "2026-12-01T09:24:52+00:00"
    },
    {
-    "title": "Ukraine’s frozen front, burning skies: Putin’s gamble on another brutal winter",
-    "date": "2026-11-24T08:29:52+00:00"
+    "title": "Jewish extremists torch two West Bank churches, drawing fierce condemnation from US ambassador",
+    "date": "2026-12-01T09:00:10+00:00"
    },
    {
-    "title": "Bennett’s warning to Eisenkot as coalition deadline nears: Don’t rush into a minority government",
-    "date": "2026-11-24T07:18:55+00:00"
+    "title": "The remaining 10%: Eisenkot nears coalition deal with Bennett as ultra-Orthodox draft exemption talks hit snag",
+    "date": "2026-12-01T08:26:38+00:00"
    },
    {
-    "title": "Senior Republican senator backs Board of Peace: ‘Israel must fulfill its commitments’",
-    "date": "2026-11-24T05:51:16+00:00"
+    "title": "'You're going to die with this tumor in your head': The Israeli Air Force officer who refused to take no for an answer",
+    "date": "2026-12-01T07:54:36+00:00"
    },
    {
-    "title": "Report: Iran suspected in cyberattacks on dozens of oil and gas ships as bomb threats alarm crews",
-    "date": "2026-11-24T00:27:15+00:00"
+    "title": "Eisenkot holds first talks with Trump: ‘Looking forward to working with you’",
+    "date": "2026-12-01T06:17:50+00:00"
    },
    {
-    "title": "Amos Horev, architect of Israel's defense industry, dies at 102",
-    "date": "2026-11-23T23:23:34+00:00"
+    "title": "From drones to helium balloons: Israel’s escalating cat-and-mouse battle with cross-border weapons smugglers",
+    "date": "2026-12-01T04:11:16+00:00"
    },
    {
-    "title": "Netanyahu pushes Iran strike as IDF sees no urgency and US officials suspect a political motive",
-    "date": "2026-11-23T23:15:21+00:00"
+    "title": "‘Bennett is not with us’: crisis of trust threatens Eisenkot’s bid to form Israel’s next government",
+    "date": "2026-12-01T03:50:34+00:00"
    },
    {
-    "title": "Israeli police shut down internal communications systems amid suspected cyberattack",
-    "date": "2026-11-23T21:39:29+00:00"
+    "title": "Eisenkot bloc advances repeal of two key Netanyahu judicial overhaul laws",
+    "date": "2026-12-01T03:28:29+00:00"
    },
    {
-    "title": "Eisenkot, Likud end two-hour unity talks with no breakthrough, agree to meet again",
-    "date": "2026-11-23T20:21:08+00:00"
+    "title": "Palestinian arrested after allegedly exposing his penis to Jewish teenage shepherd",
+    "date": "2026-12-01T00:22:33+00:00"
    },
    {
-    "title": "Kushner warns Israel heading toward 'global-pariah status' over Gaza",
-    "date": "2026-11-23T20:12:20+00:00"
+    "title": "US judge halts execution of Fort Hood shooter Nidal Hasan",
+    "date": "2026-11-30T23:57:18+00:00"
    },
    {
-    "title": "Trump says pressured Nvidia board to reinstate Jensen Huang as CEO, sparking Democrat backlash",
-    "date": "2026-11-23T18:50:41+00:00"
+    "title": "Trump meets Board of Peace officials as Israel clears way for foreign troops in Gaza",
+    "date": "2026-11-30T23:39:51+00:00"
    },
    {
-    "title": "Bennett warns Netanyahu against blocking unity government as Eisenkot races to form coalition",
-    "date": "2026-11-23T16:34:45+00:00"
+    "title": "UAE candidate gains momentum as race for next UN chief stalls",
+    "date": "2026-11-30T23:21:37+00:00"
    }
   ],
   "cnbc": [
    {
     "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
     "date": "2026-12-01T10:21:12+00:00"
+   },
+   {
+    "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
+    "date": "2026-12-01T10:15:18+00:00"
    },
    {
     "title": "Nvidia develops GPU system for space that will launch next year with SpaceX",
@@ -117,10 +121,6 @@
    {
     "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
     "date": "2026-12-01T09:32:00+00:00"
-   },
-   {
-    "title": "Treasury yields inch higher as investors await jobs data",
-    "date": "2026-12-01T08:56:44+00:00"
    },
    {
     "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
