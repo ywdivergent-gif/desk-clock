@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:15:00.218323+00:00",
+ "updated": "2026-12-01T21:20:00.653676+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Florida's four-day line for Duke shows what college basketball gives up when it takes big games off campus",
+    "date": "2026-12-01T21:10:37+00:00"
+   },
+   {
+    "title": "Chinese national arrested after 19-year-old woman fatally pushed onto train tracks: report",
+    "date": "2026-12-01T21:08:06+00:00"
+   },
+   {
     "title": "Former Clinton advisor lashes out at 'morons' who think left is dominating Democratic Party",
     "date": "2026-12-01T21:04:57+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Kagan invokes deadly risks of beer as pilot fights to reclaim plane seized by state: 'Even a drop'",
     "date": "2026-12-01T19:40:51+00:00"
-   },
-   {
-    "title": "Police drone network could beat deputies to 911 calls",
-    "date": "2026-12-01T19:30:40+00:00"
-   },
-   {
-    "title": "Handing out grades for every first-year Power 4 coach in college football this season",
-    "date": "2026-12-01T19:19:10+00:00"
    }
   ]
  }
