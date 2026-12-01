@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T13:59:45.242249+00:00",
+ "updated": "2026-12-01T14:04:45.408331+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מנכ\"ל אנבידיה מעיד בקונגרס: \"לא סיפקתי מידע רגיש, לא האמנתי שהיא מרגלת סינית\"",
+    "date": "2026-12-01T14:02:55+00:00"
+   },
    {
     "title": "תיעוד מאגף טרום נידונים למוות: המחבל הועבר לתא הייעודי - במדים אדומים",
     "date": "2026-12-01T12:48:44+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נחוץ שוויון מגדרי בהסכמים הקואליציוניים",
     "date": "2026-12-01T11:00:58+00:00"
-   },
-   {
-    "title": "כתב האישום חשף את המניע לרצח ביער: \"התכתבות רומנטית\" בין הקורבן לנאשמת",
-    "date": "2026-12-01T10:58:03+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Nvidia announces Nemotron 4 with open-model champion Huang back at the helm",
-    "date": "2026-12-01T13:53:07+00:00"
+    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+    "date": "2026-12-01T14:04:26+00:00"
    },
    {
-    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-    "date": "2026-12-01T13:33:33+00:00"
+    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+    "date": "2026-12-01T14:02:45+00:00"
    },
    {
     "title": "Bidding for commercial real estate weakens, despite ample credit. Here's why",
