@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:45:01.488157+00:00",
+ "updated": "2026-12-01T23:49:59.657827+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
+    "date": "2026-12-01T23:49:38+00:00"
+   },
+   {
     "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
     "date": "2026-12-01T23:33:59+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Stocks making the biggest moves Tuesday: Rocket Companies, Okta, MongoDB, Marvell, Asana & more",
     "date": "2026-12-01T22:23:53+00:00"
-   },
-   {
-    "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
-    "date": "2026-12-01T22:14:18+00:00"
    },
    {
     "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
