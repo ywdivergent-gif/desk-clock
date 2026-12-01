@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:14:30.628940+00:00",
+ "updated": "2026-12-01T10:19:30.690520+00:00",
  "feeds": {
   "ynet": [
    {
@@ -111,10 +111,6 @@
     "date": "2026-12-01T10:00:01+00:00"
    },
    {
-    "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
-    "date": "2026-12-01T10:00:01+00:00"
-   },
-   {
     "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
     "date": "2026-12-01T09:56:55+00:00"
    },
@@ -149,6 +145,10 @@
    {
     "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
     "date": "2026-12-01T05:07:54+00:00"
+   },
+   {
+    "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
+    "date": "2026-12-01T04:06:48+00:00"
    }
   ],
   "fox": [
