@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:34:45.495062+00:00",
+ "updated": "2026-12-01T15:39:45.174948+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,19 +104,23 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves early Tuesday: Robinhood, GSK, Nvidia & more",
-    "date": "2026-12-01T15:34:23+00:00"
+    "date": "2026-12-01T15:37:49+00:00"
+   },
+   {
+    "title": "China restricts exports of humanoid robots — and underlying tech",
+    "date": "2026-12-01T15:37:08+00:00"
    },
    {
     "title": "Job openings rose in October to highest level in more than two years",
-    "date": "2026-12-01T15:28:35+00:00"
+    "date": "2026-12-01T15:35:07+00:00"
+   },
+   {
+    "title": "Meta is skirting the tech slide. Here’s why Muse could be key",
+    "date": "2026-12-01T15:29:57+00:00"
    },
    {
     "title": "S&P 500 rises as December trading kicks off on a positive note for AI trade: Live updates",
     "date": "2026-12-01T15:28:18+00:00"
-   },
-   {
-    "title": "China restricts exports of humanoid robots — and underlying tech",
-    "date": "2026-12-01T15:25:29+00:00"
    },
    {
     "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
@@ -145,10 +149,6 @@
    {
     "title": "Prada rebrands as 1913 Group after Versace acquisition",
     "date": "2026-12-01T14:14:37+00:00"
-   },
-   {
-    "title": "North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit",
-    "date": "2026-12-01T14:10:44+00:00"
    }
   ],
   "fox": [
