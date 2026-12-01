@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:39:19.356070+00:00",
+ "updated": "2026-12-01T02:44:19.501684+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia names new compliance chief role reporting to Jensen Huang",
+    "date": "2026-12-01T02:39:40+00:00"
+   },
+   {
     "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
     "date": "2026-12-01T02:13:42+00:00"
    },
@@ -113,6 +117,10 @@
    {
     "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
     "date": "2026-11-30T23:39:36+00:00"
+   },
+   {
+    "title": "Jim Cramer says Anthropic's stock rebound 'changes everything' for the market",
+    "date": "2026-11-30T23:27:29+00:00"
    },
    {
     "title": "CNBC's The China Connection newsletter: World after Nvidia",
@@ -141,14 +149,6 @@
    {
     "title": "Anthropic climbs above $100 for first time since debut as Amodei calls for AI curbs",
     "date": "2026-11-30T21:16:20+00:00"
-   },
-   {
-    "title": "Netflix taps seasoned WBD execs for new film label",
-    "date": "2026-11-30T20:58:36+00:00"
-   },
-   {
-    "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
-    "date": "2026-11-30T20:53:28+00:00"
    }
   ],
   "fox": [
