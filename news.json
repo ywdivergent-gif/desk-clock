@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T19:00:00.786808+00:00",
+ "updated": "2026-12-01T19:05:00.025378+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ראשי גוש השינוי נפגשים, איזנקוט רוצה להכריז תוך 24 שעות שעלה בידו להרכיב ממשלה",
+    "date": "2026-12-01T19:03:09+00:00"
+   },
    {
     "title": "איזנקוט, אתה בדרך לאובדן כיוון פוליטי, מדיני וחברתי",
     "date": "2026-12-01T18:45:37+00:00"
@@ -11,12 +15,8 @@
     "date": "2026-12-01T18:08:27+00:00"
    },
    {
-    "title": "אלפים מחוץ לכנסת, קריאות \"בוגד\" לאיזנקוט. איציק בונצל: \"נהפוך את הרחובות\"",
+    "title": "\"נהפוך את הרחובות\": קריאות \"בוגד\" לאיזנקוט מחוץ לכנסת, סמוטריץ' הניף שלט של אליסף פרץ",
     "date": "2026-12-01T18:04:38+00:00"
-   },
-   {
-    "title": "איזנקוט מתכנן להכריז תוך 24 שעות שעלה בידו להרכיב ממשלה, הנושא יעלה בפגישת ראשי הגוש",
-    "date": "2026-12-01T17:55:21+00:00"
    },
    {
     "title": "ביירות בוערת: ההחלטה שהרתיחה את חיזבאללה - והעימות עם ממשלת לבנון",
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Tuesday: Bloom Energy, Marvell Technology, Cardinal Health, Nvidia & more",
+    "date": "2026-12-01T19:00:52+00:00"
+   },
+   {
     "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
     "date": "2026-12-01T18:50:33+00:00"
    },
@@ -131,10 +135,6 @@
     "date": "2026-12-01T18:16:10+00:00"
    },
    {
-    "title": "Stocks making the biggest moves midday: Bloom Energy, Marvell Technology, Cardinal Health, Nvidia & more",
-    "date": "2026-12-01T18:16:03+00:00"
-   },
-   {
     "title": "Year-end is approaching. JPMorgan likes these stocks going into 2027",
     "date": "2026-12-01T18:11:18+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Sleepy Michigan town rocked after four women's bodies found all linked to homicides",
+    "date": "2026-12-01T18:57:23+00:00"
+   },
+   {
+    "title": "GOP senator airs frustration, calls for colleagues to 'get the job done'",
+    "date": "2026-12-01T18:56:27+00:00"
+   },
    {
     "title": "Baker Mayfield rips field conditions after Buccaneers' critical loss to the Panthers: 'Was horrible'",
     "date": "2026-12-01T18:49:03+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "WATCH: Ilhan Omar brushes off Comer's prediction of looming indictment",
     "date": "2026-12-01T17:41:24+00:00"
-   },
-   {
-    "title": "FanDuel Promo Code: Bet $5 Once, Get $20 in Bonus Bets Every Day for 10 Days on This Week's NBA, NFL and NHL M",
-    "date": "2026-12-01T17:40:50+00:00"
-   },
-   {
-    "title": "Carolina Panthers celebrate Chuba Hubbard touchdown with group worship and prayer on Monday Night Football",
-    "date": "2026-12-01T17:34:20+00:00"
    }
   ]
  }
