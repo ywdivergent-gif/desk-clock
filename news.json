@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:59:19.568880+00:00",
+ "updated": "2026-12-01T02:04:19.657882+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-    "date": "2026-12-01T01:19:41+00:00"
+    "date": "2026-12-01T02:03:59+00:00"
    },
    {
     "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Former Colorado State football players' letter triggers administrative leave for coach Jim Mora and others",
+    "date": "2026-12-01T01:49:10+00:00"
+   },
+   {
     "title": "EPA reveals test results for Iowa soil after controlled Army blast sparks lead fears",
     "date": "2026-12-01T01:47:12+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "25-year-old Philly Marathon runner dies from rare muscle condition, echoing recent NYC case",
     "date": "2026-11-30T23:59:46+00:00"
-   },
-   {
-    "title": "One of America's oldest sports faces major shake-up as landmark bill heads to Trump's desk",
-    "date": "2026-11-30T23:56:53+00:00"
    }
   ]
  }
