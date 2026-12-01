@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T12:44:30.773567+00:00",
+ "updated": "2026-12-01T12:49:30.393672+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מח\"ש חזרה בה מכתב האישום, בית המשפט זיכה את השוטר",
+    "date": "2026-12-01T12:43:28+00:00"
+   },
    {
     "title": "הושגו הסכמים עם כל מפלגות הגוש. איזנקוט: נשביע ממשלה בהקדם - ונפעל להרחיבה",
     "date": "2026-12-01T12:37:25+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נתניהו ביקש לתקוף לבד השבוע, ורצה מטראמפ עזרה בהגנה: \"הוא היה מרחק צעד מפעולה\"",
     "date": "2026-12-01T10:52:25+00:00"
-   },
-   {
-    "title": "מתקרבים לממשלה, עם כוכבית: איזנקוט ובנט הגיעו להסכם קואליציוני | אלה התיקים של ביחד",
-    "date": "2026-12-01T10:47:35+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
+    "date": "2026-12-01T12:45:01+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves premarket: Robinhood, GSK, Nvidia & more",
     "date": "2026-12-01T12:31:50+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
     "date": "2026-12-01T09:32:00+00:00"
-   },
-   {
-    "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
-    "date": "2026-12-01T08:33:20+00:00"
    }
   ],
   "fox": [
