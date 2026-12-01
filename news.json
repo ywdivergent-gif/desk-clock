@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:30:00.600078+00:00",
+ "updated": "2026-12-01T21:35:00.257732+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Okta sinks 10% as Q3 earnings beat but guidance comes in light",
-    "date": "2026-12-01T21:09:31+00:00"
+    "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
+    "date": "2026-12-01T21:33:05+00:00"
    },
    {
     "title": "Want a Southwest Companion Pass for 2027? This deadline is less than two weeks away",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Vance accuses AI developers of pushing 'extremely' progressive and secular views on chatbot users",
+    "date": "2026-12-01T21:23:31+00:00"
+   },
+   {
     "title": "Florida's four-day line for Duke shows what college basketball gives up when it takes big games off campus",
     "date": "2026-12-01T21:10:37+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "SPEAK UP! Popular GLP-1 weight loss drugs linked to unexpected doctor visits",
     "date": "2026-12-01T19:54:38+00:00"
-   },
-   {
-    "title": "Kagan invokes deadly risks of beer as pilot fights to reclaim plane seized by state: 'Even a drop'",
-    "date": "2026-12-01T19:40:51+00:00"
    }
   ]
  }
