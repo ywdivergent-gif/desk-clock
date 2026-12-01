@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:14:30.771547+00:00",
+ "updated": "2026-12-01T12:19:30.881555+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+    "date": "2026-12-01T12:14:40+00:00"
+   },
+   {
     "title": "Ford stops car production in Germany after nearly a century",
     "date": "2026-12-01T12:02:50+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Bernstein says Palantir is primed to jump 60%. Here's why",
     "date": "2026-12-01T11:41:57+00:00"
-   },
-   {
-    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-    "date": "2026-12-01T11:23:19+00:00"
    },
    {
     "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
