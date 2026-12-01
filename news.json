@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T11:54:30.422582+00:00",
+ "updated": "2026-12-01T11:59:30.800219+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"ציונים הורגים ילדים\": מתקפת סייבר ענקית על אתרים יהודיים בגרמניה",
+    "date": "2026-12-01T11:55:49+00:00"
+   },
    {
     "title": "הפרדוקס: מה הופך אדם לציוני",
     "date": "2026-12-01T11:51:28+00:00"
@@ -15,7 +19,7 @@
     "date": "2026-12-01T11:20:11+00:00"
    },
    {
-    "title": "שוויון מגדרי בהסכמים הקואליציוניים",
+    "title": "נחוץ שוויון מגדרי בהסכמים הקואליציוניים",
     "date": "2026-12-01T11:00:58+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "כך נדע אם מקדמים חוק גיוס אמיתי",
     "date": "2026-12-01T09:51:47+00:00"
-   },
-   {
-    "title": "דוח של האו\"ם טוען שישראל ביצעה פשעי מלחמה בדרום לבנון: \"הרגה אזרחים במכוון\"",
-    "date": "2026-12-01T09:41:03+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Aaron Rodgers chosen as emissary failed as diplomat; Jack Campbell update; not NFL journalism's finest hour",
+    "date": "2026-12-01T11:48:55+00:00"
+   },
+   {
     "title": "Customers ordering shrimp get new menu protections as state threatens $5,000 fines",
     "date": "2026-12-01T11:44:49+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Indiana Fever permit coach Stephanie White to interview for Liberty job over staying with Caitlin Clark",
     "date": "2026-12-01T03:56:02+00:00"
-   },
-   {
-    "title": "Children's YouTube star Ms Rachel doubles down on cursing on behalf of Gaza after podcast appearance",
-    "date": "2026-12-01T03:00:20+00:00"
    }
   ]
  }
