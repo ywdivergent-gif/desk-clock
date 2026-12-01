@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T12:49:30.393672+00:00",
+ "updated": "2026-12-01T12:54:30.636339+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "תיעוד מאגף טרום נידונים למוות: המחבל הועבר לתא הייעודי - במדים אדומים",
+    "date": "2026-12-01T12:48:44+00:00"
+   },
    {
     "title": "מח\"ש חזרה בה מכתב האישום, בית המשפט זיכה את השוטר",
     "date": "2026-12-01T12:43:28+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "כתב האישום חשף את המניע לרצח ביער: \"התכתבות רומנטית\" בין הקורבן לנאשמת",
     "date": "2026-12-01T10:58:03+00:00"
-   },
-   {
-    "title": "נתניהו ביקש לתקוף לבד השבוע, ורצה מטראמפ עזרה בהגנה: \"הוא היה מרחק צעד מפעולה\"",
-    "date": "2026-12-01T10:52:25+00:00"
    }
   ],
   "ynetnews": [
@@ -139,16 +139,16 @@
     "date": "2026-12-01T11:08:58+00:00"
    },
    {
-    "title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
-    "date": "2026-12-01T11:00:01+00:00"
-   },
-   {
     "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
     "date": "2026-12-01T10:00:01+00:00"
    },
    {
     "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
     "date": "2026-12-01T09:32:00+00:00"
+   },
+   {
+    "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
+    "date": "2026-12-01T08:33:20+00:00"
    }
   ],
   "fox": [
