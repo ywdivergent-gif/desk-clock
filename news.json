@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:19:45.720346+00:00",
+ "updated": "2026-12-01T18:24:45.824225+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+    "date": "2026-12-01T18:21:16+00:00"
+   },
+   {
+    "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
+    "date": "2026-12-01T18:20:55+00:00"
+   },
+   {
     "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
     "date": "2026-12-01T18:16:10+00:00"
    },
@@ -115,20 +123,12 @@
     "date": "2026-12-01T18:11:18+00:00"
    },
    {
-    "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
-    "date": "2026-12-01T18:10:52+00:00"
-   },
-   {
     "title": "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93",
     "date": "2026-12-01T18:06:41+00:00"
    },
    {
     "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
     "date": "2026-12-01T18:00:14+00:00"
-   },
-   {
-    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-    "date": "2026-12-01T17:59:39+00:00"
    },
    {
     "title": "Amazon releases open-weight AI model as potential China crackdown looms",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Trump reacts to learning Schumer staying on as Dem leader: 'He deserves it'",
+    "date": "2026-12-01T18:15:31+00:00"
+   },
    {
     "title": "Best Sportsbook Promos for Tuesday's NBA: Claim up to $2000 Betting on Knicks-Bulls, Timberwolves-Trail Blazer",
     "date": "2026-12-01T17:57:06+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Underdog Promo Code FOXNEWS: Play $10, Get $50 on Tuesday's NBA Including Knicks vs Bulls",
     "date": "2026-12-01T17:23:34+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Rutgers police eye antisemitism in frat house attack, robbery",
-    "date": "2026-12-01T17:20:58+00:00"
    }
   ]
  }
