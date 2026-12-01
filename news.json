@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:35:00.169150+00:00",
+ "updated": "2026-12-01T20:40:00.586587+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
-    "date": "2026-12-01T20:20:03+00:00"
+    "date": "2026-12-01T20:38:22+00:00"
    },
    {
     "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
@@ -139,19 +139,27 @@
     "date": "2026-12-01T19:27:27+00:00"
    },
    {
+    "title": "Salesforce options are doing something unusual ahead of earnings",
+    "date": "2026-12-01T19:15:14+00:00"
+   },
+   {
     "title": "Regeneron has three growth engines, a $17 billion war chest and a pipeline full of promise",
     "date": "2026-12-01T19:05:09+00:00"
    },
    {
     "title": "Stocks making the biggest moves Tuesday: Bloom Energy, Marvell Technology, Cardinal Health, Nvidia & more",
     "date": "2026-12-01T19:00:52+00:00"
-   },
-   {
-    "title": "Constellation’s new CEO is going outside the brewer’s sweet spot for the next leg of growth",
-    "date": "2026-12-01T18:42:31+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Transgender sex offender beats decades-old assault charge ahead of girls' locker room trial",
+    "date": "2026-12-01T20:32:02+00:00"
+   },
+   {
+    "title": "Troy Aikman is a hypocrite for criticizing Aaron Rodgers for not keeping drama 'in house'",
+    "date": "2026-12-01T20:29:31+00:00"
+   },
    {
     "title": "FBI Director Kash Patel gets shoutout from American hockey legend in US Hockey Hall of Fame speech",
     "date": "2026-12-01T20:20:09+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Paul Revere and Ben Franklin put up valiant effort to stop fight at SoFi, but couldn’t stop a big right hand",
     "date": "2026-12-01T18:59:55+00:00"
-   },
-   {
-    "title": "Tiger Woods gives rough outline for future playing schedule, says he wants to play senior circuit",
-    "date": "2026-12-01T18:59:54+00:00"
-   },
-   {
-    "title": "Sleepy Michigan town rocked after four women's bodies found all linked to homicides",
-    "date": "2026-12-01T18:57:23+00:00"
    }
   ]
  }
