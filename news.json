@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T14:14:45.580924+00:00",
+ "updated": "2026-12-01T14:19:45.186477+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"איש טוב\": ההתייחסות הראשונה של טראמפ לשיחה עם איזנקוט - והסיוע מקושנר",
+    "date": "2026-12-01T14:13:40+00:00"
+   },
    {
     "title": "מנכ\"ל אנבידיה מעיד בקונגרס: \"בגדתי באשתי, טעיתי. לא האמנתי שהיא מרגלת סינית\"",
     "date": "2026-12-01T14:02:55+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "עוד במה לטענות פוליטיות: הבייגלה הירושלמי בדרך להכרה כמורשת פלסטינית",
     "date": "2026-12-01T11:20:11+00:00"
-   },
-   {
-    "title": "נחוץ שוויון מגדרי בהסכמים הקואליציוניים",
-    "date": "2026-12-01T11:00:58+00:00"
    }
   ],
   "ynetnews": [
@@ -103,20 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "NATO member Estonia closes road border with Russia, says other countries may follow",
+    "date": "2026-12-01T14:17:56+00:00"
+   },
+   {
+    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+    "date": "2026-12-01T14:17:18+00:00"
+   },
+   {
+    "title": "Prada rebrands as 1913 Group after Versace acquisition",
+    "date": "2026-12-01T14:14:37+00:00"
+   },
+   {
     "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
     "date": "2026-12-01T14:13:11+00:00"
    },
    {
-    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-    "date": "2026-12-01T14:11:35+00:00"
-   },
-   {
     "title": "North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit",
     "date": "2026-12-01T14:10:44+00:00"
-   },
-   {
-    "title": "Prada rebrands as 1913 Group after Versace acquisition",
-    "date": "2026-12-01T14:08:53+00:00"
    },
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
@@ -145,13 +149,13 @@
    {
     "title": "Stocks making the biggest moves premarket: Robinhood, GSK, Nvidia & more",
     "date": "2026-12-01T13:18:12+00:00"
-   },
-   {
-    "title": "This charitable tax break could be a 'lost deduction' for 2026, advisor says — how to claim it",
-    "date": "2026-12-01T13:15:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "'Choosin' Texas' extends Billboard Hot 100 record to 30 weeks as Langley domination continues",
+    "date": "2026-12-01T14:08:16+00:00"
+   },
    {
     "title": "Gavin Newsom faces growing takedown blitz before he's even entered the 2028 race",
     "date": "2026-12-01T14:00:40+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "'The View' host reacts to Steelers drama, calls Aaron Rodgers anti-vaxxer who 'could have killed' teammates",
     "date": "2026-12-01T12:56:14+00:00"
-   },
-   {
-    "title": "Netanyahu a 'step away' from striking Iran before failing to get U.S. support, report says",
-    "date": "2026-12-01T12:32:52+00:00"
    }
   ]
  }
