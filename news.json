@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T16:29:45.326713+00:00",
+ "updated": "2026-12-01T16:34:46.037111+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "טראמפ: \"נספק לטורקיה מטוסי F-35, הם הסכימו להיפטר ממערכות ההגנה הרוסיות\"",
+    "date": "2026-12-01T16:29:45+00:00"
+   },
    {
     "title": "באירופה לא מסתפקים בגינויים - וקוראים להרחבת הסנקציות: \"זו אחריות הממשלה\"",
     "date": "2026-12-01T16:19:52+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מח\"ש חזרה בה מכתב האישום, בית המשפט זיכה את השוטר",
     "date": "2026-12-01T12:43:28+00:00"
-   },
-   {
-    "title": "הושגו הסכמים עם כל מפלגות הגוש. איזנקוט: נשביע ממשלה בהקדם - ונפעל להרחיבה",
-    "date": "2026-12-01T12:37:25+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
+    "date": "2026-12-01T16:30:18+00:00"
+   },
+   {
     "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
     "date": "2026-12-01T16:17:44+00:00"
    },
@@ -145,15 +149,19 @@
    {
     "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
     "date": "2026-12-01T14:32:54+00:00"
-   },
-   {
-    "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
-    "date": "2026-12-01T14:20:23+00:00"
    }
   ],
   "fox": [
    {
-    "title": "Trump’s immigration crackdown puts US on brink of historic population reversal: Study",
+    "title": "Amanda Seyfried files for divorce from Thomas Sadoski after nearly 10 years of marriage",
+    "date": "2026-12-01T16:24:49+00:00"
+   },
+   {
+    "title": "Road-rage crash ends with police finding bones in car – then investigation led them to storage unit",
+    "date": "2026-12-01T16:23:04+00:00"
+   },
+   {
+    "title": "Trump’s immigration crackdown puts US on brink of historic population reversal: study",
     "date": "2026-12-01T16:18:33+00:00"
    },
    {
@@ -191,14 +199,6 @@
    {
     "title": "Wyoming expects record $5B in tourism spending as 'Yellowstone' and Western authors fuel cowboy craze",
     "date": "2026-12-01T15:05:00+00:00"
-   },
-   {
-    "title": "Clarence Thomas dismantles lawyer’s sweeping asylum claim with biting courtroom analogy",
-    "date": "2026-12-01T15:00:34+00:00"
-   },
-   {
-    "title": "Beach Boys singer Mike Love battled cousin Brian Wilson in multimillion-dollar lawsuits before death",
-    "date": "2026-12-01T15:00:05+00:00"
    }
   ]
  }
