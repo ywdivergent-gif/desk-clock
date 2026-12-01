@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:55:02.610139+00:00",
+ "updated": "2026-12-01T21:00:00.263313+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
+    "date": "2026-12-01T20:48:30+00:00"
+   },
+   {
     "title": "Iran-backed attacks on Saudi Arabia take new turn as nuclear-armed nation sends troops",
     "date": "2026-12-01T20:45:34+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Doctor on vacation is killed by roaming hippo while on late-night walk with husband",
     "date": "2026-12-01T19:10:09+00:00"
-   },
-   {
-    "title": "Dog the Bounty Hunter says most bounty money came from TV show despite catching over 10K felons",
-    "date": "2026-12-01T19:08:59+00:00"
    }
   ]
  }
