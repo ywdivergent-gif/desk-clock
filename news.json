@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T13:24:45.233272+00:00",
+ "updated": "2026-12-01T13:29:45.333127+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Here are Tuesday's biggest analyst calls: SpaceX, Tesla, Anthropic, Meta, Teva, Palantir, Block, Synchrony & more",
+    "date": "2026-12-01T13:26:53+00:00"
+   },
+   {
     "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
     "date": "2026-12-01T13:24:03+00:00"
+   },
+   {
+    "title": "Anthropic has room to run even as AI sentiment sours, Baird says",
+    "date": "2026-12-01T13:20:17+00:00"
    },
    {
     "title": "Comeback quandary: Why this market bounce may have trouble keeping momentum",
@@ -141,14 +149,6 @@
    {
     "title": "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
     "date": "2026-12-01T12:45:01+00:00"
-   },
-   {
-    "title": "Advent calendars are bigger than ever — now that they contain wine, tinned fish and lingerie",
-    "date": "2026-12-01T12:01:01+00:00"
-   },
-   {
-    "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
-    "date": "2026-12-01T11:53:11+00:00"
    }
   ],
   "fox": [
@@ -169,7 +169,7 @@
     "date": "2026-12-01T13:00:54+00:00"
    },
    {
-    "title": "NVIDIA CEO, the 'Taylor  Swift of tech,’ once drew Ashton Kutcher, George Lucas to arena keynote",
+    "title": "Nvidia CEO, the 'Taylor  Swift of tech,’ once drew Ashton Kutcher, George Lucas to arena keynote",
     "date": "2026-12-01T13:00:52+00:00"
    },
    {
