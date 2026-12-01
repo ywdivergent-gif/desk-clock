@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T17:39:45.545719+00:00",
+ "updated": "2026-12-01T17:44:45.355054+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ביירות בוערת: ההחלטה שהרתיחה את חיזבאללה - והעימות עם ממשלת לבנון",
+    "date": "2026-12-01T17:40:45+00:00"
+   },
    {
     "title": "המערכת החורפית תתחיל הלילה: חשש להצפות במישור החוף ושיטפונות בדרום",
     "date": "2026-12-01T17:09:04+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ארוכה הדרך לגרדום: כל המשוכות בדרך להטלת עונש מוות על המחבל הפלסטיני",
     "date": "2026-12-01T14:26:09+00:00"
-   },
-   {
-    "title": "טראמפ בבית הלבן: \"איזנקוט איבד בן, זה נורא. עמדותינו זהות, אוכל לעבוד איתו\"",
-    "date": "2026-12-01T14:13:40+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Tuesday: Infleqtion, Hut 8, Robinhood, Nvidia & more",
-    "date": "2026-12-01T17:34:31+00:00"
+    "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
+    "date": "2026-12-01T17:40:12+00:00"
    },
    {
-    "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
-    "date": "2026-12-01T17:11:03+00:00"
+    "title": "Stocks making the biggest moves Tuesday: Infleqtion, Hut 8, Robinhood, Nvidia & more",
+    "date": "2026-12-01T17:34:31+00:00"
    },
    {
     "title": "Gen Z is more likely to bet on sports than invest, poll finds",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Carolina Panthers celebrate Chuba Hubbard touchdown with group worship and prayer on Monday Night Football",
+    "date": "2026-12-01T17:34:20+00:00"
+   },
+   {
+    "title": "NBA best bets for Tuesday, Dec. 1: Hawks vs. Heat, Knicks vs. Bulls and the best player props",
+    "date": "2026-12-01T17:32:29+00:00"
+   },
+   {
     "title": "Betr Promo Code FOXNEWS: Get $200 in Bonuses and 4x Free Picks for Tonight's NBA, Tuesday, Dec. 1",
     "date": "2026-12-01T17:31:25+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Battle for Israel’s leadership takes new turn as Netanyahu rival strikes deals, talks with Trump",
     "date": "2026-12-01T16:56:50+00:00"
-   },
-   {
-    "title": "The Rock fires back at 'nothing burger' promo criticism from Survivor Series: WarGames appearance",
-    "date": "2026-12-01T16:53:51+00:00"
-   },
-   {
-    "title": "Avalanche vs. Bruins preview favors the under 6.5 goals with both defenses playing well",
-    "date": "2026-12-01T16:53:49+00:00"
    }
   ]
  }
