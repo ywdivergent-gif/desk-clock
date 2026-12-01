@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:00:00.601044+00:00",
+ "updated": "2026-12-01T20:05:00.578482+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
+    "date": "2026-12-01T20:04:10+00:00"
+   },
+   {
     "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
     "date": "2026-12-01T19:57:38+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93",
     "date": "2026-12-01T19:38:49+00:00"
-   },
-   {
-    "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
-    "date": "2026-12-01T19:30:46+00:00"
    },
    {
     "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "SPEAK UP! Popular GLP-1 weight loss drugs linked to unexpected doctor visits",
+    "date": "2026-12-01T19:54:38+00:00"
+   },
    {
     "title": "Kagan invokes deadly risks of beer as pilot fights to reclaim plane seized by state: 'Even a drop'",
     "date": "2026-12-01T19:40:51+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Baker Mayfield rips field conditions after Buccaneers' critical loss to the Panthers: 'Was horrible'",
     "date": "2026-12-01T18:49:03+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Chef in coma after Thanksgiving Eve attack, young suspects, 12 and 17, arrested",
-    "date": "2026-12-01T18:48:06+00:00"
    }
   ]
  }
