@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T01:19:09.174632+00:00",
+ "updated": "2026-12-01T01:24:09.187683+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
-    "date": "2026-12-01T01:12:25+00:00"
+    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+    "date": "2026-12-01T01:19:41+00:00"
    },
    {
-    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-    "date": "2026-12-01T00:11:38+00:00"
+    "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+    "date": "2026-12-01T01:12:25+00:00"
    },
    {
     "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Vikings cut Jauan Jennings weeks after he killed 49ers trade as WR fires back at 'haters'",
+    "date": "2026-12-01T01:15:46+00:00"
+   },
+   {
     "title": "Viral video shows trapped deer escaping from a pool after ripping a hole in the cover and falling in",
     "date": "2026-12-01T00:36:51+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Jennifer Lopez ignites backlash over relationship advice after four failed marriages: ‘Please stop’",
     "date": "2026-11-30T23:37:14+00:00"
-   },
-   {
-    "title": "Trader Joe’s holiday mini tote bags spark backlash as shoppers slam new designs",
-    "date": "2026-11-30T23:20:45+00:00"
    }
   ]
  }
