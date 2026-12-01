@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:29:45.514311+00:00",
+ "updated": "2026-12-01T18:34:46.021612+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93",
+    "date": "2026-12-01T18:34:13+00:00"
+   },
+   {
     "title": "Cerebras stock soars 19% on Nvidia AI inference partnership",
     "date": "2026-12-01T18:23:26+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "Year-end is approaching. JPMorgan likes these stocks going into 2027",
     "date": "2026-12-01T18:11:18+00:00"
-   },
-   {
-    "title": "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93",
-    "date": "2026-12-01T18:06:41+00:00"
    },
    {
     "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
