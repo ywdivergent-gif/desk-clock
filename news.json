@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:04:30.732083+00:00",
+ "updated": "2026-12-01T11:09:30.575287+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+    "date": "2026-12-01T11:07:11+00:00"
+   },
+   {
+    "title": "Jensen Huang faces a tightrope walk before Congress amid spy scandal",
+    "date": "2026-12-01T11:00:01+00:00"
+   },
+   {
     "title": "Euro zone inflation eases from three-year high — but rate hike still looms",
     "date": "2026-12-01T10:58:54+00:00"
    },
@@ -113,10 +121,6 @@
    {
     "title": "Nvidia announces Nemotron 4 with open model champion Huang back at the helm",
     "date": "2026-12-01T10:00:01+00:00"
-   },
-   {
-    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-    "date": "2026-12-01T09:56:55+00:00"
    },
    {
     "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
@@ -145,13 +149,17 @@
    {
     "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
     "date": "2026-12-01T05:07:54+00:00"
-   },
-   {
-    "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
-    "date": "2026-12-01T04:06:48+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Pilot’s plane was seized over Budweiser beer – now he’s in Supreme Court fight ‘about what’s right and wrong’",
+    "date": "2026-12-01T11:00:44+00:00"
+   },
+   {
+    "title": "Congress turns up heat as Huang heads to the Hill with questions swirling over Trump's Nvidia assurances",
+    "date": "2026-12-01T11:00:24+00:00"
+   },
    {
     "title": "SIMON HANKINSON: Nidal Hasan flew terror red flags for years before Fort Hood attack",
     "date": "2026-12-01T10:00:42+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Haloti Ngata, NFL legend and Baltimore Ravens Super Bowl XLVII champion, dead at the age 42",
     "date": "2026-12-01T02:43:50+00:00"
-   },
-   {
-    "title": "Air Force conducts live-fire missile test with YFQ-42A Vengeance combat drone",
-    "date": "2026-12-01T02:38:13+00:00"
-   },
-   {
-    "title": "Jordanian student arrested after 'serious threat' forces German Christmas market to close",
-    "date": "2026-12-01T02:32:18+00:00"
    }
   ]
  }
