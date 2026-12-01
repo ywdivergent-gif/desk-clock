@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T09:04:30.624001+00:00",
+ "updated": "2026-12-01T09:09:30.563652+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מה אנחנו כחברה מוכנים לעשות כדי למנוע את האונס הבא?",
+    "date": "2026-12-01T09:05:39+00:00"
+   },
    {
     "title": "הפורעים זוהו, המפקדים לא ידעו: תחקיר הרס הבית בג'אלוד - הכשלים וההחלטה בצה\"ל",
     "date": "2026-12-01T08:52:52+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"כפתו, הכו ודקרו - והשאירו לדמם למוות\": פוענח הרצח האכזרי ביער ליד צומת גולני",
     "date": "2026-12-01T05:28:42+00:00"
-   },
-   {
-    "title": "פורעים יהודים הציתו כנסיות ומנזר ליד רמאללה, צה\"ל: \"הם פוגעים במדינה\"",
-    "date": "2026-12-01T05:25:28+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Treasury yields inch higher as investors await jobs data",
+    "date": "2026-12-01T08:56:44+00:00"
+   },
+   {
     "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
     "date": "2026-12-01T08:33:20+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Morgan Stanley calls the bottom in Chinese stocks after Beijing’s market support pledge",
     "date": "2026-12-01T03:28:22+00:00"
-   },
-   {
-    "title": "China restricts exports of humanoid robots — and underlying tech",
-    "date": "2026-12-01T02:56:04+00:00"
    }
   ],
   "fox": [
