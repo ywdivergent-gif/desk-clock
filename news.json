@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:59:31.155619+00:00",
+ "updated": "2026-12-01T13:04:45.282437+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-    "date": "2026-12-01T12:57:59+00:00"
+    "date": "2026-12-01T13:04:18+00:00"
    },
    {
     "title": "Anthropic shares are returning to their IPO highs. Traders are betting on even bigger gains",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "'The View' host reacts to Steelers drama, calls Aaron Rodgers anti-vaxxer who 'could have killed' teammates",
+    "date": "2026-12-01T12:56:14+00:00"
+   },
+   {
     "title": "Netanyahu a 'step away' from striking Iran before failing to get U.S. support, report says",
     "date": "2026-12-01T12:32:52+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Pilot’s plane was seized over Budweiser beer – now he’s in Supreme Court fight ‘about what’s right and wrong’",
     "date": "2026-12-01T11:00:44+00:00"
-   },
-   {
-    "title": "Congress turns up heat as Huang heads to the Hill with questions swirling over Trump's Nvidia assurances",
-    "date": "2026-12-01T11:00:24+00:00"
    }
   ]
  }
