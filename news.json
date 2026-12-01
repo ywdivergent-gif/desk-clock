@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-01T22:50:00.198825+00:00",
+ "updated": "2026-12-01T22:54:59.966027+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "הפורעים ירו גם לעבר יהודים; בממשל טראמפ מודאגים מהמצב ביו\"ש",
-    "date": "2026-12-01T21:08:21+00:00"
+    "title": "ראשי גוש השינוי נפגשו, ההחלטה: מחכים להכרעת רבני יהדות התורה",
+    "date": "2026-12-01T22:50:41+00:00"
    },
    {
-    "title": "ראשי גוש השינוי נפגשו, ההחלטה: מחכים להכרעת רבני יהדות התורה",
-    "date": "2026-12-01T19:58:07+00:00"
+    "title": "הפורעים ירו גם לעבר יהודים; בממשל טראמפ מודאגים מהמצב ביו\"ש",
+    "date": "2026-12-01T21:08:21+00:00"
    },
    {
     "title": "מהומה ועימותים בירושלים: חרדים חסמו את כיכר ספרא, המשטרה פינתה עם מכת\"זית",
@@ -107,6 +107,10 @@
     "date": "2026-12-01T22:39:30+00:00"
    },
    {
+    "title": "GOP Sen. says he’d subpoena Lutnick if he refuses to testify on Nvidia",
+    "date": "2026-12-01T22:36:10+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Tuesday: Rocket Companies, Okta, MongoDB, Marvell, Asana & more",
     "date": "2026-12-01T22:23:53+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93",
     "date": "2026-12-01T19:38:49+00:00"
-   },
-   {
-    "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-    "date": "2026-12-01T19:28:57+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Sydney Sweeney stuns in red lace and bridal veil for sultry holiday lingerie shoot",
+    "date": "2026-12-01T22:45:29+00:00"
+   },
    {
     "title": "Simone Biles ‘Good Morning America’ segment on eczema drug flagged by FDA for 'false or misleading' claims",
     "date": "2026-12-01T22:41:16+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Russia warns diplomats to flee Kyiv as deadly daylight strike damages UK ambassador's home",
     "date": "2026-12-01T21:28:28+00:00"
-   },
-   {
-    "title": "Vance accuses AI developers of pushing 'extremely' progressive and secular views on chatbot users",
-    "date": "2026-12-01T21:23:31+00:00"
    }
   ]
  }
