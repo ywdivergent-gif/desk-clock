@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:35:00.274286+00:00",
+ "updated": "2026-12-01T19:40:00.616431+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93",
+    "date": "2026-12-01T19:38:49+00:00"
+   },
+   {
     "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
     "date": "2026-12-01T19:30:46+00:00"
    },
    {
     "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
     "date": "2026-12-01T19:28:57+00:00"
+   },
+   {
+    "title": "Disney shares are nearing a once-improbable milestone",
+    "date": "2026-12-01T19:27:27+00:00"
    },
    {
     "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
@@ -139,19 +147,15 @@
     "date": "2026-12-01T18:35:54+00:00"
    },
    {
-    "title": "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93",
-    "date": "2026-12-01T18:34:13+00:00"
-   },
-   {
     "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
     "date": "2026-12-01T18:16:10+00:00"
-   },
-   {
-    "title": "Year-end is approaching. JPMorgan likes these stocks going into 2027",
-    "date": "2026-12-01T18:11:18+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Police drone network could beat deputies to 911 calls",
+    "date": "2026-12-01T19:30:40+00:00"
+   },
    {
     "title": "Handing out grades for every first-year Power 4 coach in college football this season",
     "date": "2026-12-01T19:19:10+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "NFL great defends Kyle Juszczyk after Seahawks player takes trash talk into the gutter",
     "date": "2026-12-01T18:37:07+00:00"
-   },
-   {
-    "title": "House Speaker Johnson says Nvidia's Jensen Huang viewed as 'indispensable figure' in tech industry",
-    "date": "2026-12-01T18:19:48+00:00"
    }
   ]
  }
