@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:09:19.397050+00:00",
+ "updated": "2026-12-01T06:14:19.893457+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+    "date": "2026-12-01T06:10:07+00:00"
+   },
+   {
     "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
     "date": "2026-12-01T06:00:01+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
     "date": "2026-12-01T05:07:54+00:00"
-   },
-   {
-    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-    "date": "2026-12-01T05:07:05+00:00"
    },
    {
     "title": "Robots, chips, EVs: China’s Xpeng lays out its AI strategy",
