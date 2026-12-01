@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T23:00:00.396750+00:00",
+ "updated": "2026-12-01T23:05:00.523297+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-    "date": "2026-12-01T22:40:46+00:00"
+    "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
+    "date": "2026-12-01T23:04:20+00:00"
    },
    {
-    "title": "BAAJA permitting bill speeds toward Trump's desk after crucial House vote",
-    "date": "2026-12-01T22:39:30+00:00"
+    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+    "date": "2026-12-01T23:01:49+00:00"
+   },
+   {
+    "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+    "date": "2026-12-01T22:40:46+00:00"
    },
    {
     "title": "GOP Sen. says he’d subpoena Lutnick if he refuses to testify on Nvidia",
@@ -145,13 +149,17 @@
    {
     "title": "FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month",
     "date": "2026-12-01T19:55:32+00:00"
-   },
-   {
-    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-    "date": "2026-12-01T19:51:17+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Major League Baseball owner admits upcoming lockout is about not being embarrassed at country clubs",
+    "date": "2026-12-01T22:55:49+00:00"
+   },
+   {
+    "title": "Haloti Ngata's cause of death under investigation, though wife's 911 call points to a heart attack",
+    "date": "2026-12-01T22:55:21+00:00"
+   },
    {
     "title": "Sydney Sweeney stuns in red lace and bridal veil for sultry holiday lingerie shoot",
     "date": "2026-12-01T22:45:29+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "John Wayne Airport to be renamed after Orange County board vote",
     "date": "2026-12-01T21:31:13+00:00"
-   },
-   {
-    "title": "Child calls 911 with heartbreaking food request; Oklahoma City police didn't hesitate",
-    "date": "2026-12-01T21:29:02+00:00"
-   },
-   {
-    "title": "Russia warns diplomats to flee Kyiv as deadly daylight strike damages UK ambassador's home",
-    "date": "2026-12-01T21:28:28+00:00"
    }
   ]
  }
