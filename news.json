@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:59:45.406258+00:00",
+ "updated": "2026-12-01T17:04:45.551960+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+    "date": "2026-12-01T17:04:11+00:00"
+   },
+   {
+    "title": "Job openings rose in October to highest level in more than two years",
+    "date": "2026-12-01T17:01:17+00:00"
+   },
+   {
     "title": "FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month",
     "date": "2026-12-01T16:58:34+00:00"
    },
@@ -135,23 +143,27 @@
     "date": "2026-12-01T16:30:18+00:00"
    },
    {
-    "title": "Job openings rose in October to highest level in more than two years",
-    "date": "2026-12-01T16:01:39+00:00"
-   },
-   {
     "title": "TD Cowen says Cava is a top idea for the new year. Here's why",
     "date": "2026-12-01T16:00:01+00:00"
    },
    {
     "title": "Stocks making the biggest moves early Tuesday: Infleqtion, Hut 8, Robinhood, Nvidia & more",
     "date": "2026-12-01T15:42:10+00:00"
-   },
-   {
-    "title": "China restricts exports of humanoid robots — and underlying tech",
-    "date": "2026-12-01T15:37:08+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Battle for Israel’s leadership takes new turn as Netanyahu rival strikes deals, talks with Trump",
+    "date": "2026-12-01T16:56:50+00:00"
+   },
+   {
+    "title": "The Rock fires back at 'nothing burger' promo criticism from Survivor Series: WarGames appearance",
+    "date": "2026-12-01T16:53:51+00:00"
+   },
+   {
+    "title": "Avalanche vs. Bruins preview favors the under 6.5 goals with both defenses playing well",
+    "date": "2026-12-01T16:53:49+00:00"
+   },
    {
     "title": "College basketball picks for Tuesday, Dec. 1: Duke vs. Florida, Texas vs. Louisville, Arkansas vs. UNC, more",
     "date": "2026-12-01T16:40:18+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Spain’s socialist defeat gives Trump admin opening to push for major global policy shift",
     "date": "2026-12-01T16:00:14+00:00"
-   },
-   {
-    "title": "Battle lines form among Senate Democrats after rare contested leadership vote",
-    "date": "2026-12-01T15:49:21+00:00"
-   },
-   {
-    "title": "El-Sayed, Vance meet for 'polite' conversation after bruising campaign attacks",
-    "date": "2026-12-01T15:44:29+00:00"
-   },
-   {
-    "title": "Jimmy Kimmel taunts FCC chair Brendan Carr in victory lap over ABC lawsuit",
-    "date": "2026-12-01T15:36:37+00:00"
    }
   ]
  }
