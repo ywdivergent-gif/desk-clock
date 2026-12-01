@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:54:08.962991+00:00",
+ "updated": "2026-12-01T00:59:09.480541+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+    "date": "2026-12-01T00:49:16+00:00"
+   },
+   {
     "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
     "date": "2026-12-01T00:11:38+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Black Friday sales point to a strong holiday season for our favorite retail stocks",
     "date": "2026-11-30T20:53:28+00:00"
-   },
-   {
-    "title": "Tesla-SpaceX merger talks: 3 key questions for investors",
-    "date": "2026-11-30T20:27:23+00:00"
    }
   ],
   "fox": [
