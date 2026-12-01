@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T09:54:30.768364+00:00",
+ "updated": "2026-12-01T09:59:30.459654+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+    "date": "2026-12-01T09:56:55+00:00"
+   },
+   {
     "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
     "date": "2026-12-01T09:32:00+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
     "date": "2026-12-01T08:33:20+00:00"
-   },
-   {
-    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-    "date": "2026-12-01T08:33:15+00:00"
    },
    {
     "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Rise from the ashes, Republicans. A new class of winners awaits in 2028",
+    "date": "2026-12-01T09:50:38+00:00"
+   },
    {
     "title": "DeSantis urges Texas conservatives to stay put as fellow GOP governors pitch relocation after midterm losses",
     "date": "2026-12-01T09:03:38+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "John Cena Classic matchups announced as wrestling showcase looms",
     "date": "2026-12-01T02:01:06+00:00"
-   },
-   {
-    "title": "Former Colorado State football players' letter triggers administrative leave for coach Jim Mora and others",
-    "date": "2026-12-01T01:49:10+00:00"
    }
   ]
  }
