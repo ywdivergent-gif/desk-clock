@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:59:30.800219+00:00",
+ "updated": "2026-12-01T12:04:30.968811+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Ford stops car production in Germany after nearly a century",
+    "date": "2026-12-01T12:02:50+00:00"
+   },
+   {
     "title": "S&P 500 bear market, AI defeats inflation? A fund manager's most 'outrageous' 2027 predictions",
     "date": "2026-12-01T11:53:11+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "South Korea exports more than double in November as chip shipments surge 265%",
     "date": "2026-12-01T08:27:32+00:00"
-   },
-   {
-    "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
-    "date": "2026-12-01T06:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Mike Macdonald sticks with Sam Darnold for Cowboys game after a testy exchange about Seattle’s offense",
+    "date": "2026-12-01T11:53:13+00:00"
+   },
    {
     "title": "Aaron Rodgers chosen as emissary failed as diplomat; Jack Campbell update; not NFL journalism's finest hour",
     "date": "2026-12-01T11:48:55+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Chuba Hubbard's 198-yard, 3-touchdown night puts Panthers in control of NFC South race",
     "date": "2026-12-01T04:28:57+00:00"
-   },
-   {
-    "title": "Indiana Fever permit coach Stephanie White to interview for Liberty job over staying with Caitlin Clark",
-    "date": "2026-12-01T03:56:02+00:00"
    }
   ]
  }
