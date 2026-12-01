@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T17:54:47.383476+00:00",
+ "updated": "2026-12-01T17:59:45.491343+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איזנקוט מתכנן להכריז תוך 24 שעות שעלה בידו להרכיב ממשלה, הנושא יעלה בפגישת ראשי גוש השינוי",
+    "date": "2026-12-01T17:55:21+00:00"
+   },
    {
     "title": "ביירות בוערת: ההחלטה שהרתיחה את חיזבאללה - והעימות עם ממשלת לבנון",
     "date": "2026-12-01T17:40:45+00:00"
@@ -29,10 +33,6 @@
    {
     "title": "מכה למרד הפרוגרסיבי: הדמוקרטים בחרו שוב בצ'אק שומר למנהיג הרוב בסנאט",
     "date": "2026-12-01T16:16:13+00:00"
-   },
-   {
-    "title": "פערים גדולים בין יהדות התורה לישר, אשר נפגש עם נתניהו; ראשי גוש השינוי ייפגשו",
-    "date": "2026-12-01T15:14:44+00:00"
    },
    {
     "title": "יואשם בטרור: הנהג הדורס בכפר קאסם צעק בבית המשפט שהוא \"השפוי היחיד\"",
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+    "date": "2026-12-01T17:59:39+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Tuesday: Infleqtion, Hut 8, Robinhood, Nvidia & more",
-    "date": "2026-12-01T17:53:57+00:00"
+    "date": "2026-12-01T17:56:22+00:00"
    },
    {
     "title": "Amazon releases open-weight AI model as potential China crackdown looms",
@@ -121,10 +125,6 @@
    {
     "title": "Gen Z is more likely to bet on sports than invest, poll finds",
     "date": "2026-12-01T17:09:44+00:00"
-   },
-   {
-    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-    "date": "2026-12-01T17:04:11+00:00"
    },
    {
     "title": "Job openings rose in October to highest level in more than two years",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "BetMGM Bonus Code FOXNEWS: Unlock $1500 in First Bet Cover for Tuesday's NBA Slate, Including Knicks-Bulls",
+    "date": "2026-12-01T17:51:27+00:00"
+   },
+   {
+    "title": "'Save Women's Sports' movement scores win in Washington as major group allowed to intervene in legal battle",
+    "date": "2026-12-01T17:49:24+00:00"
+   },
    {
     "title": "WATCH: Ilhan Omar brushes off Comer's prediction of looming indictment",
     "date": "2026-12-01T17:41:24+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 FanCash Before Knicks-Bulls, Timberwolves-Trail Blazers",
     "date": "2026-12-01T17:15:26+00:00"
-   },
-   {
-    "title": "Why Duke's lack of a dominant player could doom the Blue Devils against Florida in college basketball",
-    "date": "2026-12-01T17:13:25+00:00"
-   },
-   {
-    "title": "A thankful Tiger Woods finds comfort in the uncomfortable ahead of his return to golf following DUI arrest",
-    "date": "2026-12-01T17:01:12+00:00"
    }
   ]
  }
