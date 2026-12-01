@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:34:19.663290+00:00",
+ "updated": "2026-12-01T02:39:19.356070+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Jordanian student arrested after 'serious threat' forces German Christmas market to close",
+    "date": "2026-12-01T02:32:18+00:00"
+   },
+   {
+    "title": "US forces hit suspected drug-running speedboat in Caribbean, killing six in latest strike",
+    "date": "2026-12-01T02:28:34+00:00"
+   },
+   {
     "title": "Alabama city's program to help Black men enter workforce faces scrutiny over discrimination concerns",
     "date": "2026-12-01T02:15:55+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Chile arrests 14 French athletes accused of desecrating protected archaeological site",
     "date": "2026-12-01T00:32:01+00:00"
-   },
-   {
-    "title": "Carville rejects far-left plans to abolish ICE and end immigration enforcement, says Dems can reform agency",
-    "date": "2026-12-01T00:30:18+00:00"
-   },
-   {
-    "title": "Rams GM Les Snead files restraining order against daughter's 37-year-old ex, citing threats of violence",
-    "date": "2026-12-01T00:26:08+00:00"
    }
   ]
  }
