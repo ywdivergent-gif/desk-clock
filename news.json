@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:10:01.934820+00:00",
+ "updated": "2026-12-01T19:15:00.193586+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+    "date": "2026-12-01T19:11:13+00:00"
+   },
+   {
     "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
     "date": "2026-12-01T19:06:25+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Trump Accounts get billions from major donors, but most children still haven't claimed funds",
     "date": "2026-12-01T18:35:54+00:00"
-   },
-   {
-    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-    "date": "2026-12-01T18:35:32+00:00"
    },
    {
     "title": "Michael Caine, the Oscar-winning actor whose career spanned nearly 8 decades, has died at 93",
@@ -177,7 +177,7 @@
     "date": "2026-12-01T18:49:03+00:00"
    },
    {
-    "title": "MICHAEL RUIZ: Chef in coma after Thanksgiving eve attack, young suspects, 12 and 17, arrested",
+    "title": "MICHAEL RUIZ: Chef in coma after Thanksgiving Eve attack, young suspects, 12 and 17, arrested",
     "date": "2026-12-01T18:48:06+00:00"
    },
    {
