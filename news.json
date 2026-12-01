@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T20:19:59.844589+00:00",
+ "updated": "2026-12-01T20:24:59.920431+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
-    "date": "2026-12-01T20:04:10+00:00"
+    "date": "2026-12-01T20:20:03+00:00"
+   },
+   {
+    "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
+    "date": "2026-12-01T20:00:22+00:00"
    },
    {
     "title": "Amazon showcases its AI prowess. Plus, why Cardinal Health is having its worst day of 2026",
@@ -145,13 +149,13 @@
    {
     "title": "Constellation’s new CEO is going outside the brewer’s sweet spot for the next leg of growth",
     "date": "2026-12-01T18:42:31+00:00"
-   },
-   {
-    "title": "SpaceX, CoreWeave tap structured deals as AI financing shifts beyond bonds",
-    "date": "2026-12-01T18:37:32+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Vance declares GOP lawmakers 'should have listened to the American people' on key issue",
+    "date": "2026-12-01T20:15:20+00:00"
+   },
    {
     "title": "SPEAK UP! Popular GLP-1 weight loss drugs linked to unexpected doctor visits",
     "date": "2026-12-01T19:54:38+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "GOP senator airs frustration, calls for colleagues to 'get the job done'",
     "date": "2026-12-01T18:56:27+00:00"
-   },
-   {
-    "title": "Baker Mayfield rips field conditions after Buccaneers' critical loss to the Panthers: 'Was horrible'",
-    "date": "2026-12-01T18:49:03+00:00"
    }
   ]
  }
