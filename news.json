@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:29:31.070953+00:00",
+ "updated": "2026-12-01T12:34:31.004384+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves premarket: Robinhood, GSK, Nvidia & more",
+    "date": "2026-12-01T12:31:50+00:00"
+   },
+   {
     "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
     "date": "2026-12-01T12:14:40+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Jaguar owner Tata Sons' board backs IPO plan, setting up clash with majority shareholder",
     "date": "2026-12-01T08:33:20+00:00"
-   },
-   {
-    "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-    "date": "2026-12-01T08:30:14+00:00"
    }
   ],
   "fox": [
