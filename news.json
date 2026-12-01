@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:40:00.059358+00:00",
+ "updated": "2026-12-01T22:45:00.299575+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump should be at center of Huang probe, House Dem insists as party prepares strategy for majority",
+    "date": "2026-12-01T22:34:39+00:00"
+   },
+   {
     "title": "US, NATO intel base in UK on alert as suspicious package tests positive for chemicals",
     "date": "2026-12-01T22:28:43+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Florida's four-day line for Duke shows what college basketball gives up when it takes big games off campus",
     "date": "2026-12-01T21:10:37+00:00"
-   },
-   {
-    "title": "Chinese national arrested after 19-year-old woman fatally pushed onto train tracks: report",
-    "date": "2026-12-01T21:08:06+00:00"
    }
   ]
  }
