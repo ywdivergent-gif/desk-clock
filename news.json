@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T12:39:30.684498+00:00",
+ "updated": "2026-12-01T12:44:30.773567+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Netanyahu a 'step away' from striking Iran before failing to get U.S. support, report says",
+    "date": "2026-12-01T12:32:52+00:00"
+   },
+   {
     "title": "Spain's right-wing victory could reshape ties with Trump after years of clashes over NATO, Iran",
     "date": "2026-12-01T12:30:08+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Congress turns up heat as Huang heads to the Hill with questions swirling over Trump's Nvidia assurances",
     "date": "2026-12-01T11:00:24+00:00"
-   },
-   {
-    "title": "SIMON HANKINSON: Nidal Hasan flew terror red flags for years before Fort Hood attack",
-    "date": "2026-12-01T10:00:42+00:00"
    }
   ]
  }
