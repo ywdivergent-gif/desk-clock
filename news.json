@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:39:30.786708+00:00",
+ "updated": "2026-12-01T11:44:30.494679+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Bernstein says Palantir is primed to jump 60%. Here's why",
+    "date": "2026-12-01T11:41:57+00:00"
+   },
+   {
     "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
     "date": "2026-12-01T11:23:19+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Xpeng says its own chip now powers every car it sells — and eyes sales to rival robot, EV makers",
     "date": "2026-12-01T06:00:01+00:00"
-   },
-   {
-    "title": "Firm blamed for U.S. air-traffic stoppage last month points to router failure",
-    "date": "2026-12-01T05:50:51+00:00"
    }
   ],
   "fox": [
