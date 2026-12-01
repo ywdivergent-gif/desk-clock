@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:34:46.037111+00:00",
+ "updated": "2026-12-01T16:39:45.257327+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
-    "date": "2026-12-01T16:30:18+00:00"
+    "title": "Jensen Huang repeated his apologies before Congress—here’s what a truly accountable leader would do, says expert",
+    "date": "2026-12-01T16:36:16+00:00"
    },
    {
     "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
-    "date": "2026-12-01T16:17:44+00:00"
+    "date": "2026-12-01T16:36:08+00:00"
+   },
+   {
+    "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
+    "date": "2026-12-01T16:30:18+00:00"
    },
    {
     "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
@@ -145,13 +149,13 @@
    {
     "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
     "date": "2026-12-01T15:07:46+00:00"
-   },
-   {
-    "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
-    "date": "2026-12-01T14:32:54+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Former USAID insider flips script on Dem backlash over newly released files, citing Biden’s own directive",
+    "date": "2026-12-01T16:30:14+00:00"
+   },
    {
     "title": "Amanda Seyfried files for divorce from Thomas Sadoski after nearly 10 years of marriage",
     "date": "2026-12-01T16:24:49+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "West Bank church attacks before Christmas draw US envoy’s scathing rebuke as Israel vows arrests: ‘Terrorists’",
     "date": "2026-12-01T15:13:09+00:00"
-   },
-   {
-    "title": "Wyoming expects record $5B in tourism spending as 'Yellowstone' and Western authors fuel cowboy craze",
-    "date": "2026-12-01T15:05:00+00:00"
    }
   ]
  }
