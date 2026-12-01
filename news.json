@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:50:00.513339+00:00",
+ "updated": "2026-12-01T21:54:59.839815+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Tuesday: Bloom Energy, Marvell Technology, Cardinal Health, Nvidia & more",
-    "date": "2026-12-01T21:45:35+00:00"
+    "title": "Stocks making the biggest moves after hours: Okta, MongoDB, Marvell Technology, Asana & more",
+    "date": "2026-12-01T21:51:04+00:00"
    },
    {
     "title": "BAAJA permitting bill speeds towards Trump's desk after crucial House vote",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Jack Alexy powers past Russian opponent to help USA to record at World Aquatics Swimming Championships",
+    "date": "2026-12-01T21:46:43+00:00"
+   },
+   {
+    "title": "Newsom's bid to spare 548 death row inmates faces court hearing as White House fires back",
+    "date": "2026-12-01T21:43:18+00:00"
+   },
+   {
     "title": "All-Star pitcher Shota Imanaga has epic opening line during Rangers introductory press conference",
     "date": "2026-12-01T21:35:01+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Iran-backed attacks on Saudi Arabia take new turn as nuclear-armed nation sends troops",
     "date": "2026-12-01T20:45:34+00:00"
-   },
-   {
-    "title": "AEW's Maya World recalls ringing world champion at 2 am to tell her she signed with the company",
-    "date": "2026-12-01T20:44:01+00:00"
-   },
-   {
-    "title": "Transgender sex offender beats decades-old assault charge ahead of girls' locker room trial",
-    "date": "2026-12-01T20:32:02+00:00"
    }
   ]
  }
