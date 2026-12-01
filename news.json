@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T16:44:45.480643+00:00",
+ "updated": "2026-12-01T16:49:45.284110+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הנאשמות ברצח בניהו רזי יישארו בינתיים במעצר: \"חלב על השפתיים? דם על הידיים\"",
+    "date": "2026-12-01T16:44:17+00:00"
+   },
    {
     "title": "סופה חריגה בלוס אנג'לס: צפי לכמות גשם של חודשיים תוך יממה, אטרקציות נסגרו",
     "date": "2026-12-01T16:39:24+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מנכ\"ל אנבידיה מעיד בקונגרס: \"בגדתי באשתי, טעיתי. לא האמנתי שהיא מרגלת סינית\"",
     "date": "2026-12-01T14:02:55+00:00"
-   },
-   {
-    "title": "תיעוד מאגף טרום נידונים למוות: המחבל הועבר לתא הייעודי - במדים אדומים",
-    "date": "2026-12-01T12:48:44+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Cramer says stick with this industrial AI stock. Plus, his thoughts on Jensen Huang's testimony",
+    "date": "2026-12-01T16:45:23+00:00"
+   },
+   {
     "title": "Jensen Huang repeated his apologies before Congress—here’s what a truly accountable leader would do, says expert",
     "date": "2026-12-01T16:36:16+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
     "date": "2026-12-01T15:20:51+00:00"
-   },
-   {
-    "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-    "date": "2026-12-01T15:07:46+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "College basketball picks for Tuesday, Dec. 1: Duke vs. Florida, Texas vs. Louisville, Arkansas vs. UNC, more",
+    "date": "2026-12-01T16:40:18+00:00"
+   },
    {
     "title": "Former USAID insider flips script on Dem backlash over newly released files, citing Biden’s own directive",
     "date": "2026-12-01T16:30:14+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Jimmy Kimmel taunts FCC chair Brendan Carr in victory lap over ABC lawsuit",
     "date": "2026-12-01T15:36:37+00:00"
-   },
-   {
-    "title": "West Bank church attacks before Christmas draw US envoy’s scathing rebuke as Israel vows arrests: ‘Terrorists’",
-    "date": "2026-12-01T15:13:09+00:00"
    }
   ]
  }
