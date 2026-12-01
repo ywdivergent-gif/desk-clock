@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:54:45.407507+00:00",
+ "updated": "2026-12-01T16:59:45.406258+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month",
+    "date": "2026-12-01T16:58:34+00:00"
+   },
+   {
+    "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+    "date": "2026-12-01T16:57:54+00:00"
+   },
+   {
     "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
-    "date": "2026-12-01T16:53:04+00:00"
+    "date": "2026-12-01T16:55:45+00:00"
    },
    {
     "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
@@ -127,10 +135,6 @@
     "date": "2026-12-01T16:30:18+00:00"
    },
    {
-    "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-    "date": "2026-12-01T16:04:12+00:00"
-   },
-   {
     "title": "Job openings rose in October to highest level in more than two years",
     "date": "2026-12-01T16:01:39+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "China restricts exports of humanoid robots — and underlying tech",
     "date": "2026-12-01T15:37:08+00:00"
-   },
-   {
-    "title": "Meta is skirting the tech slide. Here’s why Muse could be key",
-    "date": "2026-12-01T15:29:57+00:00"
    }
   ],
   "fox": [
