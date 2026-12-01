@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:09:45.385135+00:00",
+ "updated": "2026-12-01T16:14:45.343691+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "S&P 500 rises as December trading kicks off on a positive note for AI trade: Live updates",
-    "date": "2026-12-01T16:09:28+00:00"
+    "title": "Democrats elect Chuck Schumer as Senate majority leader over Chris Van Hollen",
+    "date": "2026-12-01T16:13:45+00:00"
    },
    {
-    "title": "Democrats elect Chuck Schumer as Senate majority leader over Chris Van Hollen",
-    "date": "2026-12-01T16:04:31+00:00"
+    "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
+    "date": "2026-12-01T16:11:14+00:00"
    },
    {
     "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Florida police identify multiple ‘subjects’ in shooting death of politician’s son during camping trip",
+    "date": "2026-12-01T16:06:19+00:00"
+   },
+   {
     "title": "WENDELL VINSON: What ‘God with us’ means when the world feels like it’s falling apart",
     "date": "2026-12-01T16:00:39+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "WWE avoids outright Bronson Reed tribute on 'Raw' as stars subtly remember late wrestler",
     "date": "2026-12-01T14:44:40+00:00"
-   },
-   {
-    "title": "Late Broncos assistant coach's wife speaks out after his death: 'Nothing was different'",
-    "date": "2026-12-01T14:34:28+00:00"
    }
   ]
  }
