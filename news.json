@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:19:45.142450+00:00",
+ "updated": "2026-12-01T15:24:45.545420+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,11 @@
   "cnbc": [
    {
     "title": "Stocks rise as December trading kicks off on a positive note for AI trade: Live updates",
-    "date": "2026-12-01T15:18:10+00:00"
+    "date": "2026-12-01T15:21:40+00:00"
    },
    {
     "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-    "date": "2026-12-01T15:08:29+00:00"
+    "date": "2026-12-01T15:20:51+00:00"
    },
    {
     "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "West Bank church attacks before Christmas draw US envoy’s scathing rebuke as Israel vows arrests: ‘Terrorists’",
+    "date": "2026-12-01T15:13:09+00:00"
+   },
+   {
     "title": "Wyoming expects record $5B in tourism spending as 'Yellowstone' and Western authors fuel cowboy craze",
     "date": "2026-12-01T15:05:00+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "WEIGH IN: John Wayne's name may get erased from California airport",
     "date": "2026-12-01T13:34:29+00:00"
-   },
-   {
-    "title": "Former Nevada funeral director hit with federal charges after discovery on public lands",
-    "date": "2026-12-01T13:22:40+00:00"
    }
   ]
  }
