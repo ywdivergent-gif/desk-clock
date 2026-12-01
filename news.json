@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:45:00.299575+00:00",
+ "updated": "2026-12-01T22:50:00.198825+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Simone Biles ‘Good Morning America’ segment on eczema drug flagged by FDA for 'false or misleading' claims",
+    "date": "2026-12-01T22:41:16+00:00"
+   },
+   {
     "title": "Trump should be at center of Huang probe, House Dem insists as party prepares strategy for majority",
     "date": "2026-12-01T22:34:39+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Vance accuses AI developers of pushing 'extremely' progressive and secular views on chatbot users",
     "date": "2026-12-01T21:23:31+00:00"
-   },
-   {
-    "title": "Florida's four-day line for Duke shows what college basketball gives up when it takes big games off campus",
-    "date": "2026-12-01T21:10:37+00:00"
    }
   ]
  }
