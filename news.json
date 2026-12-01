@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:54:45.510560+00:00",
+ "updated": "2026-12-01T15:59:45.760517+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Democrats elect Chuck Schumer as Senate majority leader over Chris Van Hollen",
+    "date": "2026-12-01T15:58:34+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves early Tuesday: Infleqtion, Hut 8, Robinhood, Nvidia & more",
     "date": "2026-12-01T15:42:10+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "NATO member Estonia closes road border with Russia, says other countries may follow",
     "date": "2026-12-01T14:17:56+00:00"
-   },
-   {
-    "title": "Prada rebrands as 1913 Group after Versace acquisition",
-    "date": "2026-12-01T14:14:37+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Battle lines form among Senate Democrats after rare contested leadership vote",
+    "date": "2026-12-01T15:49:21+00:00"
+   },
    {
     "title": "El-Sayed, Vance meet for 'polite' conversation after bruising campaign attacks",
     "date": "2026-12-01T15:44:29+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "NFL fans are confused by Cowboys cheerleader dating Eagles' Cooper DeJean, stunned Spears & fan fights",
     "date": "2026-12-01T14:16:16+00:00"
-   },
-   {
-    "title": "'Choosin' Texas' extends Billboard Hot 100 record to 30 weeks as Langley domination continues",
-    "date": "2026-12-01T14:08:16+00:00"
    }
   ]
  }
