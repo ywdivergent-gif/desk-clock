@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:14:45.324782+00:00",
+ "updated": "2026-12-01T18:19:45.720346+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-01T18:08:27+00:00"
    },
    {
-    "title": "נתניהו קרא להגיע להפגין מול הכנסת, כ-2,000 נענו; ברדוגו: \"ניצחנו בבחירות\"",
+    "title": "כ-2,000 נענו לקריאת נתניהו להפגין מול הכנסת, קריאות \"בוגד\" לאיזנקוט",
     "date": "2026-12-01T18:04:38+00:00"
    },
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
+    "date": "2026-12-01T18:16:10+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves midday: Bloom Energy, Marvell Technology, Cardinal Health, Nvidia & more",
-    "date": "2026-12-01T18:13:43+00:00"
+    "date": "2026-12-01T18:16:03+00:00"
    },
    {
     "title": "Year-end is approaching. JPMorgan likes these stocks going into 2027",
@@ -145,10 +149,6 @@
    {
     "title": "FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month",
     "date": "2026-12-01T16:58:34+00:00"
-   },
-   {
-    "title": "Black Friday and Cyber Monday spending stays strong despite inflation",
-    "date": "2026-12-01T16:57:54+00:00"
    }
   ],
   "fox": [
