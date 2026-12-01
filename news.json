@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:04:45.567039+00:00",
+ "updated": "2026-12-01T15:09:45.276151+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+    "date": "2026-12-01T15:08:29+00:00"
+   },
+   {
+    "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
+    "date": "2026-12-01T15:07:46+00:00"
+   },
+   {
     "title": "Stocks rise as December trading kicks off on a positive note for AI trade: Live updates",
-    "date": "2026-12-01T15:04:05+00:00"
+    "date": "2026-12-01T15:06:15+00:00"
    },
    {
     "title": "December has historically been a strong month for stocks. That may not save Wall Street this time",
@@ -117,14 +125,6 @@
    {
     "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
     "date": "2026-12-01T14:32:54+00:00"
-   },
-   {
-    "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-    "date": "2026-12-01T14:27:22+00:00"
-   },
-   {
-    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-    "date": "2026-12-01T14:27:00+00:00"
    },
    {
     "title": "Former RFK Jr. advisor Sara Brenner tapped as acting FDA commissioner",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Clarence Thomas dismantles lawyer’s sweeping asylum claim with biting courtroom analogy",
+    "date": "2026-12-01T15:00:34+00:00"
+   },
+   {
+    "title": "Beach Boys singer Mike Love battled cousin Brian Wilson in multimillion-dollar lawsuits before death",
+    "date": "2026-12-01T15:00:05+00:00"
+   },
    {
     "title": "Germany battles new 'Gen-Z Mafia' linked to migrant backgrounds amid shootings, arson attacks",
     "date": "2026-12-01T14:48:22+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "President Trump nominates former House Republican for US attorney post",
     "date": "2026-12-01T13:15:53+00:00"
-   },
-   {
-    "title": "Chris Van Hollen says some Senate Democrats fear being 'retaliated against' for opposing Schumer",
-    "date": "2026-12-01T13:14:17+00:00"
-   },
-   {
-    "title": "Cowboys are 'an entertainment organization' not built to win games, Rob Gronkowski says",
-    "date": "2026-12-01T13:10:53+00:00"
    }
   ]
  }
