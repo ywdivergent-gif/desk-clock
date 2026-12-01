@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T16:19:45.666505+00:00",
+ "updated": "2026-12-01T16:24:45.576669+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "באירופה לא מסתפקים בגינויים - וקוראים להרחבת הסנקציות: \"זו אחריות הממשלה\"",
+    "date": "2026-12-01T16:19:52+00:00"
+   },
    {
     "title": "מכה למרד הפרוגרסיבי: הדמוקרטים בחרו שוב בצ'אק שומר למנהיג הרוב בסנאט",
     "date": "2026-12-01T16:16:13+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הושגו הסכמים עם כל מפלגות הגוש. איזנקוט: נשביע ממשלה בהקדם - ונפעל להרחיבה",
     "date": "2026-12-01T12:37:25+00:00"
-   },
-   {
-    "title": "\"מקלדת אל מקלדת\": AI שולב לראשונה בתרגיל הסייבר בבסיס ליד וושינגטון",
-    "date": "2026-12-01T12:26:31+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Grand Theft Auto VI referenced by suspects in North Carolina double murder and DC crime spree, police say",
+    "date": "2026-12-01T16:13:58+00:00"
+   },
+   {
     "title": "Florida police identify multiple ‘subjects’ in shooting death of politician’s son during camping trip",
     "date": "2026-12-01T16:06:19+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Germany battles new 'Gen-Z Mafia' linked to migrant backgrounds amid shootings, arson attacks",
     "date": "2026-12-01T14:48:22+00:00"
-   },
-   {
-    "title": "WWE avoids outright Bronson Reed tribute on 'Raw' as stars subtly remember late wrestler",
-    "date": "2026-12-01T14:44:40+00:00"
    }
   ]
  }
