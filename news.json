@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:24:45.545420+00:00",
+ "updated": "2026-12-01T15:29:45.509241+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks rise as December trading kicks off on a positive note for AI trade: Live updates",
-    "date": "2026-12-01T15:21:40+00:00"
+    "title": "Job openings rose in October to highest level in more than two years",
+    "date": "2026-12-01T15:28:35+00:00"
+   },
+   {
+    "title": "S&P 500 rises as December trading kicks off on a positive note for AI trade: Live updates",
+    "date": "2026-12-01T15:28:18+00:00"
+   },
+   {
+    "title": "China restricts exports of humanoid robots — and underlying tech",
+    "date": "2026-12-01T15:25:29+00:00"
    },
    {
     "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
@@ -141,14 +149,6 @@
    {
     "title": "North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit",
     "date": "2026-12-01T14:10:44+00:00"
-   },
-   {
-    "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
-    "date": "2026-12-01T14:04:18+00:00"
-   },
-   {
-    "title": "Bidding for commercial real estate weakens, despite ample credit. Here's why",
-    "date": "2026-12-01T13:32:24+00:00"
    }
   ],
   "fox": [
