@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:30:00.253122+00:00",
+ "updated": "2026-12-01T19:35:00.274286+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
+    "date": "2026-12-01T19:30:46+00:00"
+   },
+   {
     "title": "Chuck Schumer elected Senate majority leader over Chris Van Hollen",
     "date": "2026-12-01T19:28:57+00:00"
    },
    {
-    "title": "S&P 500 rises as AI trade kicks off December on a positive note: Live updates",
-    "date": "2026-12-01T19:24:16+00:00"
+    "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
+    "date": "2026-12-01T19:24:52+00:00"
    },
    {
     "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
@@ -145,10 +149,6 @@
    {
     "title": "Year-end is approaching. JPMorgan likes these stocks going into 2027",
     "date": "2026-12-01T18:11:18+00:00"
-   },
-   {
-    "title": "Amazon releases open-weight AI model as potential China crackdown looms",
-    "date": "2026-12-01T17:45:01+00:00"
    }
   ],
   "fox": [
