@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T22:34:59.853578+00:00",
+ "updated": "2026-12-01T22:40:00.059358+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "BAAJA permitting bill speeds toward Trump's desk after crucial House vote",
+    "date": "2026-12-01T22:39:30+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Tuesday: Rocket Companies, Okta, MongoDB, Marvell, Asana & more",
     "date": "2026-12-01T22:23:53+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
     "date": "2026-12-01T21:55:56+00:00"
-   },
-   {
-    "title": "BAAJA permitting bill speeds towards Trump's desk after crucial House vote",
-    "date": "2026-12-01T21:43:20+00:00"
    },
    {
     "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "US, NATO intel base in UK on alert as suspicious package tests positive for chemicals",
+    "date": "2026-12-01T22:28:43+00:00"
+   },
    {
     "title": "Craig Carton says 'shame on' any NBA championship team that skips a White House visit",
     "date": "2026-12-01T22:11:43+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Chinese national arrested after 19-year-old woman fatally pushed onto train tracks: report",
     "date": "2026-12-01T21:08:06+00:00"
-   },
-   {
-    "title": "Former Clinton advisor lashes out at 'morons' who think left is dominating Democratic Party",
-    "date": "2026-12-01T21:04:57+00:00"
    }
   ]
  }
