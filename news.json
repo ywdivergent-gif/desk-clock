@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:54:59.839815+00:00",
+ "updated": "2026-12-01T21:59:59.876954+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
+    "date": "2026-12-01T21:55:56+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves after hours: Okta, MongoDB, Marvell Technology, Asana & more",
     "date": "2026-12-01T21:51:04+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Want a Southwest Companion Pass for 2027? This deadline is less than two weeks away",
     "date": "2026-12-01T20:59:50+00:00"
-   },
-   {
-    "title": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
-    "date": "2026-12-01T20:48:11+00:00"
    },
    {
     "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
