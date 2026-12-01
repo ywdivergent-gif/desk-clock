@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:19:19.274470+00:00",
+ "updated": "2026-12-01T02:24:19.586529+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Alabama city's program to help Black men enter workforce faces scrutiny over discrimination concerns",
+    "date": "2026-12-01T02:15:55+00:00"
+   },
+   {
     "title": "John Cena Classic matchups announced as wrestling showcase looms",
     "date": "2026-12-01T02:01:06+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Rams GM Les Snead files restraining order against daughter's 37-year-old ex, citing threats of violence",
     "date": "2026-12-01T00:26:08+00:00"
-   },
-   {
-    "title": "Gaudreau family 'heartbroken' as man who drunkenly killed NHL star and brother enters guilty plea before trial",
-    "date": "2026-12-01T00:00:17+00:00"
    }
   ]
  }
