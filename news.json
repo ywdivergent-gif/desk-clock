@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T14:34:45.914120+00:00",
+ "updated": "2026-12-01T14:39:45.252590+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מאחורי ההכנות של נתניהו לתקיפה: \"וידא שצה\"ל והמוסד מוכנים לסופ\"ש\"",
+    "date": "2026-12-01T14:33:42+00:00"
+   },
    {
     "title": "ארוכה הדרך לגרדום: כל המשוכות בדרך להטלת עונש מוות על המחבל הפלסטיני",
     "date": "2026-12-01T14:26:09+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הפרדוקס: מה הופך אדם לציוני",
     "date": "2026-12-01T11:51:28+00:00"
-   },
-   {
-    "title": "בקשת מערכת הביטחון בחקירת הצתת הכנסיות: \"זו פגיעה מכוונת ביחסים עם ארה\"ב\"",
-    "date": "2026-12-01T11:39:55+00:00"
    }
   ],
   "ynetnews": [
@@ -104,11 +104,11 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves early Tuesday: Robinhood, GSK, Nvidia & more",
-    "date": "2026-12-01T14:34:12+00:00"
+    "date": "2026-12-01T14:39:31+00:00"
    },
    {
     "title": "Stocks rise as December trading kicks off on a positive note for AI trade: Live updates",
-    "date": "2026-12-01T14:33:31+00:00"
+    "date": "2026-12-01T14:37:27+00:00"
    },
    {
     "title": "Anthropic says cryptography standards are vulnerable, but it poses no immediate threat",
