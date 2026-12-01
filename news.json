@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T18:04:45.419160+00:00",
+ "updated": "2026-12-01T18:09:45.455463+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נתניהו קרא להגיע להפגין מול הכנסת, כ-2,000 נענו; ברדוגו: \"ניצחנו בבחירות\"",
+    "date": "2026-12-01T18:04:38+00:00"
+   },
    {
     "title": "איזנקוט מתכנן להכריז תוך 24 שעות שעלה בידו להרכיב ממשלה, הנושא יעלה בפגישת ראשי הגוש",
     "date": "2026-12-01T17:55:21+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"נתניהו וידא שצה\"ל והמוסד מוכנים לתקיפה, איזנקוט מעריך שהוא יעשה כמעט הכול כדי למנוע ממשלה\"",
     "date": "2026-12-01T14:33:42+00:00"
-   },
-   {
-    "title": "ארוכה הדרך לגרדום: כל המשוכות בדרך להטלת עונש מוות על המחבל הפלסטיני",
-    "date": "2026-12-01T14:26:09+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-    "date": "2026-12-01T17:59:39+00:00"
+    "title": "Stocks making the biggest moves Tuesday: Infleqtion, Hut 8, Robinhood, Nvidia & more",
+    "date": "2026-12-01T18:08:09+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Tuesday: Infleqtion, Hut 8, Robinhood, Nvidia & more",
-    "date": "2026-12-01T17:56:22+00:00"
+    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+    "date": "2026-12-01T17:59:39+00:00"
    },
    {
     "title": "Amazon releases open-weight AI model as potential China crackdown looms",
