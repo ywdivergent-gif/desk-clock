@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T15:39:45.174948+00:00",
+ "updated": "2026-12-01T15:44:45.824959+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves early Tuesday: Robinhood, GSK, Nvidia & more",
-    "date": "2026-12-01T15:37:49+00:00"
+    "title": "Stocks making the biggest moves early Tuesday: Infleqtion, Hut 8, Robinhood, Nvidia & more",
+    "date": "2026-12-01T15:42:10+00:00"
    },
    {
     "title": "China restricts exports of humanoid robots — and underlying tech",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Jimmy Kimmel taunts FCC chair Brendan Carr in victory lap over ABC lawsuit",
+    "date": "2026-12-01T15:36:37+00:00"
+   },
+   {
     "title": "West Bank church attacks before Christmas draw US envoy’s scathing rebuke as Israel vows arrests: ‘Terrorists’",
     "date": "2026-12-01T15:13:09+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Gavin Newsom faces growing takedown blitz before he's even entered the 2028 race",
     "date": "2026-12-01T14:00:40+00:00"
-   },
-   {
-    "title": "WEIGH IN: John Wayne's name may get erased from California airport",
-    "date": "2026-12-01T13:34:29+00:00"
    }
   ]
  }
