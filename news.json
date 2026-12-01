@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-01T21:09:59.802378+00:00",
+ "updated": "2026-12-01T21:15:00.218323+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הפורעים ירו גם לעבר יהודים; בממשל טראמפ מודאגים מהמצב ביו\"ש",
+    "date": "2026-12-01T21:08:21+00:00"
+   },
    {
     "title": "ראשי גוש השינוי נפגשו, ההחלטה: מחכים להכרעת רבני יהדות התורה",
     "date": "2026-12-01T19:58:07+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "באירופה לא מסתפקים בגינויים - וקוראים להרחבת הסנקציות: \"זו אחריות הממשלה\"",
     "date": "2026-12-01T16:19:52+00:00"
-   },
-   {
-    "title": "מכה למרד הפרוגרסיבי: הדמוקרטים בחרו שוב בצ'אק שומר למנהיג הרוב בסנאט",
-    "date": "2026-12-01T16:16:13+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Okta sinks 10% as Q3 earnings beat but guidance comes in light",
+    "date": "2026-12-01T21:09:31+00:00"
+   },
+   {
+    "title": "Want a Southwest Companion Pass for 2027? This deadline is less than two weeks away",
+    "date": "2026-12-01T20:59:50+00:00"
+   },
+   {
     "title": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
     "date": "2026-12-01T20:48:11+00:00"
    },
@@ -141,17 +149,13 @@
    {
     "title": "Regeneron has three growth engines, a $17 billion war chest and a pipeline full of promise",
     "date": "2026-12-01T19:05:09+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Tuesday: Bloom Energy, Marvell Technology, Cardinal Health, Nvidia & more",
-    "date": "2026-12-01T19:00:52+00:00"
-   },
-   {
-    "title": "Constellation’s new CEO is going outside the brewer’s sweet spot for the next leg of growth",
-    "date": "2026-12-01T18:42:31+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Former Clinton advisor lashes out at 'morons' who think left is dominating Democratic Party",
+    "date": "2026-12-01T21:04:57+00:00"
+   },
    {
     "title": "Laura Rutledge goes on wild double-entendre run, Adam Silver gets scared by pyro, background Christmas movies",
     "date": "2026-12-01T20:48:30+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Handing out grades for every first-year Power 4 coach in college football this season",
     "date": "2026-12-01T19:19:10+00:00"
-   },
-   {
-    "title": "Doctor on vacation is killed by roaming hippo while on late-night walk with husband",
-    "date": "2026-12-01T19:10:09+00:00"
    }
   ]
  }
