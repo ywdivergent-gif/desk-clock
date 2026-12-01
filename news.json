@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01T14:09:45.275981+00:00",
+ "updated": "2026-12-01T14:14:45.580924+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "מנכ\"ל אנבידיה מעיד בקונגרס: \"לא סיפקתי מידע רגיש, לא האמנתי שהיא מרגלת סינית\"",
+    "title": "מנכ\"ל אנבידיה מעיד בקונגרס: \"בגדתי באשתי, טעיתי. לא האמנתי שהיא מרגלת סינית\"",
     "date": "2026-12-01T14:02:55+00:00"
    },
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Prada rebrands as 1913 Group after Versace acquisition",
-    "date": "2026-12-01T14:08:53+00:00"
+    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+    "date": "2026-12-01T14:13:11+00:00"
    },
    {
     "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
-    "date": "2026-12-01T14:08:05+00:00"
+    "date": "2026-12-01T14:11:35+00:00"
    },
    {
-    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-    "date": "2026-12-01T14:04:26+00:00"
+    "title": "North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit",
+    "date": "2026-12-01T14:10:44+00:00"
+   },
+   {
+    "title": "Prada rebrands as 1913 Group after Versace acquisition",
+    "date": "2026-12-01T14:08:53+00:00"
    },
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
@@ -145,10 +149,6 @@
    {
     "title": "This charitable tax break could be a 'lost deduction' for 2026, advisor says — how to claim it",
     "date": "2026-12-01T13:15:01+00:00"
-   },
-   {
-    "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-    "date": "2026-12-01T13:11:51+00:00"
    }
   ],
   "fox": [
