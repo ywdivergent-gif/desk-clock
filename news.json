@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T14:49:45.365525+00:00",
+ "updated": "2026-12-01T14:54:45.185983+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Stocks rise as December trading kicks off on a positive note for AI trade: Live updates",
-    "date": "2026-12-01T14:48:44+00:00"
+    "date": "2026-12-01T14:51:51+00:00"
+   },
+   {
+    "title": "December has historically been a strong month for stocks. That may not save Wall Street this time",
+    "date": "2026-12-01T14:50:35+00:00"
    },
    {
     "title": "Stocks making the biggest moves early Tuesday: Robinhood, GSK, Nvidia & more",
@@ -145,13 +149,13 @@
    {
     "title": "Bidding for commercial real estate weakens, despite ample credit. Here's why",
     "date": "2026-12-01T13:32:24+00:00"
-   },
-   {
-    "title": "Here are Tuesday's biggest analyst calls: SpaceX, Tesla, Anthropic, Meta, Teva, Palantir, Block, Synchrony & more",
-    "date": "2026-12-01T13:26:53+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "WWE avoids outright Bronson Reed tribute on 'Raw' as stars subtly remember late wrestler",
+    "date": "2026-12-01T14:44:40+00:00"
+   },
    {
     "title": "Late Broncos assistant coach's wife speaks out after his death: 'Nothing was different'",
     "date": "2026-12-01T14:34:28+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Customs officials bust smugglers packing nearly 700 venomous creatures in luggage",
     "date": "2026-12-01T13:00:54+00:00"
-   },
-   {
-    "title": "Nvidia CEO, the 'Taylor  Swift of tech,’ once drew Ashton Kutcher, George Lucas to arena keynote",
-    "date": "2026-12-01T13:00:52+00:00"
    }
   ]
  }
