@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-01T04:19:19.352942+00:00",
+ "updated": "2026-12-01T04:24:20.104051+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "היערכות להצפות בכבישים, הפנייה לנהגים: \"צפוי גשם חריג, הימנעו מנסיעות לא חיוניות\"",
+    "title": "התחזית: לקראת מערכת גשם חריגה, היערכות להצפות בכבישים | צפו במכ\"ם",
     "date": "2026-12-01T03:57:47+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
+    "date": "2026-12-01T04:23:50+00:00"
+   },
+   {
     "title": "Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates",
     "date": "2026-12-01T04:06:48+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Morgan Stanley calls the bottom in Chinese stocks after Beijing’s market support pledge",
     "date": "2026-12-01T03:28:22+00:00"
-   },
-   {
-    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
-    "date": "2026-12-01T03:19:54+00:00"
    },
    {
     "title": "China restricts exports of humanoid robots — and underlying tech",
