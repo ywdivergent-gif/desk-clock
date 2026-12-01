@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:44:19.501684+00:00",
+ "updated": "2026-12-01T02:49:19.426208+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Air Force conducts live-fire missile test with YFQ-42A Vengeance combat drone",
+    "date": "2026-12-01T02:38:13+00:00"
+   },
+   {
     "title": "Jordanian student arrested after 'serious threat' forces German Christmas market to close",
     "date": "2026-12-01T02:32:18+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Viral video shows trapped deer escaping from a pool after ripping a hole in the cover and falling in",
     "date": "2026-12-01T00:36:51+00:00"
-   },
-   {
-    "title": "Chile arrests 14 French athletes accused of desecrating protected archaeological site",
-    "date": "2026-12-01T00:32:01+00:00"
    }
   ]
  }
