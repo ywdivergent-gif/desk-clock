@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:20:18.796911+00:00",
+ "updated": "2026-12-02T09:25:19.295830+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
+    "date": "2026-12-02T09:18:21+00:00"
+   },
+   {
     "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
     "date": "2026-12-02T08:28:24+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
     "date": "2026-12-02T01:10:27+00:00"
-   },
-   {
-    "title": "Warren Buffett was the best investor in history. He taught us all the wonders of the stock market",
-    "date": "2026-12-02T01:08:02+00:00"
    }
   ],
   "fox": [
