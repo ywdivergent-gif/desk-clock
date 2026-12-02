@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:20:27.687422+00:00",
+ "updated": "2026-12-02T13:25:28.201980+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,24 @@
   ],
   "cnbc": [
    {
-    "title": "Huang accused of ‘willful blindness’ by lawmaker as another says he admitted chips were smuggled to China",
-    "date": "2026-12-02T13:19:53+00:00"
-   },
-   {
     "title": "This Rubbermaid container maker is outperforming. RBC says shares will double anyway",
-    "date": "2026-12-02T13:18:44+00:00"
+    "date": "2026-12-02T13:25:06+00:00"
    },
    {
     "title": "Private companies added 76,000 jobs in November, close to expectations",
-    "date": "2026-12-02T13:15:01+00:00"
+    "date": "2026-12-02T13:23:36+00:00"
    },
    {
     "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
-    "date": "2026-12-02T13:12:45+00:00"
+    "date": "2026-12-02T13:21:36+00:00"
+   },
+   {
+    "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
+    "date": "2026-12-02T13:21:30+00:00"
+   },
+   {
+    "title": "CNBC CFO Summit live updates: AI, Washington policy and the 2027 economy",
+    "date": "2026-12-02T13:15:37+00:00"
    },
    {
     "title": "Macy's posts sixth straight quarter of comparable sales growth",
@@ -145,10 +149,6 @@
    {
     "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
     "date": "2026-12-02T12:06:01+00:00"
-   },
-   {
-    "title": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
-    "date": "2026-12-02T12:00:01+00:00"
    }
   ],
   "fox": [
