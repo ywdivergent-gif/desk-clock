@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T16:20:27.841646+00:00",
+ "updated": "2026-12-02T16:25:28.248896+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"גם את זה לוקחים לנו\": הפרידה הכואבת של המשפחות השכולות ממיצב ההנצחה",
+    "date": "2026-12-02T16:21:44+00:00"
+   },
    {
     "title": "שעות אחרי שהמאחז פונה, שבו אליו המתנחלים - כל החשודים שוחררו | תיעוד",
     "date": "2026-12-02T15:43:40+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אשדוד עקפה את ת\"א, כבישים נחסמו בדרום: שיאניות הגשם והתיעודים | צפו במכ\"ם",
     "date": "2026-12-02T11:54:23+00:00"
-   },
-   {
-    "title": "זה טראגי אם חוק הגיוס ימנע הקמת ממשלה",
-    "date": "2026-12-02T11:49:47+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+    "date": "2026-12-02T16:23:26+00:00"
+   },
+   {
     "title": "Dow jumps 400 points, but Nasdaq falls as Nvidia struggles: Live updates",
     "date": "2026-12-02T16:14:02+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
     "date": "2026-12-02T16:11:25+00:00"
-   },
-   {
-    "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-    "date": "2026-12-02T16:08:03+00:00"
    },
    {
     "title": "Here's why apartment rents heated up during the slowest month of the year",
