@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:10:28.046416+00:00",
+ "updated": "2026-12-02T16:15:28.249598+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Dow jumps 400 points, but Nasdaq falls as Nvidia struggles: Live updates",
+    "date": "2026-12-02T16:14:02+00:00"
+   },
+   {
+    "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
+    "date": "2026-12-02T16:11:54+00:00"
+   },
+   {
+    "title": "CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
+    "date": "2026-12-02T16:11:25+00:00"
+   },
+   {
     "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
     "date": "2026-12-02T16:08:03+00:00"
    },
    {
-    "title": "CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
-    "date": "2026-12-02T16:07:00+00:00"
-   },
-   {
     "title": "Here's why apartment rents heated up during the slowest month of the year",
     "date": "2026-12-02T16:00:48+00:00"
-   },
-   {
-    "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
-    "date": "2026-12-02T16:00:07+00:00"
    },
    {
     "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
@@ -129,10 +133,6 @@
    {
     "title": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
     "date": "2026-12-02T15:40:20+00:00"
-   },
-   {
-    "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
-    "date": "2026-12-02T15:38:42+00:00"
    },
    {
     "title": "Private companies added 76,000 jobs in November, close to expectations",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Jersey Shore overnight shooting spree leaves police officer and two children dead before gunman killed",
+    "date": "2026-12-02T16:08:34+00:00"
+   },
    {
     "title": "California Dems claim axing John Wayne from airport helps economy as outrage mounts over 'woke' move",
     "date": "2026-12-02T16:03:14+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "UK faces backlash over powers to seize vacant private homes to house migrants",
     "date": "2026-12-02T14:56:09+00:00"
-   },
-   {
-    "title": "Wisconsin newborn dies from congenital measles contracted in the womb, health officials say",
-    "date": "2026-12-02T14:46:26+00:00"
    }
   ]
  }
