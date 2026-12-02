@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:50:19.042762+00:00",
+ "updated": "2026-12-02T06:55:18.788421+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
+    "date": "2026-12-02T06:53:52+00:00"
+   },
+   {
     "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
     "date": "2026-12-02T06:43:32+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "MLB begins player lockout after failing to reach new labor deal",
     "date": "2026-12-02T05:34:20+00:00"
-   },
-   {
-    "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
-    "date": "2026-12-02T05:10:11+00:00"
    },
    {
     "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
