@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:50:37.193278+00:00",
+ "updated": "2026-12-02T19:55:36.336464+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
+    "date": "2026-12-02T19:54:51+00:00"
+   },
+   {
+    "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
+    "date": "2026-12-02T19:54:35+00:00"
+   },
+   {
     "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
     "date": "2026-12-02T19:41:28+00:00"
    },
@@ -117,10 +125,6 @@
    {
     "title": "I’m uncomfortable with this market. Three stocks that can weather the turmoil",
     "date": "2026-12-02T19:29:56+00:00"
-   },
-   {
-    "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
-    "date": "2026-12-02T19:21:51+00:00"
    },
    {
     "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
@@ -145,10 +149,6 @@
    {
     "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
     "date": "2026-12-02T18:57:56+00:00"
-   },
-   {
-    "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
-    "date": "2026-12-02T18:29:44+00:00"
    }
   ],
   "fox": [
