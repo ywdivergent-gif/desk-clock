@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:40:08.848138+00:00",
+ "updated": "2026-12-02T00:45:09.310261+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
+    "date": "2026-12-02T00:42:10+00:00"
+   },
+   {
     "title": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
     "date": "2026-12-02T00:10:54+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
     "date": "2026-12-01T23:04:20+00:00"
-   },
-   {
-    "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-    "date": "2026-12-01T22:40:46+00:00"
    },
    {
     "title": "GOP Sen. says he’d subpoena Lutnick if he refuses to testify on Nvidia",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Fort Hood shooter Nidal Hasan’s lawyers fight to save execution stay days before firing squad",
+    "date": "2026-12-02T00:34:02+00:00"
+   },
    {
     "title": "Dallas Cowboys cut Von Miller loose after his hometown dream turns into a 12-game bust",
     "date": "2026-12-02T00:28:22+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Zohran Mamdani's wife Rama Duwaji starts paid newsletter after he defended her as a 'private person'",
     "date": "2026-12-01T23:27:14+00:00"
-   },
-   {
-    "title": "Sam Darnold's grip on Seahawks starting role tightens as backup Drew Lock hits injured reserve",
-    "date": "2026-12-01T23:18:34+00:00"
    }
   ]
  }
