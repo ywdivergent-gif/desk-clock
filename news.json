@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:10:18.854076+00:00",
+ "updated": "2026-12-02T10:15:18.549174+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+    "date": "2026-12-02T10:11:12+00:00"
+   },
+   {
     "title": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
     "date": "2026-12-02T09:31:56+00:00"
    },
@@ -145,13 +149,25 @@
    {
     "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
     "date": "2026-12-02T03:32:08+00:00"
-   },
-   {
-    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-    "date": "2026-12-02T01:10:27+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "DAN ALBAN: Congress is trying to make getting tax help harder and more expensive",
+    "date": "2026-12-02T10:00:42+00:00"
+   },
+   {
+    "title": "Democrat Gov Spanberger promised ‘affordability.’ Guess which promise she already broke",
+    "date": "2026-12-02T10:00:37+00:00"
+   },
+   {
+    "title": "Red-state AGs plot new legal strategy to challenge Democratic Congress after Texas flips blue",
+    "date": "2026-12-02T10:00:29+00:00"
+   },
+   {
+    "title": "Supreme Court takes on make-or-break gun test, pitting ‘common use’ against ‘unusually dangerous’ for AR-15s",
+    "date": "2026-12-02T10:00:24+00:00"
+   },
    {
     "title": "Lutnick to testify on Nvidia scandal after Senate GOP's subpoena threat",
     "date": "2026-12-02T07:53:09+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "Trump scores major bipartisan win as Congress passes sweeping energy and jobs bill",
     "date": "2026-12-02T02:55:12+00:00"
-   },
-   {
-    "title": "Rep. Ayanna Pressley hospitalized after suffering 'debilitating head pain' at Capitol",
-    "date": "2026-12-02T02:49:01+00:00"
-   },
-   {
-    "title": "Lakers star Luka Doncic reportedly intervenes to spare Spurs fan from ban after courtside shoving incident",
-    "date": "2026-12-02T02:33:54+00:00"
-   },
-   {
-    "title": "Christmas markets and holiday crowds could be terror targets across Europe, UK officials warn",
-    "date": "2026-12-02T02:21:39+00:00"
-   },
-   {
-    "title": "California Dem running for US Senate uses profanity against councilwoman, county party chair",
-    "date": "2026-12-02T02:00:38+00:00"
    }
   ]
  }
