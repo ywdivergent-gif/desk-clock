@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:20:27.787117+00:00",
+ "updated": "2026-12-02T17:25:27.524543+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Ford recalls 800,000 U.S. SUVs for carbon monoxide leaks following two deaths",
+    "date": "2026-12-02T17:24:28+00:00"
+   },
+   {
+    "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
+    "date": "2026-12-02T17:20:34+00:00"
+   },
+   {
     "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
     "date": "2026-12-02T17:18:00+00:00"
    },
@@ -135,20 +143,12 @@
     "date": "2026-12-02T16:56:56+00:00"
    },
    {
-    "title": "Ford recalls 800,000 U.S. SUVs for carbon monoxide leaks following two deaths",
-    "date": "2026-12-02T16:48:02+00:00"
-   },
-   {
     "title": "Here's why apartment rents heated up during the slowest month of the year",
     "date": "2026-12-02T16:31:52+00:00"
    },
    {
     "title": "Jim Cramer: This is the ultimate takeaway from Warren Buffett's investing legacy",
     "date": "2026-12-02T16:31:39+00:00"
-   },
-   {
-    "title": "Picky shoppers mean only some retail stocks will benefit from higher holiday spending",
-    "date": "2026-12-02T16:31:07+00:00"
    }
   ],
   "fox": [
