@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T11:05:18.743958+00:00",
+ "updated": "2026-12-02T11:10:18.764448+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "כך תיראה מהפכת \"הקילומטר האחרון\" בתחבורה: \"להחזיר את הרחוב לאנשים\"",
+    "date": "2026-12-02T11:03:19+00:00"
+   },
    {
     "title": "מהמעברה למשרד המבקר: כך נסללה דרכו של יוסף אלרון לתפקיד",
     "date": "2026-12-02T10:54:05+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נחשף: \"חץ 4\" השלים ניסוי טיסה ראשון מוצלח | צפו",
     "date": "2026-12-02T08:45:52+00:00"
-   },
-   {
-    "title": "שוויון מגדרי זה לא סיסמת בחירות, זו פרקטיקה",
-    "date": "2026-12-02T08:42:14+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,22 @@
   ],
   "fox": [
    {
+    "title": "Congress turns up heat on Nvidia as top lawyer faces questions over suspected Chinese spy ties",
+    "date": "2026-12-02T11:00:52+00:00"
+   },
+   {
+    "title": "Media Research Center urges Federal Trade Commission to open formal investigation into Apple News bias claims",
+    "date": "2026-12-02T11:00:26+00:00"
+   },
+   {
+    "title": "Mother of slain college hockey player allegedly killed by illegal immigrant vows long fight for justice",
+    "date": "2026-12-02T11:00:25+00:00"
+   },
+   {
+    "title": "Mandatory 18% tip for counter service sparks hot debate as dive bar owner responds",
+    "date": "2026-12-02T11:00:11+00:00"
+   },
+   {
     "title": "DAN ALBAN: Congress is trying to make getting tax help harder and more expensive",
     "date": "2026-12-02T10:00:42+00:00"
    },
@@ -183,22 +199,6 @@
    {
     "title": "Former cheerleader accused of putting newborn in hospital trash moves to drop murder charge",
     "date": "2026-12-02T03:16:36+00:00"
-   },
-   {
-    "title": "Ilhan Omar predicts Trump's 'low quality' renovation projects will 'demolish' themselves",
-    "date": "2026-12-02T03:03:14+00:00"
-   },
-   {
-    "title": "Joy Reid calls for ‘global reparations movement,’ urges Europe and companies to pay for slavery",
-    "date": "2026-12-02T03:00:50+00:00"
-   },
-   {
-    "title": "Three killed in Los Angeles after speeding Jeep plows into car stopped at a red light and overturns: police",
-    "date": "2026-12-02T03:00:11+00:00"
-   },
-   {
-    "title": "Trump scores major bipartisan win as Congress passes sweeping energy and jobs bill",
-    "date": "2026-12-02T02:55:12+00:00"
    }
   ]
  }
