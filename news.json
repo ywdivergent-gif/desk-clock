@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:35:28.032728+00:00",
+ "updated": "2026-12-02T13:40:27.792865+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
+    "date": "2026-12-02T13:40:00+00:00"
+   },
+   {
     "title": "Nasdaq futures drop as investors move out of chip stocks: Live updates",
     "date": "2026-12-02T13:34:51+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
     "date": "2026-12-02T13:30:34+00:00"
-   },
-   {
-    "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
-    "date": "2026-12-02T13:28:52+00:00"
    },
    {
     "title": "Stocks making the biggest moves Wednesday: Marvell Technology, Okta, Asana, Astera Labs & more",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "State lawmaker reveals how Haloti Ngata honored his mother’s legacy before his death at 42",
+    "date": "2026-12-02T13:32:55+00:00"
+   },
+   {
+    "title": "Florida cop-killer has no last words in execution delayed by late court action",
+    "date": "2026-12-02T13:31:16+00:00"
+   },
    {
     "title": "JJ McCarthy's rise could complicate Jaxson Dart's future with Giants, Boomer Esiason says",
     "date": "2026-12-02T13:05:36+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "‘Mold rage’ in spotlight after deadly shooting, here’s what toxicologists say",
     "date": "2026-12-02T12:00:49+00:00"
-   },
-   {
-    "title": "CFP rankings set up a Big Ten elimination game as Alabama’s playoff hopes have faded like the tide",
-    "date": "2026-12-02T12:00:21+00:00"
-   },
-   {
-    "title": "What an American POW taught us about standing up to antisemitism",
-    "date": "2026-12-02T12:00:15+00:00"
    }
   ]
  }
