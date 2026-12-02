@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:25:35.217811+00:00",
+ "updated": "2026-12-02T22:30:35.466266+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Pentagon confirms China tested a weapon in orbit, warns Beijing’s advances threaten US security",
+    "date": "2026-12-02T22:25:33+00:00"
+   },
+   {
     "title": "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
     "date": "2026-12-02T22:14:10+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fox News crushes broadcast networks on YouTube in November with double-digit growth over last year",
     "date": "2026-12-02T21:44:44+00:00"
-   },
-   {
-    "title": "Alabama football recruit's National Signing Day theatrics spark social media backlash",
-    "date": "2026-12-02T21:38:20+00:00"
    }
   ]
  }
