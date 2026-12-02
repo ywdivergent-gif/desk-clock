@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:05:08.899737+00:00",
+ "updated": "2026-12-02T02:10:08.755818+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,7 +153,11 @@
   ],
   "fox": [
    {
-    "title": "Appeals court rejects BBC's bid to dismiss Trump's $10B lawsuit, paving the way towards trial",
+    "title": "Rams star Myles Garrett says Patrick Mahomes has a 'dad bod,' yet means it as a compliment",
+    "date": "2026-12-02T01:58:09+00:00"
+   },
+   {
+    "title": "Appeals court rejects BBC's bid to dismiss Trump's $10B lawsuit, paving the way toward trial",
     "date": "2026-12-02T01:49:34+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Fort Hood shooter Nidal Hasan’s lawyers fight to save execution stay, days before firing squad",
     "date": "2026-12-02T00:34:02+00:00"
-   },
-   {
-    "title": "Dallas Cowboys cut Von Miller loose after his hometown dream turns into a 12-game bust",
-    "date": "2026-12-02T00:28:22+00:00"
    }
   ]
  }
