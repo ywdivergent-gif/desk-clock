@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:30:08.678937+00:00",
+ "updated": "2026-12-02T04:35:08.701229+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-02T03:52:00+00:00"
    },
    {
-    "title": "הגשמים העזים החלו: כוננות הצפות וחסימות כבישים מהשרון ועד אשקלון |התחזית",
+    "title": "הגשמים העזים החלו: כוננות הצפות וחסימות כבישים מהשרון ועד אשקלון | התחזית",
     "date": "2026-12-02T03:34:17+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
+    "date": "2026-12-02T04:31:46+00:00"
+   },
+   {
     "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
     "date": "2026-12-02T04:21:06+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
     "date": "2026-12-02T03:32:08+00:00"
-   },
-   {
-    "title": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
-    "date": "2026-12-02T02:40:24+00:00"
    },
    {
     "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Origins of Kirk Cousins' Georgia pound cake gift from Falcons staff revealed after Vikings win",
+    "date": "2026-12-02T04:25:08+00:00"
+   },
    {
     "title": "Former cheerleader accused of putting newborn in hospital trash moves to drop murder charge",
     "date": "2026-12-02T03:16:36+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Appeals court rejects BBC's bid to dismiss Trump's $10B lawsuit, paving the way toward trial",
     "date": "2026-12-02T01:49:34+00:00"
-   },
-   {
-    "title": "Tennessee agrees to move killer Christa Pike out of isolation after survived execution",
-    "date": "2026-12-02T01:33:53+00:00"
    }
   ]
  }
