@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T05:40:08.802197+00:00",
+ "updated": "2026-12-02T05:45:08.465652+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נאם בכנסת כ-12 שעות: קרעי שבר שיא של 34 שנים",
+    "date": "2026-12-02T05:43:44+00:00"
+   },
    {
     "title": "מפת האלימות בחברה הערבית: נפגעי הירי זינקו בעשור כמעט פי 5",
     "date": "2026-12-02T05:22:48+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "30 מ\"מ בלילה: שיאניות הגשם וכוננות הצפות מהשרון ועד אשקלון | המכ\"ם והתחזית",
     "date": "2026-12-02T03:34:17+00:00"
-   },
-   {
-    "title": "חשד לרצח: גבר נורה למוות בנצרת",
-    "date": "2026-12-02T03:30:12+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "MLB begins player lockout after failing to reach new labor deal",
+    "date": "2026-12-02T05:34:20+00:00"
+   },
+   {
     "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
     "date": "2026-12-02T05:10:11+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
     "date": "2026-12-01T23:14:34+00:00"
-   },
-   {
-    "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
-    "date": "2026-12-01T23:04:20+00:00"
    }
   ],
   "fox": [
