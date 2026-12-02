@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:55:36.336464+00:00",
+ "updated": "2026-12-02T20:00:36.951946+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
+    "date": "2026-12-02T19:59:07+00:00"
+   },
+   {
+    "title": "Google to invest $17 billion in new Georgia data center campus",
+    "date": "2026-12-02T19:58:50+00:00"
+   },
+   {
+    "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
+    "date": "2026-12-02T19:58:10+00:00"
+   },
+   {
     "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
     "date": "2026-12-02T19:54:51+00:00"
    },
    {
     "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
     "date": "2026-12-02T19:54:35+00:00"
-   },
-   {
-    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-    "date": "2026-12-02T19:41:28+00:00"
    },
    {
     "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
@@ -135,23 +143,19 @@
     "date": "2026-12-02T19:15:23+00:00"
    },
    {
-    "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
-    "date": "2026-12-02T19:13:16+00:00"
-   },
-   {
     "title": "The 'VIX' just did something it hasn't done in 40 years",
     "date": "2026-12-02T19:11:13+00:00"
    },
    {
     "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
     "date": "2026-12-02T19:06:14+00:00"
-   },
-   {
-    "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
-    "date": "2026-12-02T18:57:56+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "DAVID MARCUS: Woke is back, and American icon John Wayne is its first shameful scalp",
+    "date": "2026-12-02T19:53:52+00:00"
+   },
    {
     "title": "Indian man sets Guinness World Record for distance traveled while juggling a golf ball on golf clubs",
     "date": "2026-12-02T19:45:09+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "‘Celebrate pennies’: Sherrill skewered for 1-cent gas tax cut while spending millions on illegal immigrants",
     "date": "2026-12-02T18:37:03+00:00"
-   },
-   {
-    "title": "Actress Lucinda Weist sentenced to 18 months for helping fraudster boyfriend flee the U.S.",
-    "date": "2026-12-02T18:24:23+00:00"
    }
   ]
  }
