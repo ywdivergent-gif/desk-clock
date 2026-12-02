@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T02:20:08.634978+00:00",
+ "updated": "2026-12-02T02:25:08.753230+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ליל מרדפים: 9 שב\"חים נפצעו בהתהפכות בכביש 5, נהג ניסה לפגוע בניידת ליד מעלה אדומים",
+    "date": "2026-12-02T02:16:50+00:00"
+   },
    {
     "title": "כוננות הצפות וחסימות כבישים מהשרון ועד אשקלון: \"אירוע גשם חריג\" | התחזית",
     "date": "2026-12-02T00:15:31+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "סופה חריגה בלוס אנג'לס: צפי לכמות גשם של חודשיים תוך יממה, אטרקציות נסגרו",
     "date": "2026-12-01T16:39:24+00:00"
-   },
-   {
-    "title": "טראמפ: \"נספק לטורקיה מטוסי F-35, הם הסכימו להיפטר ממערכות ההגנה הרוסיות\"",
-    "date": "2026-12-01T16:29:45+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Jensen Huang had ‘willful blindness’ on chips and national security, GOP Rep. says after Nvidia CEO testimony",
-    "date": "2026-12-02T02:16:38+00:00"
+    "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
+    "date": "2026-12-02T02:24:53+00:00"
    },
    {
     "title": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
