@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:40:18.664005+00:00",
+ "updated": "2026-12-02T11:45:19.050568+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "SOUND OFF: Should MLB have a salary cap and salary floor?",
+    "date": "2026-12-02T11:37:58+00:00"
+   },
+   {
     "title": "Congress turns up heat on Nvidia as top lawyer faces questions over suspected Chinese spy ties",
     "date": "2026-12-02T11:00:52+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Origins of Kirk Cousins' Georgia pound cake gift from Falcons staff revealed after Vikings win",
     "date": "2026-12-02T04:25:08+00:00"
-   },
-   {
-    "title": "Former cheerleader accused of putting newborn in hospital trash moves to drop murder charge",
-    "date": "2026-12-02T03:16:36+00:00"
    }
   ]
  }
