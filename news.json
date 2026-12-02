@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:40:28.010100+00:00",
+ "updated": "2026-12-02T16:45:27.848745+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
+    "date": "2026-12-02T16:42:33+00:00"
+   },
+   {
+    "title": "Commerce Sec. Lutnick will sit for ‘transcribed interview’ before Senate banking on Dec. 17",
+    "date": "2026-12-02T16:39:54+00:00"
+   },
+   {
     "title": "Here's why apartment rents heated up during the slowest month of the year",
     "date": "2026-12-02T16:31:52+00:00"
    },
@@ -123,10 +131,6 @@
     "date": "2026-12-02T16:14:02+00:00"
    },
    {
-    "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
-    "date": "2026-12-02T16:11:54+00:00"
-   },
-   {
     "title": "CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
     "date": "2026-12-02T16:11:25+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Private companies added 76,000 jobs in November, close to expectations",
     "date": "2026-12-02T15:25:52+00:00"
-   },
-   {
-    "title": "BlackRock unveils hybrid ETFs to expand access to private markets",
-    "date": "2026-12-02T15:07:06+00:00"
    }
   ],
   "fox": [
