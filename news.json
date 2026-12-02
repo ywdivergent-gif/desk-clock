@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:05:00.369542+00:00",
+ "updated": "2026-12-02T00:10:00.496205+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,6 +107,10 @@
     "date": "2026-12-02T00:04:27+00:00"
    },
    {
+    "title": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
+    "date": "2026-12-02T00:02:03+00:00"
+   },
+   {
     "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
     "date": "2026-12-01T23:49:38+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
     "date": "2026-12-01T19:57:38+00:00"
-   },
-   {
-    "title": "FAA head links 'bad' router installation, faulty cable to nationwide flight halt last month",
-    "date": "2026-12-01T19:55:32+00:00"
    }
   ],
   "fox": [
