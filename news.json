@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:10:35.242746+00:00",
+ "updated": "2026-12-02T22:15:35.313512+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "2026 CNBC CFO Summit takeaways: The outlook for AI, the economy and U.S. policy",
+    "date": "2026-12-02T22:11:43+00:00"
+   },
+   {
     "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-    "date": "2026-12-02T22:07:16+00:00"
+    "date": "2026-12-02T22:11:06+00:00"
    },
    {
     "title": "Stocks making the biggest moves Wednesday: Salesforce, Five Below, American Eagle, Netskope & more",
     "date": "2026-12-02T22:06:19+00:00"
-   },
-   {
-    "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
-    "date": "2026-12-02T21:44:35+00:00"
    },
    {
     "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Florida dismisses SEC scoring leader Kiyomi McMiller and two teammates after reported altercation",
+    "date": "2026-12-02T22:08:39+00:00"
+   },
    {
     "title": "Vance's role in Huang reinstatement detailed by Dems as Nvidia's $25M ballroom 'gift' draws scrutiny",
     "date": "2026-12-02T22:05:15+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "FAA settles lawsuit claiming agency discriminated against air traffic controller applicants based on race",
     "date": "2026-12-02T21:02:02+00:00"
-   },
-   {
-    "title": "'Baywatch' star Nicole Eggert launches OnlyFans to connect 'more personally' with fans",
-    "date": "2026-12-02T20:42:38+00:00"
    }
   ]
  }
