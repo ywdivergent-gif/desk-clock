@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:25:18.730536+00:00",
+ "updated": "2026-12-02T10:30:19.043443+00:00",
  "feeds": {
   "ynet": [
    {
@@ -15,7 +15,7 @@
     "date": "2026-12-02T09:39:20+00:00"
    },
    {
-    "title": "המשטרה על הפגנות ליד בית יו\"ר הכנסת: \"רק מעבר לשער הצהוב\"",
+    "title": "המשטרה על הפגנות ליד בית יו\"ר הכנסת: \"רק מעבר לשער הצהוב ביישוב\"",
     "date": "2026-12-02T09:37:14+00:00"
    },
    {
@@ -115,10 +115,6 @@
     "date": "2026-12-02T10:11:12+00:00"
    },
    {
-    "title": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
-    "date": "2026-12-02T09:31:56+00:00"
-   },
-   {
     "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
     "date": "2026-12-02T09:18:21+00:00"
    },
@@ -149,6 +145,10 @@
    {
     "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
     "date": "2026-12-02T03:32:08+00:00"
+   },
+   {
+    "title": "Warren Buffett was the best investor in history. He taught us all the wonders of the stock market",
+    "date": "2026-12-02T01:08:02+00:00"
    }
   ],
   "fox": [
