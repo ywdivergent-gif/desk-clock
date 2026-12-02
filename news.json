@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:05:36.960440+00:00",
+ "updated": "2026-12-02T19:10:37.107946+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+    "date": "2026-12-02T19:07:10+00:00"
+   },
+   {
     "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-    "date": "2026-12-02T19:05:20+00:00"
+    "date": "2026-12-02T19:06:14+00:00"
    },
    {
     "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
@@ -117,10 +121,6 @@
    {
     "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
     "date": "2026-12-02T18:50:53+00:00"
-   },
-   {
-    "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-    "date": "2026-12-02T18:46:30+00:00"
    },
    {
     "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Clarence Thomas grills lawyer over key constitutional test for gun bans: ‘That’s not a firearm’",
+    "date": "2026-12-02T19:01:40+00:00"
+   },
    {
     "title": "Jewish communities prepare for public Hanukkah celebrations as annual security spending tops $1 billion",
     "date": "2026-12-02T18:53:09+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Jalen Brewster, nation's top-ranked recruit, sticks with Texas Tech despite late push from LSU",
     "date": "2026-12-02T17:46:55+00:00"
-   },
-   {
-    "title": "Why Jensen Huang is back on the Hill after 12-hour grilling as Dems seek expanding probe to Trump's circle",
-    "date": "2026-12-02T17:44:37+00:00"
    }
   ]
  }
