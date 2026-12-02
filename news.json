@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T03:20:08.815643+00:00",
+ "updated": "2026-12-02T03:25:08.639145+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Former cheerleader accused of putting newborn in hospital trash moves to drop murder charge",
+    "date": "2026-12-02T03:16:36+00:00"
+   },
+   {
     "title": "Ilhan Omar predicts Trump's 'low quality' renovation projects will 'demolish' themselves",
     "date": "2026-12-02T03:03:14+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Tennessee agrees to move killer Christa Pike out of isolation after survived execution",
     "date": "2026-12-02T01:33:53+00:00"
-   },
-   {
-    "title": "Warren Sapp arrested after allegedly shoving Florida sheriff’s deputy at records center",
-    "date": "2026-12-02T01:08:44+00:00"
    }
   ]
  }
