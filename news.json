@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:15:29.119640+00:00",
+ "updated": "2026-12-02T17:20:27.787117+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
+    "date": "2026-12-02T17:18:00+00:00"
+   },
+   {
     "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
     "date": "2026-12-02T17:14:33+00:00"
    },
    {
-    "title": "Dow jumps 400 points, but Nasdaq falls as Nvidia struggles: Live updates",
-    "date": "2026-12-02T17:12:52+00:00"
+    "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
+    "date": "2026-12-02T17:11:27+00:00"
    },
    {
     "title": "Commerce Sec. Lutnick will sit for ‘transcribed interview’ before Senate banking on Dec. 17",
@@ -145,13 +149,17 @@
    {
     "title": "Picky shoppers mean only some retail stocks will benefit from higher holiday spending",
     "date": "2026-12-02T16:31:07+00:00"
-   },
-   {
-    "title": "CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
-    "date": "2026-12-02T16:11:25+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "FanDuel Promo Code: Bet $5 Once, Get $20 in Bonus Bets Every Day for 10 Days on the NBA, NFL and NHL",
+    "date": "2026-12-02T17:11:33+00:00"
+   },
+   {
+    "title": "Congress passes Epstein files bill that could put federal officials at risk of criminal prosecution",
+    "date": "2026-12-02T17:10:50+00:00"
+   },
    {
     "title": "Betr Promo Code FOXNEWS: Claim $200 + 4x Free Picks for Tonight's NBA Including Nuggets-76ers",
     "date": "2026-12-02T17:04:11+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Jersey Shore overnight shooting spree leaves police officer and two children dead before gunman killed",
     "date": "2026-12-02T16:08:34+00:00"
-   },
-   {
-    "title": "California Dems claim axing John Wayne from airport helps economy as outrage mounts over 'woke' move",
-    "date": "2026-12-02T16:03:14+00:00"
-   },
-   {
-    "title": "State Dept slams UN’s ‘anti-American rhetoric’ and calls Lebanon war crimes report biased against Israel",
-    "date": "2026-12-02T16:03:03+00:00"
    }
   ]
  }
