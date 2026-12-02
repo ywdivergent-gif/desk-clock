@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T20:40:37.159954+00:00",
+ "updated": "2026-12-02T20:45:36.159338+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "התשובה של הרשימה המשותפת - וזעם משפחות 7/10 | התגובות להצהרת בנט",
+    "date": "2026-12-02T20:41:06+00:00"
+   },
    {
     "title": "לקראת כמויות גשם משמעותיות במישור החוף: התחזית לערב חנוכה - והמכ\"ם",
     "date": "2026-12-02T20:26:50+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בדרך לנשק אמריקני בסוריה? טראמפ אישר לדמשק לקבל סיוע צבאי",
     "date": "2026-12-02T16:26:56+00:00"
-   },
-   {
-    "title": "\"גם את זה לוקחים לנו\": הפרידה הכואבת של המשפחות השכולות ממיצב ההנצחה",
-    "date": "2026-12-02T16:21:44+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Supreme Court must protect America’s most popular rifle from the gun-grab machine",
+    "date": "2026-12-02T20:38:27+00:00"
+   },
+   {
+    "title": "Bernie Sanders calls AI a 'national emergency,' warns of grim outcomes",
+    "date": "2026-12-02T20:37:06+00:00"
+   },
+   {
     "title": "CBS's Jenny Dell dumps out sassy content vouching for one Big Ten team, MLB scrubs players & Corona Christmas!",
     "date": "2026-12-02T20:35:17+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Blumenthal's warning about AR-15 case threatens Supreme Court’s independence",
     "date": "2026-12-02T19:42:47+00:00"
-   },
-   {
-    "title": "College Board data breach puts students at risk",
-    "date": "2026-12-02T19:30:50+00:00"
-   },
-   {
-    "title": "Mysterious shakeup hits Radio City Rockettes as 'Christmas Spectacular' director abruptly leaves",
-    "date": "2026-12-02T19:29:44+00:00"
    }
   ]
  }
