@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:30:27.866485+00:00",
+ "updated": "2026-12-02T13:35:28.032728+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq futures drop as investors move out of chip stocks: Live updates",
+    "date": "2026-12-02T13:34:51+00:00"
+   },
+   {
     "title": "CNBC CFO Summit live updates: AI, Washington policy and the 2027 economy",
-    "date": "2026-12-02T13:29:17+00:00"
+    "date": "2026-12-02T13:30:52+00:00"
+   },
+   {
+    "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+    "date": "2026-12-02T13:30:34+00:00"
    },
    {
     "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
@@ -135,20 +143,12 @@
     "date": "2026-12-02T12:58:50+00:00"
    },
    {
-    "title": "Nasdaq futures drop as investors move out of chip stocks: Live updates",
-    "date": "2026-12-02T12:58:00+00:00"
-   },
-   {
     "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
     "date": "2026-12-02T12:37:44+00:00"
    },
    {
     "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
     "date": "2026-12-02T12:30:11+00:00"
-   },
-   {
-    "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
-    "date": "2026-12-02T12:06:01+00:00"
    }
   ],
   "fox": [
