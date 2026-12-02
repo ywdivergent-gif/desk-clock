@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:40:27.601441+00:00",
+ "updated": "2026-12-02T14:45:27.408950+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq slides as Nvidia leads AI stocks lower: Live updates",
+    "date": "2026-12-02T14:43:19+00:00"
+   },
+   {
+    "title": "CNBC CFO Summit live updates: 'AI czar' Jay Clayton speaks on Warren Buffet, Jensen Huang",
+    "date": "2026-12-02T14:41:52+00:00"
+   },
+   {
     "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
     "date": "2026-12-02T14:40:14+00:00"
    },
@@ -115,10 +123,6 @@
     "date": "2026-12-02T14:37:09+00:00"
    },
    {
-    "title": "Nasdaq slides as Nvidia leads AI stocks lower: Live updates",
-    "date": "2026-12-02T14:35:56+00:00"
-   },
-   {
     "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
     "date": "2026-12-02T14:31:01+00:00"
    },
@@ -129,10 +133,6 @@
    {
     "title": "Warren Buffett: 3 investing lessons I learned from covering the 'Oracle of Omaha'",
     "date": "2026-12-02T14:23:15+00:00"
-   },
-   {
-    "title": "CNBC CFO Summit live updates: 'AI czar' Jay Clayton speaks on Warren Buffet, Jensen Huang",
-    "date": "2026-12-02T14:17:00+00:00"
    },
    {
     "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
