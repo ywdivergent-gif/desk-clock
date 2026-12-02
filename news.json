@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:00:36.450805+00:00",
+ "updated": "2026-12-02T21:05:35.397617+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
+    "date": "2026-12-02T21:05:01+00:00"
+   },
+   {
+    "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+    "date": "2026-12-02T21:04:02+00:00"
+   },
+   {
+    "title": "Dow posts longest win streak since May 2025; Nasdaq slips as tech sector falters: Live updates",
+    "date": "2026-12-02T21:02:35+00:00"
+   },
+   {
     "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
     "date": "2026-12-02T20:57:06+00:00"
    },
@@ -117,14 +129,6 @@
    {
     "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
     "date": "2026-12-02T20:37:27+00:00"
-   },
-   {
-    "title": "Dow jumps 400 points, but Nasdaq falls as Nvidia struggles: Live updates",
-    "date": "2026-12-02T20:31:28+00:00"
-   },
-   {
-    "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
-    "date": "2026-12-02T20:26:52+00:00"
    },
    {
     "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
@@ -145,10 +149,6 @@
    {
     "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
     "date": "2026-12-02T20:05:24+00:00"
-   },
-   {
-    "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
-    "date": "2026-12-02T20:02:19+00:00"
    }
   ],
   "fox": [
