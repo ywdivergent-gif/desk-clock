@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:05:36.437235+00:00",
+ "updated": "2026-12-02T18:10:36.168560+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
+    "date": "2026-12-02T18:07:35+00:00"
+   },
+   {
+    "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
+    "date": "2026-12-02T18:06:44+00:00"
+   },
+   {
     "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
     "date": "2026-12-02T18:05:12+00:00"
    },
@@ -123,10 +131,6 @@
     "date": "2026-12-02T17:53:49+00:00"
    },
    {
-    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-    "date": "2026-12-02T17:51:39+00:00"
-   },
-   {
     "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
     "date": "2026-12-02T17:44:52+00:00"
    },
@@ -139,10 +143,6 @@
     "date": "2026-12-02T17:34:55+00:00"
    },
    {
-    "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
-    "date": "2026-12-02T17:26:38+00:00"
-   },
-   {
     "title": "Ford recalls 800,000 U.S. SUVs for carbon monoxide leaks following two deaths",
     "date": "2026-12-02T17:24:28+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "JASON CHAFFETZ: USAID still can’t point to finished work, except censorship",
+    "date": "2026-12-02T18:00:15+00:00"
+   },
    {
     "title": "Conservatives notch another big win in Europe as expert eyes where political winds could shift next",
     "date": "2026-12-02T17:59:25+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Betr Promo Code FOXNEWS: Claim $200 + 4x Free Picks for Tonight's NBA Including Nuggets-76ers",
     "date": "2026-12-02T17:04:11+00:00"
-   },
-   {
-    "title": "MLBPA interim executive director tees off on owners, salary cap as MLB lockout gets underway",
-    "date": "2026-12-02T17:01:22+00:00"
    }
   ]
  }
