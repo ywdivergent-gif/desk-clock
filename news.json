@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:30:36.436987+00:00",
+ "updated": "2026-12-02T18:35:36.752982+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
+    "date": "2026-12-02T18:35:07+00:00"
+   },
+   {
+    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
+    "date": "2026-12-02T18:31:05+00:00"
+   },
+   {
     "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
     "date": "2026-12-02T18:29:44+00:00"
    },
@@ -113,14 +121,6 @@
    {
     "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
     "date": "2026-12-02T18:25:52+00:00"
-   },
-   {
-    "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
-    "date": "2026-12-02T18:25:31+00:00"
-   },
-   {
-    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-    "date": "2026-12-02T18:23:51+00:00"
    },
    {
     "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
