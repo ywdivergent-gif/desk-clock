@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:35:27.673861+00:00",
+ "updated": "2026-12-02T15:40:28.485444+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
-    "date": "2026-12-02T15:34:31+00:00"
+    "title": "CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
+    "date": "2026-12-02T15:40:10+00:00"
    },
    {
     "title": "Jensen Huang makes surprise appearance at Nvidia’s GTC DC after Capitol Hill visit",
-    "date": "2026-12-02T15:33:03+00:00"
-   },
-   {
-    "title": "CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
-    "date": "2026-12-02T15:32:42+00:00"
+    "date": "2026-12-02T15:39:27+00:00"
    },
    {
     "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
-    "date": "2026-12-02T15:29:41+00:00"
+    "date": "2026-12-02T15:38:42+00:00"
+   },
+   {
+    "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
+    "date": "2026-12-02T15:34:31+00:00"
    },
    {
     "title": "Private companies added 76,000 jobs in November, close to expectations",
@@ -135,6 +135,10 @@
     "date": "2026-12-02T14:57:49+00:00"
    },
    {
+    "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+    "date": "2026-12-02T14:53:41+00:00"
+   },
+   {
     "title": "Macy's stock drops despite six straight quarters of comparable sales growth",
     "date": "2026-12-02T14:47:50+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
     "date": "2026-12-02T14:40:14+00:00"
-   },
-   {
-    "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-    "date": "2026-12-02T14:39:48+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Texas mosques torched; group calls for hate crime investigation",
+    "date": "2026-12-02T15:30:57+00:00"
+   },
+   {
+    "title": "Orlando Magic's puzzling road dominance meets Cooper Flagg and the Dallas Mavericks tonight",
+    "date": "2026-12-02T15:30:26+00:00"
+   },
    {
     "title": "Obama-appointed judge hands Chicago victory against Trump in multimillion-dollar fight over DEI, immigration",
     "date": "2026-12-02T15:17:49+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "From a solo trip to a Red Rocks concert, Reddit ranks the best life experiences everyone deserves",
     "date": "2026-12-02T14:08:51+00:00"
-   },
-   {
-    "title": "Former North Carolina football star killed in major car crash in Florida",
-    "date": "2026-12-02T14:08:25+00:00"
-   },
-   {
-    "title": "ESPN's Rece Davis grilled the College Football Playoff committee chair on live TV, and fans loved it",
-    "date": "2026-12-02T13:53:07+00:00"
    }
   ]
  }
