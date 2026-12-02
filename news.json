@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:35:36.532587+00:00",
+ "updated": "2026-12-02T20:40:37.159954+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Dow jumps 400 points, but Nasdaq falls as Nvidia struggles: Live updates",
-    "date": "2026-12-02T20:31:28+00:00"
+    "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
+    "date": "2026-12-02T20:39:49+00:00"
    },
    {
-    "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
-    "date": "2026-12-02T20:28:31+00:00"
+    "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+    "date": "2026-12-02T20:37:27+00:00"
+   },
+   {
+    "title": "Dow jumps 400 points, but Nasdaq falls as Nvidia struggles: Live updates",
+    "date": "2026-12-02T20:31:28+00:00"
    },
    {
     "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
@@ -145,13 +149,13 @@
    {
     "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
     "date": "2026-12-02T20:02:19+00:00"
-   },
-   {
-    "title": "Google to invest $17 billion in new Georgia data center campus",
-    "date": "2026-12-02T19:58:50+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "CBS's Jenny Dell dumps out sassy content vouching for one Big Ten team, MLB scrubs players & Corona Christmas!",
+    "date": "2026-12-02T20:35:17+00:00"
+   },
    {
     "title": "NBA best bets for Wednesday, Dec 2: Hornets vs Celtics, Magic vs Mavericks and more",
     "date": "2026-12-02T20:30:07+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Mysterious shakeup hits Radio City Rockettes as 'Christmas Spectacular' director abruptly leaves",
     "date": "2026-12-02T19:29:44+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Brooklyn prosecutors seek adult charges for teen in Thanksgiving assault that left chef in coma",
-    "date": "2026-12-02T19:22:01+00:00"
    }
   ]
  }
