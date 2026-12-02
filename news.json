@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:45:09.310261+00:00",
+ "updated": "2026-12-02T00:50:08.720026+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+    "date": "2026-12-02T00:47:36+00:00"
+   },
+   {
     "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
     "date": "2026-12-02T00:42:10+00:00"
    },
@@ -117,6 +121,10 @@
    {
     "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
     "date": "2026-12-01T23:49:38+00:00"
+   },
+   {
+    "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
+    "date": "2026-12-01T23:14:34+00:00"
    },
    {
     "title": "House passes BAAJA permitting bill sought by energy, tech sectors",
@@ -141,14 +149,6 @@
    {
     "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
     "date": "2026-12-01T21:33:05+00:00"
-   },
-   {
-    "title": "Want a Southwest Companion Pass for 2027? This deadline is less than two weeks away",
-    "date": "2026-12-01T20:59:50+00:00"
-   },
-   {
-    "title": "Trump’s immigration crackdown is slowing the economy and shrinking the population, report says",
-    "date": "2026-12-01T19:57:38+00:00"
    }
   ],
   "fox": [
