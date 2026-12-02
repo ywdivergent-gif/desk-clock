@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:25:08.753230+00:00",
+ "updated": "2026-12-02T02:30:08.459679+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,15 +104,15 @@
   "cnbc": [
    {
     "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-    "date": "2026-12-02T02:24:53+00:00"
+    "date": "2026-12-02T02:29:55+00:00"
+   },
+   {
+    "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+    "date": "2026-12-02T02:28:42+00:00"
    },
    {
     "title": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
     "date": "2026-12-02T01:36:08+00:00"
-   },
-   {
-    "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
-    "date": "2026-12-02T01:25:07+00:00"
    },
    {
     "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Christmas markets and holiday crowds could be terror targets across Europe, UK officials warn",
+    "date": "2026-12-02T02:21:39+00:00"
+   },
    {
     "title": "CA Dem running for US Senate uses profanity against councilwoman, county party chair",
     "date": "2026-12-02T02:00:38+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "College Football Playoff Rankings: Alabama's hopes crushed as expected, championship weekend has implications",
     "date": "2026-12-02T00:43:40+00:00"
-   },
-   {
-    "title": "Colorado State football coach Jim Mora fired for cause one day after being placed on administrative leave",
-    "date": "2026-12-02T00:41:32+00:00"
    }
   ]
  }
