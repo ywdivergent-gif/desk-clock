@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:05:09.037439+00:00",
+ "updated": "2026-12-02T01:10:08.616386+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Warren Buffett was the best investor in history. He taught us all the wonders of the stock market",
+    "date": "2026-12-02T01:08:02+00:00"
+   },
+   {
     "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
     "date": "2026-12-02T01:01:56+00:00"
    },
@@ -145,13 +149,29 @@
    {
     "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
     "date": "2026-12-01T22:08:58+00:00"
-   },
-   {
-    "title": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
-    "date": "2026-12-01T21:55:56+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Having a sibling with one type of tumor doubles your cancer risk, study finds",
+    "date": "2026-12-02T01:03:11+00:00"
+   },
+   {
+    "title": "Joe Rogan says he's done with interviewing politicians, 'comes with too much baggage'",
+    "date": "2026-12-02T00:59:43+00:00"
+   },
+   {
+    "title": "Barefoot Maryland woman lands in handcuffs after viral ‘rancid turkey’ tirade at linemen",
+    "date": "2026-12-02T00:59:18+00:00"
+   },
+   {
+    "title": "Husband defends drinking Mai Tais in first class while wife and kids sit in economy",
+    "date": "2026-12-02T00:58:46+00:00"
+   },
+   {
+    "title": "AOC acknowledges voters want 'generational change' after Schumer beats back leadership challenge",
+    "date": "2026-12-02T00:55:19+00:00"
+   },
    {
     "title": "College Football Playoff Rankings: Alabama's hopes crushed as expected, championship weekend has implications",
     "date": "2026-12-02T00:43:40+00:00"
@@ -179,26 +199,6 @@
    {
     "title": "Armenia pitches new Trump trade route to Iran as 'opportunity' amid war: 'They trust us'",
     "date": "2026-12-02T00:16:54+00:00"
-   },
-   {
-    "title": "Bucs cheerleaders flush Monday Night Football loss and toss out the record books for 'Creamsicle Week'",
-    "date": "2026-12-02T00:08:09+00:00"
-   },
-   {
-    "title": "F1 champ Max Verstappen reportedly gearing up for appearance in legendary endurance race",
-    "date": "2026-12-01T23:50:11+00:00"
-   },
-   {
-    "title": "Steelers star Cameron Heyward says the team has a 'lot of love' for Aaron Rodgers after his release",
-    "date": "2026-12-01T23:44:56+00:00"
-   },
-   {
-    "title": "Soviet-born California mom fights school rule that could expel 4th graders over pronouns",
-    "date": "2026-12-01T23:44:21+00:00"
-   },
-   {
-    "title": "Blue Jays strengthen their bullpen by signing reliever Adrian Morejon and his wife Melany",
-    "date": "2026-12-01T23:31:11+00:00"
    }
   ]
  }
