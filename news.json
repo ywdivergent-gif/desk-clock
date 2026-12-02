@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:55:36.235178+00:00",
+ "updated": "2026-12-02T18:00:36.909315+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+    "date": "2026-12-02T17:59:39+00:00"
+   },
+   {
     "title": "Picky shoppers mean only some retail stocks will benefit from higher holiday spending",
     "date": "2026-12-02T17:54:59+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
     "date": "2026-12-02T17:11:27+00:00"
-   },
-   {
-    "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
-    "date": "2026-12-02T17:02:44+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Jalen Brewster, nation's top-ranked recruit, sticks with Texas Tech despite late push from LSU",
+    "date": "2026-12-02T17:46:55+00:00"
+   },
    {
     "title": "Why Jensen Huang is back on the Hill after 12-hour grilling as Dems seek expanding probe to Trump's circle",
     "date": "2026-12-02T17:44:37+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS: Get up to $1000 in FanCash for Nuggets vs 76ers, Any Other Game",
     "date": "2026-12-02T16:55:13+00:00"
-   },
-   {
-    "title": "Ex-Mets star Keith Hernandez warns 'both sides are going to lose' as MLB lockout commences",
-    "date": "2026-12-02T16:53:11+00:00"
    }
   ]
  }
