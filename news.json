@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T16:45:27.848745+00:00",
+ "updated": "2026-12-02T16:50:27.372518+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בגוש איזנקוט בוחנים להקים ממשלה - ולצאת לבחירות | פרסום ראשון",
+    "date": "2026-12-02T16:48:07+00:00"
+   },
    {
     "title": "הכוננות בצה\"ל גבוהה, אבל בארה\"ב יותר: מאחורי הקלעים של המתיחות עם איראן",
     "date": "2026-12-02T16:31:11+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "האתגרים של התחבורה הציבורית - והפתרונות: \"יש פה הזנחה של שנים\"",
     "date": "2026-12-02T12:24:42+00:00"
-   },
-   {
-    "title": "\"בגלל מזג האוויר הסוער\": עיריית תל אביב תפנה את מיצב ההנצחה בכיכר דיזנגוף",
-    "date": "2026-12-02T12:13:02+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+    "date": "2026-12-02T16:48:08+00:00"
+   },
+   {
+    "title": "Ford recalls 800,000 U.S. SUVs for carbon monoxide leaks following two deaths",
+    "date": "2026-12-02T16:48:02+00:00"
+   },
+   {
     "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
     "date": "2026-12-02T16:42:33+00:00"
    },
@@ -135,20 +143,12 @@
     "date": "2026-12-02T16:11:25+00:00"
    },
    {
-    "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-    "date": "2026-12-02T15:53:38+00:00"
-   },
-   {
     "title": "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
     "date": "2026-12-02T15:44:05+00:00"
    },
    {
     "title": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
     "date": "2026-12-02T15:40:20+00:00"
-   },
-   {
-    "title": "Private companies added 76,000 jobs in November, close to expectations",
-    "date": "2026-12-02T15:25:52+00:00"
    }
   ],
   "fox": [
