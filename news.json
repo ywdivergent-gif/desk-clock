@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:50:35.480174+00:00",
+ "updated": "2026-12-02T21:55:35.422542+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Wednesday: Macy's, Newell Brands, Rocket Companies, Gitlab & more",
-    "date": "2026-12-02T21:48:34+00:00"
+    "title": "Stocks making the biggest moves after hours: Salesforce, Five Below, American Eagle, Netskope & more",
+    "date": "2026-12-02T21:52:35+00:00"
    },
    {
     "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Fox News crushes broadcast networks on YouTube in November with double-digit growth over last year",
+    "date": "2026-12-02T21:44:44+00:00"
+   },
+   {
     "title": "Alabama football recruit's National Signing Day theatrics spark social media backlash",
     "date": "2026-12-02T21:38:20+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Supreme Court seemingly divided on striking down state and local bans on AR-15s",
     "date": "2026-12-02T20:13:39+00:00"
-   },
-   {
-    "title": "NFL Thanksgiving ratings illustrate yet again Americans reject streaming sports",
-    "date": "2026-12-02T20:08:17+00:00"
    }
   ]
  }
