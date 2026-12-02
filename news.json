@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:25:28.041289+00:00",
+ "updated": "2026-12-02T14:30:28.215673+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+    "date": "2026-12-02T14:27:38+00:00"
+   },
+   {
     "title": "Want to earn up to 90,000 points toward a Southwest Companion Pass? The deadline is less than two weeks away",
     "date": "2026-12-02T14:24:23+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
     "date": "2026-12-02T13:30:34+00:00"
-   },
-   {
-    "title": "This Rubbermaid container maker is outperforming. RBC says shares will double anyway",
-    "date": "2026-12-02T13:25:06+00:00"
    }
   ],
   "fox": [
