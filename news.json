@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:40:27.581576+00:00",
+ "updated": "2026-12-02T12:45:27.376693+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq futures drop as investors move out of chip stocks: Live updates",
+    "date": "2026-12-02T12:44:48+00:00"
+   },
+   {
     "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
     "date": "2026-12-02T12:37:44+00:00"
    },
@@ -137,10 +141,6 @@
    {
     "title": "Buffett’s death mourned by business world: ‘We lost a legend’: Live updates",
     "date": "2026-12-02T10:38:22+00:00"
-   },
-   {
-    "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
-    "date": "2026-12-02T10:34:31+00:00"
    },
    {
     "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
