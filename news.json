@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:00:18.662384+00:00",
+ "updated": "2026-12-02T12:05:27.375712+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
+    "date": "2026-12-02T12:00:01+00:00"
+   },
+   {
     "title": "Macy's posts sixth straight quarter of comparable sales growth",
     "date": "2026-12-02T11:59:12+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
     "date": "2026-12-02T04:20:11+00:00"
-   },
-   {
-    "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-    "date": "2026-12-02T03:32:08+00:00"
    }
   ],
   "fox": [
