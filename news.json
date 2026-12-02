@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:00:27.664396+00:00",
+ "updated": "2026-12-02T16:05:27.334877+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
-    "date": "2026-12-02T16:00:07+00:00"
-   },
-   {
     "title": "Jensen Huang makes surprise appearance at Nvidia’s GTC DC after Capitol Hill visit",
-    "date": "2026-12-02T15:58:54+00:00"
+    "date": "2026-12-02T16:03:28+00:00"
    },
    {
     "title": "CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
-    "date": "2026-12-02T15:58:54+00:00"
+    "date": "2026-12-02T16:02:35+00:00"
+   },
+   {
+    "title": "Here's why apartment rents heated up during the slowest month of the year",
+    "date": "2026-12-02T16:00:48+00:00"
+   },
+   {
+    "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
+    "date": "2026-12-02T16:00:07+00:00"
    },
    {
     "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
@@ -143,15 +147,15 @@
     "date": "2026-12-02T14:57:49+00:00"
    },
    {
-    "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-    "date": "2026-12-02T14:53:41+00:00"
-   },
-   {
     "title": "Macy's stock drops despite six straight quarters of comparable sales growth",
     "date": "2026-12-02T14:47:50+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "'Biggest priority’ for Minneapolis city councilman is restoring illegal aliens' taxpayer-funded healthcare",
+    "date": "2026-12-02T15:55:25+00:00"
+   },
    {
     "title": "St. Louis Blues look to exploit Pittsburgh Penguins' road struggles behind Joel Hoffer's goaltending",
     "date": "2026-12-02T15:42:48+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Anthropic architect admits 'unfair' guiding principle as comments resurface on heels of IPO, model delay",
     "date": "2026-12-02T14:40:25+00:00"
-   },
-   {
-    "title": "'Landman' season 3 production set to pause through the rest of 2026 with filming extending into 2027",
-    "date": "2026-12-02T14:17:09+00:00"
    }
   ]
  }
