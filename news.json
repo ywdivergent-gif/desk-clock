@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:55:09.002318+00:00",
+ "updated": "2026-12-02T01:00:08.762830+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-    "date": "2026-12-02T00:51:35+00:00"
+    "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+    "date": "2026-12-02T00:58:26+00:00"
    },
    {
-    "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-    "date": "2026-12-02T00:47:36+00:00"
+    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+    "date": "2026-12-02T00:51:35+00:00"
    },
    {
     "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "College Football Playoff Rankings: Alabama's hopes crushed as expected, championship weekend has implications",
+    "date": "2026-12-02T00:43:40+00:00"
+   },
+   {
     "title": "Colorado State football coach Jim Mora fired for cause one day after being placed on administrative leave",
     "date": "2026-12-02T00:41:32+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Blue Jays strengthen their bullpen by signing reliever Adrian Morejon and his wife Melany",
     "date": "2026-12-01T23:31:11+00:00"
-   },
-   {
-    "title": "UCLA reportedly inks head coach Bob Chesney to 6-year extension worth nearly $11 million annually",
-    "date": "2026-12-01T23:28:01+00:00"
    }
   ]
  }
