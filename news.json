@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:55:36.890487+00:00",
+ "updated": "2026-12-02T19:00:36.301590+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+    "date": "2026-12-02T18:59:13+00:00"
+   },
+   {
+    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
+    "date": "2026-12-02T18:58:16+00:00"
+   },
+   {
     "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
     "date": "2026-12-02T18:52:36+00:00"
    },
    {
     "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
     "date": "2026-12-02T18:50:53+00:00"
-   },
-   {
-    "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-    "date": "2026-12-02T18:48:41+00:00"
-   },
-   {
-    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-    "date": "2026-12-02T18:31:05+00:00"
    },
    {
     "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
@@ -135,6 +135,10 @@
     "date": "2026-12-02T18:15:59+00:00"
    },
    {
+    "title": "The 'VIX' just did something it hasn't done in 40 years",
+    "date": "2026-12-02T18:09:20+00:00"
+   },
+   {
     "title": "Mike Khouw: This pandemic darling looks poised for a comeback.",
     "date": "2026-12-02T18:05:59+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Stocks making the biggest moves Wednesday: Macy's, Newell Brands, Rocket Companies, Gitlab & more",
     "date": "2026-12-02T17:53:49+00:00"
-   },
-   {
-    "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
-    "date": "2026-12-02T17:39:37+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Jewish communities prepare for public Hanukkah celebrations as annual security spending tops $1 billion",
+    "date": "2026-12-02T18:53:09+00:00"
+   },
    {
     "title": "John Wayne's son 'disappointed' after Orange County votes to strip actor's name from airport",
     "date": "2026-12-02T18:39:05+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Why Jensen Huang is back on the Hill after 12-hour grilling as Dems seek expanding probe to Trump's circle",
     "date": "2026-12-02T17:44:37+00:00"
-   },
-   {
-    "title": "All Elite Wrestling intriguingly sets date for Revolution pay-per-view at NFL stadium",
-    "date": "2026-12-02T17:44:17+00:00"
    }
   ]
  }
