@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T04:10:08.834079+00:00",
+ "updated": "2026-12-02T04:15:08.839275+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Warren Buffett bet on Japan when few others would. It became a $20 billion triumph",
+    "date": "2026-12-02T04:13:55+00:00"
+   },
+   {
+    "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+    "date": "2026-12-02T04:12:42+00:00"
+   },
+   {
     "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
     "date": "2026-12-02T03:32:08+00:00"
    },
@@ -123,10 +131,6 @@
     "date": "2026-12-02T01:10:27+00:00"
    },
    {
-    "title": "Warren Buffett was the best investor in history. He taught us all the wonders of the stock market",
-    "date": "2026-12-02T01:08:02+00:00"
-   },
-   {
     "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
     "date": "2026-12-02T00:42:10+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Stocks making the biggest moves Tuesday: Rocket Companies, Okta, MongoDB, Marvell, Asana & more",
     "date": "2026-12-01T22:23:53+00:00"
-   },
-   {
-    "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
-    "date": "2026-12-01T22:08:58+00:00"
    }
   ],
   "fox": [
