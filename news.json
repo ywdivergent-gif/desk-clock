@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:05:28.085400+00:00",
+ "updated": "2026-12-02T14:10:27.782707+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "CNBC CFO Summit live updates: 'AI czar' Jay Clayton speaks in Washington",
+    "date": "2026-12-02T14:05:43+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: Marvell Technology, Okta, Asana, Astera Labs & more",
     "date": "2026-12-02T14:01:59+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Private companies added 76,000 jobs in November, close to expectations",
     "date": "2026-12-02T13:53:43+00:00"
-   },
-   {
-    "title": "CNBC CFO Summit live updates: 'AI czar' Jay Clayton speaks in Washington",
-    "date": "2026-12-02T13:51:26+00:00"
    },
    {
     "title": "Macy's posts sixth straight quarter of comparable sales growth",
