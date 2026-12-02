@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T22:40:35.209020+00:00",
+ "updated": "2026-12-02T22:45:35.163121+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לקראת כמויות גשם משמעותיות במישור החוף: התחזית לערב חנוכה - והמכ\"ם",
+    "date": "2026-12-02T22:41:27+00:00"
+   },
    {
     "title": "התשובה של הרשימה המשותפת - וזעם משפחות 7/10 | התגובות להצהרת בנט",
     "date": "2026-12-02T22:31:39+00:00"
@@ -33,10 +37,6 @@
    {
     "title": "תדהמה במשטרה: זוכה פעמיים מאונס קשישה - ונעצר בחשד לתקיפה נוספת",
     "date": "2026-12-02T21:31:09+00:00"
-   },
-   {
-    "title": "לקראת כמויות גשם משמעותיות במישור החוף: התחזית לערב חנוכה - והמכ\"ם",
-    "date": "2026-12-02T20:26:50+00:00"
    },
    {
     "title": "ההיסטוריון פרופ' משה צימרמן הלך לעולמו בגיל 82",
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+    "date": "2026-12-02T22:44:38+00:00"
+   },
+   {
+    "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+    "date": "2026-12-02T22:41:51+00:00"
+   },
+   {
     "title": "2026 CNBC CFO Summit takeaways: The outlook for AI, the economy and U.S. policy",
     "date": "2026-12-02T22:37:04+00:00"
    },
@@ -131,10 +139,6 @@
     "date": "2026-12-02T21:20:04+00:00"
    },
    {
-    "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-    "date": "2026-12-02T21:12:07+00:00"
-   },
-   {
     "title": "Dow posts longest win streak since May 2025; Nasdaq slips as tech sector falters: Live updates",
     "date": "2026-12-02T21:10:46+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Why Boeing is rising again — and what could drive its next leg higher",
     "date": "2026-12-02T21:04:05+00:00"
-   },
-   {
-    "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-    "date": "2026-12-02T21:04:02+00:00"
    }
   ],
   "fox": [
