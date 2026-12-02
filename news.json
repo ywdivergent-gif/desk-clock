@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T08:10:18.715401+00:00",
+ "updated": "2026-12-02T08:15:19.067733+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
+    "date": "2026-12-02T08:10:11+00:00"
+   },
+   {
     "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
     "date": "2026-12-02T08:07:40+00:00"
    },
@@ -137,10 +141,6 @@
    {
     "title": "Remembering the life and legacy of billionaire investor Warren Buffett",
     "date": "2026-12-02T02:29:47+00:00"
-   },
-   {
-    "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
-    "date": "2026-12-02T01:15:17+00:00"
    },
    {
     "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
