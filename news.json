@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T20:25:36.247811+00:00",
+ "updated": "2026-12-02T20:30:37.018855+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לקראת כמויות גשם משמעותיות במישור החוף: התחזית לערב חנוכה - והמכ\"ם",
+    "date": "2026-12-02T20:26:50+00:00"
+   },
    {
     "title": "ההיסטוריון פרופ' משה צימרמן הלך לעולמו בגיל 82",
     "date": "2026-12-02T19:58:43+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"גם את זה לוקחים לנו\": הפרידה הכואבת של המשפחות השכולות ממיצב ההנצחה",
     "date": "2026-12-02T16:21:44+00:00"
-   },
-   {
-    "title": "שעות אחרי שהמאחז פונה, שבו אליו המתנחלים - כל החשודים שוחררו | תיעוד",
-    "date": "2026-12-02T15:43:40+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
+    "date": "2026-12-02T20:28:31+00:00"
+   },
+   {
+    "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
+    "date": "2026-12-02T20:26:52+00:00"
+   },
+   {
     "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-    "date": "2026-12-02T20:25:19+00:00"
+    "date": "2026-12-02T20:25:32+00:00"
    },
    {
     "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
     "date": "2026-12-02T20:24:33+00:00"
-   },
-   {
-    "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
-    "date": "2026-12-02T20:24:03+00:00"
    },
    {
     "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
@@ -145,10 +149,6 @@
    {
     "title": "Google to invest $17 billion in new Georgia data center campus",
     "date": "2026-12-02T19:58:50+00:00"
-   },
-   {
-    "title": "Anthropic gives the encryption industry a scare. What investors need to know",
-    "date": "2026-12-02T19:35:11+00:00"
    }
   ],
   "fox": [
