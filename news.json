@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:15:28.035019+00:00",
+ "updated": "2026-12-02T14:20:27.671889+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "CNBC CFO Summit live updates: 'AI czar' Jay Clayton speaks on Warren Buffet, Jensen Huang",
-    "date": "2026-12-02T14:14:28+00:00"
+    "date": "2026-12-02T14:17:00+00:00"
    },
    {
     "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Kirk Herbstreit’s tearful George Floyd video resurfaces as Bama misses CFB playoff, Warren's arrest & Kiana!",
+    "date": "2026-12-02T14:14:14+00:00"
+   },
+   {
     "title": "From a solo trip to a Red Rocks concert, Reddit ranks the best life experiences everyone deserves",
     "date": "2026-12-02T14:08:51+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Frito-Lay employee, 25, dies from traumatic injury at California factory as investigation begins",
     "date": "2026-12-02T13:00:00+00:00"
-   },
-   {
-    "title": "MLB legend Roger Clemens urges owners, players to avoid a long lockout: 'We don't want to stop it'",
-    "date": "2026-12-02T12:32:22+00:00"
    }
   ]
  }
