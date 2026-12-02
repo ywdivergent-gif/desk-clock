@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T11:50:18.917148+00:00",
+ "updated": "2026-12-02T11:55:19.020874+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "זה טראגי אם חוק הגיוס ימנע הקמת ממשלה",
+    "date": "2026-12-02T11:49:47+00:00"
+   },
    {
     "title": "ראש בראש על תיק החינוך - וה\"פירורים\" שנותרו לבכירי המפלגה של איזנקוט",
     "date": "2026-12-02T11:27:52+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אשדוד עקפה את ת\"א: שיאניות הגשם, התיעודים, המכ\"ם והתחזית להמשך",
     "date": "2026-12-02T09:11:08+00:00"
-   },
-   {
-    "title": "האזהרה החריפה: \"נהגי אוטובוס הם לא שק אגרוף. בפעם הבאה נסגור את המדינה\"",
-    "date": "2026-12-02T09:06:37+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Washington Democrats push kids to skip school over bogus girls' sports genital exam claim | Matt Calkins",
+    "date": "2026-12-02T11:47:04+00:00"
+   },
+   {
     "title": "SOUND OFF: Should MLB have a salary cap and salary floor?",
     "date": "2026-12-02T11:37:58+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Beagle sniffing out threats to America's food supply intercepts nearly 15,000 pounds of agricultural products",
     "date": "2026-12-02T06:01:18+00:00"
-   },
-   {
-    "title": "Origins of Kirk Cousins' Georgia pound cake gift from Falcons staff revealed after Vikings win",
-    "date": "2026-12-02T04:25:08+00:00"
    }
   ]
  }
