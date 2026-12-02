@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T11:30:19.263127+00:00",
+ "updated": "2026-12-02T11:35:19.026242+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+    "date": "2026-12-02T11:34:16+00:00"
+   },
+   {
     "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
     "date": "2026-12-02T11:17:47+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
     "date": "2026-12-02T10:34:31+00:00"
-   },
-   {
-    "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-    "date": "2026-12-02T10:11:12+00:00"
    },
    {
     "title": "North Korea vows to make China ties top foreign policy priority in historic meeting",
