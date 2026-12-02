@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T21:30:35.193169+00:00",
+ "updated": "2026-12-02T21:35:36.242764+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בנט הכניס מקל בגלגלים, איזנקוט משדר עסקים כרגיל: \"סבלנות, השינוי בדרך\"",
+    "date": "2026-12-02T21:28:20+00:00"
+   },
    {
     "title": "התשובה של הרשימה המשותפת - וזעם משפחות 7/10 | התגובות להצהרת בנט",
     "date": "2026-12-02T20:41:06+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הכוננות בצה\"ל גבוהה, אבל בארה\"ב יותר: מאחורי הקלעים של המתיחות עם איראן",
     "date": "2026-12-02T16:31:11+00:00"
-   },
-   {
-    "title": "בדרך לנשק אמריקני בסוריה? טראמפ אישר לדמשק לקבל סיוע צבאי",
-    "date": "2026-12-02T16:26:56+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
+    "date": "2026-12-02T21:31:49+00:00"
+   },
+   {
     "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
     "date": "2026-12-02T21:28:43+00:00"
    },
@@ -129,10 +133,6 @@
    {
     "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
     "date": "2026-12-02T21:04:02+00:00"
-   },
-   {
-    "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
-    "date": "2026-12-02T20:57:06+00:00"
    },
    {
     "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
