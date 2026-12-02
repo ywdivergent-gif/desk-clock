@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T19:00:36.301590+00:00",
+ "updated": "2026-12-02T19:05:36.960440+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-    "date": "2026-12-02T18:59:13+00:00"
+    "date": "2026-12-02T19:05:20+00:00"
    },
    {
     "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
@@ -117,6 +117,10 @@
    {
     "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
     "date": "2026-12-02T18:50:53+00:00"
+   },
+   {
+    "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+    "date": "2026-12-02T18:46:30+00:00"
    },
    {
     "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
@@ -145,10 +149,6 @@
    {
     "title": "Picky shoppers mean only some retail stocks will benefit from higher holiday spending",
     "date": "2026-12-02T17:54:59+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Macy's, Newell Brands, Rocket Companies, Gitlab & more",
-    "date": "2026-12-02T17:53:49+00:00"
    }
   ],
   "fox": [
