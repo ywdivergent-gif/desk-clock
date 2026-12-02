@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:15:35.224767+00:00",
+ "updated": "2026-12-02T23:20:35.609541+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-    "date": "2026-12-02T23:09:21+00:00"
+    "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+    "date": "2026-12-02T23:16:08+00:00"
    },
    {
-    "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
-    "date": "2026-12-02T23:01:25+00:00"
+    "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+    "date": "2026-12-02T23:09:21+00:00"
    },
    {
     "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Vanessa Trump, Kai Trump show out to support Tiger Woods as he returns to competitive golf",
+    "date": "2026-12-02T23:06:56+00:00"
+   },
+   {
     "title": "Jessica Alba flaunts toned figure in barely-there bikini during winter beach vacation",
     "date": "2026-12-02T23:03:38+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Vance's role in Huang reinstatement detailed by Dems as Nvidia's $25M ballroom 'gift' draws scrutiny",
     "date": "2026-12-02T22:05:15+00:00"
-   },
-   {
-    "title": "Cardinals are preparing their fifth different quarterback in six weeks to start as carousel keeps spinning",
-    "date": "2026-12-02T22:04:36+00:00"
    }
   ]
  }
