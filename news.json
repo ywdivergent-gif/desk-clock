@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:45:28.070859+00:00",
+ "updated": "2026-12-02T17:50:36.565277+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves midday: Macy's, Newell Brands, Rocket Companies, Gitlab & more",
+    "date": "2026-12-02T17:45:42+00:00"
+   },
+   {
     "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
     "date": "2026-12-02T17:44:52+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
     "date": "2026-12-02T17:35:12+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Marvell Technology, Okta, Asana, Astera Labs & more",
-    "date": "2026-12-02T17:34:04+00:00"
    },
    {
     "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Why Jensen Huang is back on the Hill after 12-hour grilling as Dems seek expanding probe to Trump's circle",
+    "date": "2026-12-02T17:44:37+00:00"
+   },
+   {
+    "title": "All Elite Wrestling intriguingly sets date for Revolution pay-per-view at NFL stadium",
+    "date": "2026-12-02T17:44:17+00:00"
+   },
    {
     "title": "Newfound votes flip Ohio state House election result from Republican to Democrat",
     "date": "2026-12-02T17:30:11+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Ex-Mets star Keith Hernandez warns 'both sides are going to lose' as MLB lockout commences",
     "date": "2026-12-02T16:53:11+00:00"
-   },
-   {
-    "title": "American tourist disappears on solo trip to French Riviera, misses flight home as family searches for answers",
-    "date": "2026-12-02T16:28:30+00:00"
-   },
-   {
-    "title": "Owner Jerry Jones gives Cowboys' coach Brian Schottenheimer weak endorsement that keeps him on job – for now",
-    "date": "2026-12-02T16:25:11+00:00"
    }
   ]
  }
