@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:55:27.657722+00:00",
+ "updated": "2026-12-02T17:00:28.299883+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,15 +104,15 @@
   "cnbc": [
    {
     "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-    "date": "2026-12-02T16:55:04+00:00"
-   },
-   {
-    "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
-    "date": "2026-12-02T16:54:15+00:00"
+    "date": "2026-12-02T16:58:12+00:00"
    },
    {
     "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-    "date": "2026-12-02T16:54:11+00:00"
+    "date": "2026-12-02T16:56:56+00:00"
+   },
+   {
+    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
+    "date": "2026-12-02T16:55:46+00:00"
    },
    {
     "title": "Commerce Sec. Lutnick will sit for ‘transcribed interview’ before Senate banking on Dec. 17",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Ex-Mets star Keith Hernandez warns 'both sides are going to lose' as MLB lockout commences",
+    "date": "2026-12-02T16:53:11+00:00"
+   },
    {
     "title": "American tourist disappears on solo trip to French Riviera, misses flight home as family searches for answers",
     "date": "2026-12-02T16:28:30+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Orlando Magic's puzzling road dominance meets Cooper Flagg and the Dallas Mavericks tonight",
     "date": "2026-12-02T15:30:26+00:00"
-   },
-   {
-    "title": "Obama-appointed judge hands Chicago victory against Trump in multimillion-dollar fight over DEI, immigration",
-    "date": "2026-12-02T15:17:49+00:00"
    }
   ]
  }
