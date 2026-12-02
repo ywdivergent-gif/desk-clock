@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T19:30:35.988539+00:00",
+ "updated": "2026-12-02T19:35:37.142951+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "בנט יודיע: לא אסכים לממשלה שנשענת על המשותפת | ישיר",
+    "title": "בנט סוגר את הדלת על ממשלת מיעוט בתמיכת המשותפת, אך לא את רע\"מ: \"יש גבול\"",
     "date": "2026-12-02T19:20:20+00:00"
    },
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Anthropic gives the encryption industry a scare. What investors need to know",
-    "date": "2026-12-02T19:24:28+00:00"
+    "date": "2026-12-02T19:35:11+00:00"
+   },
+   {
+    "title": "I’m uncomfortable with this market. Three stocks that can weather the turmoil",
+    "date": "2026-12-02T19:29:56+00:00"
    },
    {
     "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
@@ -145,13 +149,13 @@
    {
     "title": "Here's why apartment rents heated up during the slowest month of the year",
     "date": "2026-12-02T18:28:27+00:00"
-   },
-   {
-    "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-    "date": "2026-12-02T18:25:52+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Mysterious shakeup hits Radio City Rockettes as 'Christmas Spectacular' director abruptly leaves",
+    "date": "2026-12-02T19:29:44+00:00"
+   },
    {
     "title": "MICHAEL RUIZ: Brooklyn prosecutors seek adult charges for teen in Thanksgiving assault that left chef in coma",
     "date": "2026-12-02T19:22:01+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "JASON CHAFFETZ: USAID still can’t point to finished work, except censorship",
     "date": "2026-12-02T18:00:15+00:00"
-   },
-   {
-    "title": "Conservatives notch another big win in Europe as expert eyes where political winds could shift next",
-    "date": "2026-12-02T17:59:25+00:00"
    }
   ]
  }
