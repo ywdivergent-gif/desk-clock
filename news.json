@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:05:28.083381+00:00",
+ "updated": "2026-12-02T15:10:27.490976+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,15 @@
   "cnbc": [
    {
     "title": "Dow jumps 400 points, but Nasdaq falls as Nvidia struggles: Live updates",
-    "date": "2026-12-02T15:02:51+00:00"
+    "date": "2026-12-02T15:09:55+00:00"
+   },
+   {
+    "title": "BlackRock unveils hybrid ETFs to expand access to private markets",
+    "date": "2026-12-02T15:07:06+00:00"
+   },
+   {
+    "title": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
+    "date": "2026-12-02T15:05:58+00:00"
    },
    {
     "title": "Ford recalls 704,000 U.S. SUVs for carbon monoxide leaks following two deaths",
@@ -141,17 +149,17 @@
    {
     "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
     "date": "2026-12-02T14:31:01+00:00"
-   },
-   {
-    "title": "Want to earn up to 90,000 points toward a Southwest Companion Pass? The deadline is less than two weeks away",
-    "date": "2026-12-02T14:24:23+00:00"
-   },
-   {
-    "title": "Warren Buffett: 3 investing lessons I learned from covering the 'Oracle of Omaha'",
-    "date": "2026-12-02T14:23:15+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "John Wayne Bobbitt threatens legal action over series starring Patrick Schwarzenegger: ‘It’s a smear campaign’",
+    "date": "2026-12-02T15:00:56+00:00"
+   },
+   {
+    "title": "Hasan Piker says right-wing figures 'even like Charlie Kirk' have 'normalized' violence",
+    "date": "2026-12-02T15:00:55+00:00"
+   },
    {
     "title": "UK faces backlash over powers to seize vacant private homes to house migrants",
     "date": "2026-12-02T14:56:09+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Bryson DeChambeau interview interrupted by a baboon rushing his manager at Nedbank Challenge in South Africa",
     "date": "2026-12-02T13:39:50+00:00"
-   },
-   {
-    "title": "State lawmaker reveals how Haloti Ngata honored his mother’s legacy before his death at 42",
-    "date": "2026-12-02T13:32:55+00:00"
-   },
-   {
-    "title": "Florida cop killer has no last words in execution delayed by late court action",
-    "date": "2026-12-02T13:31:16+00:00"
    }
   ]
  }
