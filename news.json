@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T10:50:19.207356+00:00",
+ "updated": "2026-12-02T10:55:19.006280+00:00",
  "feeds": {
   "ynet": [
    {
@@ -27,7 +27,7 @@
     "date": "2026-12-02T09:06:37+00:00"
    },
    {
-    "title": "ללא מועמדים אחרים: הכנסת מצביעה על מינוי אלרון למבקר המדינה",
+    "title": "ללא מועמדים אחרים: השופט בדימוס אלרון נבחר למבקר המדינה",
     "date": "2026-12-02T09:05:54+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+    "date": "2026-12-02T10:49:20+00:00"
+   },
+   {
     "title": "Buffett’s death mourned by business world: ‘We lost a legend’: Live updates",
     "date": "2026-12-02T10:38:22+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Warren Buffett was the best investor in history. He taught us all the wonders of the stock market",
     "date": "2026-12-02T01:08:02+00:00"
-   },
-   {
-    "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
-    "date": "2026-12-02T00:42:10+00:00"
    }
   ],
   "fox": [
