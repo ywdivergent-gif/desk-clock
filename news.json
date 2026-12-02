@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:10:35.335194+00:00",
+ "updated": "2026-12-02T21:15:36.358652+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+    "date": "2026-12-02T21:12:07+00:00"
+   },
+   {
     "title": "Dow posts longest win streak since May 2025; Nasdaq slips as tech sector falters: Live updates",
-    "date": "2026-12-02T21:10:13+00:00"
+    "date": "2026-12-02T21:10:46+00:00"
    },
    {
     "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
@@ -145,13 +149,13 @@
    {
     "title": "Sandisk has fallen hard. Here's why I'm betting on a bounce",
     "date": "2026-12-02T20:06:40+00:00"
-   },
-   {
-    "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
-    "date": "2026-12-02T20:05:24+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "FAA settles lawsuit claiming agency discriminated against air traffic controller applicants based on race",
+    "date": "2026-12-02T21:02:02+00:00"
+   },
    {
     "title": "'Baywatch' star Nicole Eggert launches OnlyFans to connect 'more personally' with fans",
     "date": "2026-12-02T20:42:38+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Follow the Money: NFL Week 13 midweek betting report",
     "date": "2026-12-02T19:56:48+00:00"
-   },
-   {
-    "title": "DAVID MARCUS: Woke is back, and American icon John Wayne is its first shameful scalp",
-    "date": "2026-12-02T19:53:52+00:00"
    }
   ]
  }
