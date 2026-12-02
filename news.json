@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:05:27.334877+00:00",
+ "updated": "2026-12-02T16:10:28.046416+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Jensen Huang makes surprise appearance at Nvidia’s GTC DC after Capitol Hill visit",
-    "date": "2026-12-02T16:03:28+00:00"
+    "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+    "date": "2026-12-02T16:08:03+00:00"
    },
    {
     "title": "CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
-    "date": "2026-12-02T16:02:35+00:00"
+    "date": "2026-12-02T16:07:00+00:00"
    },
    {
     "title": "Here's why apartment rents heated up during the slowest month of the year",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "California Dems claim axing John Wayne from airport helps economy as outrage mounts over 'woke' move",
+    "date": "2026-12-02T16:03:14+00:00"
+   },
+   {
+    "title": "State Dept slams UN’s ‘anti-American rhetoric’ and calls Lebanon war crimes report biased against Israel",
+    "date": "2026-12-02T16:03:03+00:00"
+   },
+   {
     "title": "'Biggest priority’ for Minneapolis city councilman is restoring illegal aliens' taxpayer-funded healthcare",
     "date": "2026-12-02T15:55:25+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Wisconsin newborn dies from congenital measles contracted in the womb, health officials say",
     "date": "2026-12-02T14:46:26+00:00"
-   },
-   {
-    "title": "Jennifer Welch suggests a Democratic 'coup' to take back party after Schumer elected Senate leader",
-    "date": "2026-12-02T14:46:25+00:00"
-   },
-   {
-    "title": "Anthropic architect admits 'unfair' guiding principle as comments resurface on heels of IPO, model delay",
-    "date": "2026-12-02T14:40:25+00:00"
    }
   ]
  }
