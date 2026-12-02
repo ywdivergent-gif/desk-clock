@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:50:27.921055+00:00",
+ "updated": "2026-12-02T12:55:27.962881+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Nasdaq futures drop as investors move out of chip stocks: Live updates",
-    "date": "2026-12-02T12:49:07+00:00"
+    "date": "2026-12-02T12:54:08+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves premarket: Marvell Technology, Okta, Asana, Astera Labs & more",
+    "date": "2026-12-02T12:50:40+00:00"
    },
    {
     "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
@@ -113,10 +117,6 @@
    {
     "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
     "date": "2026-12-02T12:30:11+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves premarket: Marvell Technology, Okta, Asana, Astera Labs & more",
-    "date": "2026-12-02T12:27:37+00:00"
    },
    {
     "title": "Macy's posts sixth straight quarter of comparable sales growth",
