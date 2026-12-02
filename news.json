@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T15:25:27.696717+00:00",
+ "updated": "2026-12-02T15:30:28.333684+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "CNBC CFO Summit live updates: 'AI czar' Jay Clayton speaks on Warren Buffet, Jensen Huang",
-    "date": "2026-12-02T15:20:32+00:00"
+    "title": "CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
+    "date": "2026-12-02T15:30:05+00:00"
+   },
+   {
+    "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
+    "date": "2026-12-02T15:29:41+00:00"
+   },
+   {
+    "title": "Private companies added 76,000 jobs in November, close to expectations",
+    "date": "2026-12-02T15:25:52+00:00"
    },
    {
     "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
@@ -113,10 +121,6 @@
    {
     "title": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
     "date": "2026-12-02T15:19:36+00:00"
-   },
-   {
-    "title": "Dow jumps 400 points, but Nasdaq falls as Nvidia struggles: Live updates",
-    "date": "2026-12-02T15:09:55+00:00"
    },
    {
     "title": "BlackRock unveils hybrid ETFs to expand access to private markets",
@@ -145,10 +149,6 @@
    {
     "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
     "date": "2026-12-02T14:39:48+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Marvell Technology, Okta, Asana, Astera Labs & more",
-    "date": "2026-12-02T14:37:09+00:00"
    }
   ],
   "fox": [
