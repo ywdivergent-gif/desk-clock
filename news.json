@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:25:35.038508+00:00",
+ "updated": "2026-12-02T23:30:35.411723+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
+    "date": "2026-12-02T23:28:38+00:00"
+   },
+   {
     "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
     "date": "2026-12-02T23:16:08+00:00"
    },
    {
     "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
     "date": "2026-12-02T23:09:21+00:00"
-   },
-   {
-    "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
-    "date": "2026-12-02T23:05:46+00:00"
    },
    {
     "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Michigan head coach Kyle Whittingham complicates legacy with one year Wolverine debacle",
+    "date": "2026-12-02T23:16:39+00:00"
+   },
+   {
+    "title": "I found a cozy way to relax — and it's on sale for $102",
+    "date": "2026-12-02T23:16:33+00:00"
+   },
+   {
     "title": "Vanessa Trump, Kai Trump show out to support Tiger Woods as he returns to competitive golf",
     "date": "2026-12-02T23:06:56+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
     "date": "2026-12-02T22:14:10+00:00"
-   },
-   {
-    "title": "Florida dismisses SEC scoring leader Kiyomi McMiller and two teammates after reported altercation",
-    "date": "2026-12-02T22:08:39+00:00"
-   },
-   {
-    "title": "Vance's role in Huang reinstatement detailed by Dems as Nvidia's $25M ballroom 'gift' draws scrutiny",
-    "date": "2026-12-02T22:05:15+00:00"
    }
   ]
  }
