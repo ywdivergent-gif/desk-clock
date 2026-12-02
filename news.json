@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T12:25:27.980087+00:00",
+ "updated": "2026-12-02T12:30:28.166826+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "האתגרים של התחבורה הציבורית - והפתרונות: \"יש פה הזנחה של שנים\"",
+    "date": "2026-12-02T12:24:42+00:00"
+   },
    {
     "title": "\"בגלל מזג האוויר הסוער\": עיריית תל אביב תפנה את מיצב ההנצחה בכיכר דיזנגוף",
     "date": "2026-12-02T12:13:02+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"אנחנו בקטסטרופה מוחלטת\": 440 הרוגים בכבישים - ואין תוכנית לאומית",
     "date": "2026-12-02T09:55:52+00:00"
-   },
-   {
-    "title": "קצא\"א כגשר בין יבשות: ההזדמנות של ישראל במפת האנרגיה העולמית",
-    "date": "2026-12-02T09:50:31+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+    "date": "2026-12-02T12:30:11+00:00"
+   },
+   {
     "title": "Macy's posts sixth straight quarter of comparable sales growth",
     "date": "2026-12-02T12:23:11+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
     "date": "2026-12-02T12:00:01+00:00"
-   },
-   {
-    "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-    "date": "2026-12-02T11:34:16+00:00"
    },
    {
     "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Washington Dem AG’s office defends handling of girls sports law after top Democrats fought its passage",
+    "date": "2026-12-02T12:19:21+00:00"
+   },
+   {
+    "title": "46 Democrats defy Hakeem Jeffries to deliver a rare bipartisan win and more top headlines",
+    "date": "2026-12-02T12:15:55+00:00"
+   },
    {
     "title": "Ukrainian commander says Russian missiles hit civilians as Trump pushes for peace",
     "date": "2026-12-02T12:06:54+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Media Research Center urges Federal Trade Commission to open formal investigation into Apple News bias claims",
     "date": "2026-12-02T11:00:26+00:00"
-   },
-   {
-    "title": "Mother of slain college hockey player allegedly killed by illegal immigrant vows long fight for justice",
-    "date": "2026-12-02T11:00:25+00:00"
-   },
-   {
-    "title": "Mandatory 18% tip for counter service sparks hot debate as dive bar owner responds",
-    "date": "2026-12-02T11:00:11+00:00"
    }
   ]
  }
