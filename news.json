@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T22:30:35.466266+00:00",
+ "updated": "2026-12-02T22:35:35.549587+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "התשובה של הרשימה המשותפת - וזעם משפחות 7/10 | התגובות להצהרת בנט",
+    "date": "2026-12-02T22:31:39+00:00"
+   },
    {
     "title": "גולן קורא לח\"כים של בנט לערוק: \"הישארו נאמנים לבוחר\" | 6 חברי ביחד שעל הכוונת",
     "date": "2026-12-02T22:24:39+00:00"
@@ -29,10 +33,6 @@
    {
     "title": "תדהמה במשטרה: זוכה פעמיים מאונס קשישה - ונעצר בחשד לתקיפה נוספת",
     "date": "2026-12-02T21:31:09+00:00"
-   },
-   {
-    "title": "התשובה של הרשימה המשותפת - וזעם משפחות 7/10 | התגובות להצהרת בנט",
-    "date": "2026-12-02T20:41:06+00:00"
    },
    {
     "title": "לקראת כמויות גשם משמעותיות במישור החוף: התחזית לערב חנוכה - והמכ\"ם",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "WWE's Grayson Waller pays tribute to Bronson Reed after uproar",
+    "date": "2026-12-02T22:26:55+00:00"
+   },
+   {
     "title": "Pentagon confirms China tested a weapon in orbit, warns Beijing’s advances threaten US security",
     "date": "2026-12-02T22:25:33+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Sadness mixes with joy as Haloti Ngata's son commits to playing football for Oregon, speaks of deceased father",
     "date": "2026-12-02T21:47:02+00:00"
-   },
-   {
-    "title": "Fox News crushes broadcast networks on YouTube in November with double-digit growth over last year",
-    "date": "2026-12-02T21:44:44+00:00"
    }
   ]
  }
