@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T20:00:36.951946+00:00",
+ "updated": "2026-12-02T20:05:36.380830+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ההיסטוריון פרופ' משה צימרמן הלך לעולמו בגיל 82",
+    "date": "2026-12-02T19:58:43+00:00"
+   },
    {
     "title": "בנט סגר את הדלת על ממשלת מיעוט בתמיכת המשותפת, אך לא פסל את רע\"מ: \"יש גבול\"",
     "date": "2026-12-02T19:20:20+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שעות אחרי שהמאחז פונה, שבו אליו המתנחלים - כל החשודים שוחררו | תיעוד",
     "date": "2026-12-02T15:43:40+00:00"
-   },
-   {
-    "title": "ערי האוהלים בעזה שוב הוצפו: \"אנחנו טובעים\" | התיעודים והביקורת על ישראל",
-    "date": "2026-12-02T15:16:04+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
+    "date": "2026-12-02T20:05:24+00:00"
+   },
+   {
+    "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
+    "date": "2026-12-02T20:02:19+00:00"
+   },
+   {
+    "title": "Dow jumps 400 points, but Nasdaq falls as Nvidia struggles: Live updates",
+    "date": "2026-12-02T20:02:11+00:00"
+   },
+   {
     "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
     "date": "2026-12-02T19:59:07+00:00"
    },
@@ -111,20 +123,8 @@
     "date": "2026-12-02T19:58:50+00:00"
    },
    {
-    "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
-    "date": "2026-12-02T19:58:10+00:00"
-   },
-   {
     "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
     "date": "2026-12-02T19:54:51+00:00"
-   },
-   {
-    "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
-    "date": "2026-12-02T19:54:35+00:00"
-   },
-   {
-    "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
-    "date": "2026-12-02T19:38:59+00:00"
    },
    {
     "title": "Anthropic gives the encryption industry a scare. What investors need to know",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Follow the Money: NFL Week 13 midweek betting report",
+    "date": "2026-12-02T19:56:48+00:00"
+   },
    {
     "title": "DAVID MARCUS: Woke is back, and American icon John Wayne is its first shameful scalp",
     "date": "2026-12-02T19:53:52+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "John Wayne's son 'disappointed' after Orange County votes to strip actor's name from airport",
     "date": "2026-12-02T18:39:05+00:00"
-   },
-   {
-    "title": "‘Celebrate pennies’: Sherrill skewered for 1-cent gas tax cut while spending millions on illegal immigrants",
-    "date": "2026-12-02T18:37:03+00:00"
    }
   ]
  }
