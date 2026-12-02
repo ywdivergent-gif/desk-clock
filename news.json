@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T06:00:09.225619+00:00",
+ "updated": "2026-12-02T06:05:08.512730+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
+    "date": "2026-12-02T06:00:01+00:00"
+   },
+   {
     "title": "MLB begins player lockout after failing to reach new labor deal",
     "date": "2026-12-02T05:34:20+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
     "date": "2026-12-01T23:49:38+00:00"
-   },
-   {
-    "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian-Americans",
-    "date": "2026-12-01T23:14:34+00:00"
    }
   ],
   "fox": [
