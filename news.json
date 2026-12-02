@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-02T19:35:37.142951+00:00",
+ "updated": "2026-12-02T19:40:36.417649+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "בנט סוגר את הדלת על ממשלת מיעוט בתמיכת המשותפת, אך לא את רע\"מ: \"יש גבול\"",
+    "title": "בנט סגר את הדלת על ממשלת מיעוט בתמיכת המשותפת, אך לא פסל את רע\"מ: \"יש גבול\"",
     "date": "2026-12-02T19:20:20+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
+    "date": "2026-12-02T19:38:59+00:00"
+   },
+   {
     "title": "Anthropic gives the encryption industry a scare. What investors need to know",
     "date": "2026-12-02T19:35:11+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
     "date": "2026-12-02T18:29:44+00:00"
-   },
-   {
-    "title": "Here's why apartment rents heated up during the slowest month of the year",
-    "date": "2026-12-02T18:28:27+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "College Board data breach puts students at risk",
+    "date": "2026-12-02T19:30:50+00:00"
+   },
    {
     "title": "Mysterious shakeup hits Radio City Rockettes as 'Christmas Spectacular' director abruptly leaves",
     "date": "2026-12-02T19:29:44+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "From ‘godless communists’ and ‘evil’ to common ground: Trump, Vance make abrupt shift on Democratic left",
     "date": "2026-12-02T18:23:04+00:00"
-   },
-   {
-    "title": "JASON CHAFFETZ: USAID still can’t point to finished work, except censorship",
-    "date": "2026-12-02T18:00:15+00:00"
    }
   ]
  }
