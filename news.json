@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:55:27.854784+00:00",
+ "updated": "2026-12-02T15:00:27.772537+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Dow jumps 400 points, but Nasdaq falls as Nvidia struggles: Live updates",
+    "date": "2026-12-02T14:58:41+00:00"
+   },
+   {
     "title": "CNBC CFO Summit live updates: 'AI czar' Jay Clayton speaks on Warren Buffet, Jensen Huang",
     "date": "2026-12-02T14:54:29+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
     "date": "2026-12-02T14:47:09+00:00"
-   },
-   {
-    "title": "Nasdaq slides as Nvidia leads AI stocks lower: Live updates",
-    "date": "2026-12-02T14:43:19+00:00"
    },
    {
     "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
