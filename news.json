@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T22:45:35.163121+00:00",
+ "updated": "2026-12-02T22:50:35.053708+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Lutnick signals he’s OK with public Senate hearing: ‘I have nothing to hide’",
+    "date": "2026-12-02T22:48:20+00:00"
+   },
+   {
     "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
     "date": "2026-12-02T22:44:38+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
     "date": "2026-12-02T21:05:01+00:00"
-   },
-   {
-    "title": "Why Boeing is rising again — and what could drive its next leg higher",
-    "date": "2026-12-02T21:04:05+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "New Amelia Earhart search planned by explorer after island theory fails: 'Pretty confident'",
+    "date": "2026-12-02T22:42:10+00:00"
+   },
    {
     "title": "WWE's Grayson Waller pays tribute to Bronson Reed after uproar",
     "date": "2026-12-02T22:26:55+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Taking Ozempic after common cancer surgery tied to lower recurrence risk",
     "date": "2026-12-02T21:48:48+00:00"
-   },
-   {
-    "title": "Sadness mixes with joy as Haloti Ngata's son commits to playing football for Oregon, speaks of deceased father",
-    "date": "2026-12-02T21:47:02+00:00"
    }
   ]
  }
