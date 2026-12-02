@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T11:55:19.020874+00:00",
+ "updated": "2026-12-02T12:00:18.662384+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אשדוד עקפה את ת\"א, כביש 90 נחסם בערבה: שיאניות הגשם והתיעודים | צפו במכ\"ם",
+    "date": "2026-12-02T11:54:23+00:00"
+   },
    {
     "title": "זה טראגי אם חוק הגיוס ימנע הקמת ממשלה",
     "date": "2026-12-02T11:49:47+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "המשטרה על הפגנות ליד בית יו\"ר הכנסת: \"רק מעבר לשער הצהוב ביישוב\"",
     "date": "2026-12-02T09:37:14+00:00"
-   },
-   {
-    "title": "אשדוד עקפה את ת\"א: שיאניות הגשם, התיעודים, המכ\"ם והתחזית להמשך",
-    "date": "2026-12-02T09:11:08+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Macy's posts sixth straight quarter of comparable sales growth",
+    "date": "2026-12-02T11:59:12+00:00"
+   },
+   {
     "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
     "date": "2026-12-02T11:34:16+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
     "date": "2026-12-02T03:32:08+00:00"
-   },
-   {
-    "title": "Warren Buffett was the best investor in history. He taught us all the wonders of the stock market",
-    "date": "2026-12-02T01:08:02+00:00"
    }
   ],
   "fox": [
