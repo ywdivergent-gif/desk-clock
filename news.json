@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:25:35.407417+00:00",
+ "updated": "2026-12-02T21:30:35.193169+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+    "date": "2026-12-02T21:28:43+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: Macy's, Newell Brands, Rocket Companies, Gitlab & more",
     "date": "2026-12-02T21:24:29+00:00"
    },
@@ -137,10 +141,6 @@
    {
     "title": "It’s not too late to buy CrowdStrike and Palo Alto. Here are 3 levels to consider",
     "date": "2026-12-02T20:42:27+00:00"
-   },
-   {
-    "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
-    "date": "2026-12-02T20:37:27+00:00"
    },
    {
     "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
