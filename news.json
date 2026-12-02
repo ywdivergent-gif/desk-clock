@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:15:36.153456+00:00",
+ "updated": "2026-12-02T20:20:36.725795+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
-    "date": "2026-12-02T20:15:17+00:00"
+    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
+    "date": "2026-12-02T20:17:41+00:00"
    },
    {
     "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-    "date": "2026-12-02T20:14:16+00:00"
+    "date": "2026-12-02T20:15:57+00:00"
+   },
+   {
+    "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
+    "date": "2026-12-02T20:15:17+00:00"
    },
    {
     "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
@@ -131,10 +135,6 @@
     "date": "2026-12-02T20:02:11+00:00"
    },
    {
-    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-    "date": "2026-12-02T19:59:07+00:00"
-   },
-   {
     "title": "Google to invest $17 billion in new Georgia data center campus",
     "date": "2026-12-02T19:58:50+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Supreme Court seemingly divided on striking down state and local bans on AR-15s",
+    "date": "2026-12-02T20:13:39+00:00"
+   },
    {
     "title": "NFL Thanksgiving ratings illustrate yet again Americans reject streaming sports",
     "date": "2026-12-02T20:08:17+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Clarence Thomas grills lawyer over key constitutional test for gun bans: ‘That’s not a firearm’",
     "date": "2026-12-02T19:01:40+00:00"
-   },
-   {
-    "title": "Jewish communities prepare for public Hanukkah celebrations as annual security spending tops $1 billion",
-    "date": "2026-12-02T18:53:09+00:00"
    }
   ]
  }
