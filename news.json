@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:40:27.752838+00:00",
+ "updated": "2026-12-02T17:45:28.070859+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+    "date": "2026-12-02T17:44:52+00:00"
+   },
+   {
     "title": "Macy's stock drops 15% as guidance underwhelms Wall Street",
     "date": "2026-12-02T17:39:37+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "Ford recalls 800,000 U.S. SUVs for carbon monoxide leaks following two deaths",
     "date": "2026-12-02T17:24:28+00:00"
-   },
-   {
-    "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-    "date": "2026-12-02T17:14:33+00:00"
    },
    {
     "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
