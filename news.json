@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T00:35:08.827690+00:00",
+ "updated": "2026-12-02T00:40:08.848138+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Dallas Cowboys cut Von Miller loose after his hometown dream turns into a 12-game bust",
+    "date": "2026-12-02T00:28:22+00:00"
+   },
+   {
     "title": "MLB announces player lockout to begin at midnight after months of labor talks fail to produce a new deal",
     "date": "2026-12-02T00:22:35+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Sam Darnold's grip on Seahawks starting role tightens as backup Drew Lock hits injured reserve",
     "date": "2026-12-01T23:18:34+00:00"
-   },
-   {
-    "title": "The NFL moves Chiefs-Bengals to 1pm and gives Sunday afternoon fans a game worth planning around",
-    "date": "2026-12-01T23:05:46+00:00"
    }
   ]
  }
