@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:10:08.755818+00:00",
+ "updated": "2026-12-02T02:15:08.627393+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Jensen Huang had ‘willful blindness’ on chips and national security, GOP Rep. says after Nvidia CEO testimony",
+    "date": "2026-12-02T02:14:25+00:00"
+   },
+   {
     "title": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
     "date": "2026-12-02T01:36:08+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Stocks making the biggest moves Tuesday: Rocket Companies, Okta, MongoDB, Marvell, Asana & more",
     "date": "2026-12-01T22:23:53+00:00"
-   },
-   {
-    "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
-    "date": "2026-12-01T22:08:58+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "CA Dem running for US Senate uses profanity against councilwoman, county party chair",
+    "date": "2026-12-02T02:00:38+00:00"
+   },
    {
     "title": "Rams star Myles Garrett says Patrick Mahomes has a 'dad bod,' yet means it as a compliment",
     "date": "2026-12-02T01:58:09+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Colorado State football coach Jim Mora fired for cause one day after being placed on administrative leave",
     "date": "2026-12-02T00:41:32+00:00"
-   },
-   {
-    "title": "Fort Hood shooter Nidal Hasan’s lawyers fight to save execution stay, days before firing squad",
-    "date": "2026-12-02T00:34:02+00:00"
    }
   ]
  }
