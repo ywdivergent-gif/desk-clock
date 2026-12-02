@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:00:28.299883+00:00",
+ "updated": "2026-12-02T17:05:27.478405+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,23 +104,27 @@
   "cnbc": [
    {
     "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-    "date": "2026-12-02T16:58:12+00:00"
+    "date": "2026-12-02T17:04:56+00:00"
+   },
+   {
+    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
+    "date": "2026-12-02T17:03:04+00:00"
+   },
+   {
+    "title": "Commerce Sec. Lutnick will sit for ‘transcribed interview’ before Senate banking on Dec. 17",
+    "date": "2026-12-02T17:02:54+00:00"
+   },
+   {
+    "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+    "date": "2026-12-02T17:02:44+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Wednesday: Marvell Technology, Okta, Asana, Astera Labs & more",
+    "date": "2026-12-02T17:00:27+00:00"
    },
    {
     "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
     "date": "2026-12-02T16:56:56+00:00"
-   },
-   {
-    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-    "date": "2026-12-02T16:55:46+00:00"
-   },
-   {
-    "title": "Commerce Sec. Lutnick will sit for ‘transcribed interview’ before Senate banking on Dec. 17",
-    "date": "2026-12-02T16:53:20+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Marvell Technology, Okta, Asana, Astera Labs & more",
-    "date": "2026-12-02T16:53:09+00:00"
    },
    {
     "title": "Dow jumps 400 points, but Nasdaq falls as Nvidia struggles: Live updates",
@@ -145,13 +149,21 @@
    {
     "title": "CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
     "date": "2026-12-02T16:11:25+00:00"
-   },
-   {
-    "title": "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
-    "date": "2026-12-02T15:44:05+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Woman killed after exiting vehicle and walking into spinning plane propeller",
+    "date": "2026-12-02T16:58:12+00:00"
+   },
+   {
+    "title": "Senator threatens Supreme Court amid AR-15 case: ‘You better watch what you do’",
+    "date": "2026-12-02T16:55:37+00:00"
+   },
+   {
+    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Get up to $1000 in FanCash for Nuggets vs 76ers, Any Other Game",
+    "date": "2026-12-02T16:55:13+00:00"
+   },
    {
     "title": "Ex-Mets star Keith Hernandez warns 'both sides are going to lose' as MLB lockout commences",
     "date": "2026-12-02T16:53:11+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "St. Louis Blues look to exploit Pittsburgh Penguins' road struggles behind Joel Hoffer's goaltending",
     "date": "2026-12-02T15:42:48+00:00"
-   },
-   {
-    "title": "Flock cameras tracked innocent driver for days",
-    "date": "2026-12-02T15:42:47+00:00"
-   },
-   {
-    "title": "Texas mosques torched; group calls for hate crime investigation",
-    "date": "2026-12-02T15:30:57+00:00"
-   },
-   {
-    "title": "Orlando Magic's puzzling road dominance meets Cooper Flagg and the Dallas Mavericks tonight",
-    "date": "2026-12-02T15:30:26+00:00"
    }
   ]
  }
