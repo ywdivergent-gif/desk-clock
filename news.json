@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T09:30:19.553483+00:00",
+ "updated": "2026-12-02T09:35:19.142351+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "10-year Treasury yield holds above 5% as traders look ahead to jobs data",
+    "date": "2026-12-02T09:31:56+00:00"
+   },
+   {
     "title": "S&P 500 futures edge lower after stocks begin December on a positive note: Live updates",
     "date": "2026-12-02T09:28:51+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Remembering the life and legacy of billionaire investor Warren Buffett",
     "date": "2026-12-02T02:29:47+00:00"
-   },
-   {
-    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-    "date": "2026-12-02T01:10:27+00:00"
    }
   ],
   "fox": [
