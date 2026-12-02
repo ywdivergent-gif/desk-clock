@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T06:35:19.386360+00:00",
+ "updated": "2026-12-02T06:40:18.626871+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לפיד מחלק תפקידים: נעם תיבון מיועד לשר, רם בן ברק סגן שר",
+    "date": "2026-12-02T06:33:14+00:00"
+   },
    {
     "title": "\"בחרתם באויבים\" על דלת הבניין של הח\"כ והאב השכול: \"לא תרתיעו, גם אם תגיעו לסמל המכונית\"",
     "date": "2026-12-02T06:18:05+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "קטטה מחוץ למועדון בשד' רוטשילד בת\"א: 3 נפצעו מירי, בהם עבריין מוכר",
     "date": "2026-12-02T04:46:55+00:00"
-   },
-   {
-    "title": "מהשדה לבית הנבחרים: הגיעה העת למהפכת מנהיגות נגישה",
-    "date": "2026-12-02T03:52:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+    "date": "2026-12-02T06:38:54+00:00"
+   },
+   {
     "title": "Allegiant Air to install Amazon Leo Wi-Fi, the last major U.S. carrier to add in-flight internet",
     "date": "2026-12-02T06:00:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
     "date": "2026-12-02T00:42:10+00:00"
-   },
-   {
-    "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
-    "date": "2026-12-01T23:49:38+00:00"
    }
   ],
   "fox": [
