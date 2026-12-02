@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:20:36.725795+00:00",
+ "updated": "2026-12-02T20:25:36.247811+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
-    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-    "date": "2026-12-02T20:17:41+00:00"
+    "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+    "date": "2026-12-02T20:25:19+00:00"
    },
    {
-    "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-    "date": "2026-12-02T20:15:57+00:00"
+    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
+    "date": "2026-12-02T20:24:33+00:00"
    },
    {
     "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
-    "date": "2026-12-02T20:15:17+00:00"
+    "date": "2026-12-02T20:24:03+00:00"
+   },
+   {
+    "title": "Nvidia not under investigation for illegal chip sales, Blanche says as general counsel testifies",
+    "date": "2026-12-02T20:21:38+00:00"
+   },
+   {
+    "title": "Why the Nasdaq's win streak is at risk — plus, a nice update from the Modelo brewer",
+    "date": "2026-12-02T20:18:51+00:00"
    },
    {
     "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
@@ -141,17 +149,13 @@
    {
     "title": "Anthropic gives the encryption industry a scare. What investors need to know",
     "date": "2026-12-02T19:35:11+00:00"
-   },
-   {
-    "title": "I’m uncomfortable with this market. Three stocks that can weather the turmoil",
-    "date": "2026-12-02T19:29:56+00:00"
-   },
-   {
-    "title": "A pullback gives us a chance to buy more of this rallying retail stock",
-    "date": "2026-12-02T19:15:23+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Sean Hannity returns to host Patriot Awards as Fox Nation celebrates everyday American heroes",
+    "date": "2026-12-02T20:19:57+00:00"
+   },
    {
     "title": "Supreme Court seemingly divided on striking down state and local bans on AR-15s",
     "date": "2026-12-02T20:13:39+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Trump says Vance did ‘very good job’ in speech about Republican Party’s future after midterms",
     "date": "2026-12-02T19:12:53+00:00"
-   },
-   {
-    "title": "Clarence Thomas grills lawyer over key constitutional test for gun bans: ‘That’s not a firearm’",
-    "date": "2026-12-02T19:01:40+00:00"
    }
   ]
  }
