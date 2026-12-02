@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:25:28.201980+00:00",
+ "updated": "2026-12-02T13:30:27.866485+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "CNBC CFO Summit live updates: AI, Washington policy and the 2027 economy",
+    "date": "2026-12-02T13:29:17+00:00"
+   },
+   {
+    "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
+    "date": "2026-12-02T13:28:52+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Wednesday: Marvell Technology, Okta, Asana, Astera Labs & more",
+    "date": "2026-12-02T13:27:06+00:00"
+   },
+   {
     "title": "This Rubbermaid container maker is outperforming. RBC says shares will double anyway",
     "date": "2026-12-02T13:25:06+00:00"
    },
@@ -111,16 +123,12 @@
     "date": "2026-12-02T13:23:36+00:00"
    },
    {
-    "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
-    "date": "2026-12-02T13:21:36+00:00"
+    "title": "Here are Wednesday's biggest analyst calls: SpaceX, Nvidia, Broadcom, Amgen, Phillips 66, Alphabet & more",
+    "date": "2026-12-02T13:22:36+00:00"
    },
    {
     "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
     "date": "2026-12-02T13:21:30+00:00"
-   },
-   {
-    "title": "CNBC CFO Summit live updates: AI, Washington policy and the 2027 economy",
-    "date": "2026-12-02T13:15:37+00:00"
    },
    {
     "title": "Macy's posts sixth straight quarter of comparable sales growth",
@@ -131,20 +139,12 @@
     "date": "2026-12-02T12:58:00+00:00"
    },
    {
-    "title": "Stocks making the biggest moves premarket: Marvell Technology, Okta, Asana, Astera Labs & more",
-    "date": "2026-12-02T12:50:40+00:00"
-   },
-   {
     "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
     "date": "2026-12-02T12:37:44+00:00"
    },
    {
     "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
     "date": "2026-12-02T12:30:11+00:00"
-   },
-   {
-    "title": "This biotech stock has rallied in 2026. Wells Fargo says it has more room to run",
-    "date": "2026-12-02T12:08:36+00:00"
    },
    {
     "title": "Musk's push to acquire Starlink Mobile spectrum faces opposition from Ukrainian Americans",
@@ -159,6 +159,10 @@
    {
     "title": "Deadly attacks and kidnapping risks prompt US warning for historic region",
     "date": "2026-12-02T13:00:30+00:00"
+   },
+   {
+    "title": "Why Washington is freaking out over a computer chip spy scandal — and what it means for you",
+    "date": "2026-12-02T13:00:19+00:00"
    },
    {
     "title": "Vince Vaughn says putting family first keeps 16-year marriage strong: ’You have to invest in it'",
@@ -195,10 +199,6 @@
    {
     "title": "What an American POW taught us about standing up to antisemitism",
     "date": "2026-12-02T12:00:15+00:00"
-   },
-   {
-    "title": "REP BOB ONDER: We tore down the Berlin Wall. Why are we forgetting what it stood for?",
-    "date": "2026-12-02T12:00:10+00:00"
    }
   ]
  }
