@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:25:08.654085+00:00",
+ "updated": "2026-12-02T01:30:08.893129+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+    "date": "2026-12-02T01:25:07+00:00"
+   },
+   {
     "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
     "date": "2026-12-02T01:15:17+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Warren Buffett was the best investor in history. He taught us all the wonders of the stock market",
     "date": "2026-12-02T01:08:02+00:00"
-   },
-   {
-    "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
-    "date": "2026-12-02T01:01:56+00:00"
    },
    {
     "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
