@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:55:19.103650+00:00",
+ "updated": "2026-12-02T08:00:18.790508+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Lutnick to testify on Nvidia scandal after Senate GOP's subpoena threat",
+    "date": "2026-12-02T07:53:09+00:00"
+   },
+   {
     "title": "Beagle sniffing out threats to America's food supply intercepts nearly 15,000 pounds of agricultural products",
     "date": "2026-12-02T06:01:18+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "California Dem running for US Senate uses profanity against councilwoman, county party chair",
     "date": "2026-12-02T02:00:38+00:00"
-   },
-   {
-    "title": "Rams star Myles Garrett says Patrick Mahomes has a 'dad bod,' yet means it as a compliment",
-    "date": "2026-12-02T01:58:09+00:00"
    }
   ]
  }
