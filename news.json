@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T17:50:36.565277+00:00",
+ "updated": "2026-12-02T17:55:36.235178+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גוש השינוי מחזר אחר החרדים, צה\"ל עדיין משווע ללוחמים: \"זו פשיטת רגל ערכית\"",
+    "date": "2026-12-02T17:48:02+00:00"
+   },
    {
     "title": "נהגי האוטובוסים באולטימטום לאוצר: \"פתרון במיליארד שקלים או שביתה ב-1.1\"",
     "date": "2026-12-02T17:33:53+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מנהל בית אבות ועובדות נחקרו: חשד שזייפו צוואות של קשישות להשתלטות על דירות",
     "date": "2026-12-02T14:01:06+00:00"
-   },
-   {
-    "title": "המבחן של המבקר החדש: האם אלרון יאתגר את המערכת שממנה בא, או יישר איתה קו?",
-    "date": "2026-12-02T13:43:46+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves midday: Macy's, Newell Brands, Rocket Companies, Gitlab & more",
-    "date": "2026-12-02T17:45:42+00:00"
+    "title": "Picky shoppers mean only some retail stocks will benefit from higher holiday spending",
+    "date": "2026-12-02T17:54:59+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Wednesday: Macy's, Newell Brands, Rocket Companies, Gitlab & more",
+    "date": "2026-12-02T17:53:49+00:00"
+   },
+   {
+    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
+    "date": "2026-12-02T17:51:39+00:00"
    },
    {
     "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
@@ -123,6 +131,10 @@
     "date": "2026-12-02T17:35:12+00:00"
    },
    {
+    "title": "Sandisk has fallen hard. Here's why I'm betting on a bounce",
+    "date": "2026-12-02T17:34:55+00:00"
+   },
+   {
     "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
     "date": "2026-12-02T17:26:38+00:00"
    },
@@ -135,20 +147,8 @@
     "date": "2026-12-02T17:11:27+00:00"
    },
    {
-    "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-    "date": "2026-12-02T17:03:04+00:00"
-   },
-   {
     "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
     "date": "2026-12-02T17:02:44+00:00"
-   },
-   {
-    "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-    "date": "2026-12-02T16:56:56+00:00"
-   },
-   {
-    "title": "Here's why apartment rents heated up during the slowest month of the year",
-    "date": "2026-12-02T16:31:52+00:00"
    }
   ],
   "fox": [
