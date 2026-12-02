@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:00:08.762830+00:00",
+ "updated": "2026-12-02T01:05:09.037439+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+    "date": "2026-12-02T01:01:56+00:00"
+   },
+   {
     "title": "Australia's growth slows to more than 1-year low at 1.9% in third quarter, missing estimates",
     "date": "2026-12-02T00:58:26+00:00"
    },
@@ -113,6 +117,10 @@
    {
     "title": "Microsoft Outlook outage could cost nearly $500 million in lost revenue, exec says",
     "date": "2026-12-02T00:42:10+00:00"
+   },
+   {
+    "title": "No one will achieve what Warren Buffett did 'ever again,' says CNBC's Mike Santoli",
+    "date": "2026-12-02T00:16:29+00:00"
    },
    {
     "title": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
@@ -131,10 +139,6 @@
     "date": "2026-12-01T23:04:20+00:00"
    },
    {
-    "title": "GOP Sen. says he’d subpoena Lutnick if he refuses to testify on Nvidia",
-    "date": "2026-12-01T22:36:10+00:00"
-   },
-   {
     "title": "Stocks making the biggest moves Tuesday: Rocket Companies, Okta, MongoDB, Marvell, Asana & more",
     "date": "2026-12-01T22:23:53+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "It's a new era for Nvidia as Jensen Huang testifies during the chipmaker's splashy conference",
     "date": "2026-12-01T21:55:56+00:00"
-   },
-   {
-    "title": "Okta sinks 8% as Q3 earnings beat but guidance comes in light",
-    "date": "2026-12-01T21:33:05+00:00"
    }
   ],
   "fox": [
@@ -161,7 +161,7 @@
     "date": "2026-12-02T00:41:32+00:00"
    },
    {
-    "title": "Fort Hood shooter Nidal Hasan’s lawyers fight to save execution stay days before firing squad",
+    "title": "Fort Hood shooter Nidal Hasan’s lawyers fight to save execution stay, days before firing squad",
     "date": "2026-12-02T00:34:02+00:00"
    },
    {
