@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:15:08.627393+00:00",
+ "updated": "2026-12-02T02:20:08.634978+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Jensen Huang had ‘willful blindness’ on chips and national security, GOP Rep. says after Nvidia CEO testimony",
-    "date": "2026-12-02T02:14:25+00:00"
+    "date": "2026-12-02T02:16:38+00:00"
    },
    {
     "title": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
@@ -131,10 +131,6 @@
     "date": "2026-12-02T00:42:10+00:00"
    },
    {
-    "title": "No one will achieve what Warren Buffett did 'ever again,' says CNBC's Mike Santoli",
-    "date": "2026-12-02T00:16:29+00:00"
-   },
-   {
     "title": "Trump Account 'Invest America Fund' will allow donors to pool funds",
     "date": "2026-12-01T23:49:38+00:00"
    },
@@ -149,6 +145,10 @@
    {
     "title": "Stocks making the biggest moves Tuesday: Rocket Companies, Okta, MongoDB, Marvell, Asana & more",
     "date": "2026-12-01T22:23:53+00:00"
+   },
+   {
+    "title": "Crypto may have grown up, but the Trump token crash shows a Wild West flavor remains",
+    "date": "2026-12-01T22:08:58+00:00"
    }
   ],
   "fox": [
