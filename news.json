@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-02T16:30:27.739004+00:00",
+ "updated": "2026-12-02T16:35:27.832607+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הכוננות בצה\"ל גבוהה, אבל בארה\"ב יותר: מאחורי הקלעים של המתיחות עם איראן",
+    "date": "2026-12-02T16:31:11+00:00"
+   },
+   {
+    "title": "בדרך לנשק אמריקני בסוריה? טראמפ אישר לדמשק לקבל סיוע צבאי",
+    "date": "2026-12-02T16:26:56+00:00"
+   },
    {
     "title": "\"גם את זה לוקחים לנו\": הפרידה הכואבת של המשפחות השכולות ממיצב ההנצחה",
     "date": "2026-12-02T16:21:44+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "\"בגלל מזג האוויר הסוער\": עיריית תל אביב תפנה את מיצב ההנצחה בכיכר דיזנגוף",
     "date": "2026-12-02T12:13:02+00:00"
-   },
-   {
-    "title": "יו\"ר הכנסת בשיחות סגורות: מתקשה לתמוך בממשלת מיעוט שתסתמך על המשותפת",
-    "date": "2026-12-02T12:05:51+00:00"
-   },
-   {
-    "title": "אשדוד עקפה את ת\"א, כבישים נחסמו בדרום: שיאניות הגשם והתיעודים | צפו במכ\"ם",
-    "date": "2026-12-02T11:54:23+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-    "date": "2026-12-02T16:23:26+00:00"
+    "title": "Here's why apartment rents heated up during the slowest month of the year",
+    "date": "2026-12-02T16:31:52+00:00"
    },
    {
-    "title": "Shoppers are spending more but getting selective. Analysts say these stocks could benefit, while others struggle",
-    "date": "2026-12-02T16:22:49+00:00"
+    "title": "Picky shoppers mean only some retail stocks will benefit from higher holiday spending",
+    "date": "2026-12-02T16:31:07+00:00"
+   },
+   {
+    "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
+    "date": "2026-12-02T16:23:26+00:00"
    },
    {
     "title": "3 questions Salesforce must answer to get its stock moving higher again",
@@ -125,10 +129,6 @@
    {
     "title": "CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
     "date": "2026-12-02T16:11:25+00:00"
-   },
-   {
-    "title": "Here's why apartment rents heated up during the slowest month of the year",
-    "date": "2026-12-02T16:00:48+00:00"
    },
    {
     "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "American tourist disappears on solo trip to French Riviera, misses flight home as family searches for answers",
+    "date": "2026-12-02T16:28:30+00:00"
+   },
+   {
+    "title": "Owner Jerry Jones gives Cowboys' coach Brian Schottenheimer weak endorsement that keeps him on job – for now",
+    "date": "2026-12-02T16:25:11+00:00"
+   },
    {
     "title": "Red Wings' Lucas Raymond catapulted into boards by his own stick in bizarre moment against Flames",
     "date": "2026-12-02T16:11:57+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Obama-appointed judge hands Chicago victory against Trump in multimillion-dollar fight over DEI, immigration",
     "date": "2026-12-02T15:17:49+00:00"
-   },
-   {
-    "title": "John Wayne Bobbitt threatens legal action over series starring Patrick Schwarzenegger: ‘It’s a smear campaign’",
-    "date": "2026-12-02T15:00:56+00:00"
-   },
-   {
-    "title": "Hasan Piker says right-wing figures 'even like Charlie Kirk' have 'normalized' violence",
-    "date": "2026-12-02T15:00:55+00:00"
    }
   ]
  }
