@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:10:27.782707+00:00",
+ "updated": "2026-12-02T14:15:28.035019+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "CNBC CFO Summit live updates: 'AI czar' Jay Clayton speaks in Washington",
-    "date": "2026-12-02T14:05:43+00:00"
+    "title": "CNBC CFO Summit live updates: 'AI czar' Jay Clayton speaks on Warren Buffet, Jensen Huang",
+    "date": "2026-12-02T14:14:28+00:00"
+   },
+   {
+    "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
+    "date": "2026-12-02T14:14:21+00:00"
+   },
+   {
+    "title": "Nasdaq futures drop as investors move out of chip stocks: Live updates",
+    "date": "2026-12-02T14:10:54+00:00"
+   },
+   {
+    "title": "The 'Buffett premium' is gone: What the legend's passing means for Berkshire's stock",
+    "date": "2026-12-02T14:05:25+00:00"
    },
    {
     "title": "Stocks making the biggest moves Wednesday: Marvell Technology, Okta, Asana, Astera Labs & more",
@@ -123,10 +135,6 @@
     "date": "2026-12-02T13:48:45+00:00"
    },
    {
-    "title": "Nasdaq futures drop as investors move out of chip stocks: Live updates",
-    "date": "2026-12-02T13:47:48+00:00"
-   },
-   {
     "title": "Jensen Huang accused of ‘willful blindness’ by lawmaker as another says he admitted Nvidia chips were smuggled to China",
     "date": "2026-12-02T13:46:43+00:00"
    },
@@ -141,17 +149,17 @@
    {
     "title": "Here are Wednesday's biggest analyst calls: SpaceX, Nvidia, Broadcom, Amgen, Phillips 66, Alphabet & more",
     "date": "2026-12-02T13:22:36+00:00"
-   },
-   {
-    "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-    "date": "2026-12-02T12:37:44+00:00"
-   },
-   {
-    "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
-    "date": "2026-12-02T12:30:11+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "From a solo trip to a Red Rocks concert, Reddit ranks the best life experiences everyone deserves",
+    "date": "2026-12-02T14:08:51+00:00"
+   },
+   {
+    "title": "Former North Carolina football star killed in major car crash in Florida",
+    "date": "2026-12-02T14:08:25+00:00"
+   },
    {
     "title": "ESPN's Rece Davis grilled the College Football Playoff committee chair on live TV, and fans loved it",
     "date": "2026-12-02T13:53:07+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "MLB legend Roger Clemens urges owners, players to avoid a long lockout: 'We don't want to stop it'",
     "date": "2026-12-02T12:32:22+00:00"
-   },
-   {
-    "title": "Washington Dem AG’s office defends handling of girls sports law after top Democrats fought its passage",
-    "date": "2026-12-02T12:19:21+00:00"
-   },
-   {
-    "title": "46 Democrats defy Hakeem Jeffries to deliver a rare bipartisan win and more top headlines",
-    "date": "2026-12-02T12:15:55+00:00"
    }
   ]
  }
