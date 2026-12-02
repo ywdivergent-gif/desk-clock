@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-02T22:05:35.272813+00:00",
+ "updated": "2026-12-02T22:10:35.242746+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "העולם הערבי  פתוח לשינוי",
+    "date": "2026-12-02T22:03:00+00:00"
+   },
+   {
+    "title": "בנט תתעשת, זה יכל להיות חבל ההצלה לאינטרס הציוני",
+    "date": "2026-12-02T22:03:00+00:00"
+   },
+   {
+    "title": "המפתח בידי לפיד, בעל הבית האמיתי",
+    "date": "2026-12-02T22:03:00+00:00"
+   },
+   {
+    "title": "הסכמים  על הקיר",
+    "date": "2026-12-02T22:03:00+00:00"
+   },
    {
     "title": "גולן קורא לח\"כים של בנט לערוק: \"הישארו נאמנים לבוחר\" | 6 חברי ביחד שעל הכוונת",
     "date": "2026-12-02T21:33:18+00:00"
@@ -33,22 +49,6 @@
    {
     "title": "לבקשת בנט: מקורבו ארגן הפגנת תמיכה בממשלת אחדות",
     "date": "2026-12-02T19:08:54+00:00"
-   },
-   {
-    "title": "שותים קפה מול ספינה שעולה באש: שגרת המלחמה בהורמוז - והתיעודים",
-    "date": "2026-12-02T18:38:08+00:00"
-   },
-   {
-    "title": "גוש השינוי מחזר אחר החרדים, צה\"ל עדיין משווע ללוחמים: \"זו פשיטת רגל ערכית\"",
-    "date": "2026-12-02T17:48:02+00:00"
-   },
-   {
-    "title": "נהגי האוטובוסים באולטימטום לאוצר: \"פתרון במיליארד שקלים או שביתה ב-1.1\"",
-    "date": "2026-12-02T17:33:53+00:00"
-   },
-   {
-    "title": "איזנקוט נפגש שוב עם נתניהו: \"לא הצליח לדבר מעבר לסיסמאות שטחיות על אחדות\"",
-    "date": "2026-12-02T17:28:43+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves after hours: Salesforce, Five Below, American Eagle, Netskope & more",
-    "date": "2026-12-02T21:52:35+00:00"
+    "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+    "date": "2026-12-02T22:07:16+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Wednesday: Salesforce, Five Below, American Eagle, Netskope & more",
+    "date": "2026-12-02T22:06:19+00:00"
    },
    {
     "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
@@ -117,10 +121,6 @@
    {
     "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
     "date": "2026-12-02T21:28:43+00:00"
-   },
-   {
-    "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-    "date": "2026-12-02T21:28:02+00:00"
    },
    {
     "title": "The 'VIX' just did something it hasn't done in 40 years",
@@ -153,7 +153,27 @@
   ],
   "fox": [
    {
-    "title": "Russia ‘death squad’ claims put NATO allies on alert as Rubio sounds alarm over Ukraine war",
+    "title": "Vance's role in Huang reinstatement detailed by Dems as Nvidia's $25M ballroom 'gift' draws scrutiny",
+    "date": "2026-12-02T22:05:15+00:00"
+   },
+   {
+    "title": "Cardinals are preparing their fifth different quarterback in six weeks to start as carousel keeps spinning",
+    "date": "2026-12-02T22:04:36+00:00"
+   },
+   {
+    "title": "Kansas bowhunter captures wild video of a buck finishing off a downed rival by shoving him into a pond",
+    "date": "2026-12-02T22:01:59+00:00"
+   },
+   {
+    "title": "Jon Stewart warns 'elections have consequences' after Schumer wins leadership position, says 'f--- them all'",
+    "date": "2026-12-02T22:00:03+00:00"
+   },
+   {
+    "title": "Steelers sources nearly pulled a hamstring trying to spin Mike McCarthy ice cream sandwich reports",
+    "date": "2026-12-02T22:00:02+00:00"
+   },
+   {
+    "title": "Russian ‘death squad’ claims put NATO allies on alert as Rubio sounds alarm over Ukraine war",
     "date": "2026-12-02T21:51:57+00:00"
    },
    {
@@ -179,26 +199,6 @@
    {
     "title": "'Baywatch' star Nicole Eggert launches OnlyFans to connect 'more personally' with fans",
     "date": "2026-12-02T20:42:38+00:00"
-   },
-   {
-    "title": "Dale Earnhardt Jr says Max Verstappen's run in Rolex 24 is biggest thing to happen to the race in years",
-    "date": "2026-12-02T20:41:39+00:00"
-   },
-   {
-    "title": "Supreme Court must protect America’s most popular rifle from the gun-grab machine",
-    "date": "2026-12-02T20:38:27+00:00"
-   },
-   {
-    "title": "Bernie Sanders calls AI a 'national emergency,' warns of grim outcomes",
-    "date": "2026-12-02T20:37:06+00:00"
-   },
-   {
-    "title": "CBS's Jenny Dell dumps out sassy content vouching for one Big Ten team, MLB scrubs players & Corona Christmas!",
-    "date": "2026-12-02T20:35:17+00:00"
-   },
-   {
-    "title": "NBA best bets for Wednesday, Dec 2: Hornets vs Celtics, Magic vs Mavericks and more",
-    "date": "2026-12-02T20:30:07+00:00"
    }
   ]
  }
