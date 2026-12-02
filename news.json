@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:15:36.774889+00:00",
+ "updated": "2026-12-02T18:20:36.153378+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
+    "date": "2026-12-02T18:19:03+00:00"
+   },
+   {
+    "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
+    "date": "2026-12-02T18:16:34+00:00"
+   },
+   {
+    "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
+    "date": "2026-12-02T18:15:59+00:00"
+   },
+   {
     "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
     "date": "2026-12-02T18:12:04+00:00"
    },
    {
-    "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
-    "date": "2026-12-02T18:06:44+00:00"
-   },
-   {
     "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
     "date": "2026-12-02T18:05:12+00:00"
-   },
-   {
-    "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
-    "date": "2026-12-02T18:01:43+00:00"
    },
    {
     "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
@@ -145,10 +149,6 @@
    {
     "title": "Ford recalls 800,000 U.S. SUVs for carbon monoxide leaks following two deaths",
     "date": "2026-12-02T17:24:28+00:00"
-   },
-   {
-    "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
-    "date": "2026-12-02T17:11:27+00:00"
    }
   ],
   "fox": [
