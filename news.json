@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:35:28.010929+00:00",
+ "updated": "2026-12-02T12:40:27.581576+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
+    "date": "2026-12-02T12:37:44+00:00"
+   },
+   {
     "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
     "date": "2026-12-02T12:30:11+00:00"
    },
@@ -131,10 +135,6 @@
     "date": "2026-12-02T12:00:01+00:00"
    },
    {
-    "title": "Rubio warns Ukraine war ‘metastasizing’ across Europe as Russia’s neighbors tighten borders",
-    "date": "2026-12-02T11:17:47+00:00"
-   },
-   {
     "title": "Buffett’s death mourned by business world: ‘We lost a legend’: Live updates",
     "date": "2026-12-02T10:38:22+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "MLB legend Roger Clemens urges owners, players to avoid a long lockout: 'We don't want to stop it'",
+    "date": "2026-12-02T12:32:22+00:00"
+   },
    {
     "title": "Washington Dem AG’s office defends handling of girls sports law after top Democrats fought its passage",
     "date": "2026-12-02T12:19:21+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Congress turns up heat on Nvidia as top lawyer faces questions over suspected Chinese spy ties",
     "date": "2026-12-02T11:00:52+00:00"
-   },
-   {
-    "title": "Media Research Center urges Federal Trade Commission to open formal investigation into Apple News bias claims",
-    "date": "2026-12-02T11:00:26+00:00"
    }
   ]
  }
