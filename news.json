@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:40:08.590470+00:00",
+ "updated": "2026-12-02T02:45:08.546260+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,11 @@
   "cnbc": [
    {
     "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-    "date": "2026-12-02T02:39:53+00:00"
+    "date": "2026-12-02T02:42:56+00:00"
    },
    {
     "title": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
-    "date": "2026-12-02T02:35:30+00:00"
+    "date": "2026-12-02T02:40:24+00:00"
    },
    {
     "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Lakers star Luka Doncic reportedly intervenes to spare Spurs fan from ban after courtside shoving incident",
+    "date": "2026-12-02T02:33:54+00:00"
+   },
+   {
     "title": "Christmas markets and holiday crowds could be terror targets across Europe, UK officials warn",
     "date": "2026-12-02T02:21:39+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "AOC acknowledges voters want 'generational change' after Schumer beats back leadership challenge",
     "date": "2026-12-02T00:55:19+00:00"
-   },
-   {
-    "title": "College Football Playoff Rankings: Alabama's hopes crushed as expected, championship weekend has implications",
-    "date": "2026-12-02T00:43:40+00:00"
    }
   ]
  }
