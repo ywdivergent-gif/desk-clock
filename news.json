@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:20:27.256879+00:00",
+ "updated": "2026-12-02T12:25:27.980087+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Macy's posts sixth straight quarter of comparable sales growth",
+    "date": "2026-12-02T12:23:11+00:00"
+   },
+   {
     "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
     "date": "2026-12-02T12:10:29+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Mortgage refinance demand plunges 13%, even as rates briefly fall back",
     "date": "2026-12-02T12:00:01+00:00"
-   },
-   {
-    "title": "Macy's posts sixth straight quarter of comparable sales growth",
-    "date": "2026-12-02T11:59:12+00:00"
    },
    {
     "title": "Jensen Huang admitted that Nvidia chips had been diverted to China, lawmakers say",
