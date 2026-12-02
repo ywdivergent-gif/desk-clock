@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T15:45:28.036237+00:00",
+ "updated": "2026-12-02T15:50:28.108635+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שעות לאחר שהמאחז פונה - המתנחלים מקימים אותו מחדש | תיעוד",
+    "date": "2026-12-02T15:43:40+00:00"
+   },
    {
     "title": "ערי האוהלים בעזה שוב הוצפו: \"אנחנו טובעים\" | התיעודים והביקורת על ישראל",
     "date": "2026-12-02T15:16:04+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "זה טראגי אם חוק הגיוס ימנע הקמת ממשלה",
     "date": "2026-12-02T11:49:47+00:00"
-   },
-   {
-    "title": "ראש בראש על תיק החינוך - וה\"פירורים\" שנותרו לבכירי המפלגה של איזנקוט",
-    "date": "2026-12-02T11:27:52+00:00"
    }
   ],
   "ynetnews": [
@@ -104,15 +104,15 @@
   "cnbc": [
    {
     "title": "CNBC CFO Summit live updates: Trump's Nvidia intervention 'sends an awful signal to the market,' says Sen. Mark Warner",
-    "date": "2026-12-02T15:45:15+00:00"
+    "date": "2026-12-02T15:49:32+00:00"
+   },
+   {
+    "title": "Jensen Huang makes surprise appearance at Nvidia’s GTC DC after Capitol Hill visit",
+    "date": "2026-12-02T15:49:12+00:00"
    },
    {
     "title": "Remembering Warren Buffett: Jamie Dimon and other leaders mourn the 'institution' and 'legend': Live updates",
     "date": "2026-12-02T15:45:14+00:00"
-   },
-   {
-    "title": "Jensen Huang makes surprise appearance at Nvidia’s GTC DC after Capitol Hill visit",
-    "date": "2026-12-02T15:44:02+00:00"
    },
    {
     "title": "JPMorgan's chief climate advisor: Investors are worried about 'events they've never seen before'",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "St. Louis Blues look to exploit Pittsburgh Penguins' road struggles behind Joel Hoffer's goaltending",
+    "date": "2026-12-02T15:42:48+00:00"
+   },
+   {
+    "title": "Flock cameras tracked innocent driver for days",
+    "date": "2026-12-02T15:42:47+00:00"
+   },
+   {
     "title": "Texas mosques torched; group calls for hate crime investigation",
     "date": "2026-12-02T15:30:57+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "'Landman' season 3 production set to pause through the rest of 2026 with filming extending into 2027",
     "date": "2026-12-02T14:17:09+00:00"
-   },
-   {
-    "title": "Kirk Herbstreit’s tearful George Floyd video resurfaces as Bama misses CFB playoff, Warren's arrest & Kiana!",
-    "date": "2026-12-02T14:14:14+00:00"
-   },
-   {
-    "title": "From a solo trip to a Red Rocks concert, Reddit ranks the best life experiences everyone deserves",
-    "date": "2026-12-02T14:08:51+00:00"
    }
   ]
  }
