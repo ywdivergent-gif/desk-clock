@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:05:36.380830+00:00",
+ "updated": "2026-12-02T20:10:36.693992+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
+    "date": "2026-12-02T20:08:44+00:00"
+   },
+   {
+    "title": "Sandisk has fallen hard. Here's why I'm betting on a bounce",
+    "date": "2026-12-02T20:06:40+00:00"
+   },
+   {
     "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
     "date": "2026-12-02T20:05:24+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "A pullback gives us a chance to buy more of this rallying retail stock",
     "date": "2026-12-02T19:15:23+00:00"
-   },
-   {
-    "title": "The 'VIX' just did something it hasn't done in 40 years",
-    "date": "2026-12-02T19:11:13+00:00"
-   },
-   {
-    "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-    "date": "2026-12-02T19:06:14+00:00"
    }
   ],
   "fox": [
