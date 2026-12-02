@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:55:35.422542+00:00",
+ "updated": "2026-12-02T22:00:35.308121+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Taking Ozempic after common cancer surgery tied to lower recurrence risk",
+    "date": "2026-12-02T21:48:48+00:00"
+   },
+   {
+    "title": "Sadness mixes with joy as Haloti Ngata's son commits to playing football for Oregon, speaks of deceased father",
+    "date": "2026-12-02T21:47:02+00:00"
+   },
+   {
     "title": "Fox News crushes broadcast networks on YouTube in November with double-digit growth over last year",
     "date": "2026-12-02T21:44:44+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Former Cowboys star Brandon Carr arrested on charges of family violence",
     "date": "2026-12-02T20:28:25+00:00"
-   },
-   {
-    "title": "Sean Hannity returns to host Patriot Awards as Fox Nation celebrates everyday American heroes",
-    "date": "2026-12-02T20:19:57+00:00"
-   },
-   {
-    "title": "Supreme Court seemingly divided on striking down state and local bans on AR-15s",
-    "date": "2026-12-02T20:13:39+00:00"
    }
   ]
  }
