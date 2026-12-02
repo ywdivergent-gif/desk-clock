@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:50:08.870561+00:00",
+ "updated": "2026-12-02T02:55:08.753382+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nvidia CEO Jensen Huang had ‘willful blindness’ on chips and national security, Mast says",
-    "date": "2026-12-02T02:42:56+00:00"
+    "date": "2026-12-02T02:54:12+00:00"
    },
    {
     "title": "S&P 500 futures are flat after stocks begin December on a positive note: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Rep. Ayanna Pressley hospitalized after suffering 'debilitating head pain' at Capitol",
+    "date": "2026-12-02T02:49:01+00:00"
+   },
+   {
     "title": "Lakers star Luka Doncic reportedly intervenes to spare Spurs fan from ban after courtside shoving incident",
     "date": "2026-12-02T02:33:54+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Husband defends drinking Mai Tais in first class while wife and kids sit in economy",
     "date": "2026-12-02T00:58:46+00:00"
-   },
-   {
-    "title": "AOC acknowledges voters want 'generational change' after Schumer beats back leadership challenge",
-    "date": "2026-12-02T00:55:19+00:00"
    }
   ]
  }
