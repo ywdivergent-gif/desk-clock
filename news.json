@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:45:43.022337+00:00",
+ "updated": "2026-12-02T23:50:43.141856+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Nonverbal autistic boy, 4, likely starved days after father's suspected Arizona overdose: police",
+    "date": "2026-12-02T23:38:14+00:00"
+   },
+   {
     "title": "Once again, the College Football Playoff selection committee got their top-25 poll wrong",
     "date": "2026-12-02T23:29:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "EXCLUSIVE: ICE arrests nearly 139,000 illegal immigrants with DUI charges or convictions under President Trump",
     "date": "2026-12-02T22:49:27+00:00"
-   },
-   {
-    "title": "Appeals court rules on Fort Hood terrorist Nidal Hasan's stay of execution",
-    "date": "2026-12-02T22:48:43+00:00"
    }
   ]
  }
