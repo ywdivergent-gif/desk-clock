@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T19:20:37.184127+00:00",
+ "updated": "2026-12-02T19:25:37.005935+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בנט יודיע: לא אסכים לממשלה שנשענת על המשותפת",
+    "date": "2026-12-02T19:20:20+00:00"
+   },
    {
     "title": "לבקשת בנט: מקורבו ארגן הפגנת תמיכה בממשלת אחדות",
     "date": "2026-12-02T19:08:54+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ערי האוהלים בעזה שוב הוצפו: \"אנחנו טובעים\" | התיעודים והביקורת על ישראל",
     "date": "2026-12-02T15:16:04+00:00"
-   },
-   {
-    "title": "קרב המאסף של איזנקוט - והתוכנית: להקים ממשלה גם ללא המתנגדים במפלגה",
-    "date": "2026-12-02T14:59:21+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
+    "date": "2026-12-02T19:21:51+00:00"
+   },
+   {
+    "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
+    "date": "2026-12-02T19:20:34+00:00"
+   },
+   {
     "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
     "date": "2026-12-02T19:20:13+00:00"
    },
@@ -115,20 +123,12 @@
     "date": "2026-12-02T19:11:13+00:00"
    },
    {
-    "title": "Trump administration signals it will stop blocking renewable energy after Congress passes permitting reform",
-    "date": "2026-12-02T19:07:10+00:00"
-   },
-   {
     "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
     "date": "2026-12-02T19:06:14+00:00"
    },
    {
     "title": "Warren, Wyden question whether Nvidia changed accounting practices to hide suspect chip sales",
     "date": "2026-12-02T18:57:56+00:00"
-   },
-   {
-    "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
-    "date": "2026-12-02T18:52:36+00:00"
    },
    {
     "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
