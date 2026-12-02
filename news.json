@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T21:45:35.318640+00:00",
+ "updated": "2026-12-02T21:50:35.480174+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Wednesday: Macy's, Newell Brands, Rocket Companies, Gitlab & more",
+    "date": "2026-12-02T21:48:34+00:00"
+   },
+   {
     "title": "CNBC CFO Summit live updates: The future of AI, policy and the economy",
     "date": "2026-12-02T21:44:35+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
     "date": "2026-12-02T21:28:02+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Macy's, Newell Brands, Rocket Companies, Gitlab & more",
-    "date": "2026-12-02T21:24:29+00:00"
    },
    {
     "title": "The 'VIX' just did something it hasn't done in 40 years",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Alabama football recruit's National Signing Day theatrics spark social media backlash",
+    "date": "2026-12-02T21:38:20+00:00"
+   },
    {
     "title": "FAA settles lawsuit claiming agency discriminated against air traffic controller applicants based on race",
     "date": "2026-12-02T21:02:02+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "NFL Thanksgiving ratings illustrate yet again Americans reject streaming sports",
     "date": "2026-12-02T20:08:17+00:00"
-   },
-   {
-    "title": "Follow the Money: NFL Week 13 midweek betting report",
-    "date": "2026-12-02T19:56:48+00:00"
    }
   ]
  }
