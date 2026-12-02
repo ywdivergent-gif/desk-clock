@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-02T22:15:35.313512+00:00",
+ "updated": "2026-12-02T22:20:35.104751+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בנט הכניס מקל בגלגלים, איזנקוט משדר עסקים כרגיל: \"סבלנות, השינוי בדרך\"",
+    "date": "2026-12-02T22:15:53+00:00"
+   },
    {
     "title": "העולם הערבי  פתוח לשינוי",
     "date": "2026-12-02T22:03:00+00:00"
@@ -25,10 +29,6 @@
    {
     "title": "תדהמה במשטרה: זוכה פעמיים מאונס קשישה - ונעצר בחשד לתקיפה נוספת",
     "date": "2026-12-02T21:31:09+00:00"
-   },
-   {
-    "title": "בנט הכניס מקל בגלגלים, איזנקוט משדר עסקים כרגיל: \"סבלנות, השינוי בדרך\"",
-    "date": "2026-12-02T21:28:20+00:00"
    },
    {
     "title": "התשובה של הרשימה המשותפת - וזעם משפחות 7/10 | התגובות להצהרת בנט",
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "2026 CNBC CFO Summit takeaways: The outlook for AI, the economy and U.S. policy",
-    "date": "2026-12-02T22:11:43+00:00"
+    "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
+    "date": "2026-12-02T22:18:49+00:00"
    },
    {
-    "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-    "date": "2026-12-02T22:11:06+00:00"
+    "title": "2026 CNBC CFO Summit takeaways: The outlook for AI, the economy and U.S. policy",
+    "date": "2026-12-02T22:11:43+00:00"
    },
    {
     "title": "Stocks making the biggest moves Wednesday: Salesforce, Five Below, American Eagle, Netskope & more",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "'Center of Kyiv burning': Russian jet-powered drone swarms kill 10, damage German Embassy",
+    "date": "2026-12-02T22:14:10+00:00"
+   },
+   {
     "title": "Florida dismisses SEC scoring leader Kiyomi McMiller and two teammates after reported altercation",
     "date": "2026-12-02T22:08:39+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Alabama football recruit's National Signing Day theatrics spark social media backlash",
     "date": "2026-12-02T21:38:20+00:00"
-   },
-   {
-    "title": "FAA settles lawsuit claiming agency discriminated against air traffic controller applicants based on race",
-    "date": "2026-12-02T21:02:02+00:00"
    }
   ]
  }
