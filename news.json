@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T14:11:00.736055+00:00",
+ "updated": "2026-12-03T14:16:00.811063+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הרוכב שנפגע בתאונה עם מפקד משטרת התנועה משחזר לראשונה: \"התעוררתי בבי\"ח בלי רגל\"",
+    "date": "2026-12-03T14:13:34+00:00"
+   },
    {
     "title": "דגל שחור מתנוסס מעל ממשלת המיעוט המתוכננת",
     "date": "2026-12-03T13:59:34+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"נתחיל במשימות פשוטות\": צעדי הפתיחה של הכוח הבינ\"ל בעזה - והחיילים הזרים שיוצבו",
     "date": "2026-12-03T11:06:12+00:00"
-   },
-   {
-    "title": "עם כוחות מסתערבים ונשק מכוון לראש: נעצרו חשודים ברצח קוסאי בן ה-13 | תיעוד דרמטי",
-    "date": "2026-12-03T10:45:01+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Tech companies give markets a scare about encryption. What investors need to know",
+    "date": "2026-12-03T14:13:57+00:00"
+   },
+   {
+    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+    "date": "2026-12-03T14:10:22+00:00"
+   },
+   {
     "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
     "date": "2026-12-03T14:08:15+00:00"
    },
@@ -117,6 +125,10 @@
    {
     "title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
     "date": "2026-12-03T14:03:18+00:00"
+   },
+   {
+    "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+    "date": "2026-12-03T14:00:01+00:00"
    },
    {
     "title": "Bitcoin plunges 13% as quantum security worries grow",
@@ -137,18 +149,6 @@
    {
     "title": "Here are Thursday's biggest analyst calls: Nvidia, Micron, Apple, Citi, AT&T, Klarna, Chime, UnitedHealth & more",
     "date": "2026-12-03T13:23:15+00:00"
-   },
-   {
-    "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
-    "date": "2026-12-03T13:22:17+00:00"
-   },
-   {
-    "title": "ACA subsidy cliff could cost you thousands at tax time. Here's how to avoid it",
-    "date": "2026-12-03T13:15:02+00:00"
-   },
-   {
-    "title": "Tech companies give markets a scare about encryption. What investors need to know",
-    "date": "2026-12-03T13:08:37+00:00"
    }
   ],
   "fox": [
