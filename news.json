@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:40:43.465036+00:00",
+ "updated": "2026-12-03T00:45:43.168781+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-    "date": "2026-12-03T00:40:19+00:00"
+    "date": "2026-12-03T00:45:13+00:00"
    },
    {
     "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Plane crashes into Texas home, sparking fire and massive emergency response",
+    "date": "2026-12-03T00:38:27+00:00"
+   },
+   {
     "title": "Charlamagne calls out Dem senators for reelecting Schumer as 'establishment self-preservation'",
     "date": "2026-12-03T00:30:37+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Once again, the College Football Playoff selection committee got their top-25 poll wrong",
     "date": "2026-12-02T23:29:21+00:00"
-   },
-   {
-    "title": "Timothee Chalamet, Knicks die-hard fan, burns Nets on Jimmy Kimmel Live!: 'Should go back to Jersey'",
-    "date": "2026-12-02T23:27:29+00:00"
    }
   ]
  }
