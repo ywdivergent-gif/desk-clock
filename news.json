@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:11:09.850807+00:00",
+ "updated": "2026-12-03T20:16:10.195933+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Trump signs permit reform law that speeds up energy projects, streamlines environmental reviews",
-    "date": "2026-12-03T20:10:16+00:00"
+    "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+    "date": "2026-12-03T20:12:21+00:00"
+   },
+   {
+    "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+    "date": "2026-12-03T20:11:59+00:00"
    },
    {
     "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
@@ -145,10 +149,6 @@
    {
     "title": "Billionaire family offices bet on robotics startups outside the U.S.",
     "date": "2026-12-03T18:33:23+00:00"
-   },
-   {
-    "title": "IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
-    "date": "2026-12-03T18:06:39+00:00"
    }
   ],
   "fox": [
