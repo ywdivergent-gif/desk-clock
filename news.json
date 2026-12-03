@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:51:00.337313+00:00",
+ "updated": "2026-12-03T11:56:00.485952+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Florida coach Tammi Reiss cites ‘events over the course of months’ in dismissing three players",
+    "date": "2026-12-03T11:45:57+00:00"
+   },
+   {
     "title": "Sex, spies and AI supremacy: Senate set to grill Nvidia’s Jensen Huang in first public testimony",
     "date": "2026-12-03T11:00:59+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Cyber Monday shipping rush kicks off holiday delivery season",
     "date": "2026-12-03T09:11:51+00:00"
-   },
-   {
-    "title": "Jensen Huang to apologize for affair, deny giving secrets to alleged Chinese spy in Senate testimony",
-    "date": "2026-12-03T06:30:19+00:00"
    }
   ]
  }
