@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T03:15:42.918115+00:00",
+ "updated": "2026-12-03T03:20:42.960887+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לקראת כמויות גשם משמעותיות במישור החוף: התחזית לערב חנוכה - והמכ\"ם",
+    "date": "2026-12-03T03:16:29+00:00"
+   },
    {
     "title": "המספרים שהפנטגון מסתיר: הנזק האמיתי שספגה ארה\"ב בקרב על הורמוז",
     "date": "2026-12-03T01:15:31+00:00"
@@ -9,10 +13,6 @@
    {
     "title": "ביהמ\"ש ביטל את ההקפאה: המחבל שרצח 13 בני אדם בטקסס יעמוד מול כיתת יורים",
     "date": "2026-12-03T00:17:38+00:00"
-   },
-   {
-    "title": "לקראת כמויות גשם משמעותיות במישור החוף: התחזית לערב חנוכה - והמכ\"ם",
-    "date": "2026-12-02T22:41:27+00:00"
    },
    {
     "title": "התשובה של הרשימה המשותפת - וזעם משפחות 7/10 | התגובות להצהרת בנט",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Decorated NYPD detective killed heading home from work, truck driver charged",
+    "date": "2026-12-03T03:09:11+00:00"
+   },
+   {
     "title": "El Salvador begins single mass trial of 500 alleged gang leaders over nearly 15,000 crimes",
     "date": "2026-12-03T02:57:06+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "‘Blackmail' threat: Lawmakers urge US preparedness for Huang-like scandals amid mounting security concerns",
     "date": "2026-12-03T01:30:22+00:00"
-   },
-   {
-    "title": "Giants claim Super Bowl champion Von Miller from rival Cowboys of waivers to try and bolster pass rush",
-    "date": "2026-12-03T01:27:11+00:00"
    }
   ]
  }
