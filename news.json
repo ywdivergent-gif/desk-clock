@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:26:10.013560+00:00",
+ "updated": "2026-12-03T19:31:10.184150+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews",
+    "date": "2026-12-03T19:29:45+00:00"
+   },
+   {
     "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
-    "date": "2026-12-03T19:24:52+00:00"
+    "date": "2026-12-03T19:28:32+00:00"
    },
    {
     "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
@@ -127,6 +131,10 @@
     "date": "2026-12-03T19:11:22+00:00"
    },
    {
+    "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+    "date": "2026-12-03T19:08:31+00:00"
+   },
+   {
     "title": "Billionaire family offices bet on robotics startups outside the U.S.",
     "date": "2026-12-03T18:33:23+00:00"
    },
@@ -141,17 +149,13 @@
    {
     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
     "date": "2026-12-03T18:01:31+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
-    "date": "2026-12-03T17:52:46+00:00"
-   },
-   {
-    "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-    "date": "2026-12-03T17:12:30+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "The Sacramento Kings fire head coach Doug Christie after historically awful start to the season",
+    "date": "2026-12-03T19:23:52+00:00"
+   },
    {
     "title": "Next NFL head coach to be fired odds 2026: Kellen Moore, Shane Steichen, Todd Bowles and more",
     "date": "2026-12-03T19:18:35+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "DOJ files charges against alleged Indiana street gang members with ties to Tren de Aragua",
     "date": "2026-12-03T18:12:51+00:00"
-   },
-   {
-    "title": "Trump dismantled USAID. Congress must ensure its censorship playbook dies with it",
-    "date": "2026-12-03T18:12:43+00:00"
    }
   ]
  }
