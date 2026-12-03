@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:06:00.666903+00:00",
+ "updated": "2026-12-03T15:11:00.572964+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,32 @@
   ],
   "cnbc": [
    {
+    "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
+    "date": "2026-12-03T15:09:16+00:00"
+   },
+   {
     "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
     "date": "2026-12-03T15:00:11+00:00"
    },
    {
-    "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
-    "date": "2026-12-03T14:58:44+00:00"
+    "title": "Warren Buffett mourned as far more than a great investor",
+    "date": "2026-12-03T14:58:49+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
     "date": "2026-12-03T14:51:42+00:00"
+   },
+   {
+    "title": "Citi sets 2027 S&P 500 target at 8,300. Here’s why",
+    "date": "2026-12-03T14:50:08+00:00"
+   },
+   {
+    "title": "AI and quantum computing raise encryption risks: What you need to know",
+    "date": "2026-12-03T14:45:31+00:00"
+   },
+   {
+    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+    "date": "2026-12-03T14:43:28+00:00"
    },
    {
     "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
@@ -133,25 +149,13 @@
    {
     "title": "My favorite end-of-year money move saved me $621—and it only takes 20 minutes",
     "date": "2026-12-03T14:30:01+00:00"
-   },
-   {
-    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-    "date": "2026-12-03T14:23:01+00:00"
-   },
-   {
-    "title": "Tech companies give markets a scare about encryption. What investors need to know",
-    "date": "2026-12-03T14:13:57+00:00"
-   },
-   {
-    "title": "Our top 10 things to watch in the stock market Thursday",
-    "date": "2026-12-03T14:05:32+00:00"
-   },
-   {
-    "title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
-    "date": "2026-12-03T14:03:18+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "'Yellowstone’ star Neal McDonough says Hollywood’s ‘dark time’ is ending as audiences seek family films",
+    "date": "2026-12-03T15:00:32+00:00"
+   },
    {
     "title": "Dems fight Trump pledge to ‘clean up’ notorious sanctuary county as slain woman’s mom urges intervention",
     "date": "2026-12-03T14:56:36+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Judge says flamingo stunt was stupid and reckless; tourist avoids prison with probation and Strip ban",
     "date": "2026-12-03T14:00:56+00:00"
-   },
-   {
-    "title": "Dale Earnhardt Jr.'s controversial stepmother is seemingly holding his childhood home hostage",
-    "date": "2026-12-03T13:48:15+00:00"
    }
   ]
  }
