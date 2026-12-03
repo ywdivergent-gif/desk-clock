@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:31:00.623541+00:00",
+ "updated": "2026-12-03T11:36:00.588559+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+    "date": "2026-12-03T11:31:35+00:00"
+   },
+   {
     "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
     "date": "2026-12-03T11:26:09+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Bitcoin plunges 11% as quantum security worries grow",
     "date": "2026-12-03T11:00:20+00:00"
-   },
-   {
-    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-    "date": "2026-12-03T11:00:01+00:00"
    },
    {
     "title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
