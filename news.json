@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:06:00.841224+00:00",
+ "updated": "2026-12-03T16:11:00.833041+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
-    "date": "2026-12-03T16:03:43+00:00"
+    "date": "2026-12-03T16:08:59+00:00"
+   },
+   {
+    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+    "date": "2026-12-03T16:06:49+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
@@ -113,10 +117,6 @@
    {
     "title": "AI, quantum computing and encryption security explained",
     "date": "2026-12-03T15:59:54+00:00"
-   },
-   {
-    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-    "date": "2026-12-03T15:58:18+00:00"
    },
    {
     "title": "S&P 500 declines on Nvidia drop, encryption security concerns: Live updates",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "BetMGM Bonus Code FOXNEWS Covers Your First Chiefs vs Rams Bet up to $1500 on Thursday Night Football",
+    "date": "2026-12-03T16:02:11+00:00"
+   },
+   {
+    "title": "Nvidia's $2.2 trillion wipeout isn't just a Silicon Valley crisis — it's hitting your 401(k)",
+    "date": "2026-12-03T16:00:24+00:00"
+   },
    {
     "title": "Joey Chestnut laps the field in stunning beignet-eating contest victory New Orleans Pelicans game",
     "date": "2026-12-03T15:58:51+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "'Yellowstone’ star Neal McDonough says Hollywood’s ‘dark time’ is ending as audiences seek family films",
     "date": "2026-12-03T15:00:32+00:00"
-   },
-   {
-    "title": "Dems fight Trump pledge to ‘clean up’ notorious sanctuary county as slain woman’s mom urges intervention",
-    "date": "2026-12-03T14:56:36+00:00"
-   },
-   {
-    "title": "Russian Embassy demands 'immediate release' of Channel One journalist detained in Washington",
-    "date": "2026-12-03T14:51:35+00:00"
    }
   ]
  }
