@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:31:09.427696+00:00",
+ "updated": "2026-12-03T21:36:09.420935+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares",
+    "date": "2026-12-03T21:34:56+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
+    "date": "2026-12-03T21:33:20+00:00"
+   },
+   {
     "title": "The big November jobs report will be released Friday. Here's what to expect",
     "date": "2026-12-03T21:28:10+00:00"
    },
    {
     "title": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
     "date": "2026-12-03T21:25:14+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
-    "date": "2026-12-03T21:24:46+00:00"
-   },
-   {
-    "title": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares",
-    "date": "2026-12-03T21:19:15+00:00"
    },
    {
     "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "US-led force eyes 500 troops for Gaza as Army general warns of 'incredibly risky' mission",
+    "date": "2026-12-03T21:28:59+00:00"
+   },
+   {
+    "title": "Nepal declares nearly 4,000 missing flood victims dead as survivors face bitter Himalayan winter",
+    "date": "2026-12-03T21:27:44+00:00"
+   },
    {
     "title": "Travis Kelce, Taylor Swift sang duet at their and Chiefs star was 'good,' Julian Edelman says",
     "date": "2026-12-03T21:11:09+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Daughter says dad caught with human skeleton is 'not a serial killer'; police rule out link to missing student",
     "date": "2026-12-03T20:04:33+00:00"
-   },
-   {
-    "title": "Whole milk is back, fake sweeteners out in major school lunch shake-up for America’s kids",
-    "date": "2026-12-03T19:58:28+00:00"
-   },
-   {
-    "title": "Soros-backed prosecutor Steve Descano back in hot seat amid eye-popping crime increase in Fairfax, Virginia",
-    "date": "2026-12-03T19:50:04+00:00"
    }
   ]
  }
