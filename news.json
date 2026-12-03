@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:51:09.235341+00:00",
+ "updated": "2026-12-03T21:56:09.420887+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
+    "date": "2026-12-03T21:54:05+00:00"
+   },
+   {
     "title": "Bitcoin drops 12% as quantum security worries grow",
     "date": "2026-12-03T21:49:33+00:00"
    },
    {
     "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
     "date": "2026-12-03T21:48:58+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
-    "date": "2026-12-03T21:46:30+00:00"
    },
    {
     "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Yes, it’s possible to be a capitalist and support an MLB salary cap if it means getting a salary floor",
+    "date": "2026-12-03T21:45:49+00:00"
+   },
    {
     "title": "Aaron Rodgers' split from Mike McCarthy and the Steelers has strengthened a once frail family bond",
     "date": "2026-12-03T21:43:55+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Wealthy enclave at odds over its annual Christmas Stroll party plans",
     "date": "2026-12-03T20:47:57+00:00"
-   },
-   {
-    "title": "Tom Cotton vows to take Nvidia China probe straight into Trump administration if necessary",
-    "date": "2026-12-03T20:47:50+00:00"
    }
   ]
  }
