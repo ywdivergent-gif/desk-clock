@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T09:55:50.654326+00:00",
+ "updated": "2026-12-03T10:00:51.065061+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איזנקוט נערך להשבעה, שיחות עם חברי ישר לקראת כינוס מיוחד: \"אני מתקדם\"",
+    "date": "2026-12-03T09:55:49+00:00"
+   },
    {
     "title": "גובש מתווה נוסף שיוצג לרבנים, לחץ גדול ביהדות התורה: להגיע להסכם בהקדם",
     "date": "2026-12-03T09:05:04+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אתגר השחיקה - והלקחים מלבנון: תמונת המצב בעזה, רגע לפני כניסת הכוח הבינ\"ל",
     "date": "2026-12-03T05:26:53+00:00"
-   },
-   {
-    "title": "\"בלתי נמנע\": טראמפ שוב מחפש מחליף להגסת' | אלה המועמדים לשר ההגנה",
-    "date": "2026-12-03T04:48:51+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "DR MARC SIEGEL: 'The Angels Among Us': How Bill W.'s vision still saves alcoholics",
+    "date": "2026-12-03T09:50:42+00:00"
+   },
+   {
+    "title": "Five swing states could let Democrats quietly destroy the Electoral College",
+    "date": "2026-12-03T09:50:26+00:00"
+   },
+   {
     "title": "UK opposition leader mocks education secretary's spelling in fiery clash over reforms: 'She can't spell'",
     "date": "2026-12-03T09:28:33+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Flock Safety slashes 28% of workforce as backlash against surveillance cameras mounts",
     "date": "2026-12-03T02:22:28+00:00"
-   },
-   {
-    "title": "Lawmaker compares Ilhan Omar raid to Nvidia probe, accuses White House of 'interference'",
-    "date": "2026-12-03T02:19:58+00:00"
-   },
-   {
-    "title": "Mike Johnson takes jab at protesters who heckled him during US Capitol Christmas tree lighting",
-    "date": "2026-12-03T02:18:12+00:00"
    }
   ]
  }
