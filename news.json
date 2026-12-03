@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:51:09.873606+00:00",
+ "updated": "2026-12-03T16:56:10.118956+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "date": "2026-12-03T16:51:57+00:00"
+   },
+   {
     "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
     "date": "2026-12-03T16:47:06+00:00"
    },
@@ -131,10 +135,6 @@
     "date": "2026-12-03T16:28:39+00:00"
    },
    {
-    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-    "date": "2026-12-03T16:18:43+00:00"
-   },
-   {
     "title": "Josh Brown breaks down what makes Berkshire Hathaway one of the Best Stocks in the Market",
     "date": "2026-12-03T16:13:23+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Best Sportsbook Promos for Thursday Night Football: Claim $2000+ in Bonuses Ahead of Chiefs vs Rams",
+    "date": "2026-12-03T16:48:51+00:00"
+   },
    {
     "title": "'Cheers' actor Tim Cunningham dead at 80",
     "date": "2026-12-03T16:38:35+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Joey Chestnut laps the field in stunning beignet-eating contest victory New Orleans Pelicans game",
     "date": "2026-12-03T15:58:51+00:00"
-   },
-   {
-    "title": "Ex-boyfriend charged in mysterious death of Alabama woman found lying in road, lawyer vows exoneration",
-    "date": "2026-12-03T15:53:03+00:00"
    }
   ]
  }
