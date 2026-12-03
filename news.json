@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:16:03.261301+00:00",
+ "updated": "2026-12-03T11:21:00.435406+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Disney's Super Bowl blitz",
+    "date": "2026-12-03T11:17:25+00:00"
+   },
+   {
     "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
     "date": "2026-12-03T11:08:02+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
     "date": "2026-12-03T05:43:28+00:00"
-   },
-   {
-    "title": "'I did not believe Megaspeed was diverting chips to China,' Jensen Huang says ahead of public hearing",
-    "date": "2026-12-03T03:51:36+00:00"
    }
   ],
   "fox": [
