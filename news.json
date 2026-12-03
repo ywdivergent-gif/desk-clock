@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:15:43.422729+00:00",
+ "updated": "2026-12-03T00:20:43.043654+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Americans' confidence in US military hits record low amid Iran war, survey finds",
+    "date": "2026-12-03T00:13:23+00:00"
+   },
+   {
     "title": "Biden-appointed judge tosses lawsuit to protect girls' sports in Maine as states continue Title IX resistance",
     "date": "2026-12-03T00:05:06+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Michigan head coach Kyle Whittingham complicates legacy with one year Wolverine debacle",
     "date": "2026-12-02T23:16:39+00:00"
-   },
-   {
-    "title": "I found a cozy way to relax — and it's on sale for $102",
-    "date": "2026-12-02T23:16:33+00:00"
    }
   ]
  }
