@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:56:00.393648+00:00",
+ "updated": "2026-12-03T13:01:00.564538+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "What will happen to Warren Buffett’s $158 billion fortune?",
+    "date": "2026-12-03T12:59:57+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves premarket: Salesforce, Snowflake, Five Below, CrowdStrike & more",
-    "date": "2026-12-03T12:51:45+00:00"
+    "date": "2026-12-03T12:56:19+00:00"
+   },
+   {
+    "title": "Citigroup has tumbled over the past three months. Baird says it's time to buy",
+    "date": "2026-12-03T12:55:49+00:00"
    },
    {
     "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
     "date": "2026-12-03T12:50:03+00:00"
-   },
-   {
-    "title": "What will happen to Warren Buffett’s $158 billion fortune?",
-    "date": "2026-12-03T12:41:11+00:00"
    },
    {
     "title": "Bitcoin plunges 13% as quantum security worries grow",
@@ -139,10 +143,6 @@
     "date": "2026-12-03T11:47:35+00:00"
    },
    {
-    "title": "Goldman Sachs sees a comeback in this beaten-down chip stock",
-    "date": "2026-12-03T11:47:18+00:00"
-   },
-   {
     "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
     "date": "2026-12-03T11:46:16+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Mysterious gold ring bearing medieval message found hidden beneath parliament building",
+    "date": "2026-12-03T12:53:01+00:00"
+   },
    {
     "title": "Michigan State's Tom Izzo gets into ref's grill, fires up crowd as Spartans dispatch Minnesota",
     "date": "2026-12-03T12:44:09+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Florida coach Tammi Reiss cites ‘events over the course of months’ in dismissing three players",
     "date": "2026-12-03T11:45:57+00:00"
-   },
-   {
-    "title": "Sex, spies and AI supremacy: Senate set to grill Nvidia’s Jensen Huang in first public testimony",
-    "date": "2026-12-03T11:00:59+00:00"
    }
   ]
  }
