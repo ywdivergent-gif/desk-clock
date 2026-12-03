@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:01:02.940254+00:00",
+ "updated": "2026-12-03T16:06:00.841224+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "AI, quantum computing and encryption security explained",
-    "date": "2026-12-03T15:59:54+00:00"
+    "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
+    "date": "2026-12-03T16:03:43+00:00"
    },
    {
-    "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
-    "date": "2026-12-03T15:58:36+00:00"
+    "title": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
+    "date": "2026-12-03T16:03:16+00:00"
+   },
+   {
+    "title": "AI, quantum computing and encryption security explained",
+    "date": "2026-12-03T15:59:54+00:00"
    },
    {
     "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
@@ -125,10 +129,6 @@
    {
     "title": "Warren Buffett mourned as far more than a great investor",
     "date": "2026-12-03T14:58:49+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
-    "date": "2026-12-03T14:51:42+00:00"
    },
    {
     "title": "Citi sets 2027 S&P 500 target at 8,300. Here’s why",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Joey Chestnut laps the field in stunning beignet-eating contest victory New Orleans Pelicans game",
+    "date": "2026-12-03T15:58:51+00:00"
+   },
    {
     "title": "Ex-boyfriend charged in mysterious death of Alabama woman found lying in road, lawyer vows exoneration",
     "date": "2026-12-03T15:53:03+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Russian Embassy demands 'immediate release' of Channel One journalist detained in Washington",
     "date": "2026-12-03T14:51:35+00:00"
-   },
-   {
-    "title": "US warns Americans of kidnappings and sexual assaults in island nation: ‘Prepare a will’",
-    "date": "2026-12-03T14:40:11+00:00"
    }
   ]
  }
