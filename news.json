@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:36:09.812261+00:00",
+ "updated": "2026-12-03T20:41:09.893756+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
-    "date": "2026-12-03T20:31:42+00:00"
+    "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
+    "date": "2026-12-03T20:37:42+00:00"
    },
    {
-    "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
-    "date": "2026-12-03T20:25:59+00:00"
+    "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+    "date": "2026-12-03T20:36:19+00:00"
+   },
+   {
+    "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+    "date": "2026-12-03T20:31:42+00:00"
    },
    {
     "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
@@ -121,10 +125,6 @@
    {
     "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
     "date": "2026-12-03T20:11:59+00:00"
-   },
-   {
-    "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-    "date": "2026-12-03T20:08:54+00:00"
    },
    {
     "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Alabama's shockingly bad recruiting class, Paige Spiranac's ED commercial & are fans done with Tiger Woods?",
+    "date": "2026-12-03T20:35:05+00:00"
+   },
    {
     "title": "Russia accuses NATO allies of plotting nuclear war over phone call they say never happened",
     "date": "2026-12-03T20:22:44+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "ICE 'weakened officer readiness' for thousands of recruits in deportation wing by reducing training: watchdog",
     "date": "2026-12-03T19:15:22+00:00"
-   },
-   {
-    "title": "NASCAR driver's engagement receives WAG stamp of approval, wife's affair complicates funeral & that's hurtful",
-    "date": "2026-12-03T19:10:48+00:00"
    }
   ]
  }
