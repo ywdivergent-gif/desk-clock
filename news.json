@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-03T15:01:00.829185+00:00",
+ "updated": "2026-12-03T15:06:00.666903+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הרוח החיה מאחורי המהלך נגד בנט: \"הנאמנות אליו הייתה גדולה יותר מההתחלה\"",
+    "date": "2026-12-03T15:02:27+00:00"
+   },
    {
     "title": "אחרי ה\"לא יודע ולא זוכר\": ג'נסן הואנג בשימוע פומבי בסנאט | ישיר",
     "date": "2026-12-03T14:59:08+00:00"
    },
    {
-    "title": "זה לא פוטש, זה סירוב להשתתף באחד",
+    "title": "זה לא היה פוטש, זה היה סירוב להשתתף באחד",
     "date": "2026-12-03T14:59:07+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "מרין לה פן: אם איבחר, אתנגד להכרת צרפת במדינה פלסטינית. זו מדינת טרור",
     "date": "2026-12-03T12:27:29+00:00"
-   },
-   {
-    "title": "היישוב שבו נמדדו יותר מ-100 מ\"מ - וכמה גשם ירד ליד הבית שלכם? הנתונים והתחזית",
-    "date": "2026-12-03T12:00:49+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Dems fight Trump pledge to ‘clean up’ notorious sanctuary county as slain woman’s mom urges intervention",
+    "date": "2026-12-03T14:56:36+00:00"
+   },
+   {
     "title": "Russian Embassy demands 'immediate release' of Channel One journalist detained in Washington",
     "date": "2026-12-03T14:51:35+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Dale Earnhardt Jr.'s controversial stepmother is seemingly holding his childhood home hostage",
     "date": "2026-12-03T13:48:15+00:00"
-   },
-   {
-    "title": "World Series champ fires brushback pitch at MLB as labor negotiation mud-slinging begins",
-    "date": "2026-12-03T13:45:48+00:00"
    }
   ]
  }
