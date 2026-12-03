@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:20:51.000091+00:00",
+ "updated": "2026-12-03T10:25:50.664350+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Bitcoin plunges 10% as quantum security worries grow",
+    "date": "2026-12-03T10:23:56+00:00"
+   },
+   {
     "title": "Billionaires plan to double down on moonshots and stocks: New UBS survey",
     "date": "2026-12-03T10:10:25+00:00"
    },
    {
     "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
     "date": "2026-12-03T10:00:54+00:00"
-   },
-   {
-    "title": "Stock futures decline after Dow extends gains for a seventh day: Live updates",
-    "date": "2026-12-03T09:47:52+00:00"
    },
    {
     "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
@@ -139,16 +139,16 @@
     "date": "2026-12-03T02:44:30+00:00"
    },
    {
+    "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+    "date": "2026-12-03T02:27:22+00:00"
+   },
+   {
     "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
     "date": "2026-12-03T00:39:07+00:00"
    },
    {
     "title": "FTC and states sue to block Cintas' $5.5 billion acquisition of uniform rival UniFirst",
     "date": "2026-12-03T00:24:36+00:00"
-   },
-   {
-    "title": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach",
-    "date": "2026-12-03T00:13:48+00:00"
    }
   ],
   "fox": [
