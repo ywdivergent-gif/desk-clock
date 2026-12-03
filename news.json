@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:56:00.485952+00:00",
+ "updated": "2026-12-03T12:01:01.031674+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "With Major League Baseball owners pushing a salary cap, does the NFL's cap system actually work better?",
+    "date": "2026-12-03T11:49:35+00:00"
+   },
+   {
     "title": "Florida coach Tammi Reiss cites ‘events over the course of months’ in dismissing three players",
     "date": "2026-12-03T11:45:57+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "UK opposition leader mocks education secretary's spelling in fiery clash over reforms: 'She can't spell'",
     "date": "2026-12-03T09:28:33+00:00"
-   },
-   {
-    "title": "Cyber Monday shipping rush kicks off holiday delivery season",
-    "date": "2026-12-03T09:11:51+00:00"
    }
   ]
  }
