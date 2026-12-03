@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:41:09.893756+00:00",
+ "updated": "2026-12-03T20:46:13.659954+00:00",
  "feeds": {
   "ynet": [
    {
@@ -31,7 +31,7 @@
     "date": "2026-12-03T17:29:57+00:00"
    },
    {
-    "title": "דריכות במערכת הפוליטית: איזנקוט מכנס את מפלגתו - ובהמשך את ראשי הגוש, בלי בנט",
+    "title": "דריכות במערכת הפוליטית: אחרי כינוס סיעת ישר, איזנקוט בפגישה עם ראשי הגוש",
     "date": "2026-12-03T17:10:02+00:00"
    },
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
-    "date": "2026-12-03T20:37:42+00:00"
+    "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+    "date": "2026-12-03T20:45:51+00:00"
    },
    {
-    "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-    "date": "2026-12-03T20:36:19+00:00"
+    "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+    "date": "2026-12-03T20:41:09+00:00"
+   },
+   {
+    "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
+    "date": "2026-12-03T20:37:42+00:00"
    },
    {
     "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
@@ -117,10 +121,6 @@
    {
     "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
     "date": "2026-12-03T20:16:29+00:00"
-   },
-   {
-    "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-    "date": "2026-12-03T20:12:21+00:00"
    },
    {
     "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
