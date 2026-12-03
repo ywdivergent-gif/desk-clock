@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:46:18.603335+00:00",
+ "updated": "2026-12-03T23:51:18.424862+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+    "date": "2026-12-03T23:47:56+00:00"
+   },
+   {
     "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
     "date": "2026-12-03T23:12:17+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares",
     "date": "2026-12-03T21:34:56+00:00"
-   },
-   {
-    "title": "The big November jobs report will be released Friday. Here's what to expect",
-    "date": "2026-12-03T21:28:10+00:00"
    }
   ],
   "fox": [
