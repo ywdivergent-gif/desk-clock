@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T13:56:00.933983+00:00",
+ "updated": "2026-12-03T14:01:00.523515+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "השתיקה המסתורית של נתניהו - והדריכות אצל איזנקוט",
+    "date": "2026-12-03T13:55:34+00:00"
+   },
    {
     "title": "איזנקוט נערך להשבעה: חברי ישר יתכנסו לישיבה מיוחדת, דריכות לקראת הכרעת הרבנים",
     "date": "2026-12-03T13:29:31+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "זוהי אזעקת אמת לשב\"כ",
     "date": "2026-12-03T10:39:38+00:00"
-   },
-   {
-    "title": "פסילת המפלגות הערביות לא פוגעת בדמוקרטיה",
-    "date": "2026-12-03T10:16:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+    "date": "2026-12-03T13:59:11+00:00"
+   },
+   {
+    "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
+    "date": "2026-12-03T13:56:22+00:00"
+   },
+   {
     "title": "Bitcoin plunges 13% as quantum security worries grow",
     "date": "2026-12-03T13:49:43+00:00"
    },
    {
     "title": "Buffett's best advice for most individual investors",
     "date": "2026-12-03T13:46:23+00:00"
-   },
-   {
-    "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
-    "date": "2026-12-03T13:45:32+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
@@ -145,10 +149,6 @@
    {
     "title": "What will happen to Warren Buffett’s $158 billion fortune?",
     "date": "2026-12-03T12:59:57+00:00"
-   },
-   {
-    "title": "Hershey to buy protein-bar maker Built for $2.8 billion",
-    "date": "2026-12-03T12:58:27+00:00"
    }
   ],
   "fox": [
