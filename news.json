@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T21:26:09.464997+00:00",
+ "updated": "2026-12-03T21:31:09.427696+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הסתיימה פגישת ראשי הגוש: איזנקוט ימתין לתשובת הרבנים",
+    "date": "2026-12-03T21:25:57+00:00"
+   },
    {
     "title": "ראש מטה במשרד רה\"מ יועמד לדין משמעתי: \"מסר מידע כוזב בקו\"ח\"",
     "date": "2026-12-03T20:24:29+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "פטור בחוק יסוד, מי שלא לומד - יגויס: פרטים חדשים ממתווה איזנקוט והחרדים",
     "date": "2026-12-03T15:40:40+00:00"
-   },
-   {
-    "title": "נציגי ביחד דנים מחדש בתיקים עם ישר; גולדקנופף: תשובתנו למתווה - לא היום",
-    "date": "2026-12-03T15:12:03+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The big November jobs report will be released Friday. Here's what to expect",
+    "date": "2026-12-03T21:28:10+00:00"
+   },
+   {
     "title": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
     "date": "2026-12-03T21:25:14+00:00"
    },
@@ -127,6 +131,10 @@
     "date": "2026-12-03T21:06:53+00:00"
    },
    {
+    "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
+    "date": "2026-12-03T21:03:22+00:00"
+   },
+   {
     "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
     "date": "2026-12-03T20:59:41+00:00"
    },
@@ -139,16 +147,8 @@
     "date": "2026-12-03T20:49:14+00:00"
    },
    {
-    "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
-    "date": "2026-12-03T20:37:42+00:00"
-   },
-   {
     "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
     "date": "2026-12-03T20:31:42+00:00"
-   },
-   {
-    "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
-    "date": "2026-12-03T20:11:59+00:00"
    }
   ],
   "fox": [
