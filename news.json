@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:01:18.551662+00:00",
+ "updated": "2026-12-03T23:06:18.312081+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Troy Aikman's agent confirms he is leaving ESPN after the Super Bowl; a look at his options",
+    "date": "2026-12-03T22:59:11+00:00"
+   },
+   {
     "title": "AEW's Tony Khan talks Revolution, the April 10 date, Will Ospreay's health and more after major announcement",
     "date": "2026-12-03T22:55:20+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Yes, it’s possible to be a capitalist and support an MLB salary cap if it means getting a salary floor",
     "date": "2026-12-03T21:45:49+00:00"
-   },
-   {
-    "title": "Aaron Rodgers' split from Mike McCarthy and the Steelers has strengthened a once frail family bond",
-    "date": "2026-12-03T21:43:55+00:00"
    }
   ]
  }
