@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:25:43.067672+00:00",
+ "updated": "2026-12-03T02:30:43.157064+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-    "date": "2026-12-03T02:09:52+00:00"
+    "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+    "date": "2026-12-03T02:27:22+00:00"
    },
    {
-    "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-    "date": "2026-12-03T01:23:50+00:00"
+    "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+    "date": "2026-12-03T02:09:52+00:00"
    },
    {
     "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Lawmaker compares Ilhan Omar raid to Nvidia probe, accuses White House of 'interference'",
+    "date": "2026-12-03T02:19:58+00:00"
+   },
+   {
+    "title": "Mike Johnson takes jab at protesters who heckled him during US Capitol Christmas tree lighting",
+    "date": "2026-12-03T02:18:12+00:00"
+   },
+   {
     "title": "Will Ospreay relinquishes AEW World Championship due to injury, blames MJF and vows revenge",
     "date": "2026-12-03T01:52:29+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Skier reported overdue on family trip found dead at California mountain resort",
     "date": "2026-12-03T01:09:18+00:00"
-   },
-   {
-    "title": "Blue state accused of unconstitutional religious discrimination over K-12 education tax credit",
-    "date": "2026-12-03T00:59:23+00:00"
-   },
-   {
-    "title": "Plane crashes into Texas home, sparking fire and massive emergency response",
-    "date": "2026-12-03T00:38:27+00:00"
    }
   ]
  }
