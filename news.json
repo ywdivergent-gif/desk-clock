@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T12:31:00.483077+00:00",
+ "updated": "2026-12-03T12:36:00.480210+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "לה פן: אם אבחר, אבטל את הכרת צרפת במדינה פלסטינית. זו מדינת טרור של חמאס",
+    "title": "מרין לה פן: אבטל את הכרת צרפת במדינה פלסטינית. זו מדינת טרור",
     "date": "2026-12-03T12:27:29+00:00"
    },
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves premarket: Salesforce, Snowflake, Five Below, CrowdStrike & more",
+    "date": "2026-12-03T12:33:36+00:00"
+   },
+   {
+    "title": "Nvidia's comeback is in question as Huang's testimony and Congress crackdown drive shares",
+    "date": "2026-12-03T12:33:23+00:00"
+   },
+   {
     "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
     "date": "2026-12-03T12:29:29+00:00"
    },
    {
     "title": "Bitcoin plunges 13% as quantum security worries grow",
     "date": "2026-12-03T12:17:50+00:00"
-   },
-   {
-    "title": "Stock futures decline after Dow extends gains for a seventh day: Live updates",
-    "date": "2026-12-03T12:13:30+00:00"
    },
    {
     "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
@@ -145,10 +149,6 @@
    {
     "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
     "date": "2026-12-03T11:37:51+00:00"
-   },
-   {
-    "title": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
-    "date": "2026-12-03T11:36:48+00:00"
    }
   ],
   "fox": [
