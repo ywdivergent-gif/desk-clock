@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:36:09.420935+00:00",
+ "updated": "2026-12-03T21:41:09.404916+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+    "date": "2026-12-03T21:40:42+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
+    "date": "2026-12-03T21:40:39+00:00"
+   },
+   {
     "title": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares",
     "date": "2026-12-03T21:34:56+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
-    "date": "2026-12-03T21:33:20+00:00"
-   },
-   {
     "title": "The big November jobs report will be released Friday. Here's what to expect",
     "date": "2026-12-03T21:28:10+00:00"
-   },
-   {
-    "title": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-    "date": "2026-12-03T21:25:14+00:00"
    },
    {
     "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "LSU admits wrongdoings, strikes deal with SEC to end four-month feud after Tigers faced expulsion from SEC",
+    "date": "2026-12-03T21:32:40+00:00"
+   },
    {
     "title": "US-led force eyes 500 troops for Gaza as Army general warns of 'incredibly risky' mission",
     "date": "2026-12-03T21:28:59+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Russia accuses NATO allies of plotting nuclear war over phone call they say never happened",
     "date": "2026-12-03T20:22:44+00:00"
-   },
-   {
-    "title": "Daughter says dad caught with human skeleton is 'not a serial killer'; police rule out link to missing student",
-    "date": "2026-12-03T20:04:33+00:00"
    }
   ]
  }
