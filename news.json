@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:31:10.347431+00:00",
+ "updated": "2026-12-03T20:36:09.812261+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-03T20:24:29+00:00"
    },
    {
-    "title": "סעיף אחר סעיף: המתווה שהוצע לחרדים ומוקדי הכוח",
+    "title": "סעיף אחר סעיף: המתווה שהוצע לחרדים ומוקדי הכוח | ynet מסביר",
     "date": "2026-12-03T20:04:30+00:00"
    },
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
-    "date": "2026-12-03T20:25:59+00:00"
+    "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+    "date": "2026-12-03T20:31:42+00:00"
    },
    {
-    "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
-    "date": "2026-12-03T20:22:11+00:00"
+    "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
+    "date": "2026-12-03T20:25:59+00:00"
    },
    {
     "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
@@ -121,6 +121,10 @@
    {
     "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
     "date": "2026-12-03T20:11:59+00:00"
+   },
+   {
+    "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+    "date": "2026-12-03T20:08:54+00:00"
    },
    {
     "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
@@ -145,10 +149,6 @@
    {
     "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
     "date": "2026-12-03T19:08:31+00:00"
-   },
-   {
-    "title": "Billionaire family offices bet on robotics startups outside the U.S.",
-    "date": "2026-12-03T18:33:23+00:00"
    }
   ],
   "fox": [
