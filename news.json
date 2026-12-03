@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:41:18.629200+00:00",
+ "updated": "2026-12-03T22:46:18.694382+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+    "date": "2026-12-03T22:41:35+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves after hours: SentinelOne, Guidewire, Veeva Systems, PagerDuty & more",
     "date": "2026-12-03T22:17:52+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
     "date": "2026-12-03T21:48:58+00:00"
-   },
-   {
-    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-    "date": "2026-12-03T21:45:58+00:00"
    },
    {
     "title": "Anthropic rises 8%, closing above $111.50 debut price",
