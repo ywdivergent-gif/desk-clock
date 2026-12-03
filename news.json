@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:26:00.849550+00:00",
+ "updated": "2026-12-03T15:31:00.523922+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,11 @@
   "cnbc": [
    {
     "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
-    "date": "2026-12-03T15:22:44+00:00"
+    "date": "2026-12-03T15:30:43+00:00"
    },
    {
     "title": "Stocks decline on Nvidia drop, encryption security concerns: Live updates",
-    "date": "2026-12-03T15:20:06+00:00"
+    "date": "2026-12-03T15:29:31+00:00"
    },
    {
     "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Florida Gov Ron DeSantis doesn't think MLB lockout will be resolved prior to start of season",
+    "date": "2026-12-03T15:22:09+00:00"
+   },
+   {
     "title": "Why the under looks like the right bet for Chiefs vs Rams on 'Thursday Night Football'",
     "date": "2026-12-03T15:06:34+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Birthplace of American Revolution draws fire over ‘snitch line’ plan to let neighbors report each other",
     "date": "2026-12-03T14:04:35+00:00"
-   },
-   {
-    "title": "Taylor Sheridan's 'Dutton Ranch' star Natalie Alyn Lind looks unrecognizable with new darker hair",
-    "date": "2026-12-03T14:01:47+00:00"
    }
   ]
  }
