@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:11:00.488483+00:00",
+ "updated": "2026-12-03T12:16:00.618879+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
-    "date": "2026-12-03T12:07:42+00:00"
+    "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
+    "date": "2026-12-03T12:14:44+00:00"
    },
    {
-    "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
-    "date": "2026-12-03T12:07:25+00:00"
+    "title": "Stock futures decline after Dow extends gains for a seventh day: Live updates",
+    "date": "2026-12-03T12:13:30+00:00"
+   },
+   {
+    "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+    "date": "2026-12-03T12:13:24+00:00"
+   },
+   {
+    "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
+    "date": "2026-12-03T12:07:42+00:00"
    },
    {
     "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
@@ -141,14 +149,6 @@
    {
     "title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
     "date": "2026-12-03T10:51:31+00:00"
-   },
-   {
-    "title": "Stock futures decline after Dow extends gains for a seventh day: Live updates",
-    "date": "2026-12-03T10:42:42+00:00"
-   },
-   {
-    "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
-    "date": "2026-12-03T10:37:35+00:00"
    }
   ],
   "fox": [
