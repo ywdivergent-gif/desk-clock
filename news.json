@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:06:18.312081+00:00",
+ "updated": "2026-12-03T23:11:18.555114+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+    "date": "2026-12-03T23:08:47+00:00"
+   },
+   {
     "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
     "date": "2026-12-03T22:50:01+00:00"
    },
@@ -143,15 +147,23 @@
     "date": "2026-12-03T21:28:10+00:00"
    },
    {
-    "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
-    "date": "2026-12-03T21:22:49+00:00"
-   },
-   {
     "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
     "date": "2026-12-03T20:59:41+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "13 items Fox readers bought this month",
+    "date": "2026-12-03T23:04:47+00:00"
+   },
+   {
+    "title": "Gloria Vanderbilt’s No. 1 best-selling women’s jeans are 39% off now — down to $32",
+    "date": "2026-12-03T23:02:59+00:00"
+   },
+   {
+    "title": "Fox News Digital reached new high in multiplatform unique visitors in October 2026, trouncing other outlets",
+    "date": "2026-12-03T23:02:08+00:00"
+   },
    {
     "title": "Troy Aikman's agent confirms he is leaving ESPN after the Super Bowl; a look at his options",
     "date": "2026-12-03T22:59:11+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Country star Ella Langley stunned by ‘insane year’ of ‘jaw-dropping moments’ as surprises keep coming",
     "date": "2026-12-03T22:07:37+00:00"
-   },
-   {
-    "title": "Judge restricts use of 'biological male' in hearing over Washington's voter-approved girls' sports law",
-    "date": "2026-12-03T21:56:16+00:00"
-   },
-   {
-    "title": "Americans don't want to stream sports, but the Super Bowl and World Cup could be next",
-    "date": "2026-12-03T21:53:32+00:00"
-   },
-   {
-    "title": "Yes, it’s possible to be a capitalist and support an MLB salary cap if it means getting a salary floor",
-    "date": "2026-12-03T21:45:49+00:00"
    }
   ]
  }
