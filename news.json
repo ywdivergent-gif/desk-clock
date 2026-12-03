@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T01:20:43.676636+00:00",
+ "updated": "2026-12-03T01:25:42.984528+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
-    "date": "2026-12-03T00:59:26+00:00"
+    "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+    "date": "2026-12-03T01:23:50+00:00"
    },
    {
-    "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-    "date": "2026-12-03T00:58:23+00:00"
+    "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
+    "date": "2026-12-03T00:59:26+00:00"
    },
    {
     "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Ilhan Omar pushes back on calling Warren Buffett an American icon a day after his death",
+    "date": "2026-12-03T01:19:01+00:00"
+   },
+   {
+    "title": "Stephen A Smith claims White House snub may have cost Karl-Anthony Towns millions during contract talks",
+    "date": "2026-12-03T01:15:46+00:00"
+   },
+   {
+    "title": "MLW's Matt Riddle acknowledges Austin Aries as 'one of the top wrestlers in the world' before Opera Cup finals",
+    "date": "2026-12-03T01:12:53+00:00"
+   },
+   {
     "title": "Skier reported overdue on family trip found dead at California mountain resort",
     "date": "2026-12-03T01:09:18+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Howard Lutnick calls for public Senate Nvidia hearing after GOP subpoena threats: 'I have nothing to hide'",
     "date": "2026-12-03T00:04:17+00:00"
-   },
-   {
-    "title": "Michelle Pfeiffer says she took a ‘real risk’ joining Taylor Sheridan’s ‘The Madison’",
-    "date": "2026-12-03T00:00:30+00:00"
-   },
-   {
-    "title": "James Carville predicts Trump will resign before Tax Day to seek pardon from JD Vance",
-    "date": "2026-12-03T00:00:18+00:00"
-   },
-   {
-    "title": "AEW's Maya World shares wrestling goals, including involvement in Blood and Guts match: 'Let me get in there'",
-    "date": "2026-12-02T23:52:50+00:00"
    }
   ]
  }
