@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T16:36:00.694838+00:00",
+ "updated": "2026-12-03T16:41:01.029569+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מתקפה דרמטית של החות'ים: מפקד חיל הים הסורי נהרג בסעודיה",
+    "date": "2026-12-03T16:36:04+00:00"
+   },
    {
     "title": "המודעה המסקרנת של המוסד: דרוש תופר ומעצב מוצרים רכים",
     "date": "2026-12-03T16:18:13+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט נערך להשבעה: חברי ישר יתכנסו לישיבה מיוחדת, דריכות לקראת הכרעת הרבנים",
     "date": "2026-12-03T13:29:31+00:00"
-   },
-   {
-    "title": "התייעצויות טראמפ להחלפת פיט הגסת' - וההכחשה: \"הוא קשוח, וזה מה שאני רוצה\"",
-    "date": "2026-12-03T13:22:32+00:00"
    }
   ],
   "ynetnews": [
@@ -103,28 +103,28 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 fights higher, shaking off Nvidia pressure and encryption security scare: Live updates",
+    "date": "2026-12-03T16:40:28+00:00"
+   },
+   {
+    "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
+    "date": "2026-12-03T16:40:03+00:00"
+   },
+   {
     "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-    "date": "2026-12-03T16:31:37+00:00"
+    "date": "2026-12-03T16:39:01+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Thursday: Strategy, Salesforce, Snowflake, Five Below, CrowdStrike & more",
+    "date": "2026-12-03T16:38:19+00:00"
    },
    {
     "title": "Bitcoin drops 8% as quantum security worries grow",
     "date": "2026-12-03T16:30:58+00:00"
    },
    {
-    "title": "S&P 500 fights higher, shaking off Nvidia pressure and encryption security scare: Live updates",
-    "date": "2026-12-03T16:30:37+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Strategy, Salesforce, Snowflake, Five Below, CrowdStrike & more",
-    "date": "2026-12-03T16:30:13+00:00"
-   },
-   {
     "title": "Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine",
     "date": "2026-12-03T16:28:39+00:00"
-   },
-   {
-    "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
-    "date": "2026-12-03T16:25:29+00:00"
    },
    {
     "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "MICHAEL RUIZ: TMZ calls out Nancy Guthrie note sender's new claim of 'significant information' on abduction",
+    "date": "2026-12-03T16:34:12+00:00"
+   },
    {
     "title": "Illegal alien murders in DC suburb brushed off as ‘practically nothing’ by Cato Institute director",
     "date": "2026-12-03T16:23:36+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Video appears to show Kiyomi McMiller going after Florida women’s basketball teammate Moriah Murray",
     "date": "2026-12-03T15:52:43+00:00"
-   },
-   {
-    "title": "Nick Reiner to blame psychiatrist for 'grave harm' that led to parents' killings in medical malpractice suit",
-    "date": "2026-12-03T15:49:42+00:00"
    }
   ]
  }
