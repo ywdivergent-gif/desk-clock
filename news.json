@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:21:09.544297+00:00",
+ "updated": "2026-12-03T21:26:09.464997+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+    "date": "2026-12-03T21:25:14+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
+    "date": "2026-12-03T21:24:46+00:00"
+   },
+   {
     "title": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares",
     "date": "2026-12-03T21:19:15+00:00"
+   },
+   {
+    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "date": "2026-12-03T21:13:49+00:00"
    },
    {
     "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
@@ -113,10 +125,6 @@
    {
     "title": "Bitcoin drops 12% as quantum security worries grow",
     "date": "2026-12-03T21:06:53+00:00"
-   },
-   {
-    "title": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-    "date": "2026-12-03T21:03:24+00:00"
    },
    {
     "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
@@ -141,14 +149,6 @@
    {
     "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
     "date": "2026-12-03T20:11:59+00:00"
-   },
-   {
-    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-    "date": "2026-12-03T20:04:53+00:00"
-   },
-   {
-    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-    "date": "2026-12-03T19:55:57+00:00"
    }
   ],
   "fox": [
