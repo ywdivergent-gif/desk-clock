@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:46:00.723915+00:00",
+ "updated": "2026-12-03T11:51:00.337313+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+    "date": "2026-12-03T11:47:35+00:00"
+   },
+   {
+    "title": "Goldman Sachs sees a comeback in this beaten-down chip stock",
+    "date": "2026-12-03T11:47:18+00:00"
+   },
+   {
     "title": "Disney's Super Bowl blitz",
     "date": "2026-12-03T11:40:14+00:00"
    },
@@ -113,10 +121,6 @@
    {
     "title": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
     "date": "2026-12-03T11:36:48+00:00"
-   },
-   {
-    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-    "date": "2026-12-03T11:31:35+00:00"
    },
    {
     "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
@@ -145,10 +149,6 @@
    {
     "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
     "date": "2026-12-03T09:16:06+00:00"
-   },
-   {
-    "title": "Walmart picks former BlackRock Asia head to lead its Indian e-commerce company",
-    "date": "2026-12-03T08:37:38+00:00"
    }
   ],
   "fox": [
