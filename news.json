@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:55:42.941380+00:00",
+ "updated": "2026-12-03T00:00:42.966824+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
-    "date": "2026-12-02T23:54:38+00:00"
+    "date": "2026-12-02T23:59:42+00:00"
    },
    {
     "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "AEW's Maya World shares wrestling goals, including involvement in Blood and Guts match: 'Let me get in there'",
+    "date": "2026-12-02T23:52:50+00:00"
+   },
+   {
     "title": "Nonverbal autistic boy, 4, likely starved days after father's suspected Arizona overdose: police",
     "date": "2026-12-02T23:38:14+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Jordan Rodgers defending brother Aaron Rodgers on ESPN raises conflict-of-interest concerns",
     "date": "2026-12-02T22:57:51+00:00"
-   },
-   {
-    "title": "EXCLUSIVE: ICE arrests nearly 139,000 illegal immigrants with DUI charges or convictions under President Trump",
-    "date": "2026-12-02T22:49:27+00:00"
    }
   ]
  }
