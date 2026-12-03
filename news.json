@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:36:00.603920+00:00",
+ "updated": "2026-12-03T13:41:00.684513+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Trump doubles down on Hegseth support, denies searching for replacement",
+    "date": "2026-12-03T13:30:12+00:00"
+   },
+   {
+    "title": "Top Republicans to campaign for US House candidate running in Louisiana",
+    "date": "2026-12-03T13:29:38+00:00"
+   },
+   {
     "title": "LIVE CHAT: Nvidia's Jensen Huang testifies in public Senate hearing",
     "date": "2026-12-03T13:05:21+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Foreign ‘businesswoman’ nabbed at US airport accused of mining Washington insiders for sensitive intel",
     "date": "2026-12-03T12:00:56+00:00"
-   },
-   {
-    "title": "How Democrats that flipped red states want to overhaul education",
-    "date": "2026-12-03T12:00:28+00:00"
-   },
-   {
-    "title": "Armed homeowner turns tables on masked teen burglars in wealthy coastal enclave as cops arrest second suspect",
-    "date": "2026-12-03T12:00:20+00:00"
    }
   ]
  }
