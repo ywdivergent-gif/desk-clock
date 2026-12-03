@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T20:01:10.106386+00:00",
+ "updated": "2026-12-03T20:06:09.936145+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "סעיף אחר סעיף: המתווה שהוצע לחרדים ומוקדי הכוח",
+    "date": "2026-12-03T20:04:30+00:00"
+   },
    {
     "title": "מתחזקים החשדות נגד הסייעת מחריש, אב לפעוטה: \"הסרטונים מחרידים את הנפש\"",
     "date": "2026-12-03T19:49:08+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הרוח החיה מאחורי המהלך נגד בנט: \"הנאמנות אליו הייתה גדולה יותר מההתחלה\"",
     "date": "2026-12-03T15:02:27+00:00"
-   },
-   {
-    "title": "הואנג התגונן מול המצלמות, סנאטורים הטיחו בו: \"שקרן, מכרת את המדינה\"",
-    "date": "2026-12-03T14:59:08+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "date": "2026-12-03T20:04:53+00:00"
+   },
+   {
     "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
     "date": "2026-12-03T19:55:57+00:00"
    },
@@ -143,15 +147,15 @@
     "date": "2026-12-03T18:33:23+00:00"
    },
    {
-    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-    "date": "2026-12-03T18:15:25+00:00"
-   },
-   {
     "title": "IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
     "date": "2026-12-03T18:06:39+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Whole milk is back, fake sweeteners out in major school lunch shake-up for America’s kids",
+    "date": "2026-12-03T19:58:28+00:00"
+   },
    {
     "title": "Soros-backed prosecutor Steve Descano back in hot seat amid eye-popping crime increase in Fairfax, Virginia",
     "date": "2026-12-03T19:50:04+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Angel mom blames Newsom CDL policies for newlyweds' deaths as DHS announces 5,188 illegal trucker arrests",
     "date": "2026-12-03T18:55:12+00:00"
-   },
-   {
-    "title": "Trump called to congratulate Schumer after veteran Dem lawmaker's leadership win",
-    "date": "2026-12-03T18:39:57+00:00"
    }
   ]
  }
