@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:40:50.761139+00:00",
+ "updated": "2026-12-03T05:45:50.914326+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-03T05:26:53+00:00"
    },
    {
-    "title": "חורף ללא הפסקה בימים הקרובים: האזהרות - והכמויות שכבר ירדו",
+    "title": "חורף ללא הפסקה בימים הקרובים: האזהרות - וכמויות הגשם שכבר ירדו",
     "date": "2026-12-03T05:02:31+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
+    "date": "2026-12-03T05:43:28+00:00"
+   },
+   {
     "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
     "date": "2026-12-03T05:01:02+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
     "date": "2026-12-02T23:09:21+00:00"
-   },
-   {
-    "title": "Anthropic gives the encryption industry a scare. What investors need to know",
-    "date": "2026-12-02T22:36:39+00:00"
    }
   ],
   "fox": [
