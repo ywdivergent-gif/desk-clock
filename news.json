@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:21:10.048297+00:00",
+ "updated": "2026-12-03T18:26:10.087186+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Nvidia CEO Jensen Huang testifies on affairs, China chip diversion: Live updates",
-    "date": "2026-12-03T18:20:23+00:00"
+    "title": "Jensen Huang testimony live updates: Nvidia CEO’s Senate grilling on China, affair ends",
+    "date": "2026-12-03T18:22:08+00:00"
    },
    {
     "title": "S&P 500 reverses high, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "WHAT DO YOU THINK? Sender of new Nancy Guthrie note claims to have ‘significant information’",
+    "date": "2026-12-03T18:17:28+00:00"
+   },
+   {
     "title": "DOJ files charges against alleged Indiana street gang members with ties to Tren de Aragua",
     "date": "2026-12-03T18:12:51+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Former Disney CEO was 'furious' at Jimmy Kimmel over handling of Charlie Kirk remarks: book",
     "date": "2026-12-03T17:31:33+00:00"
-   },
-   {
-    "title": "Jared Kushner seeks hundreds of millions in defamation suit over 'false' book alleging foreign bribes",
-    "date": "2026-12-03T17:30:32+00:00"
    }
   ]
  }
