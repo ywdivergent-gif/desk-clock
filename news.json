@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:46:09.710676+00:00",
+ "updated": "2026-12-03T19:51:10.147476+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "GE Vernova shares climb after CEO signals strong orders, eases SoftBank exposure concerns",
-    "date": "2026-12-03T19:44:24+00:00"
+    "title": "Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews",
+    "date": "2026-12-03T19:50:34+00:00"
    },
    {
-    "title": "Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews",
-    "date": "2026-12-03T19:29:45+00:00"
+    "title": "GE Vernova shares climb after CEO signals strong orders, eases SoftBank exposure concerns",
+    "date": "2026-12-03T19:44:24+00:00"
    },
    {
     "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Florida gang member with 76 prior charges triggers deadly shooting at ‘Girls Gone Wild’ party: police",
+    "date": "2026-12-03T19:43:37+00:00"
+   },
+   {
     "title": "Holiday shopping data and how to delete it before year's end",
     "date": "2026-12-03T19:30:17+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Miami-Ohio head coach Chuck Martin gives all-time post-Signing Day presser: 'I'd shovel s--- for $1 million'",
     "date": "2026-12-03T18:27:23+00:00"
-   },
-   {
-    "title": "US measles surge tops 6,000 cases and 12 deaths as ‘cracks’ in immunity fuel outbreaks",
-    "date": "2026-12-03T18:25:34+00:00"
    }
   ]
  }
