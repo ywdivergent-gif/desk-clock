@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:01:00.564538+00:00",
+ "updated": "2026-12-03T13:06:00.400251+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
+    "date": "2026-12-03T13:05:21+00:00"
+   },
+   {
+    "title": "Tech companies give markets a scare about encryption. What investors need to know",
+    "date": "2026-12-03T13:03:24+00:00"
+   },
+   {
+    "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
+    "date": "2026-12-03T13:02:05+00:00"
+   },
+   {
     "title": "What will happen to Warren Buffett’s $158 billion fortune?",
     "date": "2026-12-03T12:59:57+00:00"
+   },
+   {
+    "title": "Hershey to buy protein-bar maker Built for $2.8 billion",
+    "date": "2026-12-03T12:58:27+00:00"
    },
    {
     "title": "Stocks making the biggest moves premarket: Salesforce, Snowflake, Five Below, CrowdStrike & more",
@@ -115,16 +131,8 @@
     "date": "2026-12-03T12:55:49+00:00"
    },
    {
-    "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
-    "date": "2026-12-03T12:50:03+00:00"
-   },
-   {
     "title": "Bitcoin plunges 13% as quantum security worries grow",
     "date": "2026-12-03T12:17:50+00:00"
-   },
-   {
-    "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
-    "date": "2026-12-03T12:13:24+00:00"
    },
    {
     "title": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
@@ -141,14 +149,6 @@
    {
     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
     "date": "2026-12-03T11:47:35+00:00"
-   },
-   {
-    "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-    "date": "2026-12-03T11:46:16+00:00"
-   },
-   {
-    "title": "Disney's Super Bowl blitz",
-    "date": "2026-12-03T11:40:14+00:00"
    }
   ],
   "fox": [
