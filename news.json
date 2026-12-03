@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T06:35:50.743083+00:00",
+ "updated": "2026-12-03T06:40:50.836126+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Jensen Huang to apologize for affair, deny giving secrets to alleged Chinese spy in Senate testimony",
+    "date": "2026-12-03T06:30:19+00:00"
+   },
+   {
     "title": "Saints fans' full-page ad demands team owner fires coach, longtime GM as losses continue to mount",
     "date": "2026-12-03T03:41:15+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Mamdani touts crime progress in response to brutal NYC subway beating that left chef on life support",
     "date": "2026-12-03T01:51:05+00:00"
-   },
-   {
-    "title": "BBC is in 'retreat mode' as Trump's $10B defamation lawsuit moves forward, his lawyer says",
-    "date": "2026-12-03T01:48:25+00:00"
    }
   ]
  }
