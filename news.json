@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:30:42.627256+00:00",
+ "updated": "2026-12-03T00:35:43.033313+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
+    "date": "2026-12-03T00:34:53+00:00"
+   },
+   {
     "title": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
     "date": "2026-12-03T00:22:34+00:00"
    },
    {
     "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
     "date": "2026-12-03T00:13:10+00:00"
-   },
-   {
-    "title": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
-    "date": "2026-12-03T00:06:16+00:00"
    },
    {
     "title": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Charlamagne calls out Dem senators for reelecting Schumer as 'establishment self-preservation'",
+    "date": "2026-12-03T00:30:37+00:00"
+   },
    {
     "title": "Pentagon eyes Arctic defense overhaul, Greenland military buildup amid Russia, China threat",
     "date": "2026-12-03T00:26:13+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Timothee Chalamet, Knicks die-hard fan, burns Nets on Jimmy Kimmel Live!: 'Should go back to Jersey'",
     "date": "2026-12-02T23:27:29+00:00"
-   },
-   {
-    "title": "Army review says 'every effort' was made to prevent casualties in fatal Iranian drone strike; troops cite gaps",
-    "date": "2026-12-02T23:26:31+00:00"
    }
   ]
  }
