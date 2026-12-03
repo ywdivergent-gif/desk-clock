@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:56:09.951691+00:00",
+ "updated": "2026-12-03T21:01:09.676803+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
+    "date": "2026-12-03T20:59:41+00:00"
+   },
+   {
     "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
     "date": "2026-12-03T20:55:47+00:00"
    },
    {
     "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
     "date": "2026-12-03T20:49:14+00:00"
-   },
-   {
-    "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-    "date": "2026-12-03T20:41:09+00:00"
    },
    {
     "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "‘JAG’ actor Larry Poindexter’s cause of death revealed",
+    "date": "2026-12-03T20:51:57+00:00"
+   },
    {
     "title": "Wealthy enclave at odds over its annual Christmas Stroll party plans",
     "date": "2026-12-03T20:47:57+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Mark Cuban says Congress has 'no plan' to implement Medicare for all, says 'they're going to f--- it up'",
     "date": "2026-12-03T19:30:10+00:00"
-   },
-   {
-    "title": "The Sacramento Kings fire head coach Doug Christie after historically awful start to the season",
-    "date": "2026-12-03T19:23:52+00:00"
    }
   ]
  }
