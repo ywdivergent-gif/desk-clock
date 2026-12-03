@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T16:21:00.834075+00:00",
+ "updated": "2026-12-03T16:26:00.939016+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המודעה המסקרנת של המוסד: דרוש תופר ומעצב מוצרים רכים",
+    "date": "2026-12-03T16:18:13+00:00"
+   },
    {
     "title": "פטור בחוק יסוד, מי שלא לומד - יגויס: פרטים חדשים ממתווה איזנקוט והחרדים",
     "date": "2026-12-03T15:40:40+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "התייעצויות טראמפ להחלפת פיט הגסת' - וההכחשה: \"הוא קשוח, וזה מה שאני רוצה\"",
     "date": "2026-12-03T13:22:32+00:00"
-   },
-   {
-    "title": "ראובן הגיבור נקבר בישראל, שנה אחרי הטבח באוסטרליה: \"משאלת חייו\"",
-    "date": "2026-12-03T12:34:38+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-    "date": "2026-12-03T16:18:43+00:00"
+    "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
+    "date": "2026-12-03T16:25:29+00:00"
    },
    {
-    "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
-    "date": "2026-12-03T16:16:20+00:00"
+    "title": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
+    "date": "2026-12-03T16:24:24+00:00"
+   },
+   {
+    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "date": "2026-12-03T16:18:43+00:00"
    },
    {
     "title": "Josh Brown breaks down what makes Berkshire Hathaway one of the Best Stocks in the Market",
@@ -121,10 +125,6 @@
    {
     "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
     "date": "2026-12-03T16:07:28+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
-    "date": "2026-12-03T16:03:16+00:00"
    },
    {
     "title": "Victoria’s Secret to wind down operations of Adore Me brand",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "State drops charges against Penn State fraternity cocaine ringleader suspect as federal prosecutors take over",
+    "date": "2026-12-03T16:19:16+00:00"
+   },
+   {
+    "title": "ParlayPlay Promo Code FOXNEWS: $100 Deposit Match + Free Pick for Chiefs vs Rams on Thursday Night Football",
+    "date": "2026-12-03T16:18:41+00:00"
+   },
    {
     "title": "Crew commands flight passengers to 'brace, brace' after sudden, 'scary' aircraft drop",
     "date": "2026-12-03T16:05:51+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "New space armor stops debris traveling at 16,100 mph",
     "date": "2026-12-03T15:25:17+00:00"
-   },
-   {
-    "title": "Florida Gov Ron DeSantis doesn't think MLB lockout will be resolved prior to start of season",
-    "date": "2026-12-03T15:22:09+00:00"
-   },
-   {
-    "title": "Why the under looks like the right bet for Chiefs vs Rams on 'Thursday Night Football'",
-    "date": "2026-12-03T15:06:34+00:00"
    }
   ]
  }
