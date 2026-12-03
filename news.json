@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:26:18.484121+00:00",
+ "updated": "2026-12-03T23:31:18.743511+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+    "date": "2026-12-03T23:12:17+00:00"
+   },
+   {
     "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
     "date": "2026-12-03T22:50:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "The big November jobs report will be released Friday. Here's what to expect",
     "date": "2026-12-03T21:28:10+00:00"
-   },
-   {
-    "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
-    "date": "2026-12-03T20:59:41+00:00"
    }
   ],
   "fox": [
