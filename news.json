@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:11:00.833041+00:00",
+ "updated": "2026-12-03T16:16:00.614050+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+    "date": "2026-12-03T16:13:18+00:00"
+   },
+   {
     "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
     "date": "2026-12-03T16:08:59+00:00"
    },
    {
-    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-    "date": "2026-12-03T16:06:49+00:00"
+    "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+    "date": "2026-12-03T16:07:28+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
     "date": "2026-12-03T16:03:16+00:00"
+   },
+   {
+    "title": "Victoria’s Secret to wind down operations of Adore Me brand",
+    "date": "2026-12-03T16:03:07+00:00"
    },
    {
     "title": "AI, quantum computing and encryption security explained",
@@ -141,17 +149,13 @@
    {
     "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
     "date": "2026-12-03T14:40:08+00:00"
-   },
-   {
-    "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-    "date": "2026-12-03T14:33:59+00:00"
-   },
-   {
-    "title": "Bitcoin plunges 13% as quantum security worries grow",
-    "date": "2026-12-03T14:33:05+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Crew commands flight passengers to 'brace, brace' after sudden, 'scary' aircraft drop",
+    "date": "2026-12-03T16:05:51+00:00"
+   },
    {
     "title": "BetMGM Bonus Code FOXNEWS Covers Your First Chiefs vs Rams Bet up to $1500 on Thursday Night Football",
     "date": "2026-12-03T16:02:11+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Why the under looks like the right bet for Chiefs vs Rams on 'Thursday Night Football'",
     "date": "2026-12-03T15:06:34+00:00"
-   },
-   {
-    "title": "'Yellowstone’ star Neal McDonough says Hollywood’s ‘dark time’ is ending as audiences seek family films",
-    "date": "2026-12-03T15:00:32+00:00"
    }
   ]
  }
