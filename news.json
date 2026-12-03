@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T14:16:00.811063+00:00",
+ "updated": "2026-12-03T14:21:00.753002+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שתיקה בירושלים, דאגה בקריה: חשש בישראל ממהלכי טראמפ בסוריה וטורקיה",
+    "date": "2026-12-03T14:16:37+00:00"
+   },
    {
     "title": "הרוכב שנפגע בתאונה עם מפקד משטרת התנועה משחזר לראשונה: \"התעוררתי בבי\"ח בלי רגל\"",
     "date": "2026-12-03T14:13:34+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הזעם של הקשישה לאחר המעצר המחודש: \"זעקתי שנים שהוא אנס אותי - ונתנו לו צ'אנס\"",
     "date": "2026-12-03T11:20:31+00:00"
-   },
-   {
-    "title": "\"נתחיל במשימות פשוטות\": צעדי הפתיחה של הכוח הבינ\"ל בעזה - והחיילים הזרים שיוצבו",
-    "date": "2026-12-03T11:06:12+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Tech companies give markets a scare about encryption. What investors need to know",
-    "date": "2026-12-03T14:13:57+00:00"
+    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+    "date": "2026-12-03T14:19:14+00:00"
    },
    {
-    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-    "date": "2026-12-03T14:10:22+00:00"
+    "title": "Tech companies give markets a scare about encryption. What investors need to know",
+    "date": "2026-12-03T14:13:57+00:00"
    },
    {
     "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "LA firefighters rebuke streamer for social media stunt during flooding — and it may cost him",
+    "date": "2026-12-03T14:14:32+00:00"
+   },
+   {
+    "title": "Turn old home movies into holiday gifts with an iMemories kit, starting at $10",
+    "date": "2026-12-03T14:13:50+00:00"
+   },
+   {
+    "title": "NFL QB's wife is furious with Tampa fans over profanities spewed at Bucs players, Bill's impressed & Fire Whit",
+    "date": "2026-12-03T14:11:02+00:00"
+   },
+   {
     "title": "Birthplace of American Revolution draws fire over ‘snitch line’ plan to let neighbors report each other",
     "date": "2026-12-03T14:04:35+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "LIVE CHAT: Nvidia's Jensen Huang testifies in public Senate hearing",
     "date": "2026-12-03T13:05:21+00:00"
-   },
-   {
-    "title": "Former NPR host Diane Rehm announces possible plans for medically-assisted death following cancer diagnosis",
-    "date": "2026-12-03T13:02:51+00:00"
-   },
-   {
-    "title": "Alleged antisemitic attack on Rutgers student leaves Hillel CEO outraged",
-    "date": "2026-12-03T13:00:35+00:00"
-   },
-   {
-    "title": "911 calls capture chaos as hundreds of teens take over street in wealthy suburb during house party: report",
-    "date": "2026-12-03T13:00:08+00:00"
    }
   ]
  }
