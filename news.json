@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T17:06:09.912696+00:00",
+ "updated": "2026-12-03T17:11:09.702710+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איזנקוט יכנס הערב את מפלגתו - ואז את ראשי הגוש, בלי בנט",
+    "date": "2026-12-03T17:10:02+00:00"
+   },
    {
     "title": "מתקפה דרמטית של החות'ים: מפקד חיל הים הסורי נהרג בסעודיה",
     "date": "2026-12-03T16:36:04+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "דגל שחור מתנוסס מעל ממשלת המיעוט המתוכננת",
     "date": "2026-12-03T13:59:34+00:00"
-   },
-   {
-    "title": "איזנקוט נערך להשבעה: חברי ישר יתכנסו לישיבה מיוחדת, דריכות לקראת הכרעת הרבנים",
-    "date": "2026-12-03T13:29:31+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Thursday midday: Strategy, Moderna, Salesforce, Snowflake, CrowdStrike & more",
+    "date": "2026-12-03T17:08:54+00:00"
+   },
+   {
     "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
-    "date": "2026-12-03T17:04:42+00:00"
+    "date": "2026-12-03T17:07:45+00:00"
    },
    {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
     "date": "2026-12-03T17:03:58+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday midday: Strategy, Moderna, Salesforce, Snowflake, CrowdStrike & more",
-    "date": "2026-12-03T17:02:30+00:00"
    },
    {
     "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "'Weapons of war' or 'common use'? Parkland survivor, gun rights advocates face off at Supreme Court",
+    "date": "2026-12-03T17:05:02+00:00"
+   },
    {
     "title": "Best Sportsbook Promos for Thursday Night Football: Claim $2000+ in Bonuses Ahead of Chiefs vs Rams",
     "date": "2026-12-03T16:48:51+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Nvidia's $2.2 trillion wipeout isn't just a Silicon Valley crisis — it's hitting your 401(k)",
     "date": "2026-12-03T16:00:24+00:00"
-   },
-   {
-    "title": "Joey Chestnut laps the field in stunning beignet-eating contest victory New Orleans Pelicans game",
-    "date": "2026-12-03T15:58:51+00:00"
    }
   ]
  }
