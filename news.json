@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T18:01:09.920486+00:00",
+ "updated": "2026-12-03T18:06:09.989576+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "קרן טרנר מוותרת על האוצר: דיונים בין ישר לביחד על התיקים",
+    "date": "2026-12-03T18:04:26+00:00"
+   },
    {
     "title": "\"בריונית\": מופע השיימינג של חברת הכנסת גוטליב למאבטחת ביהמ\"ש העליון",
     "date": "2026-12-03T17:29:57+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שתיקה בירושלים, דאגה בקריה: חשש בישראל ממהלכי טראמפ בסוריה וטורקיה",
     "date": "2026-12-03T14:16:37+00:00"
-   },
-   {
-    "title": "הרוכב שנפגע בתאונה עם מפקד משטרת התנועה משחזר לראשונה: \"התעוררתי בבי\"ח בלי רגל\"",
-    "date": "2026-12-03T14:13:34+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+    "date": "2026-12-03T18:04:11+00:00"
+   },
+   {
     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-    "date": "2026-12-03T18:01:01+00:00"
+    "date": "2026-12-03T18:01:31+00:00"
    },
    {
     "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
@@ -145,13 +149,21 @@
    {
     "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
     "date": "2026-12-03T16:33:16+00:00"
-   },
-   {
-    "title": "Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine",
-    "date": "2026-12-03T16:28:39+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Flyers brass' Q&A session goes off the rails as fans give it to them amid team drama in wild video",
+    "date": "2026-12-03T17:59:12+00:00"
+   },
+   {
+    "title": "WATCH: Town erupts as board guts police force, leaving two cops ready to quit",
+    "date": "2026-12-03T17:59:04+00:00"
+   },
+   {
+    "title": "GOP senators clash in public hearing: 'You're not going to keep your word'",
+    "date": "2026-12-03T17:58:21+00:00"
+   },
    {
     "title": "Chicago Bulls ride 7-3 surge to host struggling Cleveland Cavaliers in third NBA meeting this season",
     "date": "2026-12-03T17:47:51+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Parkland survivor, gun rights advocates face off at Supreme Court: 'Common use' or 'unusually dangerous'?",
     "date": "2026-12-03T17:05:02+00:00"
-   },
-   {
-    "title": "Best Sportsbook Promos for Thursday Night Football: Claim $2000+ in Bonuses Ahead of Chiefs vs Rams",
-    "date": "2026-12-03T16:48:51+00:00"
-   },
-   {
-    "title": "'Cheers' actor Tim Cunningham dead at 80",
-    "date": "2026-12-03T16:38:35+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: TMZ calls out Nancy Guthrie note sender's new claim of 'significant information' on abduction",
-    "date": "2026-12-03T16:34:12+00:00"
    }
   ]
  }
