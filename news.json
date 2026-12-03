@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:51:00.895050+00:00",
+ "updated": "2026-12-03T13:56:00.933983+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Dale Earnhardt Jr.'s controversial stepmother is seemingly holding his childhood home hostage",
+    "date": "2026-12-03T13:48:15+00:00"
+   },
+   {
+    "title": "World Series champ fires brushback pitch at MLB as labor negotiation mud-slinging begins",
+    "date": "2026-12-03T13:45:48+00:00"
+   },
+   {
     "title": "Golf Channel analyst Brandel Chamblee shares wildly confusing opinion on how Tiger Woods should be perceived",
     "date": "2026-12-03T13:43:20+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Nvidia CEO Jensen Huang testifies in public Senate hearing over suspected Chinese spy and more top headlines",
     "date": "2026-12-03T12:31:17+00:00"
-   },
-   {
-    "title": "Possible Michigan serial killer’s glowing obituary resurfaces after remains of 4 missing women found at home",
-    "date": "2026-12-03T12:30:49+00:00"
-   },
-   {
-    "title": "‘The Vow’ star Jace Cates has tense exchange with contestant after parents’ ‘rigid’ warning",
-    "date": "2026-12-03T12:00:58+00:00"
    }
   ]
  }
