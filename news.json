@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T23:16:18.696818+00:00",
+ "updated": "2026-12-03T23:21:18.187169+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,10 +103,6 @@
   ],
   "cnbc": [
    {
-    "title": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
-    "date": "2026-12-03T23:08:47+00:00"
-   },
-   {
     "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
     "date": "2026-12-03T22:50:01+00:00"
    },
@@ -117,6 +113,10 @@
    {
     "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
     "date": "2026-12-03T22:41:35+00:00"
+   },
+   {
+    "title": "Jensen Huang Testimony Analysis",
+    "date": "2026-12-03T22:37:36+00:00"
    },
    {
     "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Former New York Knick Al Harrington weighs in on team's Trump White House visit decision",
+    "date": "2026-12-03T23:13:35+00:00"
+   },
+   {
+    "title": "‘Baywatch’ stars Brooks Nader and Shay Mitchell strip down for ‘Playboy’",
+    "date": "2026-12-03T23:11:27+00:00"
+   },
    {
     "title": "13 items Fox readers bought this month",
     "date": "2026-12-03T23:04:47+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Sunny Hostin faces pushback from co-hosts as she defends her pro-life stance on abortion, death penalty",
     "date": "2026-12-03T22:43:51+00:00"
-   },
-   {
-    "title": "Health warning on 'avocado hand': 3 smart kitchen tools to protect yourself",
-    "date": "2026-12-03T22:35:48+00:00"
-   },
-   {
-    "title": "Country star Ella Langley stunned by ‘insane year’ of ‘jaw-dropping moments’ as surprises keep coming",
-    "date": "2026-12-03T22:07:37+00:00"
    }
   ]
  }
