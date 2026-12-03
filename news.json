@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:16:10.195933+00:00",
+ "updated": "2026-12-03T20:21:10.086759+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
+    "date": "2026-12-03T20:16:29+00:00"
+   },
+   {
     "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
     "date": "2026-12-03T20:12:21+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "GE Vernova shares climb after CEO signals strong orders, eases SoftBank exposure concerns",
     "date": "2026-12-03T19:44:24+00:00"
-   },
-   {
-    "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
-    "date": "2026-12-03T19:28:32+00:00"
    },
    {
     "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
