@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T01:15:43.071818+00:00",
+ "updated": "2026-12-03T01:20:43.676636+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המספרים שהפנטגון מסתיר: הנזק האמיתי שספגה ארה\"ב בקרב על הורמוז",
+    "date": "2026-12-03T01:15:31+00:00"
+   },
    {
     "title": "ביהמ\"ש ביטל את ההקפאה: המחבל שרצח 13 בני אדם בטקסס יעמוד מול כיתת יורים",
     "date": "2026-12-03T00:17:38+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ההיסטוריון פרופ' משה צימרמן הלך לעולמו בגיל 82",
     "date": "2026-12-02T19:58:43+00:00"
-   },
-   {
-    "title": "בנט סגר את הדלת על ממשלת מיעוט בתמיכת המשותפת, אך לא פסל את רע\"מ: \"יש גבול\"",
-    "date": "2026-12-02T19:20:20+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Skier reported overdue on family trip found dead at California mountain resort",
+    "date": "2026-12-03T01:09:18+00:00"
+   },
+   {
     "title": "Blue state accused of unconstitutional religious discrimination over K-12 education tax credit",
     "date": "2026-12-03T00:59:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "AEW's Maya World shares wrestling goals, including involvement in Blood and Guts match: 'Let me get in there'",
     "date": "2026-12-02T23:52:50+00:00"
-   },
-   {
-    "title": "Nonverbal autistic boy, 4, likely starved days after father's suspected Arizona overdose: police",
-    "date": "2026-12-02T23:38:14+00:00"
    }
   ]
  }
