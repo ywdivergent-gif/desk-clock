@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-03T10:15:50.964768+00:00",
+ "updated": "2026-12-03T10:20:51.000091+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "פסילת המפלגות הערביות לא פוגעת בדמוקרטיה",
+    "date": "2026-12-03T10:16:00+00:00"
+   },
+   {
+    "title": "בכיר בצה\"ל חשף: מ-7/10 ביססנו שיתופי פעולה חשאיים עם יותר מ-5 מדינות חדשות",
+    "date": "2026-12-03T10:12:34+00:00"
+   },
    {
     "title": "איזנקוט נערך להשבעה, שיחות עם חברי ישר לקראת כינוס מיוחד: \"אני מתקדם\"",
     "date": "2026-12-03T09:55:49+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "מהחרמת מוצרים ישראליים ללשכת ראש העיר: האמנית האנטי-ציונית של ממדאני",
     "date": "2026-12-03T06:12:51+00:00"
-   },
-   {
-    "title": "נהג אוטובוס הותקף באבן לראשו: \"הוא חיכה לי שם. אם הייתי יהודי, הוא היה נעצר\"",
-    "date": "2026-12-03T05:56:53+00:00"
-   },
-   {
-    "title": "אתגר השחיקה - והלקחים מלבנון: תמונת המצב בעזה, רגע לפני כניסת הכוח הבינ\"ל",
-    "date": "2026-12-03T05:26:53+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Billionaires plan to double down on moonshots and stocks: New UBS survey",
+    "date": "2026-12-03T10:10:25+00:00"
+   },
+   {
     "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
     "date": "2026-12-03T10:00:54+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach",
     "date": "2026-12-03T00:13:48+00:00"
-   },
-   {
-    "title": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
-    "date": "2026-12-02T23:34:08+00:00"
    }
   ],
   "fox": [
