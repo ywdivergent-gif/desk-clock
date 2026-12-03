@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:00:42.966824+00:00",
+ "updated": "2026-12-03T00:05:43.306260+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
-    "date": "2026-12-02T23:59:42+00:00"
+    "date": "2026-12-03T00:02:44+00:00"
    },
    {
     "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Michelle Pfeiffer says she took a ‘real risk’ joining Taylor Sheridan’s ‘The Madison’",
+    "date": "2026-12-03T00:00:30+00:00"
+   },
+   {
+    "title": "James Carville predicts Trump will resign before Tax Day to seek pardon from JD Vance",
+    "date": "2026-12-03T00:00:18+00:00"
+   },
+   {
     "title": "AEW's Maya World shares wrestling goals, including involvement in Blood and Guts match: 'Let me get in there'",
     "date": "2026-12-02T23:52:50+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Jessica Alba flaunts toned figure in barely-there bikini during winter beach vacation",
     "date": "2026-12-02T23:03:38+00:00"
-   },
-   {
-    "title": "Christian pastor loses appeal over preaching John 3:16 inside abortion buffer zone",
-    "date": "2026-12-02T23:00:27+00:00"
-   },
-   {
-    "title": "Jordan Rodgers defending brother Aaron Rodgers on ESPN raises conflict-of-interest concerns",
-    "date": "2026-12-02T22:57:51+00:00"
    }
   ]
  }
