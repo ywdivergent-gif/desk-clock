@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:05:50.794425+00:00",
+ "updated": "2026-12-03T10:10:50.904269+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+    "date": "2026-12-03T10:00:54+00:00"
+   },
+   {
     "title": "Stock futures decline after Dow extends gains for a seventh day: Live updates",
     "date": "2026-12-03T09:47:52+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach",
     "date": "2026-12-03T00:13:48+00:00"
-   },
-   {
-    "title": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
-    "date": "2026-12-02T23:34:08+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Incoming Democrats face a stark choice between legislating or ‘getting Trump’",
+    "date": "2026-12-03T10:00:42+00:00"
+   },
    {
     "title": "DR MARC SIEGEL: 'The Angels Among Us': How Bill W.'s vision still saves alcoholics",
     "date": "2026-12-03T09:50:42+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Mamdani faces scrutiny for plan to expand program paying families to house released inmates",
     "date": "2026-12-03T02:30:21+00:00"
-   },
-   {
-    "title": "Flock Safety slashes 28% of workforce as backlash against surveillance cameras mounts",
-    "date": "2026-12-03T02:22:28+00:00"
    }
   ]
  }
