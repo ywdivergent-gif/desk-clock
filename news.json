@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:01:10.041493+00:00",
+ "updated": "2026-12-03T17:06:09.912696+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,15 @@
   "cnbc": [
    {
     "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
-    "date": "2026-12-03T16:59:56+00:00"
+    "date": "2026-12-03T17:04:42+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Thursday: Strategy, Moderna, Salesforce, Snowflake, CrowdStrike & more",
-    "date": "2026-12-03T16:59:04+00:00"
+    "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
+    "date": "2026-12-03T17:03:58+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Thursday midday: Strategy, Moderna, Salesforce, Snowflake, CrowdStrike & more",
+    "date": "2026-12-03T17:02:30+00:00"
    },
    {
     "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
@@ -127,6 +131,10 @@
     "date": "2026-12-03T16:43:00+00:00"
    },
    {
+    "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
+    "date": "2026-12-03T16:33:16+00:00"
+   },
+   {
     "title": "Bitcoin drops 8% as quantum security worries grow",
     "date": "2026-12-03T16:30:58+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
     "date": "2026-12-03T16:13:18+00:00"
-   },
-   {
-    "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-    "date": "2026-12-03T16:07:28+00:00"
-   },
-   {
-    "title": "Victoria’s Secret to wind down operations of Adore Me brand",
-    "date": "2026-12-03T16:03:07+00:00"
    }
   ],
   "fox": [
