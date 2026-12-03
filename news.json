@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:11:10.064855+00:00",
+ "updated": "2026-12-03T18:16:10.075328+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 reverses high, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
+    "date": "2026-12-03T18:16:00+00:00"
+   },
+   {
+    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "date": "2026-12-03T18:15:25+00:00"
+   },
+   {
     "title": "Nvidia CEO Jensen Huang testifies on affairs, China chip diversion: Live updates",
     "date": "2026-12-03T18:10:50+00:00"
+   },
+   {
+    "title": "IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
+    "date": "2026-12-03T18:06:39+00:00"
    },
    {
     "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
@@ -119,16 +131,12 @@
     "date": "2026-12-03T17:56:21+00:00"
    },
    {
-    "title": "S&P 500 reverses higher, Nasdaq gains as Nvidia goes green despite Huang Senate grilling: Live updates",
-    "date": "2026-12-03T17:54:12+00:00"
-   },
-   {
     "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
     "date": "2026-12-03T17:52:46+00:00"
    },
    {
-    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-    "date": "2026-12-03T17:37:34+00:00"
+    "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+    "date": "2026-12-03T17:46:49+00:00"
    },
    {
     "title": "Bitcoin drops 10% as quantum security worries grow",
@@ -141,17 +149,17 @@
    {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
     "date": "2026-12-03T17:12:30+00:00"
-   },
-   {
-    "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
-    "date": "2026-12-03T16:44:25+00:00"
-   },
-   {
-    "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
-    "date": "2026-12-03T16:33:16+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Tiger Woods' first hole back in return to competition went exactly as expected at Hero World Challenge",
+    "date": "2026-12-03T18:07:06+00:00"
+   },
+   {
+    "title": "Fort Hood gunman claims Trump green lit execution because he’s Muslim as case heads to Supreme Court",
+    "date": "2026-12-03T18:06:59+00:00"
+   },
    {
     "title": "Flyers brass' Q&A session goes off the rails as fans give it to them amid team drama in wild video",
     "date": "2026-12-03T17:59:12+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Montana college student mauled by bear faces lifelong ‘uphill battle,’ family says",
     "date": "2026-12-03T17:11:08+00:00"
-   },
-   {
-    "title": "Fort Hood survivor, victim's daughter react to execution moving forward: 'Prayers work'",
-    "date": "2026-12-03T17:08:00+00:00"
-   },
-   {
-    "title": "Parkland survivor, gun rights advocates face off at Supreme Court: 'Common use' or 'unusually dangerous'?",
-    "date": "2026-12-03T17:05:02+00:00"
    }
   ]
  }
