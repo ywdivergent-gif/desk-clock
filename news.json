@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:06:09.989576+00:00",
+ "updated": "2026-12-03T18:11:10.064855+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia CEO Jensen Huang testifies on affairs, China chip diversion: Live updates",
+    "date": "2026-12-03T18:10:50+00:00"
+   },
+   {
     "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
     "date": "2026-12-03T18:04:11+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
     "date": "2026-12-03T17:52:46+00:00"
-   },
-   {
-    "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
-    "date": "2026-12-03T17:43:45+00:00"
    },
    {
     "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
