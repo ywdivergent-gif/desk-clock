@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T12:36:00.480210+00:00",
+ "updated": "2026-12-03T12:41:01.231741+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ראובן הגיבור נקבר בישראל, שנה אחרי הטבח באוסטרליה: \"משאלת חייו\"",
+    "date": "2026-12-03T12:34:38+00:00"
+   },
    {
     "title": "מרין לה פן: אבטל את הכרת צרפת במדינה פלסטינית. זו מדינת טרור",
     "date": "2026-12-03T12:27:29+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט נערך להשבעה: חברי ישר יתכנסו לישיבה מיוחדת, דריכות לקראת הכרעת הרבנים",
     "date": "2026-12-03T09:55:49+00:00"
-   },
-   {
-    "title": "גובש מתווה נוסף שיוצג לרבנים, לחץ גדול ביהדות התורה: להגיע להסכם בהקדם",
-    "date": "2026-12-03T09:05:04+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Nvidia CEO Jensen Huang testifies in public Senate hearing over suspected Chinese spy and more top headlines",
+    "date": "2026-12-03T12:31:17+00:00"
+   },
+   {
+    "title": "Possible Michigan serial killer’s glowing obituary resurfaces after remains of 4 missing women found at home",
+    "date": "2026-12-03T12:30:49+00:00"
+   },
+   {
     "title": "‘The Vow’ star Jace Cates has tense exchange with contestant after parents’ ‘rigid’ warning",
     "date": "2026-12-03T12:00:58+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "WATCH: California Chick-fil-A drive-thru traffic jam takes a wild turn when police look inside the car",
     "date": "2026-12-03T11:00:48+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Chef's Thanksgiving Eve beating exposes grim undercurrent in blue city's crime stats",
-    "date": "2026-12-03T11:00:41+00:00"
-   },
-   {
-    "title": "DEPROGRAMMED: Former pro-Palestinian activist’s awakening began with three words: Death to America",
-    "date": "2026-12-03T11:00:40+00:00"
    }
   ]
  }
