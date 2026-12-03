@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:16:00.614050+00:00",
+ "updated": "2026-12-03T16:21:00.834075+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-    "date": "2026-12-03T16:13:18+00:00"
+    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "date": "2026-12-03T16:18:43+00:00"
    },
    {
     "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
-    "date": "2026-12-03T16:08:59+00:00"
+    "date": "2026-12-03T16:16:20+00:00"
+   },
+   {
+    "title": "Josh Brown breaks down what makes Berkshire Hathaway one of the Best Stocks in the Market",
+    "date": "2026-12-03T16:13:23+00:00"
+   },
+   {
+    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+    "date": "2026-12-03T16:13:18+00:00"
    },
    {
     "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
@@ -141,14 +149,6 @@
    {
     "title": "Citi sets 2027 S&P 500 target at 8,300. Here’s why",
     "date": "2026-12-03T14:50:08+00:00"
-   },
-   {
-    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-    "date": "2026-12-03T14:43:28+00:00"
-   },
-   {
-    "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
-    "date": "2026-12-03T14:40:08+00:00"
    }
   ],
   "fox": [
