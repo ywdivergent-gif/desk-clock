@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:51:01.479394+00:00",
+ "updated": "2026-12-03T15:56:01.156488+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,11 @@
   "cnbc": [
    {
     "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-    "date": "2026-12-03T15:49:33+00:00"
+    "date": "2026-12-03T15:55:39+00:00"
    },
    {
     "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
-    "date": "2026-12-03T15:47:15+00:00"
+    "date": "2026-12-03T15:52:46+00:00"
    },
    {
     "title": "S&P 500 declines on Nvidia drop, encryption security concerns: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Nick Reiner to blame psychiatrist for 'grave harm' that led to parents' killings in medical malpractice suit",
+    "date": "2026-12-03T15:49:42+00:00"
+   },
+   {
     "title": "Betr Promo Code FOXNEWS: Unlock $200 + 4 Free Picks Ahead of Thursday Night Football, Chiefs vs Rams",
     "date": "2026-12-03T15:44:20+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ella Langley and Morgan Wallen rout the competition on 2026 Billboard Hot Country Songs year-end chart",
     "date": "2026-12-03T14:31:58+00:00"
-   },
-   {
-    "title": "LA firefighters rebuke streamer for social media stunt during flooding — and it may cost him",
-    "date": "2026-12-03T14:14:32+00:00"
    }
   ]
  }
