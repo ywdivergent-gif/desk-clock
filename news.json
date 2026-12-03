@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T14:01:00.523515+00:00",
+ "updated": "2026-12-03T14:06:00.573965+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "דגל שחור מתנוסס מעל ממשלת המיעוט המתוכננת",
+    "date": "2026-12-03T13:59:34+00:00"
+   },
    {
     "title": "השתיקה המסתורית של נתניהו - והדריכות אצל איזנקוט",
     "date": "2026-12-03T13:55:34+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "עם כוחות מסתערבים ונשק מכוון לראש: נעצרו חשודים ברצח קוסאי בן ה-13 | תיעוד דרמטי",
     "date": "2026-12-03T10:45:01+00:00"
-   },
-   {
-    "title": "זוהי אזעקת אמת לשב\"כ",
-    "date": "2026-12-03T10:39:38+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-    "date": "2026-12-03T13:59:11+00:00"
+    "date": "2026-12-03T14:05:40+00:00"
+   },
+   {
+    "title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
+    "date": "2026-12-03T14:03:18+00:00"
    },
    {
     "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
@@ -145,10 +149,6 @@
    {
     "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
     "date": "2026-12-03T13:05:21+00:00"
-   },
-   {
-    "title": "What will happen to Warren Buffett’s $158 billion fortune?",
-    "date": "2026-12-03T12:59:57+00:00"
    }
   ],
   "fox": [
