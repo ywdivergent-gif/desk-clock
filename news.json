@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:21:00.753002+00:00",
+ "updated": "2026-12-03T14:26:00.900958+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
+    "date": "2026-12-03T14:23:28+00:00"
+   },
+   {
     "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-    "date": "2026-12-03T14:19:14+00:00"
+    "date": "2026-12-03T14:23:01+00:00"
    },
    {
     "title": "Tech companies give markets a scare about encryption. What investors need to know",
     "date": "2026-12-03T14:13:57+00:00"
-   },
-   {
-    "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
-    "date": "2026-12-03T14:08:15+00:00"
    },
    {
     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
