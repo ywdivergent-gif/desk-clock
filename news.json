@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T12:26:00.469302+00:00",
+ "updated": "2026-12-03T12:31:00.483077+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לה פן: אם אבחר, אבטל את הכרת צרפת במדינה פלסטינית. זו מדינת טרור של חמאס",
+    "date": "2026-12-03T12:27:29+00:00"
+   },
    {
     "title": "היישוב שבו נמדדו יותר מ-100 מ\"מ - וכמה גשם ירד ליד הבית שלכם? הנתונים והתחזית",
     "date": "2026-12-03T12:00:49+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "גובש מתווה נוסף שיוצג לרבנים, לחץ גדול ביהדות התורה: להגיע להסכם בהקדם",
     "date": "2026-12-03T09:05:04+00:00"
-   },
-   {
-    "title": "מה בדיוק חשבנו שיקרה ברגע האמת?",
-    "date": "2026-12-03T08:59:15+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Bitcoin plunges 13% as quantum security worries grow",
-    "date": "2026-12-03T12:17:50+00:00"
+    "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
+    "date": "2026-12-03T12:29:29+00:00"
    },
    {
-    "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
-    "date": "2026-12-03T12:14:44+00:00"
+    "title": "Bitcoin plunges 13% as quantum security worries grow",
+    "date": "2026-12-03T12:17:50+00:00"
    },
    {
     "title": "Stock futures decline after Dow extends gains for a seventh day: Live updates",
