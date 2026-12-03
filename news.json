@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:35:50.799138+00:00",
+ "updated": "2026-12-03T10:40:50.947497+00:00",
  "feeds": {
   "ynet": [
    {
@@ -11,7 +11,7 @@
     "date": "2026-12-03T10:12:34+00:00"
    },
    {
-    "title": "איזנקוט נערך להשבעה, שיחות עם חברי ישר לקראת כינוס מיוחד: \"אני מתקדם\"",
+    "title": "איזנקוט נערך להשבעה: חברי ישר יתכנסו לישיבה מיוחדת, דריכות לקראת הכרעת הרבנים",
     "date": "2026-12-03T09:55:49+00:00"
    },
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+    "date": "2026-12-03T10:37:35+00:00"
+   },
+   {
     "title": "Bitcoin plunges 11% as quantum security worries grow",
     "date": "2026-12-03T10:35:27+00:00"
    },
    {
     "title": "Billionaires plan to double down on moonshots and stocks: New UBS survey",
     "date": "2026-12-03T10:28:58+00:00"
-   },
-   {
-    "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
-    "date": "2026-12-03T10:25:06+00:00"
    },
    {
     "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
@@ -139,16 +139,16 @@
     "date": "2026-12-03T03:51:36+00:00"
    },
    {
+    "title": "We’re cutting our Salesforce price target after good, but not perfect guidance",
+    "date": "2026-12-03T03:16:56+00:00"
+   },
+   {
     "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
     "date": "2026-12-03T02:44:30+00:00"
    },
    {
     "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
     "date": "2026-12-03T02:27:22+00:00"
-   },
-   {
-    "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
-    "date": "2026-12-03T00:39:07+00:00"
    }
   ],
   "fox": [
