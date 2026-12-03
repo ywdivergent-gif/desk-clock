@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:46:09.562337+00:00",
+ "updated": "2026-12-03T21:51:09.235341+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Bitcoin drops 12% as quantum security worries grow",
+    "date": "2026-12-03T21:49:33+00:00"
+   },
+   {
+    "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+    "date": "2026-12-03T21:48:58+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
+    "date": "2026-12-03T21:46:30+00:00"
+   },
+   {
     "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
     "date": "2026-12-03T21:45:58+00:00"
    },
    {
     "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
     "date": "2026-12-03T21:43:57+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
-    "date": "2026-12-03T21:40:39+00:00"
    },
    {
     "title": "Anthropic rises 8%, closing above $111.50 debut price",
@@ -139,19 +147,15 @@
     "date": "2026-12-03T21:13:49+00:00"
    },
    {
-    "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-    "date": "2026-12-03T21:09:30+00:00"
-   },
-   {
-    "title": "Bitcoin drops 12% as quantum security worries grow",
-    "date": "2026-12-03T21:06:53+00:00"
-   },
-   {
     "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
     "date": "2026-12-03T20:59:41+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Aaron Rodgers' split from Mike McCarthy and the Steelers has strengthened a once frail family bond",
+    "date": "2026-12-03T21:43:55+00:00"
+   },
    {
     "title": "WATCH: Ohio man hears barking behind neighbor’s door as fire spreads and makes a split-second call",
     "date": "2026-12-03T21:40:10+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Tom Cotton vows to take Nvidia China probe straight into Trump administration if necessary",
     "date": "2026-12-03T20:47:50+00:00"
-   },
-   {
-    "title": "Alabama's shockingly bad recruiting class, Paige Spiranac's ED commercial & are fans done with Tiger Woods?",
-    "date": "2026-12-03T20:35:05+00:00"
    }
   ]
  }
