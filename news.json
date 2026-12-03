@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:06:09.869253+00:00",
+ "updated": "2026-12-03T21:11:09.422193+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+    "date": "2026-12-03T21:09:30+00:00"
+   },
+   {
+    "title": "Bitcoin drops 12% as quantum security worries grow",
+    "date": "2026-12-03T21:06:53+00:00"
+   },
+   {
     "title": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares: Live updates",
     "date": "2026-12-03T21:02:00+00:00"
    },
@@ -139,19 +147,19 @@
     "date": "2026-12-03T19:55:57+00:00"
    },
    {
-    "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-    "date": "2026-12-03T19:22:42+00:00"
-   },
-   {
-    "title": "Bitcoin drops 13% as quantum security worries grow",
-    "date": "2026-12-03T19:20:48+00:00"
-   },
-   {
     "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
     "date": "2026-12-03T19:08:31+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Kathy Ireland snags a sea monster, Chase Rice takes his dog duck hunting & let's go hook some hogfish",
+    "date": "2026-12-03T21:05:15+00:00"
+   },
+   {
+    "title": "Tech titan fumbles through fiery Senate hearing over China sales and alleged spy ties",
+    "date": "2026-12-03T21:02:23+00:00"
+   },
    {
     "title": "‘JAG’ actor Larry Poindexter’s cause of death revealed",
     "date": "2026-12-03T20:51:57+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Florida gang member with 76 prior charges triggers deadly shooting at ‘Girls Gone Wild’ party: police",
     "date": "2026-12-03T19:43:37+00:00"
-   },
-   {
-    "title": "Holiday shopping data and how to delete it before year's end",
-    "date": "2026-12-03T19:30:17+00:00"
-   },
-   {
-    "title": "Mark Cuban says Congress has 'no plan' to implement Medicare for all, says 'they're going to f--- it up'",
-    "date": "2026-12-03T19:30:10+00:00"
    }
   ]
  }
