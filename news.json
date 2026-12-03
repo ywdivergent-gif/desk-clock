@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T15:11:00.572964+00:00",
+ "updated": "2026-12-03T15:16:00.691862+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גולדקנופף אחרי פגישת יהדות התורה: \"התשובה - לא היום\"",
+    "date": "2026-12-03T15:12:03+00:00"
+   },
    {
     "title": "הרוח החיה מאחורי המהלך נגד בנט: \"הנאמנות אליו הייתה גדולה יותר מההתחלה\"",
     "date": "2026-12-03T15:02:27+00:00"
@@ -29,10 +33,6 @@
    {
     "title": "דגל שחור מתנוסס מעל ממשלת המיעוט המתוכננת",
     "date": "2026-12-03T13:59:34+00:00"
-   },
-   {
-    "title": "גולדקנופף אחרי פגישת יהדות התורה: \"התשובה - לא היום\"",
-    "date": "2026-12-03T13:55:34+00:00"
    },
    {
     "title": "איזנקוט נערך להשבעה: חברי ישר יתכנסו לישיבה מיוחדת, דריכות לקראת הכרעת הרבנים",
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
-    "date": "2026-12-03T15:09:16+00:00"
+    "date": "2026-12-03T15:14:53+00:00"
    },
    {
     "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Why the under looks like the right bet for Chiefs vs Rams on 'Thursday Night Football'",
+    "date": "2026-12-03T15:06:34+00:00"
+   },
+   {
     "title": "'Yellowstone’ star Neal McDonough says Hollywood’s ‘dark time’ is ending as audiences seek family films",
     "date": "2026-12-03T15:00:32+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Taylor Sheridan's 'Dutton Ranch' star Natalie Alyn Lind looks unrecognizable with new darker hair",
     "date": "2026-12-03T14:01:47+00:00"
-   },
-   {
-    "title": "Judge says flamingo stunt was stupid and reckless; tourist avoids prison with probation and Strip ban",
-    "date": "2026-12-03T14:00:56+00:00"
    }
   ]
  }
