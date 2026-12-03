@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:50:43.030002+00:00",
+ "updated": "2026-12-03T02:55:42.846689+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump-Putin diesel deal on the brink as last tanker carrying 300K barrels retreats from US",
+    "date": "2026-12-03T02:40:07+00:00"
+   },
+   {
     "title": "Knicks star Josh Hart calls new LeBron James book title 'outrageous' over Biblical comparison",
     "date": "2026-12-03T02:32:59+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump grants full presidential pardon to late boxing legend Joe Louis over decades-old IRS tax debt",
     "date": "2026-12-03T01:22:25+00:00"
-   },
-   {
-    "title": "Ilhan Omar pushes back on calling Warren Buffett an American icon a day after his death",
-    "date": "2026-12-03T01:19:01+00:00"
    }
   ]
  }
