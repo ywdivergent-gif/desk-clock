@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:46:18.694382+00:00",
+ "updated": "2026-12-03T22:51:18.541035+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-    "date": "2026-12-03T22:41:35+00:00"
+    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "date": "2026-12-03T22:50:01+00:00"
    },
    {
-    "title": "Stocks making the biggest moves after hours: SentinelOne, Guidewire, Veeva Systems, PagerDuty & more",
-    "date": "2026-12-03T22:17:52+00:00"
+    "title": "Stocks making the biggest moves Thursday: SentinelOne, Guidewire, Veeva Systems, PagerDuty & more",
+    "date": "2026-12-03T22:49:53+00:00"
+   },
+   {
+    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+    "date": "2026-12-03T22:41:35+00:00"
    },
    {
     "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
@@ -143,15 +147,19 @@
     "date": "2026-12-03T21:22:49+00:00"
    },
    {
-    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "date": "2026-12-03T21:13:49+00:00"
-   },
-   {
     "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
     "date": "2026-12-03T20:59:41+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Key legislation to keep the Chicago Bears in Illinois overcomes major hurdle, one obstacle remains",
+    "date": "2026-12-03T22:45:09+00:00"
+   },
+   {
+    "title": "Sunny Hostin faces pushback from co-hosts as she defends her pro-life stance on abortion, death penalty",
+    "date": "2026-12-03T22:43:51+00:00"
+   },
    {
     "title": "Health warning on 'avocado hand': 3 smart kitchen tools to protect yourself",
     "date": "2026-12-03T22:35:48+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Nepal declares nearly 4,000 missing flood victims dead as survivors face bitter Himalayan winter",
     "date": "2026-12-03T21:27:44+00:00"
-   },
-   {
-    "title": "Travis Kelce, Taylor Swift sang duet at their and Chiefs star was 'good,' Julian Edelman says",
-    "date": "2026-12-03T21:11:09+00:00"
-   },
-   {
-    "title": "Horse racing announcer hilariously moaning horse's silly name during a race is one of the greatest calls ever",
-    "date": "2026-12-03T21:10:35+00:00"
    }
   ]
  }
