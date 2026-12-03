@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:11:10.126195+00:00",
+ "updated": "2026-12-03T19:16:09.954353+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
-    "date": "2026-12-03T19:10:37+00:00"
+    "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
+    "date": "2026-12-03T19:15:30+00:00"
    },
    {
     "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-    "date": "2026-12-03T19:05:51+00:00"
+    "date": "2026-12-03T19:14:35+00:00"
    },
    {
     "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
-    "date": "2026-12-03T19:02:13+00:00"
+    "date": "2026-12-03T19:11:22+00:00"
    },
    {
-    "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
-    "date": "2026-12-03T18:56:38+00:00"
+    "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
+    "date": "2026-12-03T19:10:37+00:00"
    },
    {
     "title": "Billionaire family offices bet on robotics startups outside the U.S.",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Jeffries, Trump phone call focused on ‘healthcare and immigration’ ahead of new Congress taking office",
+    "date": "2026-12-03T19:07:08+00:00"
+   },
    {
     "title": "Angel mom blames Newsom CDL policies for newlyweds' deaths as DHS announces 5,188 illegal trucker arrests",
     "date": "2026-12-03T18:55:12+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Fort Hood gunman claims Trump green lit execution because he’s Muslim as case heads to Supreme Court",
     "date": "2026-12-03T18:06:59+00:00"
-   },
-   {
-    "title": "Flyers brass' Q&A session goes off the rails as fans give it to them amid team drama in wild video",
-    "date": "2026-12-03T17:59:12+00:00"
    }
   ]
  }
