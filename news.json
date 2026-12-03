@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:41:01.029569+00:00",
+ "updated": "2026-12-03T16:46:00.601042+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,24 @@
   ],
   "cnbc": [
    {
-    "title": "S&P 500 fights higher, shaking off Nvidia pressure and encryption security scare: Live updates",
-    "date": "2026-12-03T16:40:28+00:00"
+    "title": "Stocks making the biggest moves Thursday: Strategy, Salesforce, Snowflake, Five Below, CrowdStrike & more",
+    "date": "2026-12-03T16:45:41+00:00"
    },
    {
     "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
-    "date": "2026-12-03T16:40:03+00:00"
+    "date": "2026-12-03T16:44:46+00:00"
+   },
+   {
+    "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
+    "date": "2026-12-03T16:44:25+00:00"
+   },
+   {
+    "title": "S&P 500 fights higher, shaking off Nvidia pressure and encryption security scare: Live updates",
+    "date": "2026-12-03T16:43:00+00:00"
    },
    {
     "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
     "date": "2026-12-03T16:39:01+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Strategy, Salesforce, Snowflake, Five Below, CrowdStrike & more",
-    "date": "2026-12-03T16:38:19+00:00"
    },
    {
     "title": "Bitcoin drops 8% as quantum security worries grow",
@@ -145,13 +149,13 @@
    {
     "title": "Victoria’s Secret to wind down operations of Adore Me brand",
     "date": "2026-12-03T16:03:07+00:00"
-   },
-   {
-    "title": "AI, quantum computing and encryption security explained",
-    "date": "2026-12-03T15:59:54+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "'Cheers' actor Tim Cunningham dead at 80",
+    "date": "2026-12-03T16:38:35+00:00"
+   },
    {
     "title": "MICHAEL RUIZ: TMZ calls out Nancy Guthrie note sender's new claim of 'significant information' on abduction",
     "date": "2026-12-03T16:34:12+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Ex-boyfriend charged in mysterious death of Alabama woman found lying in road, lawyer vows exoneration",
     "date": "2026-12-03T15:53:03+00:00"
-   },
-   {
-    "title": "Video appears to show Kiyomi McMiller going after Florida women’s basketball teammate Moriah Murray",
-    "date": "2026-12-03T15:52:43+00:00"
    }
   ]
  }
