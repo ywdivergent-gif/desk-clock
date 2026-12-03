@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:01:09.948149+00:00",
+ "updated": "2026-12-03T19:06:09.971383+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+    "date": "2026-12-03T19:05:51+00:00"
+   },
+   {
+    "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+    "date": "2026-12-03T19:02:13+00:00"
+   },
+   {
     "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
     "date": "2026-12-03T18:56:38+00:00"
    },
@@ -131,16 +139,8 @@
     "date": "2026-12-03T18:01:31+00:00"
    },
    {
-    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-    "date": "2026-12-03T17:56:21+00:00"
-   },
-   {
     "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
     "date": "2026-12-03T17:52:46+00:00"
-   },
-   {
-    "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
-    "date": "2026-12-03T17:46:49+00:00"
    },
    {
     "title": "Bitcoin drops 10% as quantum security worries grow",
