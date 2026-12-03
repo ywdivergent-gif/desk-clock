@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:11:09.702710+00:00",
+ "updated": "2026-12-03T17:16:09.892203+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Thursday midday: Strategy, Moderna, Salesforce, Snowflake, CrowdStrike & more",
-    "date": "2026-12-03T17:08:54+00:00"
-   },
-   {
     "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
-    "date": "2026-12-03T17:07:45+00:00"
+    "date": "2026-12-03T17:14:16+00:00"
    },
    {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
-    "date": "2026-12-03T17:03:58+00:00"
+    "date": "2026-12-03T17:12:30+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Thursday midday: Strategy, Moderna, Salesforce, Snowflake, CrowdStrike & more",
+    "date": "2026-12-03T17:08:54+00:00"
    },
    {
     "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
@@ -153,7 +153,11 @@
   ],
   "fox": [
    {
-    "title": "'Weapons of war' or 'common use'? Parkland survivor, gun rights advocates face off at Supreme Court",
+    "title": "Fort Hood survivor, victim's daughter react to execution moving forward: 'Prayers work'",
+    "date": "2026-12-03T17:08:00+00:00"
+   },
+   {
+    "title": "Parkland survivor, gun rights advocates face off at Supreme Court: 'Common use' or 'unusually dangerous'?",
     "date": "2026-12-03T17:05:02+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "BetMGM Bonus Code FOXNEWS Covers Your First Chiefs vs Rams Bet up to $1500 on Thursday Night Football",
     "date": "2026-12-03T16:02:11+00:00"
-   },
-   {
-    "title": "Nvidia's $2.2 trillion wipeout isn't just a Silicon Valley crisis — it's hitting your 401(k)",
-    "date": "2026-12-03T16:00:24+00:00"
    }
   ]
  }
