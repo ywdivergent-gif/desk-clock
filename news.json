@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T20:26:09.994289+00:00",
+ "updated": "2026-12-03T20:31:10.347431+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ראש מטה במשרד רה\"מ יועמד לדין משמעתי: \"מסר מידע כוזב בקו\"ח\"",
+    "date": "2026-12-03T20:24:29+00:00"
+   },
    {
     "title": "סעיף אחר סעיף: המתווה שהוצע לחרדים ומוקדי הכוח",
     "date": "2026-12-03T20:04:30+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נציגי ביחד דנים מחדש בתיקים עם ישר; גולדקנופף: תשובתנו למתווה - לא היום",
     "date": "2026-12-03T15:12:03+00:00"
-   },
-   {
-    "title": "הרוח החיה מאחורי המהלך נגד בנט: \"הנאמנות אליו הייתה גדולה יותר מההתחלה\"",
-    "date": "2026-12-03T15:02:27+00:00"
    }
   ],
   "ynetnews": [
@@ -107,6 +107,10 @@
     "date": "2026-12-03T20:25:59+00:00"
    },
    {
+    "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
+    "date": "2026-12-03T20:22:11+00:00"
+   },
+   {
     "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
     "date": "2026-12-03T20:16:29+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
     "date": "2026-12-03T19:55:57+00:00"
-   },
-   {
-    "title": "GE Vernova shares climb after CEO signals strong orders, eases SoftBank exposure concerns",
-    "date": "2026-12-03T19:44:24+00:00"
    },
    {
     "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
@@ -153,7 +153,11 @@
   ],
   "fox": [
    {
-    "title": "Daughter says dad caught with human skeleton is 'not a serial killer,' police rule out link to missing student",
+    "title": "Russia accuses NATO allies of plotting nuclear war over phone call they say never happened",
+    "date": "2026-12-03T20:22:44+00:00"
+   },
+   {
+    "title": "Daughter says dad caught with human skeleton is 'not a serial killer'; police rule out link to missing student",
     "date": "2026-12-03T20:04:33+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "NASCAR driver's engagement receives WAG stamp of approval, wife's affair complicates funeral & that's hurtful",
     "date": "2026-12-03T19:10:48+00:00"
-   },
-   {
-    "title": "Jeffries, Trump phone call focused on ‘healthcare and immigration’ ahead of new Congress taking office",
-    "date": "2026-12-03T19:07:08+00:00"
    }
   ]
  }
