@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:41:00.684513+00:00",
+ "updated": "2026-12-03T13:46:00.539998+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,19 @@
   "cnbc": [
    {
     "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
-    "date": "2026-12-03T13:33:01+00:00"
+    "date": "2026-12-03T13:45:32+00:00"
+   },
+   {
+    "title": "Bitcoin plunges 13% as quantum security worries grow",
+    "date": "2026-12-03T13:45:23+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
+    "date": "2026-12-03T13:41:28+00:00"
+   },
+   {
+    "title": "Apple was one of Warren Buffett's best investments. Here's what made it special",
+    "date": "2026-12-03T13:40:08+00:00"
    },
    {
     "title": "Here are Thursday's biggest analyst calls: Nvidia, Micron, Apple, Citi, AT&T, Klarna, Chime, UnitedHealth & more",
@@ -117,10 +129,6 @@
    {
     "title": "ACA subsidy cliff could cost you thousands at tax time. Here's how to avoid it",
     "date": "2026-12-03T13:15:02+00:00"
-   },
-   {
-    "title": "Bitcoin plunges 13% as quantum security worries grow",
-    "date": "2026-12-03T13:13:34+00:00"
    },
    {
     "title": "Tech companies give markets a scare about encryption. What investors need to know",
@@ -139,16 +147,8 @@
     "date": "2026-12-03T12:58:27+00:00"
    },
    {
-    "title": "Stocks making the biggest moves premarket: Salesforce, Snowflake, Five Below, CrowdStrike & more",
-    "date": "2026-12-03T12:56:19+00:00"
-   },
-   {
     "title": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
     "date": "2026-12-03T12:09:32+00:00"
-   },
-   {
-    "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-    "date": "2026-12-03T12:00:01+00:00"
    }
   ],
   "fox": [
