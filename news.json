@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T12:01:01.031674+00:00",
+ "updated": "2026-12-03T12:06:00.712541+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "היישוב שבו נמדדו יותר מ-100 מ\"מ - וכמה גשם ירד ליד הבית שלכם? הנתונים והתחזית",
+    "date": "2026-12-03T12:00:49+00:00"
+   },
    {
     "title": "רק לא ביבי? רק לא זיני",
     "date": "2026-12-03T11:41:47+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מה בדיוק חשבנו שיקרה ברגע האמת?",
     "date": "2026-12-03T08:59:15+00:00"
-   },
-   {
-    "title": "המנצח הגדול, ואיש הסוד שמשך בחוטים | מאחורי הקלעים של הפוטש, והשינוי הצפוי - קרן טרנר לאוצר",
-    "date": "2026-12-03T08:41:13+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+    "date": "2026-12-03T12:00:01+00:00"
+   },
+   {
     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
     "date": "2026-12-03T11:47:35+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Billionaires plan to double down on moonshots and stocks: New UBS survey",
     "date": "2026-12-03T10:28:58+00:00"
-   },
-   {
-    "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
-    "date": "2026-12-03T09:16:06+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Colorado State fires AD John Weber for cause after claim of ex-coach Jim Mora inappropriate behavior",
+    "date": "2026-12-03T11:58:48+00:00"
+   },
    {
     "title": "With Major League Baseball owners pushing a salary cap, does the NFL's cap system actually work better?",
     "date": "2026-12-03T11:49:35+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Five swing states could let Democrats quietly destroy the Electoral College",
     "date": "2026-12-03T09:50:26+00:00"
-   },
-   {
-    "title": "UK opposition leader mocks education secretary's spelling in fiery clash over reforms: 'She can't spell'",
-    "date": "2026-12-03T09:28:33+00:00"
    }
   ]
  }
