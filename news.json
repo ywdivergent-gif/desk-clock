@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T18:31:10.019680+00:00",
+ "updated": "2026-12-03T18:36:09.802145+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "כוננות הצפות: היישובים שחצו 100 מ\"מ גשם, ומה מצפה בסופ\"ש | צפו במכ\"ם",
+    "date": "2026-12-03T18:31:10+00:00"
+   },
    {
     "title": "קרן טרנר מוותרת על האוצר: דיונים בין ישר לביחד על התיקים",
     "date": "2026-12-03T18:04:26+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מעשה קונדס: 4 ילדים השליכו ביצים לעבר ביתה של חברת כנסת",
     "date": "2026-12-03T14:56:07+00:00"
-   },
-   {
-    "title": "שתיקה בירושלים, דאגה בקריה: חשש בישראל ממהלכי טראמפ בסוריה וטורקיה",
-    "date": "2026-12-03T14:16:37+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Billionaire family offices bet on robotics startups outside the U.S.",
+    "date": "2026-12-03T18:33:23+00:00"
+   },
+   {
     "title": "Jensen Huang testimony live updates: Nvidia CEO’s Senate grilling on China, affair ends",
     "date": "2026-12-03T18:28:11+00:00"
    },
@@ -143,15 +147,19 @@
     "date": "2026-12-03T17:35:53+00:00"
    },
    {
-    "title": "Inside Wealth: Billionaire family offices bet on robotics startups outside the U.S.",
-    "date": "2026-12-03T17:15:25+00:00"
-   },
-   {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
     "date": "2026-12-03T17:12:30+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Miami-Ohio head coach Chuck Martin gives all-time post-Signing Day presser: 'I'd shovel s--- for $1 million'",
+    "date": "2026-12-03T18:27:23+00:00"
+   },
+   {
+    "title": "US measles surge tops 6,000 cases and 12 deaths as ‘cracks’ in immunity fuel outbreaks",
+    "date": "2026-12-03T18:25:34+00:00"
+   },
    {
     "title": "WHAT DO YOU THINK? Sender of new Nancy Guthrie note claims to have ‘significant information’",
     "date": "2026-12-03T18:17:28+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Chicago Bulls ride 7-3 surge to host struggling Cleveland Cavaliers in third NBA meeting this season",
     "date": "2026-12-03T17:47:51+00:00"
-   },
-   {
-    "title": "Sotomayor uses ridiculous claims about AR-15s to try and ‘pulverize’ gun rights",
-    "date": "2026-12-03T17:32:24+00:00"
-   },
-   {
-    "title": "Former Disney CEO was 'furious' at Jimmy Kimmel over handling of Charlie Kirk remarks: book",
-    "date": "2026-12-03T17:31:33+00:00"
    }
   ]
  }
