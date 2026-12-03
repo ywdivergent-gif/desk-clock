@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:46:00.549365+00:00",
+ "updated": "2026-12-03T12:51:00.619072+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
+    "date": "2026-12-03T12:50:03+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves premarket: Salesforce, Snowflake, Five Below, CrowdStrike & more",
     "date": "2026-12-03T12:42:33+00:00"
    },
    {
     "title": "What will happen to Warren Buffett’s $158 billion fortune?",
     "date": "2026-12-03T12:41:11+00:00"
-   },
-   {
-    "title": "Nvidia's comeback is in question as Huang's testimony and Congress crackdown drive shares",
-    "date": "2026-12-03T12:33:23+00:00"
    },
    {
     "title": "Bitcoin plunges 13% as quantum security worries grow",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Michigan State's Tom Izzo gets into ref's grill, fires up crowd as Spartans dispatch Minnesota",
+    "date": "2026-12-03T12:44:09+00:00"
+   },
    {
     "title": "Nvidia CEO Jensen Huang testifies in public Senate hearing over suspected Chinese spy and more top headlines",
     "date": "2026-12-03T12:31:17+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Sex, spies and AI supremacy: Senate set to grill Nvidia’s Jensen Huang in first public testimony",
     "date": "2026-12-03T11:00:59+00:00"
-   },
-   {
-    "title": "WATCH: California Chick-fil-A drive-thru traffic jam takes a wild turn when police look inside the car",
-    "date": "2026-12-03T11:00:48+00:00"
    }
   ]
  }
