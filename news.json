@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:26:00.939016+00:00",
+ "updated": "2026-12-03T16:31:00.446731+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,24 @@
   ],
   "cnbc": [
    {
-    "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
-    "date": "2026-12-03T16:25:29+00:00"
+    "title": "S&P 500 fights higher, shaking off Nvidia pressure and encryption security scare: Live updates",
+    "date": "2026-12-03T16:30:37+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
-    "date": "2026-12-03T16:24:24+00:00"
+    "title": "Bitcoin plunges 13% as quantum security worries grow",
+    "date": "2026-12-03T16:30:36+00:00"
+   },
+   {
+    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+    "date": "2026-12-03T16:30:36+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Thursday: Strategy, Salesforce, Snowflake, Five Below, CrowdStrike & more",
+    "date": "2026-12-03T16:30:13+00:00"
+   },
+   {
+    "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
+    "date": "2026-12-03T16:25:29+00:00"
    },
    {
     "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
@@ -135,23 +147,23 @@
     "date": "2026-12-03T15:59:54+00:00"
    },
    {
-    "title": "S&P 500 declines on Nvidia drop, encryption security concerns: Live updates",
-    "date": "2026-12-03T15:41:00+00:00"
-   },
-   {
     "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
     "date": "2026-12-03T15:00:11+00:00"
-   },
-   {
-    "title": "Warren Buffett mourned as far more than a great investor",
-    "date": "2026-12-03T14:58:49+00:00"
-   },
-   {
-    "title": "Citi sets 2027 S&P 500 target at 8,300. Here’s why",
-    "date": "2026-12-03T14:50:08+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Illegal alien murders in DC suburb brushed off as ‘practically nothing’ by Cato Institute director",
+    "date": "2026-12-03T16:23:36+00:00"
+   },
+   {
+    "title": "Fox News ‘Antisemitism Exposed’ Newsletter: NBC pulls anti-Israel ad amid backlash",
+    "date": "2026-12-03T16:22:58+00:00"
+   },
+   {
+    "title": "Tennis star Elina Svitolina was asked if Aryna Sabalenka is a man, brings up genetic testing in wild interview",
+    "date": "2026-12-03T16:22:53+00:00"
+   },
    {
     "title": "State drops charges against Penn State fraternity cocaine ringleader suspect as federal prosecutors take over",
     "date": "2026-12-03T16:19:16+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Nick Reiner to blame psychiatrist for 'grave harm' that led to parents' killings in medical malpractice suit",
     "date": "2026-12-03T15:49:42+00:00"
-   },
-   {
-    "title": "Betr Promo Code FOXNEWS: Unlock $200 + 4 Free Picks Ahead of Thursday Night Football, Chiefs vs Rams",
-    "date": "2026-12-03T15:44:20+00:00"
-   },
-   {
-    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash for Chiefs vs Rams on Thursday Night Football",
-    "date": "2026-12-03T15:37:39+00:00"
-   },
-   {
-    "title": "New space armor stops debris traveling at 16,100 mph",
-    "date": "2026-12-03T15:25:17+00:00"
    }
   ]
  }
