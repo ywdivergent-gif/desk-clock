@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T20:21:10.086759+00:00",
+ "updated": "2026-12-03T20:26:09.994289+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
+    "date": "2026-12-03T20:25:59+00:00"
+   },
+   {
     "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
     "date": "2026-12-03T20:16:29+00:00"
    },
@@ -133,10 +137,6 @@
    {
     "title": "Bitcoin drops 13% as quantum security worries grow",
     "date": "2026-12-03T19:20:48+00:00"
-   },
-   {
-    "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
-    "date": "2026-12-03T19:19:57+00:00"
    },
    {
     "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
