@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:36:10.078778+00:00",
+ "updated": "2026-12-03T17:41:09.914022+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Bitcoin drops 10% as quantum security worries grow",
-    "date": "2026-12-03T17:35:53+00:00"
+    "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
+    "date": "2026-12-03T17:40:44+00:00"
    },
    {
-    "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
-    "date": "2026-12-03T17:34:13+00:00"
+    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "date": "2026-12-03T17:37:34+00:00"
+   },
+   {
+    "title": "Bitcoin drops 10% as quantum security worries grow",
+    "date": "2026-12-03T17:35:53+00:00"
    },
    {
     "title": "Stocks making the biggest moves midday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
@@ -125,10 +129,6 @@
    {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
     "date": "2026-12-03T17:12:30+00:00"
-   },
-   {
-    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-    "date": "2026-12-03T16:51:57+00:00"
    },
    {
     "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
@@ -152,6 +152,18 @@
    }
   ],
   "fox": [
+   {
+    "title": "Sotomayor uses ridiculous claims about AR-15s to try and ‘pulverize’ gun rights",
+    "date": "2026-12-03T17:32:24+00:00"
+   },
+   {
+    "title": "Former Disney CEO was 'furious' at Jimmy Kimmel over handling of Charlie Kirk remarks: book",
+    "date": "2026-12-03T17:31:33+00:00"
+   },
+   {
+    "title": "Jared Kushner seeks hundreds of millions in defamation suit over 'false' book alleging foreign bribes",
+    "date": "2026-12-03T17:30:32+00:00"
+   },
    {
     "title": "Georgia firefighter goes overboard from cruise ship balcony on family trip, leaving wife seeking answers",
     "date": "2026-12-03T17:23:01+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Illegal alien murders in DC suburb brushed off as ‘practically nothing’ by Cato Institute director",
     "date": "2026-12-03T16:23:36+00:00"
-   },
-   {
-    "title": "Fox News ‘Antisemitism Exposed’ Newsletter: NBC pulls anti-Israel ad amid backlash",
-    "date": "2026-12-03T16:22:58+00:00"
-   },
-   {
-    "title": "Tennis star Elina Svitolina was asked if Aryna Sabalenka is a man, brings up genetic testing in wild interview",
-    "date": "2026-12-03T16:22:53+00:00"
-   },
-   {
-    "title": "State drops charges against Penn State fraternity cocaine ringleader suspect as federal prosecutors take over",
-    "date": "2026-12-03T16:19:16+00:00"
    }
   ]
  }
