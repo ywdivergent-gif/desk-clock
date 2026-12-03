@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:41:09.942051+00:00",
+ "updated": "2026-12-03T19:46:09.710676+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "GE Vernova shares climb after CEO signals strong orders, eases SoftBank exposure concerns",
+    "date": "2026-12-03T19:44:24+00:00"
+   },
+   {
     "title": "Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews",
     "date": "2026-12-03T19:29:45+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "IBM shares are up on the encryption fears. Why Big Blue could be a winner here",
     "date": "2026-12-03T18:06:39+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
-    "date": "2026-12-03T17:52:46+00:00"
    }
   ],
   "fox": [
