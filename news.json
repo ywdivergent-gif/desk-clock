@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T11:36:00.588559+00:00",
+ "updated": "2026-12-03T11:41:00.669125+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מי באמת מסכן יותר את עתידה של ישראל?",
+    "date": "2026-12-03T11:35:19+00:00"
+   },
    {
     "title": "הזעם של הקשישה לאחר המעצר המחודש: \"זעקתי שנים שהוא אנס אותי - ונתנו לו צ'אנס\"",
     "date": "2026-12-03T11:20:31+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"אני נשאר\": התגובה הראשונה של בנט - והשישה שיצאו לפוטש",
     "date": "2026-12-03T08:09:31+00:00"
-   },
-   {
-    "title": "ליברמן קורא לעוד פוטש, דרעי שמח לאיד: \"הודו לה' כי טוב\" | התגובות לדרמה",
-    "date": "2026-12-03T07:54:48+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Disney's Super Bowl blitz",
+    "date": "2026-12-03T11:40:14+00:00"
+   },
+   {
+    "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+    "date": "2026-12-03T11:37:51+00:00"
+   },
+   {
+    "title": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
+    "date": "2026-12-03T11:36:48+00:00"
+   },
+   {
     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
     "date": "2026-12-03T11:31:35+00:00"
    },
    {
     "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
     "date": "2026-12-03T11:26:09+00:00"
-   },
-   {
-    "title": "Disney's Super Bowl blitz",
-    "date": "2026-12-03T11:17:25+00:00"
    },
    {
     "title": "Bitcoin plunges 11% as quantum security worries grow",
@@ -141,14 +149,6 @@
    {
     "title": "Walmart picks former BlackRock Asia head to lead its Indian e-commerce company",
     "date": "2026-12-03T08:37:38+00:00"
-   },
-   {
-    "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-    "date": "2026-12-03T05:47:02+00:00"
-   },
-   {
-    "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
-    "date": "2026-12-03T05:43:28+00:00"
    }
   ],
   "fox": [
