@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:45:43.447695+00:00",
+ "updated": "2026-12-03T03:50:43.084214+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Saints fans' full-page ad demands team owner fires coach, longtime GM as losses continue to mount",
+    "date": "2026-12-03T03:41:15+00:00"
+   },
+   {
     "title": "Decorated NYPD detective killed heading home from work, truck driver charged",
     "date": "2026-12-03T03:09:11+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "BBC is in 'retreat mode' as Trump's $10B defamation lawsuit moves forward, his lawyer says",
     "date": "2026-12-03T01:48:25+00:00"
-   },
-   {
-    "title": "‘Blackmail' threat: Lawmakers urge US preparedness for Huang-like scandals amid mounting security concerns",
-    "date": "2026-12-03T01:30:22+00:00"
    }
   ]
  }
