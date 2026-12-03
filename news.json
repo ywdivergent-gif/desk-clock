@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:31:00.523922+00:00",
+ "updated": "2026-12-03T15:36:01.000193+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
-    "date": "2026-12-03T15:30:43+00:00"
+    "title": "S&P 500 declines on Nvidia drop, encryption security concerns: Live updates",
+    "date": "2026-12-03T15:34:59+00:00"
    },
    {
-    "title": "Stocks decline on Nvidia drop, encryption security concerns: Live updates",
-    "date": "2026-12-03T15:29:31+00:00"
+    "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
+    "date": "2026-12-03T15:32:57+00:00"
    },
    {
     "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "New space armor stops debris traveling at 16,100 mph",
+    "date": "2026-12-03T15:25:17+00:00"
+   },
+   {
     "title": "Florida Gov Ron DeSantis doesn't think MLB lockout will be resolved prior to start of season",
     "date": "2026-12-03T15:22:09+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NFL QB's wife is furious with Tampa fans over profanities spewed at Bucs players, Bill's impressed & Fire Whit",
     "date": "2026-12-03T14:11:02+00:00"
-   },
-   {
-    "title": "Birthplace of American Revolution draws fire over ‘snitch line’ plan to let neighbors report each other",
-    "date": "2026-12-03T14:04:35+00:00"
    }
   ]
  }
