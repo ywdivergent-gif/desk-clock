@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:05:43.306260+00:00",
+ "updated": "2026-12-03T00:10:43.060891+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,15 @@
   "cnbc": [
    {
     "title": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
-    "date": "2026-12-03T00:02:44+00:00"
+    "date": "2026-12-03T00:08:13+00:00"
+   },
+   {
+    "title": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
+    "date": "2026-12-03T00:06:16+00:00"
+   },
+   {
+    "title": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
+    "date": "2026-12-02T23:34:08+00:00"
    },
    {
     "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
@@ -141,17 +149,17 @@
    {
     "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
     "date": "2026-12-02T21:28:43+00:00"
-   },
-   {
-    "title": "The 'VIX' just did something it hasn't done in 40 years",
-    "date": "2026-12-02T21:20:04+00:00"
-   },
-   {
-    "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
-    "date": "2026-12-02T21:05:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Biden-appointed judge tosses lawsuit to protect girls' sports in Maine as states continue Title IX resistance",
+    "date": "2026-12-03T00:05:06+00:00"
+   },
+   {
+    "title": "Howard Lutnick calls for public Senate Nvidia hearing after GOP subpoena threats: 'I have nothing to hide'",
+    "date": "2026-12-03T00:04:17+00:00"
+   },
    {
     "title": "Michelle Pfeiffer says she took a ‘real risk’ joining Taylor Sheridan’s ‘The Madison’",
     "date": "2026-12-03T00:00:30+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "I found a cozy way to relax — and it's on sale for $102",
     "date": "2026-12-02T23:16:33+00:00"
-   },
-   {
-    "title": "Vanessa Trump, Kai Trump show out to support Tiger Woods as he returns to competitive golf",
-    "date": "2026-12-02T23:06:56+00:00"
-   },
-   {
-    "title": "Jessica Alba flaunts toned figure in barely-there bikini during winter beach vacation",
-    "date": "2026-12-02T23:03:38+00:00"
    }
   ]
  }
