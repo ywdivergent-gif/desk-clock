@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T11:21:00.435406+00:00",
+ "updated": "2026-12-03T11:26:00.749267+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "זעקת הקשישה בעקבות מעצר עבריין המין שזוכה מאונס שלה: \"התחננתי, הוא מסוכן\"",
+    "date": "2026-12-03T11:20:31+00:00"
+   },
    {
     "title": "\"נתחיל במשימות פשוטות\": צעדי הפתיחה של הכוח הבינ\"ל בעזה - והחיילים הזרים שיוצבו",
     "date": "2026-12-03T11:06:12+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ליברמן קורא לעוד פוטש, דרעי שמח לאיד: \"הודו לה' כי טוב\" | התגובות לדרמה",
     "date": "2026-12-03T07:54:48+00:00"
-   },
-   {
-    "title": "פצצה פוליטית: כל חברי ביחד נפרדים מבנט - \"נמשיך במו\"מ עצמאי מול איזנקוט\"",
-    "date": "2026-12-03T07:27:14+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Disney's Super Bowl blitz",
-    "date": "2026-12-03T11:17:25+00:00"
+    "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
+    "date": "2026-12-03T11:25:30+00:00"
    },
    {
-    "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
-    "date": "2026-12-03T11:08:02+00:00"
+    "title": "Disney's Super Bowl blitz",
+    "date": "2026-12-03T11:17:25+00:00"
    },
    {
     "title": "Bitcoin plunges 11% as quantum security worries grow",
