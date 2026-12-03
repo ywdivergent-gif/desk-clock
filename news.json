@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:51:09.610882+00:00",
+ "updated": "2026-12-03T17:56:09.671705+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,22 @@
   ],
   "cnbc": [
    {
+    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+    "date": "2026-12-03T17:55:46+00:00"
+   },
+   {
+    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+    "date": "2026-12-03T17:55:13+00:00"
+   },
+   {
+    "title": "S&P 500 reverses higher, Nasdaq gains as Nvidia goes green despite Huang Senate grilling: Live updates",
+    "date": "2026-12-03T17:54:12+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Thursday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
+    "date": "2026-12-03T17:52:46+00:00"
+   },
+   {
     "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
     "date": "2026-12-03T17:43:45+00:00"
    },
@@ -113,14 +129,6 @@
    {
     "title": "Bitcoin drops 10% as quantum security worries grow",
     "date": "2026-12-03T17:35:53+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves midday: Okta, SentinelOne, Biogen, Hormel Foods, Moderna & more",
-    "date": "2026-12-03T17:33:35+00:00"
-   },
-   {
-    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-    "date": "2026-12-03T17:18:42+00:00"
    },
    {
     "title": "Inside Wealth: Billionaire family offices bet on robotics startups outside the U.S.",
@@ -135,23 +143,19 @@
     "date": "2026-12-03T16:44:25+00:00"
    },
    {
-    "title": "S&P 500 fights higher, shaking off Nvidia pressure and encryption security scare: Live updates",
-    "date": "2026-12-03T16:43:00+00:00"
-   },
-   {
     "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
     "date": "2026-12-03T16:33:16+00:00"
    },
    {
     "title": "Micron lands a big upgrade ahead of a key catalyst. Plus, Costco's monthly sales shine",
     "date": "2026-12-03T16:28:39+00:00"
-   },
-   {
-    "title": "Josh Brown breaks down what makes Berkshire Hathaway one of the Best Stocks in the Market",
-    "date": "2026-12-03T16:13:23+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Chicago Bulls ride 7-3 surge to host struggling Cleveland Cavaliers in third NBA meeting this season",
+    "date": "2026-12-03T17:47:51+00:00"
+   },
    {
     "title": "Sotomayor uses ridiculous claims about AR-15s to try and ‘pulverize’ gun rights",
     "date": "2026-12-03T17:32:24+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "MICHAEL RUIZ: TMZ calls out Nancy Guthrie note sender's new claim of 'significant information' on abduction",
     "date": "2026-12-03T16:34:12+00:00"
-   },
-   {
-    "title": "Illegal alien murders in DC suburb brushed off as ‘practically nothing’ by Cato Institute director",
-    "date": "2026-12-03T16:23:36+00:00"
    }
   ]
  }
