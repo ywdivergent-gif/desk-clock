@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:36:09.829905+00:00",
+ "updated": "2026-12-03T19:41:09.942051+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Holiday shopping data and how to delete it before year's end",
+    "date": "2026-12-03T19:30:17+00:00"
+   },
+   {
+    "title": "Mark Cuban says Congress has 'no plan' to implement Medicare for all, says 'they're going to f--- it up'",
+    "date": "2026-12-03T19:30:10+00:00"
+   },
+   {
     "title": "The Sacramento Kings fire head coach Doug Christie after historically awful start to the season",
     "date": "2026-12-03T19:23:52+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "US measles surge tops 6,000 cases and 12 deaths as ‘cracks’ in immunity fuel outbreaks",
     "date": "2026-12-03T18:25:34+00:00"
-   },
-   {
-    "title": "WHAT DO YOU THINK? Sender of new Nancy Guthrie note claims to have ‘significant information’",
-    "date": "2026-12-03T18:17:28+00:00"
-   },
-   {
-    "title": "DOJ files charges against alleged Indiana street gang members with ties to Tren de Aragua",
-    "date": "2026-12-03T18:12:51+00:00"
    }
   ]
  }
