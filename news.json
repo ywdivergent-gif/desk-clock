@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T15:41:00.588472+00:00",
+ "updated": "2026-12-03T15:46:00.630245+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "פטור בחוק יסוד, מי שלא לומד - יגויס: פרטים חדשים ממתווה איזנקוט והחרדים",
+    "date": "2026-12-03T15:40:40+00:00"
+   },
    {
     "title": "נציגי ביחד דנים מחדש בתיקים עם ישר; גולדקנופף: תשובתנו למתווה - לא היום",
     "date": "2026-12-03T15:12:03+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ראובן הגיבור נקבר בישראל, שנה אחרי הטבח באוסטרליה: \"משאלת חייו\"",
     "date": "2026-12-03T12:34:38+00:00"
-   },
-   {
-    "title": "מרין לה פן: אם איבחר, אתנגד להכרת צרפת במדינה פלסטינית. זו מדינת טרור",
-    "date": "2026-12-03T12:27:29+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
-    "date": "2026-12-03T15:40:03+00:00"
+    "title": "S&P 500 declines on Nvidia drop, encryption security concerns: Live updates",
+    "date": "2026-12-03T15:41:00+00:00"
    },
    {
-    "title": "S&P 500 declines on Nvidia drop, encryption security concerns: Live updates",
-    "date": "2026-12-03T15:34:59+00:00"
+    "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
+    "date": "2026-12-03T15:40:03+00:00"
    },
    {
     "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash for Chiefs vs Rams on Thursday Night Football",
+    "date": "2026-12-03T15:37:39+00:00"
+   },
+   {
     "title": "New space armor stops debris traveling at 16,100 mph",
     "date": "2026-12-03T15:25:17+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Turn old home movies into holiday gifts with an iMemories kit, starting at $10",
     "date": "2026-12-03T14:13:50+00:00"
-   },
-   {
-    "title": "NFL QB's wife is furious with Tampa fans over profanities spewed at Bucs players, Bill's impressed & Fire Whit",
-    "date": "2026-12-03T14:11:02+00:00"
    }
   ]
  }
