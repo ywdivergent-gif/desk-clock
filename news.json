@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T00:45:43.168781+00:00",
+ "updated": "2026-12-03T00:50:43.062752+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-    "date": "2026-12-03T00:45:13+00:00"
+    "date": "2026-12-03T00:47:35+00:00"
    },
    {
     "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
@@ -113,6 +113,10 @@
    {
     "title": "Inside India newsletter: Why frontier AI won’t break India’s IT industry",
     "date": "2026-12-03T00:34:53+00:00"
+   },
+   {
+    "title": "Warren Buffett’s wealth grew over decades. Here’s how investors can apply his approach",
+    "date": "2026-12-03T00:13:48+00:00"
    },
    {
     "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
@@ -145,10 +149,6 @@
    {
     "title": "Snowflake pops 10% on Q3 revenue beat, strong forecast",
     "date": "2026-12-02T21:37:38+00:00"
-   },
-   {
-    "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
-    "date": "2026-12-02T21:28:43+00:00"
    }
   ],
   "fox": [
