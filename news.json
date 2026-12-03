@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:26:09.599803+00:00",
+ "updated": "2026-12-03T17:31:10.428939+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Thursday midday: Strategy, Moderna, Salesforce, Snowflake, CrowdStrike & more",
-    "date": "2026-12-03T17:22:41+00:00"
+    "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
+    "date": "2026-12-03T17:30:59+00:00"
    },
    {
-    "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
-    "date": "2026-12-03T17:22:14+00:00"
+    "title": "Stocks making the biggest moves Thursday midday: Strategy, Moderna, Salesforce, Snowflake, CrowdStrike & more",
+    "date": "2026-12-03T17:22:41+00:00"
    },
    {
     "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Georgia firefighter goes overboard from cruise ship balcony on family trip, leaving wife seeking answers",
+    "date": "2026-12-03T17:23:01+00:00"
+   },
+   {
     "title": "Ohio State might have to skip its postseason bowl game, as college football's landscape is ever changing",
     "date": "2026-12-03T17:11:30+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "State drops charges against Penn State fraternity cocaine ringleader suspect as federal prosecutors take over",
     "date": "2026-12-03T16:19:16+00:00"
-   },
-   {
-    "title": "ParlayPlay Promo Code FOXNEWS: $100 Deposit Match + Free Pick for Chiefs vs Rams on Thursday Night Football",
-    "date": "2026-12-03T16:18:41+00:00"
    }
   ]
  }
