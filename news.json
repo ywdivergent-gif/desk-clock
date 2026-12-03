@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:46:00.424504+00:00",
+ "updated": "2026-12-03T14:51:00.827273+00:00",
  "feeds": {
   "ynet": [
    {
@@ -15,7 +15,7 @@
     "date": "2026-12-03T13:59:34+00:00"
    },
    {
-    "title": "תמה פגישת יהדות התורה, הרבנים יעודכנו. נציגי ביחד בפגישה עם אנשי ישר",
+    "title": "תמה פגישת יהדות התורה, הרבנים יעודכנו. גולדקנופף: התשובה לאיזנקוט - לא היום",
     "date": "2026-12-03T13:55:34+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
+    "date": "2026-12-03T14:50:48+00:00"
+   },
+   {
     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
     "date": "2026-12-03T14:43:28+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
     "date": "2026-12-03T14:00:01+00:00"
-   },
-   {
-    "title": "Buffett's best advice for most individual investors",
-    "date": "2026-12-03T13:46:23+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "US warns Americans of kidnappings and sexual assaults in island nation: ‘Prepare a will’",
+    "date": "2026-12-03T14:40:11+00:00"
+   },
    {
     "title": "49ers' Kyle Juszczyk 'put a target on his back' after speaking out about trash talk, Giants linebacker says",
     "date": "2026-12-03T14:35:37+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Golf Channel analyst Brandel Chamblee shares wildly confusing opinion on how Tiger Woods should be perceived",
     "date": "2026-12-03T13:43:20+00:00"
-   },
-   {
-    "title": "Trump doubles down on Hegseth support, denies searching for replacement",
-    "date": "2026-12-03T13:30:12+00:00"
    }
   ]
  }
