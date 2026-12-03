@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:01:09.676803+00:00",
+ "updated": "2026-12-03T21:06:09.869253+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares: Live updates",
+    "date": "2026-12-03T21:02:00+00:00"
+   },
+   {
     "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
     "date": "2026-12-03T20:59:41+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Cyber stocks soar on new AI fears. How we view the moves in CrowdStrike and Palo Alto",
     "date": "2026-12-03T20:31:42+00:00"
-   },
-   {
-    "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
-    "date": "2026-12-03T20:16:29+00:00"
    },
    {
     "title": "AI shopping agents surge in popularity, but Black Friday sales were largely a dud",
