@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T09:15:50.980171+00:00",
+ "updated": "2026-12-03T09:20:50.791935+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Walmart picks former BlackRock Asia head to lead its Indian e-commerce company",
-    "date": "2026-12-03T08:37:38+00:00"
+    "title": "Stock futures decline after Dow extends gains for a seventh day: Live updates",
+    "date": "2026-12-03T09:16:34+00:00"
    },
    {
-    "title": "Stock futures mixed after Dow extends gains for a seventh day: Live updates",
-    "date": "2026-12-03T08:28:38+00:00"
+    "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+    "date": "2026-12-03T09:16:06+00:00"
+   },
+   {
+    "title": "Walmart picks former BlackRock Asia head to lead its Indian e-commerce company",
+    "date": "2026-12-03T08:37:38+00:00"
    },
    {
     "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
@@ -145,13 +149,13 @@
    {
     "title": "Cramer gives his take on Berkshire's 5 biggest stocks — and the conglomerate's own shares",
     "date": "2026-12-02T23:34:08+00:00"
-   },
-   {
-    "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
-    "date": "2026-12-02T23:16:08+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Cyber Monday shipping rush kicks off holiday delivery season",
+    "date": "2026-12-03T09:11:51+00:00"
+   },
    {
     "title": "Jensen Huang to apologize for affair, deny giving secrets to alleged Chinese spy in Senate testimony",
     "date": "2026-12-03T06:30:19+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Will Ospreay relinquishes AEW World Championship due to injury, blames MJF and vows revenge",
     "date": "2026-12-03T01:52:29+00:00"
-   },
-   {
-    "title": "Mamdani touts crime progress in response to brutal NYC subway beating that left chef on life support",
-    "date": "2026-12-03T01:51:05+00:00"
    }
   ]
  }
