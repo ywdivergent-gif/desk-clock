@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-03T14:56:00.867109+00:00",
+ "updated": "2026-12-03T15:01:00.829185+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אחרי ה\"לא יודע ולא זוכר\": ג'נסן הואנג בשימוע פומבי בסנאט | ישיר",
+    "date": "2026-12-03T14:59:08+00:00"
+   },
+   {
+    "title": "זה לא פוטש, זה סירוב להשתתף באחד",
+    "date": "2026-12-03T14:59:07+00:00"
+   },
+   {
+    "title": "מעשה קונדס: 4 ילדים השליכו ביצים לעבר ביתה של חברת כנסת",
+    "date": "2026-12-03T14:56:07+00:00"
+   },
    {
     "title": "שתיקה בירושלים, דאגה בקריה: חשש בישראל ממהלכי טראמפ בסוריה וטורקיה",
     "date": "2026-12-03T14:16:37+00:00"
@@ -37,18 +49,6 @@
    {
     "title": "היישוב שבו נמדדו יותר מ-100 מ\"מ - וכמה גשם ירד ליד הבית שלכם? הנתונים והתחזית",
     "date": "2026-12-03T12:00:49+00:00"
-   },
-   {
-    "title": "רק לא ביבי? רק לא זיני",
-    "date": "2026-12-03T11:41:47+00:00"
-   },
-   {
-    "title": "מי באמת מסכן יותר את עתידה של ישראל?",
-    "date": "2026-12-03T11:35:19+00:00"
-   },
-   {
-    "title": "הזעם של הקשישה לאחר המעצר המחודש: \"זעקתי שנים שהוא אנס אותי - ונתנו לו צ'אנס\"",
-    "date": "2026-12-03T11:20:31+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
-    "date": "2026-12-03T14:51:42+00:00"
+    "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
+    "date": "2026-12-03T15:00:11+00:00"
    },
    {
-    "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
-    "date": "2026-12-03T14:43:28+00:00"
+    "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
+    "date": "2026-12-03T14:58:44+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Thursday: Salesforce, Snowflake, Five Below, CrowdStrike & more",
+    "date": "2026-12-03T14:51:42+00:00"
    },
    {
     "title": "Gold jumps 2% as bitcoin slides on latest encryption panic",
@@ -145,13 +149,13 @@
    {
     "title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
     "date": "2026-12-03T14:03:18+00:00"
-   },
-   {
-    "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
-    "date": "2026-12-03T14:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Russian Embassy demands 'immediate release' of Channel One journalist detained in Washington",
+    "date": "2026-12-03T14:51:35+00:00"
+   },
    {
     "title": "US warns Americans of kidnappings and sexual assaults in island nation: ‘Prepare a will’",
     "date": "2026-12-03T14:40:11+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "World Series champ fires brushback pitch at MLB as labor negotiation mud-slinging begins",
     "date": "2026-12-03T13:45:48+00:00"
-   },
-   {
-    "title": "Golf Channel analyst Brandel Chamblee shares wildly confusing opinion on how Tiger Woods should be perceived",
-    "date": "2026-12-03T13:43:20+00:00"
    }
   ]
  }
