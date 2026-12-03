@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T05:45:50.914326+00:00",
+ "updated": "2026-12-03T05:50:50.776117+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
+    "date": "2026-12-03T05:47:02+00:00"
+   },
+   {
     "title": "Iran threatens to retaliate regionwide if its energy sites are hit",
     "date": "2026-12-03T05:43:28+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
     "date": "2026-12-03T02:44:30+00:00"
-   },
-   {
-    "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-    "date": "2026-12-03T02:09:52+00:00"
    },
    {
     "title": "Trump administration proposes first definition for ultraprocessed foods, new school lunch rules",
