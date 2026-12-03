@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:06:00.712541+00:00",
+ "updated": "2026-12-03T12:11:00.488483+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
+    "date": "2026-12-03T12:07:42+00:00"
+   },
+   {
+    "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
+    "date": "2026-12-03T12:07:25+00:00"
+   },
+   {
     "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
     "date": "2026-12-03T12:00:01+00:00"
    },
@@ -127,10 +135,6 @@
     "date": "2026-12-03T11:36:48+00:00"
    },
    {
-    "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
-    "date": "2026-12-03T11:26:09+00:00"
-   },
-   {
     "title": "Bitcoin plunges 11% as quantum security worries grow",
     "date": "2026-12-03T11:00:20+00:00"
    },
@@ -145,13 +149,29 @@
    {
     "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
     "date": "2026-12-03T10:37:35+00:00"
-   },
-   {
-    "title": "Billionaires plan to double down on moonshots and stocks: New UBS survey",
-    "date": "2026-12-03T10:28:58+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "‘The Vow’ star Jace Cates has tense exchange with contestant after parents’ ‘rigid’ warning",
+    "date": "2026-12-03T12:00:58+00:00"
+   },
+   {
+    "title": "Foreign ‘businesswoman’ nabbed at US airport accused of mining Washington insiders for sensitive intel",
+    "date": "2026-12-03T12:00:56+00:00"
+   },
+   {
+    "title": "How Democrats that flipped red states want to overhaul education",
+    "date": "2026-12-03T12:00:28+00:00"
+   },
+   {
+    "title": "Armed homeowner turns tables on masked teen burglars in wealthy coastal enclave as cops arrest second suspect",
+    "date": "2026-12-03T12:00:20+00:00"
+   },
+   {
+    "title": "High-end restaurants plagued by sudden spike in customers getting sick mid-meal",
+    "date": "2026-12-03T12:00:17+00:00"
+   },
    {
     "title": "Colorado State fires AD John Weber for cause after claim of ex-coach Jim Mora inappropriate behavior",
     "date": "2026-12-03T11:58:48+00:00"
@@ -179,26 +199,6 @@
    {
     "title": "DEPROGRAMMED: Former pro-Palestinian activist’s awakening began with three words: Death to America",
     "date": "2026-12-03T11:00:40+00:00"
-   },
-   {
-    "title": "Trump’s sweeping energy victory could save American families hundreds a year, but experts flag major caveat",
-    "date": "2026-12-03T11:00:32+00:00"
-   },
-   {
-    "title": "How Warren Buffett stayed mentally sharp all the way to age 96, according to experts",
-    "date": "2026-12-03T10:57:10+00:00"
-   },
-   {
-    "title": "Incoming Democrats face a stark choice between legislating or ‘getting Trump’",
-    "date": "2026-12-03T10:00:42+00:00"
-   },
-   {
-    "title": "DR MARC SIEGEL: 'The Angels Among Us': How Bill W's vision still saves alcoholics",
-    "date": "2026-12-03T09:50:42+00:00"
-   },
-   {
-    "title": "Five swing states could let Democrats quietly destroy the Electoral College",
-    "date": "2026-12-03T09:50:26+00:00"
    }
   ]
  }
