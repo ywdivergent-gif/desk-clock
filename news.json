@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:16:09.892203+00:00",
+ "updated": "2026-12-03T17:21:10.103938+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,24 +103,28 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Thursday midday: Strategy, Moderna, Salesforce, Snowflake, CrowdStrike & more",
+    "date": "2026-12-03T17:18:54+00:00"
+   },
+   {
+    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+    "date": "2026-12-03T17:18:42+00:00"
+   },
+   {
     "title": "Jensen Huang testimony focuses on affairs, China chip diversion: Live updates",
-    "date": "2026-12-03T17:14:16+00:00"
+    "date": "2026-12-03T17:18:21+00:00"
+   },
+   {
+    "title": "Inside Wealth: Billionaire family offices bet on robotics startups outside the U.S.",
+    "date": "2026-12-03T17:15:25+00:00"
    },
    {
     "title": "Toyota expects record RAV4 U.S. sales in 2027 after tough transition year",
     "date": "2026-12-03T17:12:30+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Thursday midday: Strategy, Moderna, Salesforce, Snowflake, CrowdStrike & more",
-    "date": "2026-12-03T17:08:54+00:00"
-   },
-   {
     "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
     "date": "2026-12-03T16:51:57+00:00"
-   },
-   {
-    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-    "date": "2026-12-03T16:47:06+00:00"
    },
    {
     "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
@@ -145,13 +149,17 @@
    {
     "title": "Josh Brown breaks down what makes Berkshire Hathaway one of the Best Stocks in the Market",
     "date": "2026-12-03T16:13:23+00:00"
-   },
-   {
-    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-    "date": "2026-12-03T16:13:18+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Ohio State might have to skip its postseason bowl game, as college football's landscape is ever changing",
+    "date": "2026-12-03T17:11:30+00:00"
+   },
+   {
+    "title": "Montana college student mauled by bear faces lifelong ‘uphill battle,’ family says",
+    "date": "2026-12-03T17:11:08+00:00"
+   },
    {
     "title": "Fort Hood survivor, victim's daughter react to execution moving forward: 'Prayers work'",
     "date": "2026-12-03T17:08:00+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "ParlayPlay Promo Code FOXNEWS: $100 Deposit Match + Free Pick for Chiefs vs Rams on Thursday Night Football",
     "date": "2026-12-03T16:18:41+00:00"
-   },
-   {
-    "title": "Crew commands flight passengers to 'brace, brace' after sudden, 'scary' aircraft drop",
-    "date": "2026-12-03T16:05:51+00:00"
-   },
-   {
-    "title": "BetMGM Bonus Code FOXNEWS Covers Your First Chiefs vs Rams Bet up to $1500 on Thursday Night Football",
-    "date": "2026-12-03T16:02:11+00:00"
    }
   ]
  }
