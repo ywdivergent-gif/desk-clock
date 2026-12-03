@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:56:10.191412+00:00",
+ "updated": "2026-12-03T19:01:09.948149+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
-    "date": "2026-12-03T18:56:01+00:00"
+    "date": "2026-12-03T18:56:38+00:00"
    },
    {
     "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Angel mom blames Newsom CDL policies for newlyweds' deaths as DHS announces 5,188 illegal trucker arrests",
+    "date": "2026-12-03T18:55:12+00:00"
+   },
+   {
     "title": "Trump called to congratulate Schumer after veteran Dem lawmaker's leadership win",
     "date": "2026-12-03T18:39:57+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Flyers brass' Q&A session goes off the rails as fans give it to them amid team drama in wild video",
     "date": "2026-12-03T17:59:12+00:00"
-   },
-   {
-    "title": "WATCH: Town erupts as board guts police force, leaving two cops ready to quit",
-    "date": "2026-12-03T17:59:04+00:00"
    }
   ]
  }
