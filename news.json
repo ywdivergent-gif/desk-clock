@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T21:16:09.462971+00:00",
+ "updated": "2026-12-03T21:21:09.544297+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares",
-    "date": "2026-12-03T21:14:58+00:00"
+    "date": "2026-12-03T21:19:15+00:00"
    },
    {
     "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
@@ -113,6 +113,10 @@
    {
     "title": "Bitcoin drops 12% as quantum security worries grow",
     "date": "2026-12-03T21:06:53+00:00"
+   },
+   {
+    "title": "Robot soldier startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+    "date": "2026-12-03T21:03:24+00:00"
    },
    {
     "title": "Trump signs permit reform law to speed energy projects, streamline environmental reviews",
@@ -145,13 +149,17 @@
    {
     "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
     "date": "2026-12-03T19:55:57+00:00"
-   },
-   {
-    "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
-    "date": "2026-12-03T19:08:31+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Travis Kelce, Taylor Swift sang duet at their and Chiefs star was 'good,' Julian Edelman says",
+    "date": "2026-12-03T21:11:09+00:00"
+   },
+   {
+    "title": "Horse racing announcer hilariously moaning horse's silly name during a race is one of the greatest calls ever",
+    "date": "2026-12-03T21:10:35+00:00"
+   },
    {
     "title": "Kathy Ireland snags a sea monster, Chase Rice takes his dog duck hunting & let's go hook some hogfish",
     "date": "2026-12-03T21:05:15+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Soros-backed prosecutor Steve Descano back in hot seat amid eye-popping crime increase in Fairfax, Virginia",
     "date": "2026-12-03T19:50:04+00:00"
-   },
-   {
-    "title": "Shota Imanaga's Rangers card captures his viral cowboy hat moment at introductory news conference",
-    "date": "2026-12-03T19:46:29+00:00"
-   },
-   {
-    "title": "Florida gang member with 76 prior charges triggers deadly shooting at ‘Girls Gone Wild’ party: police",
-    "date": "2026-12-03T19:43:37+00:00"
    }
   ]
  }
