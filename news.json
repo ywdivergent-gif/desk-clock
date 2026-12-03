@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:06:00.400251+00:00",
+ "updated": "2026-12-03T13:11:00.667512+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
-    "date": "2026-12-03T13:05:21+00:00"
+    "title": "Tech companies give markets a scare about encryption. What investors need to know",
+    "date": "2026-12-03T13:08:37+00:00"
    },
    {
-    "title": "Tech companies give markets a scare about encryption. What investors need to know",
-    "date": "2026-12-03T13:03:24+00:00"
+    "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
+    "date": "2026-12-03T13:05:21+00:00"
    },
    {
     "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Former NPR host Diane Rehm announces possible plans for medically-assisted death following cancer diagnosis",
+    "date": "2026-12-03T13:02:51+00:00"
+   },
+   {
+    "title": "Alleged antisemitic attack on Rutgers student leaves Hillel CEO outraged",
+    "date": "2026-12-03T13:00:35+00:00"
+   },
+   {
+    "title": "911 calls capture chaos as hundreds of teens take over street in wealthy suburb during house party: report",
+    "date": "2026-12-03T13:00:08+00:00"
+   },
+   {
     "title": "Mysterious gold ring bearing medieval message found hidden beneath parliament building",
     "date": "2026-12-03T12:53:01+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "High-end restaurants plagued by sudden spike in customers getting sick mid-meal",
     "date": "2026-12-03T12:00:17+00:00"
-   },
-   {
-    "title": "Colorado State fires AD John Weber for cause after claim of ex-coach Jim Mora inappropriate behavior",
-    "date": "2026-12-03T11:58:48+00:00"
-   },
-   {
-    "title": "With Major League Baseball owners pushing a salary cap, does the NFL's cap system actually work better?",
-    "date": "2026-12-03T11:49:35+00:00"
-   },
-   {
-    "title": "Florida coach Tammi Reiss cites ‘events over the course of months’ in dismissing three players",
-    "date": "2026-12-03T11:45:57+00:00"
    }
   ]
  }
