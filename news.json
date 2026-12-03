@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:06:00.476381+00:00",
+ "updated": "2026-12-03T11:11:00.396832+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
-    "date": "2026-12-03T11:02:21+00:00"
+    "date": "2026-12-03T11:08:02+00:00"
    },
    {
     "title": "Bitcoin plunges 11% as quantum security worries grow",
@@ -119,16 +119,16 @@
     "date": "2026-12-03T10:51:31+00:00"
    },
    {
+    "title": "Stock futures decline after Dow extends gains for a seventh day: Live updates",
+    "date": "2026-12-03T10:42:42+00:00"
+   },
+   {
     "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
     "date": "2026-12-03T10:37:35+00:00"
    },
    {
     "title": "Billionaires plan to double down on moonshots and stocks: New UBS survey",
     "date": "2026-12-03T10:28:58+00:00"
-   },
-   {
-    "title": "'Do not ignore this’: Tech giants urge post-quantum encryption after NSA cybersecurity warning",
-    "date": "2026-12-03T10:00:54+00:00"
    },
    {
     "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
@@ -153,6 +153,26 @@
   ],
   "fox": [
    {
+    "title": "Sex, spies and AI supremacy: Senate set to grill Nvidia’s Jensen Huang in first public testimony",
+    "date": "2026-12-03T11:00:59+00:00"
+   },
+   {
+    "title": "WATCH: California Chick-fil-A drive-thru traffic jam takes a wild turn when police look inside the car",
+    "date": "2026-12-03T11:00:48+00:00"
+   },
+   {
+    "title": "MICHAEL RUIZ: Chef's Thanksgiving Eve beating exposes grim undercurrent in blue city's crime stats",
+    "date": "2026-12-03T11:00:41+00:00"
+   },
+   {
+    "title": "DEPROGRAMMED: Former pro-Palestinian activist’s awakening began with three words: Death to America",
+    "date": "2026-12-03T11:00:40+00:00"
+   },
+   {
+    "title": "Trump’s sweeping energy victory could save American families hundreds a year, but experts flag major caveat",
+    "date": "2026-12-03T11:00:32+00:00"
+   },
+   {
     "title": "How Warren Buffett stayed mentally sharp all the way to age 96, according to experts",
     "date": "2026-12-03T10:57:10+00:00"
    },
@@ -161,7 +181,7 @@
     "date": "2026-12-03T10:00:42+00:00"
    },
    {
-    "title": "DR MARC SIEGEL: 'The Angels Among Us': How Bill W.'s vision still saves alcoholics",
+    "title": "DR MARC SIEGEL: 'The Angels Among Us': How Bill W's vision still saves alcoholics",
     "date": "2026-12-03T09:50:42+00:00"
    },
    {
@@ -179,26 +199,6 @@
    {
     "title": "Jensen Huang to apologize for affair, deny giving secrets to alleged Chinese spy in Senate testimony",
     "date": "2026-12-03T06:30:19+00:00"
-   },
-   {
-    "title": "Saints fans' full-page ad demands team owner fires coach, longtime GM as losses continue to mount",
-    "date": "2026-12-03T03:41:15+00:00"
-   },
-   {
-    "title": "Decorated NYPD detective killed heading home from work, truck driver charged",
-    "date": "2026-12-03T03:09:11+00:00"
-   },
-   {
-    "title": "El Salvador begins single mass trial of 500 alleged gang leaders over nearly 15,000 crimes",
-    "date": "2026-12-03T02:57:06+00:00"
-   },
-   {
-    "title": "Trump-Putin diesel deal on the brink as last tanker carrying 300,000 barrels retreats from US",
-    "date": "2026-12-03T02:40:07+00:00"
-   },
-   {
-    "title": "Knicks star Josh Hart calls new LeBron James book title 'outrageous' over Biblical comparison",
-    "date": "2026-12-03T02:32:59+00:00"
    }
   ]
  }
