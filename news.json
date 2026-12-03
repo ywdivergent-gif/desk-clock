@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:16:00.618879+00:00",
+ "updated": "2026-12-03T12:21:00.994351+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Bitcoin plunges 13% as quantum security worries grow",
+    "date": "2026-12-03T12:17:50+00:00"
+   },
+   {
     "title": "Jensen Huang testimony live updates: Nvidia CEO faces Senate questions on China chips",
     "date": "2026-12-03T12:14:44+00:00"
    },
@@ -113,6 +117,10 @@
    {
     "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
     "date": "2026-12-03T12:13:24+00:00"
+   },
+   {
+    "title": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
+    "date": "2026-12-03T12:09:32+00:00"
    },
    {
     "title": "Bessent says Europe is doing ‘nothing’ on AI. This French minister spells out why he’s wrong",
@@ -141,14 +149,6 @@
    {
     "title": "Lockheed Martin unveils cheaper long-range strike missile as defense demand surges",
     "date": "2026-12-03T11:36:48+00:00"
-   },
-   {
-    "title": "Bitcoin plunges 11% as quantum security worries grow",
-    "date": "2026-12-03T11:00:20+00:00"
-   },
-   {
-    "title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
-    "date": "2026-12-03T10:51:31+00:00"
    }
   ],
   "fox": [
