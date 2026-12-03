@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T16:46:00.601042+00:00",
+ "updated": "2026-12-03T16:51:09.873606+00:00",
  "feeds": {
   "ynet": [
    {
@@ -23,7 +23,7 @@
     "date": "2026-12-03T15:02:27+00:00"
    },
    {
-    "title": "הואנג בשימוע הפומבי: \"לא הבנתי את החשיבות הגיאופוליטית של אנבידיה\"  | ישיר",
+    "title": "הואנג מול המצלמות: \"המאהבת לא הרימה דגלים אדומים, לא הייתה לה גישה למחשב שלי\" | ישיר",
     "date": "2026-12-03T14:59:08+00:00"
    },
    {
@@ -53,55 +53,59 @@
   ],
   "ynetnews": [
    {
-    "title": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
-    "date": "2026-12-01T09:24:52+00:00"
+    "title": "Pope Leo calls for protection of Palestinian Christians after attacks on West Bank churches",
+    "date": "2026-12-02T09:53:38+00:00"
    },
    {
-    "title": "Jewish extremists torch two West Bank churches, drawing fierce condemnation from US ambassador",
-    "date": "2026-12-01T09:00:10+00:00"
+    "title": "Israel successfully completes first flight test of Arrow 4, set to eventually replace Arrow 2 interceptors",
+    "date": "2026-12-02T08:42:32+00:00"
    },
    {
-    "title": "The remaining 10%: Eisenkot nears coalition deal with Bennett as ultra-Orthodox draft exemption talks hit snag",
-    "date": "2026-12-01T08:26:38+00:00"
+    "title": "Bishop Robert Stearns condemns attacks on Christian holy sites by Jewish extremists, calls for justice",
+    "date": "2026-12-02T07:43:34+00:00"
    },
    {
-    "title": "'You're going to die with this tumor in your head': The Israeli Air Force officer who refused to take no for an answer",
-    "date": "2026-12-01T07:54:36+00:00"
+    "title": "Four days to form a government: Eisenkot still at odds with ultra-Orthodox parties over military draft",
+    "date": "2026-12-02T07:11:19+00:00"
    },
    {
-    "title": "Eisenkot holds first talks with Trump: ‘Looking forward to working with you’",
-    "date": "2026-12-01T06:17:50+00:00"
+    "title": "Lapid announces ministerial picks for prospective Eisenkot government as coalition talks drag on",
+    "date": "2026-12-02T06:53:40+00:00"
    },
    {
-    "title": "From drones to helium balloons: Israel’s escalating cat-and-mouse battle with cross-border weapons smugglers",
-    "date": "2026-12-01T04:11:16+00:00"
+    "title": "Likud minister breaks Knesset record with 12-hour filibuster in bid to stop judicial overhaul rollback",
+    "date": "2026-12-02T06:15:37+00:00"
    },
    {
-    "title": "‘Bennett is not with us’: crisis of trust threatens Eisenkot’s bid to form Israel’s next government",
-    "date": "2026-12-01T03:50:34+00:00"
+    "title": "Gun violence in Israel’s Arab communities surges 376% in a decade as residents fear leaving home",
+    "date": "2026-12-02T05:35:19+00:00"
    },
    {
-    "title": "Eisenkot bloc advances repeal of two key Netanyahu judicial overhaul laws",
-    "date": "2026-12-01T03:28:29+00:00"
+    "title": "Three wounded in shooting outside Tel Aviv nightclub, police arrest three suspects",
+    "date": "2026-12-02T05:21:48+00:00"
    },
    {
-    "title": "Palestinian arrested after allegedly exposing his penis to Jewish teenage shepherd",
-    "date": "2026-12-01T00:22:33+00:00"
+    "title": "‘Serious concerns’: Nvidia CEO Jensen Huang grilled in Congress over affair with alleged Chinese spy",
+    "date": "2026-12-02T05:16:57+00:00"
    },
    {
-    "title": "US judge halts execution of Fort Hood shooter Nidal Hasan",
-    "date": "2026-11-30T23:57:18+00:00"
+    "title": "From Be’eri to Angola: Remembering the Israeli architect who helped former enemies build a new life",
+    "date": "2026-12-02T04:10:54+00:00"
    },
    {
-    "title": "Trump meets Board of Peace officials as Israel clears way for foreign troops in Gaza",
-    "date": "2026-11-30T23:39:51+00:00"
+    "title": "Warren Buffett, billionaire investor known as the ‘Oracle of Omaha,’ dies at 96",
+    "date": "2026-12-02T00:03:12+00:00"
    },
    {
-    "title": "UAE candidate gains momentum as race for next UN chief stalls",
-    "date": "2026-11-30T23:21:37+00:00"
+    "title": "Jewish rioters open fire on fellow Israelis mistaken for Arabs as US warns of West Bank instability",
+    "date": "2026-12-01T21:27:42+00:00"
    }
   ],
   "cnbc": [
+   {
+    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+    "date": "2026-12-03T16:47:06+00:00"
+   },
    {
     "title": "Stocks making the biggest moves Thursday: Strategy, Salesforce, Snowflake, Five Below, CrowdStrike & more",
     "date": "2026-12-03T16:45:41+00:00"
@@ -117,10 +121,6 @@
    {
     "title": "S&P 500 fights higher, shaking off Nvidia pressure and encryption security scare: Live updates",
     "date": "2026-12-03T16:43:00+00:00"
-   },
-   {
-    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-    "date": "2026-12-03T16:39:01+00:00"
    },
    {
     "title": "Bitcoin drops 8% as quantum security worries grow",
