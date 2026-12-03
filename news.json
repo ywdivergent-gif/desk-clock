@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:30:43.157064+00:00",
+ "updated": "2026-12-03T02:35:43.077405+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Flock Safety slashes 28% of workforce as backlash against surveillance cameras mounts",
+    "date": "2026-12-03T02:22:28+00:00"
+   },
+   {
     "title": "Lawmaker compares Ilhan Omar raid to Nvidia probe, accuses White House of 'interference'",
     "date": "2026-12-03T02:19:58+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "MLW's Matt Riddle acknowledges Austin Aries as 'one of the top wrestlers in the world' before Opera Cup finals",
     "date": "2026-12-03T01:12:53+00:00"
-   },
-   {
-    "title": "Skier reported overdue on family trip found dead at California mountain resort",
-    "date": "2026-12-03T01:09:18+00:00"
    }
   ]
  }
