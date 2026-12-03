@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-03T19:51:10.147476+00:00",
+ "updated": "2026-12-03T19:56:09.788347+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מתחזקים החשדות נגד הסייעת מחריש, אב לפעוטה: \"הסרטונים מחרידים את הנפש\"",
+    "date": "2026-12-03T19:49:08+00:00"
+   },
    {
     "title": "לוחמי המילואים חשים מרומים: \"זו השתמטות על סטרואידים\"",
     "date": "2026-12-03T19:19:46+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הואנג התגונן מול המצלמות, סנאטורים הטיחו בו: \"שקרן, מכרת את המדינה\"",
     "date": "2026-12-03T14:59:08+00:00"
-   },
-   {
-    "title": "זה לא היה פוטש, זה היה סירוב להשתתף באחד",
-    "date": "2026-12-03T14:59:07+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+    "date": "2026-12-03T19:55:57+00:00"
+   },
+   {
     "title": "Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews",
-    "date": "2026-12-03T19:50:34+00:00"
+    "date": "2026-12-03T19:51:55+00:00"
    },
    {
     "title": "GE Vernova shares climb after CEO signals strong orders, eases SoftBank exposure concerns",
@@ -125,10 +129,6 @@
    {
     "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
     "date": "2026-12-03T19:19:57+00:00"
-   },
-   {
-    "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
-    "date": "2026-12-03T19:14:35+00:00"
    },
    {
     "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Soros-backed prosecutor Steve Descano back in hot seat amid eye-popping crime increase in Fairfax, Virginia",
+    "date": "2026-12-03T19:50:04+00:00"
+   },
+   {
+    "title": "Shota Imanaga's Rangers card captures his viral cowboy hat moment at introductory news conference",
+    "date": "2026-12-03T19:46:29+00:00"
+   },
    {
     "title": "Florida gang member with 76 prior charges triggers deadly shooting at ‘Girls Gone Wild’ party: police",
     "date": "2026-12-03T19:43:37+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Trump called to congratulate Schumer after veteran Dem lawmaker's leadership win",
     "date": "2026-12-03T18:39:57+00:00"
-   },
-   {
-    "title": "Chiefs vs Rams 'Thursday Night Football' picks, odds and best player props",
-    "date": "2026-12-03T18:38:35+00:00"
-   },
-   {
-    "title": "Miami-Ohio head coach Chuck Martin gives all-time post-Signing Day presser: 'I'd shovel s--- for $1 million'",
-    "date": "2026-12-03T18:27:23+00:00"
    }
   ]
  }
