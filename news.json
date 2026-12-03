@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:11:00.667512+00:00",
+ "updated": "2026-12-03T13:16:00.877233+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Bitcoin plunges 13% as quantum security worries grow",
+    "date": "2026-12-03T13:13:34+00:00"
+   },
+   {
     "title": "Tech companies give markets a scare about encryption. What investors need to know",
     "date": "2026-12-03T13:08:37+00:00"
    },
@@ -131,10 +135,6 @@
     "date": "2026-12-03T12:55:49+00:00"
    },
    {
-    "title": "Bitcoin plunges 13% as quantum security worries grow",
-    "date": "2026-12-03T12:17:50+00:00"
-   },
-   {
     "title": "Nobel Peace Prize chair removed after unprecedented snub by Norwegian government",
     "date": "2026-12-03T12:09:32+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "LIVE CHAT: Nvidia's Jensen Huang testifies in public Senate hearing",
+    "date": "2026-12-03T13:05:21+00:00"
+   },
    {
     "title": "Former NPR host Diane Rehm announces possible plans for medically-assisted death following cancer diagnosis",
     "date": "2026-12-03T13:02:51+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Armed homeowner turns tables on masked teen burglars in wealthy coastal enclave as cops arrest second suspect",
     "date": "2026-12-03T12:00:20+00:00"
-   },
-   {
-    "title": "High-end restaurants plagued by sudden spike in customers getting sick mid-meal",
-    "date": "2026-12-03T12:00:17+00:00"
    }
   ]
  }
