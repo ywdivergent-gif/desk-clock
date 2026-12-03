@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:50:51.301545+00:00",
+ "updated": "2026-12-03T10:55:50.809859+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
-    "date": "2026-12-03T10:37:35+00:00"
+    "title": "Bitcoin plunges 11% as quantum security worries grow",
+    "date": "2026-12-03T10:54:03+00:00"
    },
    {
-    "title": "Bitcoin plunges 11% as quantum security worries grow",
-    "date": "2026-12-03T10:35:27+00:00"
+    "title": "Modi’s push to redraw India's electoral map gets parliamentary approval as rivals warn of power grab",
+    "date": "2026-12-03T10:51:31+00:00"
+   },
+   {
+    "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German embassy, UK envoy residence",
+    "date": "2026-12-03T10:37:35+00:00"
    },
    {
     "title": "Billionaires plan to double down on moonshots and stocks: New UBS survey",
@@ -145,10 +149,6 @@
    {
     "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
     "date": "2026-12-03T02:44:30+00:00"
-   },
-   {
-    "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
-    "date": "2026-12-03T02:27:22+00:00"
    }
   ],
   "fox": [
