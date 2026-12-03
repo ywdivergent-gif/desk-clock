@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:21:09.960430+00:00",
+ "updated": "2026-12-03T19:26:10.013560+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
+    "date": "2026-12-03T19:24:52+00:00"
+   },
+   {
+    "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
+    "date": "2026-12-03T19:22:42+00:00"
+   },
+   {
     "title": "Bitcoin drops 13% as quantum security worries grow",
     "date": "2026-12-03T19:20:48+00:00"
    },
    {
     "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
     "date": "2026-12-03T19:19:57+00:00"
-   },
-   {
-    "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
-    "date": "2026-12-03T19:17:49+00:00"
    },
    {
     "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
@@ -135,10 +139,6 @@
     "date": "2026-12-03T18:06:39+00:00"
    },
    {
-    "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-    "date": "2026-12-03T18:04:11+00:00"
-   },
-   {
     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
     "date": "2026-12-03T18:01:31+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Next NFL head coach to be fired odds 2026: Kellen Moore, Shane Steichen, Todd Bowles and more",
+    "date": "2026-12-03T19:18:35+00:00"
+   },
    {
     "title": "ICE 'weakened officer readiness' for thousands of recruits in deportation wing by reducing training: watchdog",
     "date": "2026-12-03T19:15:22+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Trump dismantled USAID. Congress must ensure its censorship playbook dies with it",
     "date": "2026-12-03T18:12:43+00:00"
-   },
-   {
-    "title": "Germany eyes dramatic reversal of Merkel's open-door migration policy amid crime and security concerns",
-    "date": "2026-12-03T18:11:20+00:00"
    }
   ]
  }
