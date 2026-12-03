@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:31:00.705286+00:00",
+ "updated": "2026-12-03T14:36:00.825224+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
-    "date": "2026-12-03T14:26:26+00:00"
+    "title": "Stocks decline on Nvidia drop, encryption security concerns: Live updates",
+    "date": "2026-12-03T14:35:35+00:00"
+   },
+   {
+    "title": "Bitcoin plunges 13% as quantum security worries grow",
+    "date": "2026-12-03T14:33:05+00:00"
    },
    {
     "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
@@ -129,10 +133,6 @@
    {
     "title": "Microsoft’s 60,000-worker buyout offer deadline is near. Corporate America is watching closely",
     "date": "2026-12-03T14:00:01+00:00"
-   },
-   {
-    "title": "Bitcoin plunges 13% as quantum security worries grow",
-    "date": "2026-12-03T13:49:43+00:00"
    },
    {
     "title": "Buffett's best advice for most individual investors",
