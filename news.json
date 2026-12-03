@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T14:06:00.573965+00:00",
+ "updated": "2026-12-03T14:11:00.736055+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
+    "date": "2026-12-03T14:08:15+00:00"
+   },
+   {
     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
     "date": "2026-12-03T14:05:40+00:00"
    },
    {
-    "title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
-    "date": "2026-12-03T14:03:18+00:00"
+    "title": "Our top 10 things to watch in the stock market Thursday",
+    "date": "2026-12-03T14:05:32+00:00"
    },
    {
-    "title": "Stock futures decline on Nvidia drop, encryption security concerns: Live updates",
-    "date": "2026-12-03T13:56:22+00:00"
+    "title": "Lockheed Martin unveils cheaper missile as wars strain weapons stockpiles",
+    "date": "2026-12-03T14:03:18+00:00"
    },
    {
     "title": "Bitcoin plunges 13% as quantum security worries grow",
@@ -145,13 +149,21 @@
    {
     "title": "Tech companies give markets a scare about encryption. What investors need to know",
     "date": "2026-12-03T13:08:37+00:00"
-   },
-   {
-    "title": "Russia urges foreign diplomats to leave Kyiv after strikes damage German Embassy, UK envoy residence",
-    "date": "2026-12-03T13:05:21+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Birthplace of American Revolution draws fire over ‘snitch line’ plan to let neighbors report each other",
+    "date": "2026-12-03T14:04:35+00:00"
+   },
+   {
+    "title": "Taylor Sheridan's 'Dutton Ranch' star Natalie Alyn Lind looks unrecognizable with new darker hair",
+    "date": "2026-12-03T14:01:47+00:00"
+   },
+   {
+    "title": "Judge says flamingo stunt was stupid and reckless; tourist avoids prison with probation and Strip ban",
+    "date": "2026-12-03T14:00:56+00:00"
+   },
    {
     "title": "Dale Earnhardt Jr.'s controversial stepmother is seemingly holding his childhood home hostage",
     "date": "2026-12-03T13:48:15+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "911 calls capture chaos as hundreds of teens take over street in wealthy suburb during house party: report",
     "date": "2026-12-03T13:00:08+00:00"
-   },
-   {
-    "title": "Mysterious gold ring bearing medieval message found hidden beneath parliament building",
-    "date": "2026-12-03T12:53:01+00:00"
-   },
-   {
-    "title": "Michigan State's Tom Izzo gets into ref's grill, fires up crowd as Spartans dispatch Minnesota",
-    "date": "2026-12-03T12:44:09+00:00"
-   },
-   {
-    "title": "Nvidia CEO Jensen Huang testifies in public Senate hearing over suspected Chinese spy and more top headlines",
-    "date": "2026-12-03T12:31:17+00:00"
    }
   ]
  }
