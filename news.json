@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:06:09.971383+00:00",
+ "updated": "2026-12-03T19:11:10.126195+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
+    "date": "2026-12-03T19:10:37+00:00"
+   },
+   {
     "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
     "date": "2026-12-03T19:05:51+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
     "date": "2026-12-03T18:56:38+00:00"
-   },
-   {
-    "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
-    "date": "2026-12-03T18:55:51+00:00"
    },
    {
     "title": "Billionaire family offices bet on robotics startups outside the U.S.",
