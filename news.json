@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T03:00:43.204630+00:00",
+ "updated": "2026-12-03T03:05:43.230027+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "El Salvador begins single mass trial of 500 alleged gang leaders over nearly 15,000 crimes",
+    "date": "2026-12-03T02:57:06+00:00"
+   },
+   {
     "title": "Trump-Putin diesel deal on the brink as last tanker carrying 300K barrels retreats from US",
     "date": "2026-12-03T02:40:07+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Giants claim Super Bowl champion Von Miller from rival Cowboys of waivers to try and bolster pass rush",
     "date": "2026-12-03T01:27:11+00:00"
-   },
-   {
-    "title": "Trump grants full presidential pardon to late boxing legend Joe Louis over decades-old IRS tax debt",
-    "date": "2026-12-03T01:22:25+00:00"
    }
   ]
  }
