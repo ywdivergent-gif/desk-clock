@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T22:16:09.382748+00:00",
+ "updated": "2026-12-03T22:21:09.215083+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves after hours: SentinelOne, Guidewire, Veeva Systems, PagerDuty & more",
-    "date": "2026-12-03T22:12:31+00:00"
+    "date": "2026-12-03T22:17:52+00:00"
    },
    {
     "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Country star Ella Langley stunned by ‘insane year’ of ‘jaw-dropping moments’ as surprises keep coming",
+    "date": "2026-12-03T22:07:37+00:00"
+   },
+   {
     "title": "Judge restricts use of 'biological male' in hearing over Washington's voter-approved girls' sports law",
     "date": "2026-12-03T21:56:16+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Kathy Ireland snags a sea monster, Chase Rice takes his dog duck hunting & let's go hook some hogfish",
     "date": "2026-12-03T21:05:15+00:00"
-   },
-   {
-    "title": "Tech titan fumbles through fiery Senate hearing over China sales and alleged spy ties",
-    "date": "2026-12-03T21:02:23+00:00"
    }
   ]
  }
