@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:56:01.156488+00:00",
+ "updated": "2026-12-03T16:01:02.940254+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
-    "date": "2026-12-03T15:55:39+00:00"
+    "title": "AI, quantum computing and encryption security explained",
+    "date": "2026-12-03T15:59:54+00:00"
    },
    {
     "title": "Jensen Huang testifies at Senate hearing on chip controls: Live updates",
-    "date": "2026-12-03T15:52:46+00:00"
+    "date": "2026-12-03T15:58:36+00:00"
+   },
+   {
+    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+    "date": "2026-12-03T15:58:18+00:00"
    },
    {
     "title": "S&P 500 declines on Nvidia drop, encryption security concerns: Live updates",
@@ -131,10 +135,6 @@
     "date": "2026-12-03T14:50:08+00:00"
    },
    {
-    "title": "AI and quantum computing raise encryption risks: What you need to know",
-    "date": "2026-12-03T14:45:31+00:00"
-   },
-   {
     "title": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
     "date": "2026-12-03T14:43:28+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Ex-boyfriend charged in mysterious death of Alabama woman found lying in road, lawyer vows exoneration",
+    "date": "2026-12-03T15:53:03+00:00"
+   },
+   {
+    "title": "Video appears to show Kiyomi McMiller going after Florida women’s basketball teammate Moriah Murray",
+    "date": "2026-12-03T15:52:43+00:00"
+   },
    {
     "title": "Nick Reiner to blame psychiatrist for 'grave harm' that led to parents' killings in medical malpractice suit",
     "date": "2026-12-03T15:49:42+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "US warns Americans of kidnappings and sexual assaults in island nation: ‘Prepare a will’",
     "date": "2026-12-03T14:40:11+00:00"
-   },
-   {
-    "title": "49ers' Kyle Juszczyk 'put a target on his back' after speaking out about trash talk, Giants linebacker says",
-    "date": "2026-12-03T14:35:37+00:00"
-   },
-   {
-    "title": "Ella Langley and Morgan Wallen rout the competition on 2026 Billboard Hot Country Songs year-end chart",
-    "date": "2026-12-03T14:31:58+00:00"
    }
   ]
  }
