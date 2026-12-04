@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:21:38.658106+00:00",
+ "updated": "2026-12-04T13:26:38.733260+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "date": "2026-12-04T13:25:44+00:00"
+   },
+   {
+    "title": "Why this venture capitalist is betting on a token for U.S. home prices",
+    "date": "2026-12-04T13:25:03+00:00"
+   },
+   {
+    "title": "Here are Friday's biggest analyst calls: SpaceX, Nvidia, Apple, Tesla, Ford, Monster, Biogen & more",
+    "date": "2026-12-04T13:24:14+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
     "date": "2026-12-04T13:20:01+00:00"
    },
    {
     "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates",
     "date": "2026-12-04T13:15:34+00:00"
-   },
-   {
-    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-    "date": "2026-12-04T13:11:14+00:00"
-   },
-   {
-    "title": "Why this venture capitalist is betting on a token for U.S. home prices",
-    "date": "2026-12-04T13:01:08+00:00"
    },
    {
     "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
@@ -145,10 +149,6 @@
    {
     "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
     "date": "2026-12-04T11:52:59+00:00"
-   },
-   {
-    "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-    "date": "2026-12-04T10:35:14+00:00"
    }
   ],
   "fox": [
