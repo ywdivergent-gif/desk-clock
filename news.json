@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:21:50.048972+00:00",
+ "updated": "2026-12-04T20:26:49.902407+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
+    "date": "2026-12-04T20:26:09+00:00"
+   },
+   {
+    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+    "date": "2026-12-04T20:23:25+00:00"
+   },
+   {
     "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
     "date": "2026-12-04T20:17:42+00:00"
    },
@@ -113,10 +121,6 @@
    {
     "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
     "date": "2026-12-04T20:07:45+00:00"
-   },
-   {
-    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-    "date": "2026-12-04T20:00:01+00:00"
    },
    {
     "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
@@ -135,10 +139,6 @@
     "date": "2026-12-04T19:44:58+00:00"
    },
    {
-    "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
-    "date": "2026-12-04T19:42:33+00:00"
-   },
-   {
     "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
     "date": "2026-12-04T19:28:52+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Kyler Murray believes the Vikings traded for Kirk Cousins because he was hurt, not because of his play",
+    "date": "2026-12-04T20:19:30+00:00"
+   },
+   {
+    "title": "Rubio's longtime 'trusted' adviser to exit top role at State Department: report",
+    "date": "2026-12-04T20:16:53+00:00"
+   },
    {
     "title": "Crocodile attacks tourist near popular oceanfront resort as crowd hurls chairs",
     "date": "2026-12-04T20:08:25+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Fox News AI Newsletter: Top moments from bruising Nvidia hearing",
     "date": "2026-12-04T19:06:47+00:00"
-   },
-   {
-    "title": "Fox News thumps MS NOW, CNN in November viewership, is the only cable news network with post-election gains",
-    "date": "2026-12-04T19:04:48+00:00"
-   },
-   {
-    "title": "Missouri man dies hours after eating a cheesesteak, revealing rare hidden threat",
-    "date": "2026-12-04T19:03:35+00:00"
    }
   ]
  }
