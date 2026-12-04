@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:21:49.674871+00:00",
+ "updated": "2026-12-04T17:26:49.871273+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
+    "date": "2026-12-04T17:26:03+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves midday: Ulta, CoreWeave, Oracle, Nvidia & more",
-    "date": "2026-12-04T17:21:13+00:00"
+    "date": "2026-12-04T17:22:15+00:00"
    },
    {
     "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
     "date": "2026-12-04T17:20:07+00:00"
    },
    {
-    "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
-    "date": "2026-12-04T17:18:02+00:00"
+    "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
+    "date": "2026-12-04T17:16:05+00:00"
    },
    {
     "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
@@ -145,10 +149,6 @@
    {
     "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
     "date": "2026-12-04T15:52:20+00:00"
-   },
-   {
-    "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
-    "date": "2026-12-04T15:35:21+00:00"
    }
   ],
   "fox": [
