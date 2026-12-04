@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T13:36:38.885701+00:00",
+ "updated": "2026-12-04T13:41:38.965268+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ששת המורדים בבנט קבעו: איתן גינזבורג נבחר ליו\"ר הסיעה הזמני",
+    "date": "2026-12-04T13:36:45+00:00"
+   },
    {
     "title": "נתניהו: \"מוכנים לוועדת חקירה ממלכתית - עם שופט מוסכם\"",
     "date": "2026-12-04T12:35:26+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "צעדי צה\"ל נגד הטרור היהודי, והאזהרה: \"מסיטים כוחות שאמורים להילחם בטרור\"",
     "date": "2026-12-04T10:05:22+00:00"
-   },
-   {
-    "title": "שלג ראשון בחרמון - ו\"נקודות אדומות\" על המכ\"ם בגוש דן",
-    "date": "2026-12-04T09:29:19+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+    "date": "2026-12-04T13:40:08+00:00"
+   },
+   {
     "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
     "date": "2026-12-04T13:35:39+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
     "date": "2026-12-04T13:20:01+00:00"
-   },
-   {
-    "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates",
-    "date": "2026-12-04T13:15:34+00:00"
    },
    {
     "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "'Big Brother' star Paul Abrahamian accused of smuggling mummified child skull: report",
+    "date": "2026-12-04T13:30:14+00:00"
+   },
    {
     "title": "Former NBA player Al Harrington credits Trump as best president for Cannabis movement; calls for more progress",
     "date": "2026-12-04T13:10:42+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Former ESPN star Ryan Clark joins broadcast team for Netflix’s NFL Christmas Day doubleheader",
     "date": "2026-12-04T12:11:39+00:00"
-   },
-   {
-    "title": "TNA's Harley Hudson talks The Dollhouse and when she may get revenge on Xia Brookside",
-    "date": "2026-12-04T12:06:19+00:00"
    }
   ]
  }
