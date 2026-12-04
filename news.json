@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:21:38.704508+00:00",
+ "updated": "2026-12-04T14:26:38.834761+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
-    "date": "2026-12-04T14:14:58+00:00"
+    "date": "2026-12-04T14:22:36+00:00"
+   },
+   {
+    "title": "Our top 10 things to watch in the stock market Friday",
+    "date": "2026-12-04T14:20:33+00:00"
    },
    {
     "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
@@ -145,13 +149,13 @@
    {
     "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
     "date": "2026-12-04T13:39:52+00:00"
-   },
-   {
-    "title": "Here are Friday's biggest analyst calls: SpaceX, Nvidia, Apple, Tesla, Ford, Monster, Biogen & more",
-    "date": "2026-12-04T13:26:53+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "From fast food to Netflix, Reddit users reveal everyday things that are now too expensive",
+    "date": "2026-12-04T14:18:21+00:00"
+   },
    {
     "title": "FBI ‘Most Wanted Fraudster’ brought back to US after fleeing $142M Medicare fraud case",
     "date": "2026-12-04T14:13:38+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Amazon warns Mamdani’s delivery push could send jobs and businesses packing and more top headlines",
     "date": "2026-12-04T12:33:21+00:00"
-   },
-   {
-    "title": "Biden judge previously checked by Supreme Court invokes Scalia in new clash over Trump firing powers",
-    "date": "2026-12-04T12:30:58+00:00"
    }
   ]
  }
