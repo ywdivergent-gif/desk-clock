@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T18:51:50.048387+00:00",
+ "updated": "2026-12-04T18:56:49.868721+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בהנחיית נתניהו, בלעדיו: הביקור החשאי של איזנקוט בקריה",
+    "date": "2026-12-04T18:52:21+00:00"
+   },
    {
     "title": "כוכב הפודקאסטים של אמריקה שוב תוקף את ישראל: \"ההיסטוריה לא תסלח\"",
     "date": "2026-12-04T18:46:55+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נתניהו קרא לאחדות: \"ועדה ממלכתית? עם שופט מוסכם\". בישר טוענים: הוא מטריד הורי ח\"כים",
     "date": "2026-12-04T12:35:26+00:00"
-   },
-   {
-    "title": "זהו הדורס בכפר קאסם - שמואשם ב-5 ניסיונות רצח: \"ביקש לנקום על 7/10\"",
-    "date": "2026-12-04T12:20:48+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Potential government shutdown could derail holiday travel",
-    "date": "2026-12-04T18:51:36+00:00"
+    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+    "date": "2026-12-04T18:54:37+00:00"
    },
    {
-    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-    "date": "2026-12-04T18:50:10+00:00"
+    "title": "Potential government shutdown could derail holiday travel",
+    "date": "2026-12-04T18:51:36+00:00"
    },
    {
     "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
