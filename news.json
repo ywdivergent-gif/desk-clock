@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:21:49.735440+00:00",
+ "updated": "2026-12-04T19:26:49.731861+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
-    "date": "2026-12-04T19:19:38+00:00"
+    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+    "date": "2026-12-04T19:25:08+00:00"
    },
    {
-    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-    "date": "2026-12-04T19:17:57+00:00"
+    "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
+    "date": "2026-12-04T19:19:38+00:00"
    },
    {
     "title": "Potential government shutdown could derail holiday travel",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "How ‘gas station weed gummies’ could trigger the next government shutdown",
+    "date": "2026-12-04T19:12:20+00:00"
+   },
+   {
     "title": "Fox News AI Newsletter: Top moments from bruising Nvidia hearing",
     "date": "2026-12-04T19:06:47+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "UConn takes on Illinois in a college basketball showdown with the over looking hard to resist",
     "date": "2026-12-04T18:23:01+00:00"
-   },
-   {
-    "title": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting",
-    "date": "2026-12-04T18:14:09+00:00"
    }
   ]
  }
