@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:21:18.366898+00:00",
+ "updated": "2026-12-04T01:26:18.839735+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Anthropic will join the Nasdaq-100 on Dec. 21",
+    "date": "2026-12-04T01:18:19+00:00"
+   },
+   {
     "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
     "date": "2026-12-04T00:38:44+00:00"
    },
@@ -143,15 +147,15 @@
     "date": "2026-12-03T21:49:33+00:00"
    },
    {
-    "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
-    "date": "2026-12-03T21:48:58+00:00"
-   },
-   {
     "title": "Anthropic rises 8%, closing above $111.50 debut price",
     "date": "2026-12-03T21:40:08+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Saints owner Gayle Benson acknowledges miffed fans, stays noncommittal on coaching or front office shakeup",
+    "date": "2026-12-04T01:16:45+00:00"
+   },
    {
     "title": "DOJ accuses Obama-appointed judge in Omar probe of deviating from rulings made in case against Trump",
     "date": "2026-12-04T01:14:29+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Newsom draws ire for grouping US with China and North Korea as Fort Hood gunman seeks reprieve",
     "date": "2026-12-04T00:02:12+00:00"
-   },
-   {
-    "title": "University of Michigan students push back on Joe Rogan's comment that colleges teach hatred of American flag",
-    "date": "2026-12-04T00:00:59+00:00"
    }
   ]
  }
