@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:41:29.319925+00:00",
+ "updated": "2026-12-04T04:46:29.464782+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
+    "date": "2026-12-04T04:46:16+00:00"
+   },
+   {
     "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
     "date": "2026-12-04T03:51:41+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
     "date": "2026-12-03T22:50:01+00:00"
-   },
-   {
-    "title": "Jensen Huang Testimony Analysis",
-    "date": "2026-12-03T22:37:36+00:00"
    }
   ],
   "fox": [
