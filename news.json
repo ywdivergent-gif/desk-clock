@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:31:18.516462+00:00",
+ "updated": "2026-12-04T00:36:18.788242+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Rob Manfred says MLBPA's 'philosophy' against a salary cap is holding up MLB labor negotiations",
+    "date": "2026-12-04T00:31:02+00:00"
+   },
+   {
     "title": "Ilhan Omar, Riley Gaines feud over citizenship in viral clash: 'You aren’t even American'",
     "date": "2026-12-04T00:23:20+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Gloria Vanderbilt’s No. 1 best-selling women’s jeans are 39% off now — down to $32",
     "date": "2026-12-03T23:02:59+00:00"
-   },
-   {
-    "title": "Fox News Digital reached new high in multiplatform unique visitors in October 2026, trouncing other outlets",
-    "date": "2026-12-03T23:02:08+00:00"
    }
   ]
  }
