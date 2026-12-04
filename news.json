@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T17:16:49.903828+00:00",
+ "updated": "2026-12-04T17:21:49.674871+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "תרגיל של פוטין? \"שיחת המנהיגים\" המפוקפקת שמהדהד הקרמלין",
+    "date": "2026-12-04T17:14:10+00:00"
+   },
    {
     "title": "בפנים גלויות, עם פצעי עינויים: \"אני איראני, אוהב את ישראל ותומך בהפלת המשטר\"",
     "date": "2026-12-04T16:09:37+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "דרמה בגבול סוריה: מחבלים ירו על רחפן, צה\"ל חיסל 4 מהם. מסוק נפגע קלות",
     "date": "2026-12-04T12:03:38+00:00"
-   },
-   {
-    "title": "\"אבא שלי עבר לינץ'. בריונים תקפו אותו במכות רצח - רק כי הפריד בין ילדים בגן\"",
-    "date": "2026-12-04T11:29:37+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Friday: CoreWeave, Arm, Nvidia & more",
-    "date": "2026-12-04T17:13:44+00:00"
+    "title": "Stocks making the biggest moves midday: Ulta, CoreWeave, Oracle, Nvidia & more",
+    "date": "2026-12-04T17:21:13+00:00"
+   },
+   {
+    "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
+    "date": "2026-12-04T17:20:07+00:00"
+   },
+   {
+    "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
+    "date": "2026-12-04T17:18:02+00:00"
    },
    {
     "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
     "date": "2026-12-04T17:09:23+00:00"
-   },
-   {
-    "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
-    "date": "2026-12-04T17:05:58+00:00"
    },
    {
     "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
@@ -145,13 +149,13 @@
    {
     "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
     "date": "2026-12-04T15:35:21+00:00"
-   },
-   {
-    "title": "Caterpillar shares have been cut in half. Jefferies says buy the dip",
-    "date": "2026-12-04T15:19:43+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Christian charity responds to backlash from LGBTQ activists; fans rally for Brock Purdy's \"My Cause My Cleats\"",
+    "date": "2026-12-04T17:09:53+00:00"
+   },
    {
     "title": "Four officers injured in Texas shooting in suburbs north of Houston",
     "date": "2026-12-04T17:05:30+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Brazen Florida home invasion caught on camera as armed men make off with thousands",
     "date": "2026-12-04T15:16:52+00:00"
-   },
-   {
-    "title": "New details released about upcoming 'Harry Potter' TV series and the schedule indicates key planning strategy",
-    "date": "2026-12-04T15:14:29+00:00"
    }
   ]
  }
