@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:21:48.667584+00:00",
+ "updated": "2026-12-04T21:26:48.460322+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
-    "date": "2026-12-04T21:16:59+00:00"
+    "date": "2026-12-04T21:25:21+00:00"
    },
    {
     "title": "10-year Treasury yield slides after unexpected November decline in jobs",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Ohio State had a chance to play Alabama, but Buckeyes are opting-out of their postseason bowl game",
+    "date": "2026-12-04T21:16:24+00:00"
+   },
+   {
     "title": "Waitress sparks fierce tipping debate after revealing how a $0 tab actually costs her money",
     "date": "2026-12-04T21:08:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Former Sen Ben Sasse shares candid update after brutal pancreatic cancer radiation",
     "date": "2026-12-04T20:35:52+00:00"
-   },
-   {
-    "title": "Private equity wants to poach kids as young as kindergarten for voucher-funded sports academies",
-    "date": "2026-12-04T20:33:21+00:00"
    }
   ]
  }
