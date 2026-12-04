@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:36:56.892274+00:00",
+ "updated": "2026-12-04T21:41:56.800927+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+    "date": "2026-12-04T21:40:51+00:00"
+   },
+   {
     "title": "Bitcoin faces a race against time to prepare for quantum threat",
     "date": "2026-12-04T21:28:07+00:00"
    },
@@ -145,13 +149,21 @@
    {
     "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
     "date": "2026-12-04T19:53:37+00:00"
-   },
-   {
-    "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
-    "date": "2026-12-04T19:49:21+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Al Michaels' handling of Justin Tucker's misconduct history drew sharp contrast to his Deshaun Watson coverage",
+    "date": "2026-12-04T21:34:45+00:00"
+   },
+   {
+    "title": "US warns Americans of murder, tourist scams and extortion in historic nation",
+    "date": "2026-12-04T21:33:42+00:00"
+   },
+   {
+    "title": "Delivery robots are learning sidewalk manners",
+    "date": "2026-12-04T21:30:38+00:00"
+   },
    {
     "title": "Female athletes ask Washington Supreme Court to restore voter-approved girls school sports measure",
     "date": "2026-12-04T21:25:08+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Ron Perlman erupts over John Wayne Airport name change, tells officials to ‘grow a f---ing pair’",
     "date": "2026-12-04T20:56:22+00:00"
-   },
-   {
-    "title": "College football and MLB ignore their fans, Texas Tech QB's fightin' words & Genie Bouchard goes for a swim!",
-    "date": "2026-12-04T20:52:47+00:00"
-   },
-   {
-    "title": "Terrifying ‘ghost’ drone strikes changing the face of war in Africa",
-    "date": "2026-12-04T20:46:28+00:00"
-   },
-   {
-    "title": "FanDuel Promo Code: Bet $5, Get $200 Over the Conference Championship Weekend and Beyond",
-    "date": "2026-12-04T20:44:30+00:00"
    }
   ]
  }
