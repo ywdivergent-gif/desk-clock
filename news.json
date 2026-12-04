@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:21:56.773991+00:00",
+ "updated": "2026-12-04T22:26:56.817136+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,11 @@
   "cnbc": [
    {
     "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
-    "date": "2026-12-04T22:21:42+00:00"
+    "date": "2026-12-04T22:26:22+00:00"
    },
    {
     "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
-    "date": "2026-12-04T22:21:41+00:00"
+    "date": "2026-12-04T22:22:46+00:00"
    },
    {
     "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
@@ -121,6 +121,10 @@
    {
     "title": "Bitcoin faces a race against time to prepare for quantum threat",
     "date": "2026-12-04T21:28:07+00:00"
+   },
+   {
+    "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
+    "date": "2026-12-04T21:25:21+00:00"
    },
    {
     "title": "Business leaders warn AI boom could be leaving Black Americans behind",
@@ -145,10 +149,6 @@
    {
     "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
     "date": "2026-12-04T20:51:32+00:00"
-   },
-   {
-    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-    "date": "2026-12-04T20:44:17+00:00"
    }
   ],
   "fox": [
