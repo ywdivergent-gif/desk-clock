@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T12:06:38.972000+00:00",
+ "updated": "2026-12-04T12:11:38.637408+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "צה\"ל בהודעה חריגה: זוהו חמושים בגבול סוריה, הועלתה כוננות ביישובים בדרום הגולן",
+    "date": "2026-12-04T12:03:38+00:00"
+   },
    {
     "title": "\"אבא שלי עבר לינץ'. בריונים תקפו אותו במכות רצח - רק כי הפריד בין ילדים בגן\"",
     "date": "2026-12-04T11:29:37+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"כניעה לחרדים\": ההתקוממות בסיעת איזנקוט, והפגישות עם הח\"כים שנפרדו מבנט",
     "date": "2026-12-04T08:18:16+00:00"
-   },
-   {
-    "title": "6 שנים לעליית היימנוט לארץ, כמעט 3 שנים להיעלמותה: \"החלום ושברו\"",
-    "date": "2026-12-04T07:37:48+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+    "date": "2026-12-04T12:04:29+00:00"
+   },
+   {
+    "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+    "date": "2026-12-04T12:01:29+00:00"
+   },
+   {
     "title": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
     "date": "2026-12-04T11:57:37+00:00"
    },
@@ -123,10 +131,6 @@
     "date": "2026-12-04T10:35:14+00:00"
    },
    {
-    "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
-    "date": "2026-12-04T09:07:43+00:00"
-   },
-   {
     "title": "AI, quantum computing and encryption security explained",
     "date": "2026-12-04T07:19:31+00:00"
    },
@@ -145,13 +149,21 @@
    {
     "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
     "date": "2026-12-04T06:19:31+00:00"
-   },
-   {
-    "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-    "date": "2026-12-04T05:17:33+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "JFK assassination was payback, mob boss’s nephew behind Travolta film claims: ‘We on the inside kind of knew’",
+    "date": "2026-12-04T12:00:52+00:00"
+   },
+   {
+    "title": "Killing in AOC’s ‘red-light' district: Furious locals accuse Dem leaders of turning blind eye to crime",
+    "date": "2026-12-04T12:00:34+00:00"
+   },
+   {
+    "title": "Dietary supplement may have unexpected brain health benefit, new research suggests",
+    "date": "2026-12-04T12:00:28+00:00"
+   },
    {
     "title": "Democrats are about to make the very same mistake Republicans just made",
     "date": "2026-12-04T11:50:00+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Gun-loving women say hunting and killing are keeping them sane",
     "date": "2026-12-04T11:00:03+00:00"
-   },
-   {
-    "title": "Judge blocks Trump's massive triumphal arch, says project likely violates federal law",
-    "date": "2026-12-04T10:42:33+00:00"
-   },
-   {
-    "title": "Explosive report sparks online uproar over data showing true cost of immigrant household welfare",
-    "date": "2026-12-04T10:00:51+00:00"
-   },
-   {
-    "title": "Helping parents build stable homes also helps them in another huge way",
-    "date": "2026-12-04T10:00:46+00:00"
    }
   ]
  }
