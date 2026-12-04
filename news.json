@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T19:56:49.884952+00:00",
+ "updated": "2026-12-04T20:01:49.958940+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "השר להפצת שנאה",
+    "date": "2026-12-04T19:55:19+00:00"
+   },
    {
     "title": "מוכרחים לדבר על בנט",
     "date": "2026-12-04T19:49:31+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אל תיגעו בחוקי היסוד: הפטור אולי יעבור, הנזק יישאר",
     "date": "2026-12-04T14:35:42+00:00"
-   },
-   {
-    "title": "איזנקוט לא שולל הקמת ממשלה זמנית: \"לא אהסס לחזור לבוחר\"",
-    "date": "2026-12-04T13:36:45+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+    "date": "2026-12-04T20:00:01+00:00"
+   },
+   {
+    "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
+    "date": "2026-12-04T19:53:37+00:00"
+   },
+   {
     "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
     "date": "2026-12-04T19:46:31+00:00"
    },
@@ -117,14 +125,6 @@
    {
     "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
     "date": "2026-12-04T19:28:52+00:00"
-   },
-   {
-    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-    "date": "2026-12-04T19:25:08+00:00"
-   },
-   {
-    "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
-    "date": "2026-12-04T19:12:11+00:00"
    },
    {
     "title": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
