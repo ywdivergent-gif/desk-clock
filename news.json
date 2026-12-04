@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T12:36:38.837307+00:00",
+ "updated": "2026-12-04T12:41:38.950258+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נתניהו: מוכנים לוועדת חקירה ממלכתית עם שופט מוסכם",
+    "date": "2026-12-04T12:35:26+00:00"
+   },
    {
     "title": "זהו הדורס בכפר קאסם - שמואשם ב-5 ניסיונות רצח: \"ביקש לנקום על 7/10\"",
     "date": "2026-12-04T12:20:48+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שלג ראשון בחרמון - ו\"נקודות אדומות\" על המכ\"ם בגוש דן",
     "date": "2026-12-04T09:29:19+00:00"
-   },
-   {
-    "title": "חיילות זיהו מצלמה נסתרת בשירותי המרכז המסחרי - וחשוד נעצר",
-    "date": "2026-12-04T09:16:17+00:00"
    }
   ],
   "ynetnews": [
@@ -107,6 +107,10 @@
     "date": "2026-12-04T12:36:21+00:00"
    },
    {
+    "title": "This historic automaker is trading in the red. Morgan Stanley says it can stage a comeback",
+    "date": "2026-12-04T12:35:04+00:00"
+   },
+   {
     "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
     "date": "2026-12-04T12:26:31+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
     "date": "2026-12-04T06:55:42+00:00"
-   },
-   {
-    "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
-    "date": "2026-12-04T06:50:38+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Amazon warns Mamdani’s delivery push could send jobs and businesses packing and more top headlines",
+    "date": "2026-12-04T12:33:21+00:00"
+   },
+   {
+    "title": "Biden judge previously checked by Supreme Court invokes Scalia in new clash over Trump firing powers",
+    "date": "2026-12-04T12:30:58+00:00"
+   },
    {
     "title": "Former ESPN star Ryan Clark joins broadcast team for Netflix’s NFL Christmas Day doubleheader",
     "date": "2026-12-04T12:11:39+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Seattle mayor halts park homeless sweeps amid pushback over ‘trauma’ to transgender campers",
     "date": "2026-12-04T11:00:49+00:00"
-   },
-   {
-    "title": "Trump, Vance backed a tech titan — now Republicans are handing Dems ammunition before they even take power",
-    "date": "2026-12-04T11:00:36+00:00"
-   },
-   {
-    "title": "NC father, sons accused of luring black bears with marshmallows and chocolate syrup, filming torture: DOJ",
-    "date": "2026-12-04T11:00:26+00:00"
    }
   ]
  }
