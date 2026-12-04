@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T09:11:29.838132+00:00",
+ "updated": "2026-12-04T09:16:29.692642+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+    "date": "2026-12-04T09:07:43+00:00"
+   },
+   {
     "title": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates",
     "date": "2026-12-04T08:35:03+00:00"
    },
@@ -133,10 +137,6 @@
    {
     "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
     "date": "2026-12-04T04:57:36+00:00"
-   },
-   {
-    "title": "U.S. lawmakers set to vote on shutting Chinese automakers out of American market",
-    "date": "2026-12-04T03:51:41+00:00"
    },
    {
     "title": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
