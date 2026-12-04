@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:46:29.317335+00:00",
+ "updated": "2026-12-04T08:51:29.623113+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump touts historic '80 Star Letter' backing $1.5T defense budget request",
+    "date": "2026-12-04T08:41:23+00:00"
+   },
+   {
     "title": "California AG Bonta says death penalty violates state constitution, refuses to defend it in court",
     "date": "2026-12-04T08:00:41+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "DOJ warns public schools could lose federal funding for hiding student gender transitions from parents",
     "date": "2026-12-04T01:42:02+00:00"
-   },
-   {
-    "title": "Saints owner Gayle Benson acknowledges miffed fans, stays noncommittal on coaching or front office shakeup",
-    "date": "2026-12-04T01:16:45+00:00"
    }
   ]
  }
