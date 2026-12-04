@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T06:16:29.532511+00:00",
+ "updated": "2026-12-04T06:21:29.418395+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "36 תלונות, 0 כתבי אישום: \"חלאה, נבלה, אמחק אותך\" | הנשים שבשבי של אלימות גם אחרי הפרידה",
+    "date": "2026-12-04T06:12:49+00:00"
+   },
    {
     "title": "הציתו רכבים וריססו: \"חנוכה שמח\" | רעולי פנים תועדו מגיעים עם מוטות לחווארה",
     "date": "2026-12-04T05:51:15+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ראשי הגוש נפגשו, בלי בנט: איזנקוט ימתין לתשובת הרבנים",
     "date": "2026-12-03T22:29:03+00:00"
-   },
-   {
-    "title": "בפנים גלויות, עם פצעי עינויים: \"אני איראני, אוהב את ישראל ותומך בהפלת המשטר\"",
-    "date": "2026-12-03T22:01:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Nasdaq futures drop 2.5% as traders await big November jobs report: Live updates",
-    "date": "2026-12-04T06:14:33+00:00"
+    "title": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates",
+    "date": "2026-12-04T06:19:33+00:00"
+   },
+   {
+    "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
+    "date": "2026-12-04T06:19:31+00:00"
    },
    {
     "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
@@ -145,10 +149,6 @@
    {
     "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
     "date": "2026-12-04T00:38:44+00:00"
-   },
-   {
-    "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
-    "date": "2026-12-04T00:07:12+00:00"
    }
   ],
   "fox": [
