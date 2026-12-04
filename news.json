@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:56:38.949433+00:00",
+ "updated": "2026-12-04T13:01:38.715474+00:00",
  "feeds": {
   "ynet": [
    {
@@ -15,7 +15,7 @@
     "date": "2026-12-04T12:14:54+00:00"
    },
    {
-    "title": "דרמה בגבול סוריה: ירי על רחפן צה\"לי, מסוק פתח באש לעבר החשודים; הועלתה כוננות ביישובים",
+    "title": "דרמה בגבול סוריה: חמושים ירדו על רחפן של צה\"ל, מסוק חיסל כמה מהם",
     "date": "2026-12-04T12:03:38+00:00"
    },
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
-    "date": "2026-12-04T12:50:03+00:00"
+    "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates",
+    "date": "2026-12-04T13:00:05+00:00"
    },
    {
-    "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates",
-    "date": "2026-12-04T12:49:58+00:00"
+    "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+    "date": "2026-12-04T12:50:03+00:00"
    },
    {
     "title": "This historic automaker is trading in the red. Morgan Stanley says it can stage a comeback",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Sarah Spain said ESPN was wrong to pass on her women’s sports show, so how’s it doing at iHeart?",
+    "date": "2026-12-04T12:51:31+00:00"
+   },
+   {
     "title": "Bill Gates urges Congress to make AI its chief priority",
     "date": "2026-12-04T12:43:30+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Washington girl, female Olympian react to judge's ruling to block state's measure to protect girls' sports",
     "date": "2026-12-04T11:47:30+00:00"
-   },
-   {
-    "title": "Attorney says Washington judge violated First Amendment with 'misgendering' restrictions",
-    "date": "2026-12-04T11:32:17+00:00"
    }
   ]
  }
