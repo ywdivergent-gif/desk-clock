@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:36:49.709644+00:00",
+ "updated": "2026-12-04T18:41:49.984369+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+    "date": "2026-12-04T18:37:33+00:00"
+   },
+   {
     "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
     "date": "2026-12-04T18:34:42+00:00"
    },
    {
     "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
     "date": "2026-12-04T18:32:44+00:00"
-   },
-   {
-    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-    "date": "2026-12-04T18:29:27+00:00"
    },
    {
     "title": "Connecticut attorney general asks Yale to disclose prediction market ties",
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Jaime Pressly arrested for DUI after allegedly blowing triple the legal limit following BMW crash",
+    "date": "2026-12-04T18:33:57+00:00"
+   },
+   {
+    "title": "John Bolton sentenced to six months in prison for mishandling classified information",
+    "date": "2026-12-04T18:33:45+00:00"
+   },
+   {
+    "title": "Orange County supervisor Janet Nguyen defends John Wayne after airport renaming vote",
+    "date": "2026-12-04T18:30:20+00:00"
+   },
+   {
     "title": "NFL and NFLPA launch review into handling of Jalen Hurts' blood clot diagnosis league defended amid questions",
     "date": "2026-12-04T18:23:52+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Christian charity responds to backlash from LGBTQ activists; fans rally for Brock Purdy's \"My Cause My Cleats\"",
     "date": "2026-12-04T17:09:53+00:00"
-   },
-   {
-    "title": "Four officers injured in Texas shooting in suburbs north of Houston",
-    "date": "2026-12-04T17:05:30+00:00"
-   },
-   {
-    "title": "UConn retreats on race-focused dorms under federal deal with major strings attached",
-    "date": "2026-12-04T16:58:25+00:00"
-   },
-   {
-    "title": "President Donald Trump weighs in on MLB lockout: ‘We’re going to have to let them fight’",
-    "date": "2026-12-04T16:46:18+00:00"
    }
   ]
  }
