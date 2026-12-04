@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T20:56:50.186826+00:00",
+ "updated": "2026-12-04T21:01:49.664752+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "כל צד מדבר אחדות בתנאי שהצד השני נכנע",
+    "date": "2026-12-04T20:57:25+00:00"
+   },
    {
     "title": "סודות הבית הלבן שדלפו - והנקמה: היועץ שהפך ליריב המושבע יישלח לכלא",
     "date": "2026-12-04T20:49:48+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "המחבלים תועדו עשרות מטרים מהגבול, המסוק שנפגע קלות - של מפקד הטייסת",
     "date": "2026-12-04T15:39:55+00:00"
-   },
-   {
-    "title": "ששת המורדים בבנט קבעו: איתן גינזבורג נבחר ליו\"ר הסיעה הזמני",
-    "date": "2026-12-04T15:25:24+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead",
+    "date": "2026-12-04T20:56:43+00:00"
+   },
+   {
     "title": "Bitcoin faces a race against time to prepare for quantum threat",
     "date": "2026-12-04T20:52:17+00:00"
    },
@@ -123,6 +127,10 @@
     "date": "2026-12-04T20:44:17+00:00"
    },
    {
+    "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
+    "date": "2026-12-04T20:42:26+00:00"
+   },
+   {
     "title": "10-year Treasury yield slides after unexpected November decline in jobs",
     "date": "2026-12-04T20:28:01+00:00"
    },
@@ -135,23 +143,19 @@
     "date": "2026-12-04T20:11:40+00:00"
    },
    {
-    "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
-    "date": "2026-12-04T20:07:45+00:00"
-   },
-   {
     "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
     "date": "2026-12-04T19:53:37+00:00"
    },
    {
     "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
     "date": "2026-12-04T19:49:21+00:00"
-   },
-   {
-    "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
-    "date": "2026-12-04T19:46:31+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "College football and MLB ignore their fans, Texas Tech QB's fightin' words & Genie Bouchard goes for a swim!",
+    "date": "2026-12-04T20:52:47+00:00"
+   },
    {
     "title": "Terrifying ‘ghost’ drone strikes changing the face of war in Africa",
     "date": "2026-12-04T20:46:28+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "ELI STEELE: Our film 'White Guilt' tells the full Black story the Smithsonian ignored",
     "date": "2026-12-04T20:04:40+00:00"
-   },
-   {
-    "title": "BetMGM Bonus Code FOXNEWS Unlocks $1500 in First Bet Cover for Texas Tech vs Utah in the Big 12 Championship",
-    "date": "2026-12-04T19:49:22+00:00"
    }
   ]
  }
