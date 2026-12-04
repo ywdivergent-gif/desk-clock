@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:26:29.480994+00:00",
+ "updated": "2026-12-04T07:31:29.970738+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates",
+    "date": "2026-12-04T07:26:27+00:00"
+   },
+   {
     "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
     "date": "2026-12-04T06:57:20+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
     "date": "2026-12-04T06:50:38+00:00"
-   },
-   {
-    "title": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates",
-    "date": "2026-12-04T06:19:33+00:00"
    },
    {
     "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
