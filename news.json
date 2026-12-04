@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:56:49.868721+00:00",
+ "updated": "2026-12-04T19:01:49.756216+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,15 @@
   "cnbc": [
    {
     "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-    "date": "2026-12-04T18:54:37+00:00"
+    "date": "2026-12-04T19:00:46+00:00"
    },
    {
     "title": "Potential government shutdown could derail holiday travel",
-    "date": "2026-12-04T18:51:36+00:00"
+    "date": "2026-12-04T18:59:00+00:00"
+   },
+   {
+    "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+    "date": "2026-12-04T18:58:12+00:00"
    },
    {
     "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
@@ -135,10 +139,6 @@
     "date": "2026-12-04T18:17:29+00:00"
    },
    {
-    "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-    "date": "2026-12-04T18:14:43+00:00"
-   },
-   {
     "title": "Where Jim Cramer stands on Nvidia after another brutal week",
     "date": "2026-12-04T18:09:52+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "MLB could reportedly target Latin players for salary cap support",
+    "date": "2026-12-04T18:50:36+00:00"
+   },
+   {
+    "title": "Jet flies low over Havana in 'provocation' denounced by Cuban government",
+    "date": "2026-12-04T18:47:43+00:00"
+   },
    {
     "title": "Jaime Pressly arrested for DUI after allegedly blowing triple the legal limit following BMW crash",
     "date": "2026-12-04T18:33:57+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "MICHAEL RUIZ: Video of Thanksgiving Eve attack fuels calls for hate crime probe as chef lies in coma",
     "date": "2026-12-04T17:52:47+00:00"
-   },
-   {
-    "title": "Hiker clinging to life inside freezing abandoned mine pulled out in overnight rescue",
-    "date": "2026-12-04T17:28:12+00:00"
-   },
-   {
-    "title": "Christian charity responds to backlash from LGBTQ activists; fans rally for Brock Purdy's \"My Cause My Cleats\"",
-    "date": "2026-12-04T17:09:53+00:00"
    }
   ]
  }
