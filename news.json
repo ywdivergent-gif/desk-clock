@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:41:38.965268+00:00",
+ "updated": "2026-12-04T13:46:38.745670+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,24 @@
   ],
   "cnbc": [
    {
-    "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-    "date": "2026-12-04T13:40:08+00:00"
+    "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+    "date": "2026-12-04T13:45:39+00:00"
    },
    {
-    "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
-    "date": "2026-12-04T13:35:39+00:00"
+    "title": "Labor market slams on brakes as jobs fell by 6,000 in November; unemployment at 4%",
+    "date": "2026-12-04T13:45:25+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
+    "date": "2026-12-04T13:44:58+00:00"
+   },
+   {
+    "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+    "date": "2026-12-04T13:44:53+00:00"
+   },
+   {
+    "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+    "date": "2026-12-04T13:39:52+00:00"
    },
    {
     "title": "Here are Friday's biggest analyst calls: SpaceX, Nvidia, Apple, Tesla, Ford, Monster, Biogen & more",
@@ -121,10 +133,6 @@
    {
     "title": "Why this venture capitalist is betting on a token for U.S. home prices",
     "date": "2026-12-04T13:25:03+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
-    "date": "2026-12-04T13:20:01+00:00"
    },
    {
     "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
@@ -141,14 +149,6 @@
    {
     "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
     "date": "2026-12-04T12:21:01+00:00"
-   },
-   {
-    "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-    "date": "2026-12-04T12:04:29+00:00"
-   },
-   {
-    "title": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
-    "date": "2026-12-04T11:57:37+00:00"
    }
   ],
   "fox": [
