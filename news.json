@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:56:49.776535+00:00",
+ "updated": "2026-12-04T16:01:49.703019+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump gets in dig at reporter while defending Jensen Huang",
+    "date": "2026-12-04T15:54:12+00:00"
+   },
+   {
     "title": "Hunter Biden accuses Trump administration of 'genocide' over dismantling of USAID programs",
     "date": "2026-12-04T15:46:45+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "SOUND OFF: Bill Gates' AI warnings spark big reaction",
     "date": "2026-12-04T14:19:10+00:00"
-   },
-   {
-    "title": "From fast food to Netflix, Reddit users reveal everyday things that are now too expensive",
-    "date": "2026-12-04T14:18:21+00:00"
    }
   ]
  }
