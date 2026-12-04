@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:31:49.648066+00:00",
+ "updated": "2026-12-04T17:36:50.240607+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "How cryptography guards what matters most",
+    "date": "2026-12-04T17:35:37+00:00"
+   },
+   {
+    "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+    "date": "2026-12-04T17:33:51+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Friday: Ulta, CoreWeave, Oracle, Nvidia & more",
     "date": "2026-12-04T17:29:57+00:00"
    },
@@ -123,10 +131,6 @@
     "date": "2026-12-04T17:09:23+00:00"
    },
    {
-    "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
-    "date": "2026-12-04T16:56:13+00:00"
-   },
-   {
     "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
     "date": "2026-12-04T16:50:00+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Connecticut attorney general asks Yale to disclose prediction market ties",
     "date": "2026-12-04T16:03:30+00:00"
-   },
-   {
-    "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-    "date": "2026-12-04T15:52:20+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Hiker clinging to life inside freezing abandoned mine pulled out in overnight rescue",
+    "date": "2026-12-04T17:28:12+00:00"
+   },
    {
     "title": "Christian charity responds to backlash from LGBTQ activists; fans rally for Brock Purdy's \"My Cause My Cleats\"",
     "date": "2026-12-04T17:09:53+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "WATCH: Out-of-control semi-truck barrels into oncoming traffic, sparking police gunfire in cartel-linked chase",
     "date": "2026-12-04T15:38:15+00:00"
-   },
-   {
-    "title": "Brazen Florida home invasion caught on camera as armed men make off with thousands",
-    "date": "2026-12-04T15:16:52+00:00"
    }
   ]
  }
