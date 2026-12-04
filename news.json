@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:16:50.020595+00:00",
+ "updated": "2026-12-04T16:21:49.755016+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
+    "date": "2026-12-04T16:16:08+00:00"
+   },
+   {
     "title": "We're ringing the register on our biggest winner this week",
     "date": "2026-12-04T16:05:34+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
     "date": "2026-12-04T15:15:11+00:00"
-   },
-   {
-    "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
-    "date": "2026-12-04T15:02:30+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Small town clashes over ordinance lowering American flags to honor families killed by illegal immigrants",
+    "date": "2026-12-04T16:12:31+00:00"
+   },
    {
     "title": "Pro Football Hall of Famer Devin Hester says giving back to the military is an honor",
     "date": "2026-12-04T16:02:43+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "GOP midterm bloodbath deepens as Minnesota House Republican falls",
     "date": "2026-12-04T14:47:47+00:00"
-   },
-   {
-    "title": "Warren Sapp snaps on reporter who caught him on camera coming out of jail, WVU signs wild man & baseball fight",
-    "date": "2026-12-04T14:42:33+00:00"
    }
   ]
  }
