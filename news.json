@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:26:49.731861+00:00",
+ "updated": "2026-12-04T19:31:50.044227+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "GOP rep-elect threatens to go on warpath against Sens. Hawley and Kennedy by targeting 'their reputations'",
+    "date": "2026-12-04T19:17:10+00:00"
+   },
+   {
     "title": "How ‘gas station weed gummies’ could trigger the next government shutdown",
     "date": "2026-12-04T19:12:20+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "MLBPA prepares for possibility of two-year work stoppage, sets lockout pay at $225k per player",
     "date": "2026-12-04T18:23:23+00:00"
-   },
-   {
-    "title": "UConn takes on Illinois in a college basketball showdown with the over looking hard to resist",
-    "date": "2026-12-04T18:23:01+00:00"
    }
   ]
  }
