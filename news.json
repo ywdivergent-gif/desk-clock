@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T17:26:49.871273+00:00",
+ "updated": "2026-12-04T17:31:49.648066+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בצה\"ל הופתעו מדברי כ\"ץ: משתמש במודיעין על האיום הכימי לצרכים פוליטיים",
+    "date": "2026-12-04T17:26:29+00:00"
+   },
    {
     "title": "תרגיל של פוטין? \"שיחת המנהיגים\" המפוקפקת שמהדהד הקרמלין",
     "date": "2026-12-04T17:14:10+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שלג כבד בחרמון, גשמי ברכה בצפון - והאזור שבו ירדה כבר כמות כפולה מהממוצע",
     "date": "2026-12-04T12:14:54+00:00"
-   },
-   {
-    "title": "דרמה בגבול סוריה: מחבלים ירו על רחפן, צה\"ל חיסל 4 מהם. מסוק נפגע קלות",
-    "date": "2026-12-04T12:03:38+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
-    "date": "2026-12-04T17:26:03+00:00"
+    "title": "Stocks making the biggest moves Friday: Ulta, CoreWeave, Oracle, Nvidia & more",
+    "date": "2026-12-04T17:29:57+00:00"
    },
    {
-    "title": "Stocks making the biggest moves midday: Ulta, CoreWeave, Oracle, Nvidia & more",
-    "date": "2026-12-04T17:22:15+00:00"
+    "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
+    "date": "2026-12-04T17:26:03+00:00"
    },
    {
     "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
