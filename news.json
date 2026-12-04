@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:01:18.400224+00:00",
+ "updated": "2026-12-04T01:06:18.419322+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "'The View' hosts call out Jon Ossoff for not showing a 'backbone' in Senate majority leader vote",
+    "date": "2026-12-04T01:00:40+00:00"
+   },
+   {
+    "title": "Florida charter captain faces Coast Guard license fallout after viral boat confrontation felony verdict",
+    "date": "2026-12-04T00:59:42+00:00"
+   },
+   {
     "title": "China targets humanoid-robot romance with proposed 'one-click' emotional shutoff standard",
     "date": "2026-12-04T00:53:22+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Seattle judge blocks Initiative 638, keeping transgender athletes eligible for Washington girls' sports",
     "date": "2026-12-04T00:00:37+00:00"
-   },
-   {
-    "title": "Lock in PureTalk’s unlimited plan for $29.95 a month for life with this Fox-exclusive deal",
-    "date": "2026-12-03T23:31:09+00:00"
-   },
-   {
-    "title": "Early Signing Day superlatives, which college football programs won and lost on Wednesday",
-    "date": "2026-12-03T23:27:13+00:00"
    }
   ]
  }
