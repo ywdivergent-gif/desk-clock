@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:41:56.800927+00:00",
+ "updated": "2026-12-04T21:46:56.955476+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-    "date": "2026-12-04T21:40:51+00:00"
+    "date": "2026-12-04T21:42:58+00:00"
    },
    {
     "title": "Bitcoin faces a race against time to prepare for quantum threat",
@@ -113,6 +113,10 @@
    {
     "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
     "date": "2026-12-04T21:25:21+00:00"
+   },
+   {
+    "title": "Business leaders warn AI boom could be leaving Black Americans behind",
+    "date": "2026-12-04T21:24:04+00:00"
    },
    {
     "title": "10-year Treasury yield slides after unexpected November decline in jobs",
@@ -145,13 +149,17 @@
    {
     "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
     "date": "2026-12-04T20:11:40+00:00"
-   },
-   {
-    "title": "Are ‘zero-sugar’ foods actually healthier? What nutrition experts say",
-    "date": "2026-12-04T19:53:37+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "EXCLUSIVE: DOJ Second Amendment chief Barry Arrington to step down Dec. 15, return to Texas",
+    "date": "2026-12-04T21:36:45+00:00"
+   },
+   {
+    "title": "WATCH: Elizabeth Warren snubs Nvidia CEO Jensen Huang in awkward encounter after heated Senate hearing",
+    "date": "2026-12-04T21:36:32+00:00"
+   },
    {
     "title": "Al Michaels' handling of Justin Tucker's misconduct history drew sharp contrast to his Deshaun Watson coverage",
     "date": "2026-12-04T21:34:45+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "MICHAEL RUIZ: Brooklyn chef dies from injuries after Thanksgiving Eve assault left him in coma for over a week",
     "date": "2026-12-04T21:00:22+00:00"
-   },
-   {
-    "title": "Hockey prospect Matthew Mayich's family intends to sue Arizona State for over $44 million",
-    "date": "2026-12-04T21:00:13+00:00"
-   },
-   {
-    "title": "Ron Perlman erupts over John Wayne Airport name change, tells officials to ‘grow a f---ing pair’",
-    "date": "2026-12-04T20:56:22+00:00"
    }
   ]
  }
