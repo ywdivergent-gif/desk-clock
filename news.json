@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T19:51:50.031645+00:00",
+ "updated": "2026-12-04T19:56:49.884952+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מוכרחים לדבר על בנט",
+    "date": "2026-12-04T19:49:31+00:00"
+   },
    {
     "title": "בהנחיית נתניהו, בלעדיו: הביקור החשאי של איזנקוט בקריה",
     "date": "2026-12-04T18:52:21+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט לא שולל הקמת ממשלה זמנית: \"לא אהסס לחזור לבוחר\"",
     "date": "2026-12-04T13:36:45+00:00"
-   },
-   {
-    "title": "נתניהו קרא לאחדות: \"ועדה ממלכתית? עם שופט מוסכם\". בישר טוענים: הוא מטריד הורי ח\"כים",
-    "date": "2026-12-04T12:35:26+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "BetMGM Bonus Code FOXNEWS Unlocks $1500 in First Bet Cover for Texas Tech vs Utah in the Big 12 Championship",
+    "date": "2026-12-04T19:49:22+00:00"
+   },
+   {
     "title": "Betr Promo Code FOXNEWS: Get $200 Plus 4x Free Picks for Texas Tech vs Utah, Any Other Conference Championship",
     "date": "2026-12-04T19:37:52+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Jet flies low over Havana in 'provocation' denounced by Cuban government",
     "date": "2026-12-04T18:47:43+00:00"
-   },
-   {
-    "title": "Jaime Pressly arrested for DUI after allegedly blowing triple the legal limit following BMW crash",
-    "date": "2026-12-04T18:33:57+00:00"
    }
   ]
  }
