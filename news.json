@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:31:38.871244+00:00",
+ "updated": "2026-12-04T13:36:38.885701+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. payrolls unexpectedly fell by 6,000 in November; unemployment rate at 4%",
+    "date": "2026-12-04T13:35:39+00:00"
+   },
+   {
     "title": "Here are Friday's biggest analyst calls: SpaceX, Nvidia, Apple, Tesla, Ford, Monster, Biogen & more",
     "date": "2026-12-04T13:26:53+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
     "date": "2026-12-04T11:57:37+00:00"
-   },
-   {
-    "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
-    "date": "2026-12-04T11:52:59+00:00"
    }
   ],
   "fox": [
