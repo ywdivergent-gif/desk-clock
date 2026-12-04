@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T23:11:56.723771+00:00",
+ "updated": "2026-12-04T23:16:56.890968+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "כוכב הפודקאסטים של אמריקה שוב תוקף את ישראל: \"ההיסטוריה לא תסלח\"",
+    "date": "2026-12-04T23:11:21+00:00"
+   },
    {
     "title": "לא כולל שירות: הפעם איזנקוט מחכה לרבנים | הפער בין הבטחות הגוש למציאות",
     "date": "2026-12-04T23:04:12+00:00"
@@ -33,10 +37,6 @@
    {
     "title": "בהנחיית נתניהו, בלעדיו: הביקור החשאי של איזנקוט בקריה",
     "date": "2026-12-04T18:52:21+00:00"
-   },
-   {
-    "title": "כוכב הפודקאסטים של אמריקה שוב תוקף את ישראל: \"ההיסטוריה לא תסלח\"",
-    "date": "2026-12-04T18:46:55+00:00"
    },
    {
     "title": "בצה\"ל הופתעו מדברי כ\"ץ: משתמש במודיעין על האיום הכימי לצרכים פוליטיים",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Longtime sportscaster Dan Patrick rips ESPN, says Joe Buck-Troy Aikman feud is 'embarrassing' for network",
+    "date": "2026-12-04T23:11:48+00:00"
+   },
+   {
     "title": "Ella Langley's dramatic hair transformation has fans raving she's 'still a knock out'",
     "date": "2026-12-04T23:00:59+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Tiger Woods sits in last place at Hero World Challenge but insists he is far from done in return to pro golf",
     "date": "2026-12-04T21:51:05+00:00"
-   },
-   {
-    "title": "EXCLUSIVE: DOJ Second Amendment chief Barry Arrington to step down Dec 15, return to Texas",
-    "date": "2026-12-04T21:36:45+00:00"
    }
   ]
  }
