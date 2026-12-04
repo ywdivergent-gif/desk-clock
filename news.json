@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T09:26:29.965361+00:00",
+ "updated": "2026-12-04T09:31:30.347646+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שלג ראשון בחרמון - ו\"נקודות אדומות\" על המכ\"ם בדרך לת\"א",
+    "date": "2026-12-04T09:29:19+00:00"
+   },
    {
     "title": "חיילות זיהו מצלמה נסתרת בשירותי המרכז המסחרי - וחשוד נעצר",
     "date": "2026-12-04T09:16:17+00:00"
@@ -17,10 +21,6 @@
    {
     "title": "6 שנים לעליית היימנוט לארץ, כמעט 3 שנים להיעלמותה: \"החלום ושברו\"",
     "date": "2026-12-04T07:37:48+00:00"
-   },
-   {
-    "title": "גשמים עזים בנהריה, סוף המערכת לא נראה באופק: הנתונים, האזהרות - והתחזית המלאה",
-    "date": "2026-12-04T07:30:48+00:00"
    },
    {
     "title": "יותר מאיימת מצפון קוריאה: מחצית מצעירי ארה\"ב רואים בישראל \"מדינת אויב\"",
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
-    "date": "2026-12-04T09:07:43+00:00"
+    "title": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates",
+    "date": "2026-12-04T09:29:37+00:00"
    },
    {
-    "title": "Nasdaq futures drop 2.5% as OpenAI reportedly struggles to meet revenue targets: Live updates",
-    "date": "2026-12-04T08:35:03+00:00"
+    "title": "OpenAI trails fourth-quarter revenue target by nearly 20%, WSJ reports",
+    "date": "2026-12-04T09:20:14+00:00"
+   },
+   {
+    "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
+    "date": "2026-12-04T09:07:43+00:00"
    },
    {
     "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
@@ -145,10 +149,6 @@
    {
     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
     "date": "2026-12-04T01:57:58+00:00"
-   },
-   {
-    "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
-    "date": "2026-12-04T01:49:17+00:00"
    }
   ],
   "fox": [
