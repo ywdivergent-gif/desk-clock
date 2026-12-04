@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T05:51:29.313824+00:00",
+ "updated": "2026-12-04T05:56:29.339704+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הציתו רכבים וריססו: \"חנוכה שמח\" | רעולי פנים תועדו מגיעים עם מוטות לחווארה",
+    "date": "2026-12-04T05:51:15+00:00"
+   },
    {
     "title": "סוף מערכת הגשם לא נראה באופק: האזהרות - ומה שצפוי בסופ\"ש | התחזית המלאה",
     "date": "2026-12-04T04:52:09+00:00"
@@ -44,10 +48,6 @@
    },
    {
     "title": "בפנים גלויות, עם פצעי עינויים: \"אני איראני, אוהב את ישראל ותומך בהפלת המשטר\"",
-    "date": "2026-12-03T22:01:00+00:00"
-   },
-   {
-    "title": "\"הגוף הוא אמצעי לחימה\": מבחני הכושר למילואימניקים יוצאים לדרך, הקריטריונים - ומה יקרה למי שנכשל?",
     "date": "2026-12-03T22:01:00+00:00"
    }
   ],
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+    "date": "2026-12-04T05:50:43+00:00"
+   },
+   {
     "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
     "date": "2026-12-04T05:34:09+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
     "date": "2026-12-04T00:07:12+00:00"
-   },
-   {
-    "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
-    "date": "2026-12-03T23:47:56+00:00"
    }
   ],
   "fox": [
