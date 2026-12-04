@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:56:56.926857+00:00",
+ "updated": "2026-12-04T22:01:57.318725+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nvidia says quarterly earnings filing will be delayed",
-    "date": "2026-12-04T21:56:31+00:00"
+    "date": "2026-12-04T21:58:16+00:00"
    },
    {
     "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Tiger Woods sits in last place at Hero World Challenge but insists he is far from done in return to pro golf",
+    "date": "2026-12-04T21:51:05+00:00"
+   },
+   {
     "title": "EXCLUSIVE: DOJ Second Amendment chief Barry Arrington to step down Dec. 15, return to Texas",
     "date": "2026-12-04T21:36:45+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "The Best Sportsbook Promos to Claim Ahead of the Conference Championships: $2000+ up for Grabs for College Foo",
     "date": "2026-12-04T21:05:53+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Brooklyn chef dies from injuries after Thanksgiving Eve assault left him in coma for over a week",
-    "date": "2026-12-04T21:00:22+00:00"
    }
   ]
  }
