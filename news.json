@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:11:49.918741+00:00",
+ "updated": "2026-12-04T20:16:49.743915+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
+    "date": "2026-12-04T20:13:00+00:00"
+   },
+   {
     "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
     "date": "2026-12-04T20:11:40+00:00"
    },
@@ -139,10 +143,6 @@
     "date": "2026-12-04T19:28:52+00:00"
    },
    {
-    "title": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
-    "date": "2026-12-04T19:08:29+00:00"
-   },
-   {
     "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
     "date": "2026-12-04T19:08:18+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Crocodile attacks tourist near popular oceanfront resort as crowd hurls chairs",
+    "date": "2026-12-04T20:08:25+00:00"
+   },
    {
     "title": "ELI STEELE: Our film 'White Guilt' tells the full Black story the Smithsonian ignored",
     "date": "2026-12-04T20:04:40+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Missouri man dies hours after eating a cheesesteak, revealing rare hidden threat",
     "date": "2026-12-04T19:03:35+00:00"
-   },
-   {
-    "title": "MLB could reportedly target Latin players for salary cap support",
-    "date": "2026-12-04T18:50:36+00:00"
    }
   ]
  }
