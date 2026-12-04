@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:41:49.984369+00:00",
+ "updated": "2026-12-04T18:46:49.893896+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,12 +107,20 @@
     "date": "2026-12-04T18:37:33+00:00"
    },
    {
+    "title": "Government shutdown threat could derail holiday travel",
+    "date": "2026-12-04T18:37:32+00:00"
+   },
+   {
     "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
     "date": "2026-12-04T18:34:42+00:00"
    },
    {
     "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
     "date": "2026-12-04T18:32:44+00:00"
+   },
+   {
+    "title": "Long cybersecurity stocks, short bitcoin becomes winning trade as encryption security fears grow",
+    "date": "2026-12-04T18:26:22+00:00"
    },
    {
     "title": "Connecticut attorney general asks Yale to disclose prediction market ties",
@@ -131,24 +139,16 @@
     "date": "2026-12-04T18:08:27+00:00"
    },
    {
+    "title": "McDonald's stock could be on the verge of a major turnaround",
+    "date": "2026-12-04T18:00:20+00:00"
+   },
+   {
     "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
     "date": "2026-12-04T17:53:54+00:00"
    },
    {
     "title": "How cryptography guards what matters most: Visualization",
     "date": "2026-12-04T17:38:35+00:00"
-   },
-   {
-    "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-    "date": "2026-12-04T17:33:51+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Friday: Ulta, CoreWeave, Oracle, Nvidia & more",
-    "date": "2026-12-04T17:29:57+00:00"
-   },
-   {
-    "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
-    "date": "2026-12-04T17:20:07+00:00"
    }
   ],
   "fox": [
