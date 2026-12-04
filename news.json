@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:46:38.586660+00:00",
+ "updated": "2026-12-04T14:51:38.847274+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "S&P 500 falls after Nvidia shares drop, report of lackluster growth at OpenAI: Live updates",
-    "date": "2026-12-04T14:44:22+00:00"
+    "date": "2026-12-04T14:46:42+00:00"
    },
    {
     "title": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Warren Sapp snaps on reporter who caught him on camera coming out of jail, WVU signs wild man & baseball fight",
+    "date": "2026-12-04T14:42:33+00:00"
+   },
+   {
     "title": "SOUND OFF: Bill Gates' AI warnings spark big reaction",
     "date": "2026-12-04T14:19:10+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Bill Gates urges Congress to make AI its chief priority",
     "date": "2026-12-04T12:43:30+00:00"
-   },
-   {
-    "title": "AEW CEO Tony Khan on the possibility of a tag team tournament similar to the Continental Classic",
-    "date": "2026-12-04T12:36:05+00:00"
    }
   ]
  }
