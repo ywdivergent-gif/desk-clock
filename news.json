@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:41:49.977174+00:00",
+ "updated": "2026-12-04T19:46:49.716298+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
+    "date": "2026-12-04T19:46:31+00:00"
+   },
+   {
+    "title": "Potential government shutdown could derail holiday travel",
+    "date": "2026-12-04T19:44:58+00:00"
+   },
+   {
+    "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
+    "date": "2026-12-04T19:42:33+00:00"
+   },
+   {
     "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
     "date": "2026-12-04T19:28:52+00:00"
    },
    {
     "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
     "date": "2026-12-04T19:25:08+00:00"
-   },
-   {
-    "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
-    "date": "2026-12-04T19:19:38+00:00"
    },
    {
     "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
@@ -127,20 +135,12 @@
     "date": "2026-12-04T19:08:18+00:00"
    },
    {
-    "title": "Potential government shutdown could derail holiday travel",
-    "date": "2026-12-04T18:59:00+00:00"
-   },
-   {
     "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
     "date": "2026-12-04T18:58:12+00:00"
    },
    {
     "title": "Bitcoin faces a race against time to prepare for quantum threat",
     "date": "2026-12-04T18:42:58+00:00"
-   },
-   {
-    "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
-    "date": "2026-12-04T18:34:42+00:00"
    },
    {
     "title": "Long cybersecurity stocks, short bitcoin becomes winning trade as encryption security fears grow",
@@ -152,6 +152,18 @@
    }
   ],
   "fox": [
+   {
+    "title": "Betr Promo Code FOXNEWS: Get $200 Plus 4x Free Picks for Texas Tech vs Utah, Any Other Conference Championship",
+    "date": "2026-12-04T19:37:52+00:00"
+   },
+   {
+    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash Ahead of Texas Tech vs Utah - Big 12 Championsh",
+    "date": "2026-12-04T19:31:56+00:00"
+   },
+   {
+    "title": "Supreme Court denies Nidal Hasan's bid to stay execution",
+    "date": "2026-12-04T19:31:54+00:00"
+   },
    {
     "title": "WHAT DO YOU THINK? The true cost of immigrant welfare",
     "date": "2026-12-04T19:24:47+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Jaime Pressly arrested for DUI after allegedly blowing triple the legal limit following BMW crash",
     "date": "2026-12-04T18:33:57+00:00"
-   },
-   {
-    "title": "John Bolton sentenced to six months in prison for mishandling classified information",
-    "date": "2026-12-04T18:33:45+00:00"
-   },
-   {
-    "title": "Orange County supervisor Janet Nguyen defends John Wayne after airport renaming vote",
-    "date": "2026-12-04T18:30:20+00:00"
-   },
-   {
-    "title": "NFL and NFLPA launch review into handling of Jalen Hurts' blood clot diagnosis league defended amid questions",
-    "date": "2026-12-04T18:23:52+00:00"
    }
   ]
  }
