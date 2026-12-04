@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:21:38.838500+00:00",
+ "updated": "2026-12-04T15:26:38.886809+00:00",
  "feeds": {
   "ynet": [
    {
@@ -31,7 +31,7 @@
     "date": "2026-12-04T12:14:54+00:00"
    },
    {
-    "title": "דרמה בגבול סוריה: 6 מחבלים פתחו באש על רחפן צה\"לי, מסוק חיסל כמה - ונפגע קל",
+    "title": "דרמה בגבול סוריה: מחבלים ירו על רחפן, צה\"ל חיסל 4 מהם. מסוק נפגע קלות",
     "date": "2026-12-04T12:03:38+00:00"
    },
    {
@@ -104,15 +104,15 @@
   "cnbc": [
    {
     "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-    "date": "2026-12-04T15:21:16+00:00"
+    "date": "2026-12-04T15:23:17+00:00"
+   },
+   {
+    "title": "S&P 500 falls after Nvidia shares drop, report of lackluster growth at OpenAI: Live updates",
+    "date": "2026-12-04T15:21:47+00:00"
    },
    {
     "title": "SpaceX shares to nearly double as it starts sending data centers to space, says Bernstein",
     "date": "2026-12-04T15:16:31+00:00"
-   },
-   {
-    "title": "S&P 500 falls after Nvidia shares drop, report of lackluster growth at OpenAI: Live updates",
-    "date": "2026-12-04T15:11:06+00:00"
    },
    {
     "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Brazen Florida home invasion caught on camera as armed men make off with thousands",
+    "date": "2026-12-04T15:16:52+00:00"
+   },
+   {
+    "title": "New details released about upcoming 'Harry Potter' TV series and the schedule indicates key planning strategy",
+    "date": "2026-12-04T15:14:29+00:00"
+   },
+   {
     "title": "Taylor Swift pregnancy rumors take off as suburban moms spot major clue at Chiefs-Rams game",
     "date": "2026-12-04T15:12:31+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "'Big Brother' star Paul Abrahamian accused of smuggling mummified child skull: report",
     "date": "2026-12-04T13:30:14+00:00"
-   },
-   {
-    "title": "Former NBA player Al Harrington credits Trump as best president for Cannabis movement; calls for more progress",
-    "date": "2026-12-04T13:10:42+00:00"
-   },
-   {
-    "title": "Tired of 'slop bowls'? Lunch spots are branching out to win you back",
-    "date": "2026-12-04T13:00:41+00:00"
    }
   ]
  }
