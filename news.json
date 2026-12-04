@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:11:49.792445+00:00",
+ "updated": "2026-12-04T19:16:50.074440+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
+    "date": "2026-12-04T19:12:04+00:00"
+   },
+   {
     "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
     "date": "2026-12-04T19:00:46+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
     "date": "2026-12-04T18:34:42+00:00"
-   },
-   {
-    "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
-    "date": "2026-12-04T18:32:44+00:00"
    },
    {
     "title": "Long cybersecurity stocks, short bitcoin becomes winning trade as encryption security fears grow",
