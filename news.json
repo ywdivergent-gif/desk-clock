@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:51:38.766403+00:00",
+ "updated": "2026-12-04T11:56:38.685653+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+    "date": "2026-12-04T11:52:59+00:00"
+   },
+   {
     "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
     "date": "2026-12-04T11:45:30+00:00"
    },
@@ -113,6 +117,10 @@
    {
     "title": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
     "date": "2026-12-04T11:00:01+00:00"
+   },
+   {
+    "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+    "date": "2026-12-04T10:35:14+00:00"
    },
    {
     "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
@@ -139,19 +147,15 @@
     "date": "2026-12-04T06:19:31+00:00"
    },
    {
-    "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
-    "date": "2026-12-04T06:03:37+00:00"
-   },
-   {
     "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
     "date": "2026-12-04T05:17:33+00:00"
-   },
-   {
-    "title": "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say",
-    "date": "2026-12-04T04:14:50+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Washington girl, female Olympian react to judge's ruling to block state's measure to protect girls' sports",
+    "date": "2026-12-04T11:47:30+00:00"
+   },
    {
     "title": "Attorney says Washington judge violated First Amendment with 'misgendering' restrictions",
     "date": "2026-12-04T11:32:17+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "I was at USAID and saw the horrible abuses. Congress has a simple fix",
     "date": "2026-12-04T10:00:16+00:00"
-   },
-   {
-    "title": "Trump opens door to arming Syria as expert warns of repeating Taliban 'mistakes'",
-    "date": "2026-12-04T10:00:03+00:00"
    }
   ]
  }
