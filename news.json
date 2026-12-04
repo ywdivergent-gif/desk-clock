@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:46:39.053283+00:00",
+ "updated": "2026-12-04T15:51:50.034104+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
-    "date": "2026-12-04T15:45:46+00:00"
+    "date": "2026-12-04T15:51:39+00:00"
+   },
+   {
+    "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+    "date": "2026-12-04T15:47:23+00:00"
    },
    {
     "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
@@ -133,10 +137,6 @@
    {
     "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
     "date": "2026-12-04T15:02:30+00:00"
-   },
-   {
-    "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-    "date": "2026-12-04T14:55:02+00:00"
    },
    {
     "title": "Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more",
