@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:56:18.250746+00:00",
+ "updated": "2026-12-04T01:01:18.400224+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+    "date": "2026-12-04T00:38:44+00:00"
+   },
+   {
     "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
     "date": "2026-12-04T00:16:13+00:00"
    },
    {
     "title": "S&P 500 futures are flat as traders await big November jobs report: Live updates",
     "date": "2026-12-04T00:15:08+00:00"
+   },
+   {
+    "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+    "date": "2026-12-04T00:07:12+00:00"
    },
    {
     "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
@@ -121,10 +129,6 @@
    {
     "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
     "date": "2026-12-03T22:50:01+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: SentinelOne, Guidewire, Veeva Systems, PagerDuty & more",
-    "date": "2026-12-03T22:49:53+00:00"
    },
    {
     "title": "Jensen Huang Testimony Analysis",
@@ -145,13 +149,17 @@
    {
     "title": "Anthropic rises 8%, closing above $111.50 debut price",
     "date": "2026-12-03T21:40:08+00:00"
-   },
-   {
-    "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
-    "date": "2026-12-03T21:37:14+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "China targets humanoid-robot romance with proposed 'one-click' emotional shutoff standard",
+    "date": "2026-12-04T00:53:22+00:00"
+   },
+   {
+    "title": "Sen Tim Scott accuses Nvidia's Jensen Huang of not telling the ‘whole story’ after fiery hearing",
+    "date": "2026-12-04T00:52:12+00:00"
+   },
    {
     "title": "'Hawaii Five-O' star Chi McBride dead at 66",
     "date": "2026-12-04T00:48:22+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Early Signing Day superlatives, which college football programs won and lost on Wednesday",
     "date": "2026-12-03T23:27:13+00:00"
-   },
-   {
-    "title": "Former New York Knick Al Harrington weighs in on team's Trump White House visit decision",
-    "date": "2026-12-03T23:13:35+00:00"
-   },
-   {
-    "title": "‘Baywatch’ stars Brooks Nader and Shay Mitchell strip down for ‘Playboy’",
-    "date": "2026-12-03T23:11:27+00:00"
    }
   ]
  }
