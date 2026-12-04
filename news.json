@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:16:18.634998+00:00",
+ "updated": "2026-12-04T01:21:18.366898+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "DOJ accuses Obama-appointed judge in Omar probe of deviating from rulings made in case against Trump",
+    "date": "2026-12-04T01:14:29+00:00"
+   },
+   {
+    "title": "Two US Army soldiers killed in deadly noncombat vehicle rollover while deployed in Jordan",
+    "date": "2026-12-04T01:12:08+00:00"
+   },
+   {
     "title": "'The View' hosts call out Jon Ossoff for not showing a 'backbone' in Senate majority leader vote",
     "date": "2026-12-04T01:00:40+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "University of Michigan students push back on Joe Rogan's comment that colleges teach hatred of American flag",
     "date": "2026-12-04T00:00:59+00:00"
-   },
-   {
-    "title": "Charlie Sheen hasn’t dated in nine years after sober turnaround, says ‘eventually it’ll happen’",
-    "date": "2026-12-04T00:00:52+00:00"
-   },
-   {
-    "title": "Seattle judge blocks Initiative 638, keeping transgender athletes eligible for Washington girls' sports",
-    "date": "2026-12-04T00:00:37+00:00"
    }
   ]
  }
