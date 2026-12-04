@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T00:26:18.368149+00:00",
+ "updated": "2026-12-04T00:31:18.516462+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Ilhan Omar, Riley Gaines feud over citizenship in viral clash: 'You aren’t even American'",
+    "date": "2026-12-04T00:23:20+00:00"
+   },
+   {
     "title": "Newsom draws ire for grouping US with China and North Korea as Fort Hood gunman seeks reprieve",
     "date": "2026-12-04T00:02:12+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fox News Digital reached new high in multiplatform unique visitors in October 2026, trouncing other outlets",
     "date": "2026-12-03T23:02:08+00:00"
-   },
-   {
-    "title": "Troy Aikman's agent confirms he is leaving ESPN after the Super Bowl; a look at his options",
-    "date": "2026-12-03T22:59:11+00:00"
    }
   ]
  }
