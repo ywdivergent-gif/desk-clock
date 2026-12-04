@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:51:50.013025+00:00",
+ "updated": "2026-12-04T17:56:49.783696+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
-    "date": "2026-12-04T17:51:34+00:00"
+    "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+    "date": "2026-12-04T17:53:58+00:00"
    },
    {
-    "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-    "date": "2026-12-04T17:50:56+00:00"
+    "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+    "date": "2026-12-04T17:53:54+00:00"
+   },
+   {
+    "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
+    "date": "2026-12-04T17:51:34+00:00"
    },
    {
     "title": "How cryptography guards what matters most: Visualization",
@@ -145,10 +149,6 @@
    {
     "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
     "date": "2026-12-04T16:50:00+00:00"
-   },
-   {
-    "title": "Forget digital gold: AI encryption risks may make bullion the only true safe haven",
-    "date": "2026-12-04T16:31:43+00:00"
    }
   ],
   "fox": [
