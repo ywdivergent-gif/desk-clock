@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T01:56:18.421140+00:00",
+ "updated": "2026-12-04T02:01:18.378930+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
+    "date": "2026-12-04T01:57:58+00:00"
+   },
+   {
     "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
     "date": "2026-12-04T01:49:17+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Bitcoin drops 12% as quantum security worries grow",
     "date": "2026-12-03T21:49:33+00:00"
-   },
-   {
-    "title": "Anthropic rises 8%, closing above $111.50 debut price",
-    "date": "2026-12-03T21:40:08+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Von Miller still has 'some gas left in the tank' after joining Giants from rival Cowboys",
+    "date": "2026-12-04T01:52:04+00:00"
+   },
    {
     "title": "DOJ warns public schools could lose federal funding for hiding student gender transitions from parents",
     "date": "2026-12-04T01:42:02+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Rob Manfred says MLBPA's 'philosophy' against a salary cap is holding up MLB labor negotiations",
     "date": "2026-12-04T00:31:02+00:00"
-   },
-   {
-    "title": "Ilhan Omar, Riley Gaines feud over citizenship in viral clash: 'You aren’t even American'",
-    "date": "2026-12-04T00:23:20+00:00"
    }
   ]
  }
