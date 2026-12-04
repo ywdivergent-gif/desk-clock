@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T11:06:38.761899+00:00",
+ "updated": "2026-12-04T11:11:38.731041+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "יגיד \"עלה בידי\" או יבקש ארכה? איזנקוט נועד עם הרצוג, ביהדות התורה רומזים לדחייה במתן התשובה",
+    "date": "2026-12-04T11:04:49+00:00"
+   },
    {
     "title": "סוחר הסמים שהרג בן 8 בת\"א והוגדר \"פצצה מתקתקת\" יצא לחופשי שנים לפני הזמן",
     "date": "2026-12-04T10:37:05+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "יותר מאיימת מצפון קוריאה: מחצית מצעירי ארה\"ב רואים בישראל \"מדינת אויב\"",
     "date": "2026-12-04T07:00:03+00:00"
-   },
-   {
-    "title": "הדורס בכפר קאסם מואשם ב-5 ניסיונות רצח: \"ביקש לנקום על 7/10 ועל פיגועים ביהודים\"",
-    "date": "2026-12-04T06:58:45+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,30 @@
   ],
   "fox": [
    {
+    "title": "Fox News Digital's News Quiz: December 4, 2026",
+    "date": "2026-12-04T11:00:50+00:00"
+   },
+   {
+    "title": "Seattle mayor halts park homeless sweeps amid pushback over ‘trauma’ to transgender campers",
+    "date": "2026-12-04T11:00:49+00:00"
+   },
+   {
+    "title": "Trump, Vance backed a tech titan — now Republicans are handing Dems ammunition before they even take power",
+    "date": "2026-12-04T11:00:36+00:00"
+   },
+   {
+    "title": "NC father, sons accused of luring black bears with marshmallows and chocolate syrup, filming torture: DOJ",
+    "date": "2026-12-04T11:00:26+00:00"
+   },
+   {
+    "title": "North Carolina homeowner fights back against HOA's efforts to rein in massive 100,000-light Christmas display",
+    "date": "2026-12-04T11:00:12+00:00"
+   },
+   {
+    "title": "Gun-loving women say hunting and killing are keeping them sane",
+    "date": "2026-12-04T11:00:03+00:00"
+   },
+   {
     "title": "Judge blocks Trump's massive triumphal arch, says project likely violates federal law",
     "date": "2026-12-04T10:42:33+00:00"
    },
@@ -175,30 +199,6 @@
    {
     "title": "Christmas is coming. Don’t make air travel a pawn in another partisan shutdown",
     "date": "2026-12-04T09:50:31+00:00"
-   },
-   {
-    "title": "'Complete and utter disaster': Border sheriff warns Dems could make Biden-era border crisis '100 times worse'",
-    "date": "2026-12-04T09:00:06+00:00"
-   },
-   {
-    "title": "Trump touts historic '80 Star Letter' backing $1.5T defense budget request",
-    "date": "2026-12-04T08:41:23+00:00"
-   },
-   {
-    "title": "California AG Bonta says death penalty violates state constitution, refuses to defend it in court",
-    "date": "2026-12-04T08:00:41+00:00"
-   },
-   {
-    "title": "Ohio lawmakers pass bill allowing Ten Commandments in schools, 'Charlie Kirk Day'",
-    "date": "2026-12-04T05:52:43+00:00"
-   },
-   {
-    "title": "Justin Tucker nails three field goals in his Chiefs debut as Kansas City snaps Rams' win streak",
-    "date": "2026-12-04T04:48:22+00:00"
-   },
-   {
-    "title": "MLB pitcher known for viral celebrations gets taste of his own medicine during Victor Robles home run",
-    "date": "2026-12-04T03:46:51+00:00"
    }
   ]
  }
