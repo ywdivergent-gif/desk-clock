@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:41:18.422215+00:00",
+ "updated": "2026-12-04T02:46:18.439981+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Amazon warns Mamdani-backed delivery bill threatens 5,000 NYC jobs as 180,000 New Yorkers voice opposition",
+    "date": "2026-12-04T02:37:13+00:00"
+   },
+   {
     "title": "ICE arrests Canadian streamer who went viral for rafting through LA floodwaters",
     "date": "2026-12-04T02:05:45+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "'Hawaii Five-O' star Chi McBride dead at 66",
     "date": "2026-12-04T00:48:22+00:00"
-   },
-   {
-    "title": "If this video Jaxson Dart's model girlfriend made him dance in is any indication, his recovery is going well",
-    "date": "2026-12-04T00:35:02+00:00"
    }
   ]
  }
