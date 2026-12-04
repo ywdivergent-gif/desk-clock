@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-04T23:31:57.033499+00:00",
+ "updated": "2026-12-04T23:36:56.818826+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "מטוס F-16 אמריקני התרסק ליד מצר הורמוז, הטייס חולץ באמצעות סירה רובוטית",
+    "title": "מטוס F-16 אמריקני התרסק ליד הורמוז, הטייס חולץ באמצעות סירה רובוטית",
     "date": "2026-12-04T23:20:19+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Alabama reportedly seeks to skip SEC's top bowl games and drop down to the Gasparilla Bowl",
+    "date": "2026-12-04T23:30:50+00:00"
+   },
+   {
     "title": "Longtime sportscaster Dan Patrick rips ESPN, says Joe Buck-Troy Aikman feud is 'embarrassing' for network",
     "date": "2026-12-04T23:11:48+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Josh Hart apologizes to wife, all Black women for a joke about marrying Black women",
     "date": "2026-12-04T21:55:39+00:00"
-   },
-   {
-    "title": "Tiger Woods sits in last place at Hero World Challenge but insists he is far from done in return to pro golf",
-    "date": "2026-12-04T21:51:05+00:00"
    }
   ]
  }
