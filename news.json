@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T08:06:30.353186+00:00",
+ "updated": "2026-12-04T08:11:29.437564+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "California AG Bonta says death penalty violates state constitution, refuses to defend it in court",
+    "date": "2026-12-04T08:00:41+00:00"
+   },
+   {
     "title": "Ohio lawmakers pass bill allowing Ten Commandments in schools, 'Charlie Kirk Day'",
     "date": "2026-12-04T05:52:43+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Saints owner Gayle Benson acknowledges miffed fans, stays noncommittal on coaching or front office shakeup",
     "date": "2026-12-04T01:16:45+00:00"
-   },
-   {
-    "title": "DOJ accuses Obama-appointed judge in Omar probe of deviating from rulings made in case against Trump",
-    "date": "2026-12-04T01:14:29+00:00"
    }
   ]
  }
