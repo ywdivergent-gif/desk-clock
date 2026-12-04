@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:46:18.439981+00:00",
+ "updated": "2026-12-04T02:51:18.370528+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
+    "date": "2026-12-04T02:48:30+00:00"
+   },
+   {
     "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
     "date": "2026-12-04T02:13:48+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
     "date": "2026-12-03T22:08:09+00:00"
-   },
-   {
-    "title": "Bitcoin drops 12% as quantum security worries grow",
-    "date": "2026-12-03T21:49:33+00:00"
    }
   ],
   "fox": [
