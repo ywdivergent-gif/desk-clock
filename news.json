@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-04T12:16:38.921276+00:00",
+ "updated": "2026-12-04T12:21:38.820635+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הדורס בכפר קאסם מואשם ב-5 ניסיונות רצח: \"ביקש לנקום על 7/10 ועל פיגועים ביהודים\"",
+    "date": "2026-12-04T12:20:48+00:00"
+   },
+   {
+    "title": "שלג כבד בחרמון, גשמי ברכה בצפון - והאזור שבו ירדה כבר כמות כפולה מהממוצע",
+    "date": "2026-12-04T12:14:54+00:00"
+   },
    {
     "title": "צה\"ל בהודעה חריגה: זוהו חמושים בגבול סוריה, הועלתה כוננות ביישובים בדרום הגולן",
     "date": "2026-12-04T12:03:38+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "חיילות זיהו מצלמה נסתרת בשירותי המרכז המסחרי - וחשוד נעצר",
     "date": "2026-12-04T09:16:17+00:00"
-   },
-   {
-    "title": "הרוגים ב\"תקרית חמורה\" באתר גרעין רוסי, זלנסקי: תקפנו באזור",
-    "date": "2026-12-04T09:04:29+00:00"
-   },
-   {
-    "title": "\"כניעה לחרדים\": ההתקוממות בסיעת איזנקוט, והפגישות עם הח\"כים שנפרדו מבנט",
-    "date": "2026-12-04T08:18:16+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+    "date": "2026-12-04T12:21:01+00:00"
+   },
+   {
     "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
     "date": "2026-12-04T12:04:29+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
     "date": "2026-12-04T06:50:38+00:00"
-   },
-   {
-    "title": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
-    "date": "2026-12-04T06:19:31+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Former ESPN star Ryan Clark joins broadcast team for Netflix’s NFL Christmas Day doubleheader",
+    "date": "2026-12-04T12:11:39+00:00"
+   },
    {
     "title": "TNA's Harley Hudson talks The Dollhouse and when she may get revenge on Xia Brookside",
     "date": "2026-12-04T12:06:19+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "NC father, sons accused of luring black bears with marshmallows and chocolate syrup, filming torture: DOJ",
     "date": "2026-12-04T11:00:26+00:00"
-   },
-   {
-    "title": "North Carolina homeowner fights back against HOA's efforts to rein in massive 100,000-light Christmas display",
-    "date": "2026-12-04T11:00:12+00:00"
    }
   ]
  }
