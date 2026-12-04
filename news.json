@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:16:38.736941+00:00",
+ "updated": "2026-12-04T15:21:38.838500+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-    "date": "2026-12-04T15:13:17+00:00"
+    "date": "2026-12-04T15:21:16+00:00"
+   },
+   {
+    "title": "SpaceX shares to nearly double as it starts sending data centers to space, says Bernstein",
+    "date": "2026-12-04T15:16:31+00:00"
    },
    {
     "title": "S&P 500 falls after Nvidia shares drop, report of lackluster growth at OpenAI: Live updates",
@@ -125,10 +129,6 @@
    {
     "title": "Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more",
     "date": "2026-12-04T14:36:14+00:00"
-   },
-   {
-    "title": "SpaceX shares to nearly double as it starts sending data centers to space, says Bernstein",
-    "date": "2026-12-04T14:10:54+00:00"
    },
    {
     "title": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Taylor Swift pregnancy rumors take off as suburban moms spot major clue at Chiefs-Rams game",
+    "date": "2026-12-04T15:12:31+00:00"
+   },
    {
     "title": "'Harry Potter' director calls JK Rowling's legacy 'slightly tainted' from speaking out on trans issues",
     "date": "2026-12-04T15:00:55+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Tired of 'slop bowls'? Lunch spots are branching out to win you back",
     "date": "2026-12-04T13:00:41+00:00"
-   },
-   {
-    "title": "WATCH: Coast Guard fires on Colombian drug smugglers’ boat, seizes 7 million lethal doses of cocaine",
-    "date": "2026-12-04T13:00:26+00:00"
    }
   ]
  }
