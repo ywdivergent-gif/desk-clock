@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:01:49.703019+00:00",
+ "updated": "2026-12-04T16:06:50.013135+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+    "date": "2026-12-04T16:03:54+00:00"
+   },
+   {
+    "title": "Connecticut attorney general asks Yale to disclose prediction market ties",
+    "date": "2026-12-04T16:03:30+00:00"
+   },
+   {
     "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
     "date": "2026-12-04T15:52:20+00:00"
    },
@@ -113,6 +121,10 @@
    {
     "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
     "date": "2026-12-04T15:47:23+00:00"
+   },
+   {
+    "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
+    "date": "2026-12-04T15:35:21+00:00"
    },
    {
     "title": "Caterpillar shares have been cut in half. Jefferies says buy the dip",
@@ -131,24 +143,12 @@
     "date": "2026-12-04T15:15:11+00:00"
    },
    {
-    "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-    "date": "2026-12-04T15:10:47+00:00"
-   },
-   {
     "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
     "date": "2026-12-04T15:02:30+00:00"
    },
    {
     "title": "Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more",
     "date": "2026-12-04T14:36:14+00:00"
-   },
-   {
-    "title": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
-    "date": "2026-12-04T14:00:32+00:00"
-   },
-   {
-    "title": "Pathstone launches private aviation advisory as wealth managers broaden services for the ultra-rich",
-    "date": "2026-12-04T14:00:02+00:00"
    }
   ],
   "fox": [
