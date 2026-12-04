@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T21:06:48.540856+00:00",
+ "updated": "2026-12-04T21:11:48.682370+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לא כולל שירות: הפעם איזנקוט מחכה לרבנים | הפער בין הבטחות הגוש למציאות",
+    "date": "2026-12-04T21:04:39+00:00"
+   },
    {
     "title": "כל צד מדבר אחדות בתנאי שהצד השני נכנע",
     "date": "2026-12-04T20:59:51+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בפנים גלויות, עם פצעי עינויים: \"אני איראני, אוהב את ישראל ותומך בהפלת המשטר\"",
     "date": "2026-12-04T16:09:37+00:00"
-   },
-   {
-    "title": "המחבלים תועדו עשרות מטרים מהגבול, המסוק שנפגע קלות - של מפקד הטייסת",
-    "date": "2026-12-04T15:39:55+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "10-year Treasury yield slides after unexpected November decline in jobs",
+    "date": "2026-12-04T21:10:46+00:00"
+   },
+   {
+    "title": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead",
+    "date": "2026-12-04T21:09:31+00:00"
+   },
+   {
+    "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
+    "date": "2026-12-04T21:08:17+00:00"
+   },
+   {
     "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
     "date": "2026-12-04T21:05:59+00:00"
    },
    {
     "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off: Live updates",
     "date": "2026-12-04T21:02:01+00:00"
-   },
-   {
-    "title": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead",
-    "date": "2026-12-04T20:56:43+00:00"
    },
    {
     "title": "Bitcoin faces a race against time to prepare for quantum threat",
@@ -131,14 +139,6 @@
     "date": "2026-12-04T20:44:17+00:00"
    },
    {
-    "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-    "date": "2026-12-04T20:28:01+00:00"
-   },
-   {
-    "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-    "date": "2026-12-04T20:17:42+00:00"
-   },
-   {
     "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
     "date": "2026-12-04T20:11:40+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "MICHAEL RUIZ: Brooklyn chef dies from injuries after Thanksgiving Eve assault left him in coma for over a week",
+    "date": "2026-12-04T21:00:22+00:00"
+   },
+   {
+    "title": "Hockey prospect Matthew Mayich's family intends to sue Arizona State for over $44 million",
+    "date": "2026-12-04T21:00:13+00:00"
+   },
    {
     "title": "Ron Perlman erupts over John Wayne Airport name change, tells officials to ‘grow a f---ing pair’",
     "date": "2026-12-04T20:56:22+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Kyler Murray believes the Vikings traded for Kirk Cousins because he was hurt, not because of his play",
     "date": "2026-12-04T20:19:30+00:00"
-   },
-   {
-    "title": "Rubio's longtime 'trusted' advisor to exit top role at State Department: report",
-    "date": "2026-12-04T20:16:53+00:00"
-   },
-   {
-    "title": "Crocodile attacks tourist near popular oceanfront resort as crowd hurls chairs",
-    "date": "2026-12-04T20:08:25+00:00"
    }
   ]
  }
