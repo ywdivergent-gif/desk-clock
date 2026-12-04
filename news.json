@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:06:49.953428+00:00",
+ "updated": "2026-12-04T19:11:49.792445+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Missouri man dies hours after eating a cheesesteak, revealing rare hidden threat",
+    "date": "2026-12-04T19:03:35+00:00"
+   },
+   {
     "title": "MLB could reportedly target Latin players for salary cap support",
     "date": "2026-12-04T18:50:36+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Five people killed during fire at Russia's main nuclear weapons research center",
     "date": "2026-12-04T17:53:29+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Video of Thanksgiving Eve attack fuels calls for hate crime probe as chef lies in coma",
-    "date": "2026-12-04T17:52:47+00:00"
    }
   ]
  }
