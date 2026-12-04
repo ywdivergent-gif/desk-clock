@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:36:38.724395+00:00",
+ "updated": "2026-12-04T11:41:38.782781+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Attorney says Washington judge violated First Amendment with 'misgendering' restrictions",
+    "date": "2026-12-04T11:32:17+00:00"
+   },
+   {
     "title": "Fox News Digital's News Quiz: December 4, 2026",
     "date": "2026-12-04T11:00:50+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump opens door to arming Syria as expert warns of repeating Taliban 'mistakes'",
     "date": "2026-12-04T10:00:03+00:00"
-   },
-   {
-    "title": "Christmas is coming. Don’t make air travel a pawn in another partisan shutdown",
-    "date": "2026-12-04T09:50:31+00:00"
    }
   ]
  }
