@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:21:49.656209+00:00",
+ "updated": "2026-12-04T18:26:50.246489+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Connecticut attorney general asks Yale to disclose prediction market ties",
+    "date": "2026-12-04T18:21:51+00:00"
+   },
+   {
     "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
     "date": "2026-12-04T18:17:29+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
     "date": "2026-12-04T17:09:23+00:00"
-   },
-   {
-    "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
-    "date": "2026-12-04T17:00:01+00:00"
    }
   ],
   "fox": [
