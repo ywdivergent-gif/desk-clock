@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:01:49.958940+00:00",
+ "updated": "2026-12-04T20:06:50.120380+00:00",
  "feeds": {
   "ynet": [
    {
@@ -111,6 +111,10 @@
     "date": "2026-12-04T19:53:37+00:00"
    },
    {
+    "title": "AI stocks slide on OpenAI growth jitters. Plus, the latest on Salesforce",
+    "date": "2026-12-04T19:49:21+00:00"
+   },
+   {
     "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
     "date": "2026-12-04T19:46:31+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
     "date": "2026-12-04T18:25:37+00:00"
-   },
-   {
-    "title": "Connecticut attorney general asks Yale to disclose prediction market ties",
-    "date": "2026-12-04T18:21:51+00:00"
    }
   ],
   "fox": [
