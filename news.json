@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:16:29.467677+00:00",
+ "updated": "2026-12-04T05:21:29.751259+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+    "date": "2026-12-04T05:17:33+00:00"
+   },
+   {
     "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation bites",
     "date": "2026-12-04T05:16:07+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
     "date": "2026-12-03T23:47:56+00:00"
-   },
-   {
-    "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
-    "date": "2026-12-03T23:12:17+00:00"
    }
   ],
   "fox": [
