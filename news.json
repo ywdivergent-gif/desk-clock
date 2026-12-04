@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T05:56:29.339704+00:00",
+ "updated": "2026-12-04T06:01:29.260974+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Ohio lawmakers pass bill allowing Ten Commandments in schools, 'Charlie Kirk Day'",
+    "date": "2026-12-04T05:52:43+00:00"
+   },
+   {
     "title": "Justin Tucker nails three field goals in his Chiefs debut as Kansas City snaps Rams' win streak",
     "date": "2026-12-04T04:48:22+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "DOJ accuses Obama-appointed judge in Omar probe of deviating from rulings made in case against Trump",
     "date": "2026-12-04T01:14:29+00:00"
-   },
-   {
-    "title": "Two US Army soldiers killed in deadly noncombat vehicle rollover while deployed in Jordan",
-    "date": "2026-12-04T01:12:08+00:00"
    }
   ]
  }
