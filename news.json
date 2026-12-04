@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:46:50.064223+00:00",
+ "updated": "2026-12-04T16:51:50.345103+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
+    "date": "2026-12-04T16:51:35+00:00"
+   },
+   {
+    "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+    "date": "2026-12-04T16:50:00+00:00"
+   },
+   {
     "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
     "date": "2026-12-04T16:40:25+00:00"
    },
    {
-    "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
-    "date": "2026-12-04T16:39:36+00:00"
-   },
-   {
     "title": "Stocks making the biggest moves Friday: CoreWeave, Arm, Nvidia & more",
     "date": "2026-12-04T16:34:29+00:00"
-   },
-   {
-    "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-    "date": "2026-12-04T16:33:19+00:00"
    },
    {
     "title": "Forget digital gold: AI encryption risks may make bullion the only true safe haven",
