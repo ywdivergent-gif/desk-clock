@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:46:49.759965+00:00",
+ "updated": "2026-12-04T17:51:50.013025+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
+    "date": "2026-12-04T17:51:34+00:00"
+   },
+   {
+    "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+    "date": "2026-12-04T17:50:56+00:00"
+   },
+   {
     "title": "How cryptography guards what matters most: Visualization",
     "date": "2026-12-04T17:38:35+00:00"
    },
@@ -117,10 +125,6 @@
    {
     "title": "Stocks making the biggest moves Friday: Ulta, CoreWeave, Oracle, Nvidia & more",
     "date": "2026-12-04T17:29:57+00:00"
-   },
-   {
-    "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
-    "date": "2026-12-04T17:26:03+00:00"
    },
    {
     "title": "'Pretty foolish': Elon Musk's 2026 election donations topped $500 million, FEC filings reveal",
@@ -145,10 +149,6 @@
    {
     "title": "Forget digital gold: AI encryption risks may make bullion the only true safe haven",
     "date": "2026-12-04T16:31:43+00:00"
-   },
-   {
-    "title": "We're ringing the register on some shares of our biggest winner this week",
-    "date": "2026-12-04T16:23:27+00:00"
    }
   ],
   "fox": [
