@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:51:38.847274+00:00",
+ "updated": "2026-12-04T14:56:38.626035+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+    "date": "2026-12-04T14:55:02+00:00"
+   },
+   {
     "title": "S&P 500 falls after Nvidia shares drop, report of lackluster growth at OpenAI: Live updates",
     "date": "2026-12-04T14:46:42+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more",
     "date": "2026-12-04T14:36:14+00:00"
-   },
-   {
-    "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
-    "date": "2026-12-04T14:30:37+00:00"
    },
    {
     "title": "SpaceX shares to nearly double as it starts sending data centers to space, says Bernstein",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "GOP midterm bloodbath deepens as Minnesota House Republican falls",
+    "date": "2026-12-04T14:47:47+00:00"
+   },
    {
     "title": "Warren Sapp snaps on reporter who caught him on camera coming out of jail, WVU signs wild man & baseball fight",
     "date": "2026-12-04T14:42:33+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Sarah Spain said ESPN was wrong to pass on her women’s sports show, so how’s it doing at iHeart?",
     "date": "2026-12-04T12:51:31+00:00"
-   },
-   {
-    "title": "Bill Gates urges Congress to make AI its chief priority",
-    "date": "2026-12-04T12:43:30+00:00"
    }
   ]
  }
