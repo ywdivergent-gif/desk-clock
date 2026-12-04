@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:31:38.724966+00:00",
+ "updated": "2026-12-04T12:36:38.837307+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates",
+    "date": "2026-12-04T12:36:21+00:00"
+   },
+   {
     "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
     "date": "2026-12-04T12:26:31+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
     "date": "2026-12-04T11:45:30+00:00"
-   },
-   {
-    "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates",
-    "date": "2026-12-04T11:01:29+00:00"
    },
    {
     "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
