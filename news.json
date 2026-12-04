@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:36:50.227702+00:00",
+ "updated": "2026-12-04T16:41:49.617187+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
-    "date": "2026-12-04T16:36:14+00:00"
+    "date": "2026-12-04T16:40:25+00:00"
+   },
+   {
+    "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
+    "date": "2026-12-04T16:39:36+00:00"
    },
    {
     "title": "Stocks making the biggest moves Friday: CoreWeave, Arm, Nvidia & more",
@@ -117,10 +121,6 @@
    {
     "title": "Forget digital gold: AI encryption risks may make bullion the only true safe haven",
     "date": "2026-12-04T16:31:43+00:00"
-   },
-   {
-    "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
-    "date": "2026-12-04T16:27:39+00:00"
    },
    {
     "title": "We're ringing the register on some shares of our biggest winner this week",
