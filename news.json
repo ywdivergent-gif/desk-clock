@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T07:06:29.369731+00:00",
+ "updated": "2026-12-04T07:11:29.634641+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+    "date": "2026-12-04T06:57:20+00:00"
+   },
+   {
+    "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
+    "date": "2026-12-04T06:55:42+00:00"
+   },
+   {
     "title": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
     "date": "2026-12-04T06:50:38+00:00"
    },
@@ -135,20 +143,12 @@
     "date": "2026-12-04T02:48:30+00:00"
    },
    {
-    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-    "date": "2026-12-04T02:13:48+00:00"
-   },
-   {
     "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
     "date": "2026-12-04T01:57:58+00:00"
    },
    {
     "title": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
     "date": "2026-12-04T01:49:17+00:00"
-   },
-   {
-    "title": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
-    "date": "2026-12-04T00:38:44+00:00"
    }
   ],
   "fox": [
