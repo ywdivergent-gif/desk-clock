@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:41:38.950258+00:00",
+ "updated": "2026-12-04T12:46:38.740670+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates",
-    "date": "2026-12-04T12:36:21+00:00"
+    "date": "2026-12-04T12:45:04+00:00"
    },
    {
     "title": "This historic automaker is trading in the red. Morgan Stanley says it can stage a comeback",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "AEW CEO Tony Khan on the possibility of a tag team tournament similar to the Continental Classic",
+    "date": "2026-12-04T12:36:05+00:00"
+   },
+   {
     "title": "Amazon warns Mamdani’s delivery push could send jobs and businesses packing and more top headlines",
     "date": "2026-12-04T12:33:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fox News Digital's News Quiz: December 4, 2026",
     "date": "2026-12-04T11:00:50+00:00"
-   },
-   {
-    "title": "Seattle mayor halts park homeless sweeps amid pushback over ‘trauma’ to transgender campers",
-    "date": "2026-12-04T11:00:49+00:00"
    }
   ]
  }
