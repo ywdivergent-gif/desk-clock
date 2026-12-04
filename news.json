@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:16:38.710390+00:00",
+ "updated": "2026-12-04T13:21:38.658106+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates",
-    "date": "2026-12-04T13:15:34+00:00"
+    "title": "Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
+    "date": "2026-12-04T13:20:01+00:00"
    },
    {
-    "title": "Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
-    "date": "2026-12-04T13:12:46+00:00"
+    "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates",
+    "date": "2026-12-04T13:15:34+00:00"
    },
    {
     "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Former NBA player Al Harrington credits Trump as best president for Cannabis movement; calls for more progress",
+    "date": "2026-12-04T13:10:42+00:00"
+   },
+   {
     "title": "Tired of 'slop bowls'? Lunch spots are branching out to win you back",
     "date": "2026-12-04T13:00:41+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "TNA's Harley Hudson talks The Dollhouse and when she may get revenge on Xia Brookside",
     "date": "2026-12-04T12:06:19+00:00"
-   },
-   {
-    "title": "JFK assassination was payback, mob boss’s nephew behind Travolta film claims: ‘We on the inside kind of knew’",
-    "date": "2026-12-04T12:00:52+00:00"
    }
   ]
  }
