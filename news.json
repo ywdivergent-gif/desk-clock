@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T16:21:49.755016+00:00",
+ "updated": "2026-12-04T16:26:49.929749+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
-    "date": "2026-12-04T16:16:08+00:00"
+    "title": "Stocks making the biggest moves Friday: CoreWeave, Arm, Nvidia & more",
+    "date": "2026-12-04T16:26:34+00:00"
    },
    {
-    "title": "We're ringing the register on our biggest winner this week",
-    "date": "2026-12-04T16:05:34+00:00"
+    "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
+    "date": "2026-12-04T16:25:16+00:00"
+   },
+   {
+    "title": "We're ringing the register on some shares of our biggest winner this week",
+    "date": "2026-12-04T16:23:27+00:00"
+   },
+   {
+    "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
+    "date": "2026-12-04T16:16:08+00:00"
    },
    {
     "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
@@ -121,10 +129,6 @@
    {
     "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
     "date": "2026-12-04T15:52:20+00:00"
-   },
-   {
-    "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
-    "date": "2026-12-04T15:51:39+00:00"
    },
    {
     "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
@@ -145,10 +149,6 @@
    {
     "title": "SpaceX shares to nearly double as it starts sending data centers to space, says Bernstein",
     "date": "2026-12-04T15:16:31+00:00"
-   },
-   {
-    "title": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
-    "date": "2026-12-04T15:15:11+00:00"
    }
   ],
   "fox": [
