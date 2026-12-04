@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:01:38.715474+00:00",
+ "updated": "2026-12-04T13:06:38.766835+00:00",
  "feeds": {
   "ynet": [
    {
@@ -15,7 +15,7 @@
     "date": "2026-12-04T12:14:54+00:00"
    },
    {
-    "title": "דרמה בגבול סוריה: חמושים ירדו על רחפן של צה\"ל, מסוק חיסל כמה מהם",
+    "title": "דרמה בגבול סוריה: חוליה של 6 מחבלים פתחה באש על רחפן של צה\"ל, מסוק חיסל כמה מהם",
     "date": "2026-12-04T12:03:38+00:00"
    },
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
+    "date": "2026-12-04T13:03:45+00:00"
+   },
+   {
+    "title": "Why this venture capitalist is betting on a token for U.S. home prices",
+    "date": "2026-12-04T13:01:08+00:00"
+   },
+   {
     "title": "Nasdaq futures fall sharply as OpenAI reportedly struggles to meet revenue targets: Live updates",
     "date": "2026-12-04T13:00:05+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "AI, quantum computing and encryption security explained",
     "date": "2026-12-04T07:19:31+00:00"
-   },
-   {
-    "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
-    "date": "2026-12-04T06:57:20+00:00"
-   },
-   {
-    "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
-    "date": "2026-12-04T06:55:42+00:00"
    }
   ],
   "fox": [
