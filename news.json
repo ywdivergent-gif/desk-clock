@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:16:49.953565+00:00",
+ "updated": "2026-12-04T18:21:49.656209+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
+    "date": "2026-12-04T18:17:29+00:00"
+   },
+   {
     "title": "Where Jim Cramer stands on Nvidia after another brutal week",
     "date": "2026-12-04T18:09:52+00:00"
    },
    {
     "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
     "date": "2026-12-04T18:08:27+00:00"
-   },
-   {
-    "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-    "date": "2026-12-04T17:53:58+00:00"
    },
    {
     "title": "Schwab, Fidelity tax-aware long-short account changes push some wealthy clients toward rivals",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Iranian president says Tehran welcomes US talks, wants peaceful resolution to months of fighting",
+    "date": "2026-12-04T18:14:09+00:00"
+   },
    {
     "title": "GOP rep calls DC leaders 'cowards' as he urges Trump DOJ to crack down on gangs flaunting crimes online",
     "date": "2026-12-04T17:56:34+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Small town clashes over ordinance lowering American flags to honor families killed by illegal immigrants",
     "date": "2026-12-04T16:12:31+00:00"
-   },
-   {
-    "title": "Pro Football Hall of Famer Devin Hester says giving back to the military is an honor",
-    "date": "2026-12-04T16:02:43+00:00"
    }
   ]
  }
