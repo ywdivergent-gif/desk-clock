@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:31:50.044227+00:00",
+ "updated": "2026-12-04T19:36:49.819617+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
+    "date": "2026-12-04T19:28:52+00:00"
+   },
+   {
     "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
     "date": "2026-12-04T19:25:08+00:00"
    },
@@ -111,12 +115,20 @@
     "date": "2026-12-04T19:19:38+00:00"
    },
    {
+    "title": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
+    "date": "2026-12-04T19:08:29+00:00"
+   },
+   {
     "title": "Potential government shutdown could derail holiday travel",
     "date": "2026-12-04T18:59:00+00:00"
    },
    {
     "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
     "date": "2026-12-04T18:58:12+00:00"
+   },
+   {
+    "title": "Bitcoin faces a race against time to prepare for quantum threat",
+    "date": "2026-12-04T18:42:58+00:00"
    },
    {
     "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
@@ -137,21 +149,13 @@
    {
     "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
     "date": "2026-12-04T18:17:29+00:00"
-   },
-   {
-    "title": "Where Jim Cramer stands on Nvidia after another brutal week",
-    "date": "2026-12-04T18:09:52+00:00"
-   },
-   {
-    "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
-    "date": "2026-12-04T18:08:27+00:00"
-   },
-   {
-    "title": "McDonald's stock could be on the verge of a major turnaround",
-    "date": "2026-12-04T18:00:20+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "WHAT DO YOU THINK? The true cost of immigrant welfare",
+    "date": "2026-12-04T19:24:47+00:00"
+   },
    {
     "title": "GOP rep-elect threatens to go on warpath against Sens. Hawley and Kennedy by targeting 'their reputations'",
     "date": "2026-12-04T19:17:10+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "NFL and NFLPA launch review into handling of Jalen Hurts' blood clot diagnosis league defended amid questions",
     "date": "2026-12-04T18:23:52+00:00"
-   },
-   {
-    "title": "MLBPA prepares for possibility of two-year work stoppage, sets lockout pay at $225k per player",
-    "date": "2026-12-04T18:23:23+00:00"
    }
   ]
  }
