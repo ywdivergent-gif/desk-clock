@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T15:26:38.886809+00:00",
+ "updated": "2026-12-04T15:31:38.935343+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ששת המורדים בבנט קבעו: איתן גינזבורג נבחר ליו\"ר הסיעה הזמני",
+    "date": "2026-12-04T15:25:24+00:00"
+   },
    {
     "title": "כשהאמון אינו חלק מהמשוואה",
     "date": "2026-12-04T15:12:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "סוחר הסמים שהרג בן 8 בת\"א והוגדר \"פצצה מתקתקת\" יצא לחופשי שנים לפני הזמן",
     "date": "2026-12-04T10:37:05+00:00"
-   },
-   {
-    "title": "ירי ללא הפסקה - וחשש לקראת חג המולד: \"גם יהודים מפחדים להגיע\" | תיעוד מנצרת",
-    "date": "2026-12-04T10:34:46+00:00"
    }
   ],
   "ynetnews": [
@@ -104,15 +104,23 @@
   "cnbc": [
    {
     "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
-    "date": "2026-12-04T15:23:17+00:00"
+    "date": "2026-12-04T15:26:47+00:00"
    },
    {
     "title": "S&P 500 falls after Nvidia shares drop, report of lackluster growth at OpenAI: Live updates",
     "date": "2026-12-04T15:21:47+00:00"
    },
    {
+    "title": "Caterpillar shares have been cut in half. Jefferies says buy the dip",
+    "date": "2026-12-04T15:19:43+00:00"
+   },
+   {
     "title": "SpaceX shares to nearly double as it starts sending data centers to space, says Bernstein",
     "date": "2026-12-04T15:16:31+00:00"
+   },
+   {
+    "title": "Brian Sullivan: Why oil could fall to $60 a barrel next year",
+    "date": "2026-12-04T15:15:11+00:00"
    },
    {
     "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
@@ -141,14 +149,6 @@
    {
     "title": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
     "date": "2026-12-04T13:58:13+00:00"
-   },
-   {
-    "title": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
-    "date": "2026-12-04T13:57:27+00:00"
-   },
-   {
-    "title": "SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say: Reuters",
-    "date": "2026-12-04T13:53:11+00:00"
    }
   ],
   "fox": [
