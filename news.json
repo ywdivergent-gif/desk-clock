@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:26:48.460322+00:00",
+ "updated": "2026-12-04T21:31:49.084808+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Bitcoin faces a race against time to prepare for quantum threat",
+    "date": "2026-12-04T21:28:07+00:00"
+   },
+   {
     "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
     "date": "2026-12-04T21:25:21+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
     "date": "2026-12-04T21:05:59+00:00"
-   },
-   {
-    "title": "Bitcoin faces a race against time to prepare for quantum threat",
-    "date": "2026-12-04T20:52:17+00:00"
    },
    {
     "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Female athletes ask Washington Supreme Court to restore voter-approved girls school sports measure",
+    "date": "2026-12-04T21:25:08+00:00"
+   },
+   {
+    "title": "Wrestling matches and 'Lion King' moments take center stage in Trump nominee's confirmation fight",
+    "date": "2026-12-04T21:21:23+00:00"
+   },
    {
     "title": "Ohio State had a chance to play Alabama, but Buckeyes are opting-out of their postseason bowl game",
     "date": "2026-12-04T21:16:24+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "FanDuel Promo Code: Bet $5, Get $200 Over the Conference Championship Weekend and Beyond",
     "date": "2026-12-04T20:44:30+00:00"
-   },
-   {
-    "title": "BetMGM Bonus Code FOXNEWS: Get $1500 in First Bet Cover for Your Choice of Conference Championship Game This W",
-    "date": "2026-12-04T20:37:54+00:00"
-   },
-   {
-    "title": "Former Sen Ben Sasse shares candid update after brutal pancreatic cancer radiation",
-    "date": "2026-12-04T20:35:52+00:00"
    }
   ]
  }
