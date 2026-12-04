@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:01:38.885842+00:00",
+ "updated": "2026-12-04T15:06:38.834026+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+    "date": "2026-12-04T15:02:30+00:00"
+   },
+   {
     "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
     "date": "2026-12-04T14:55:02+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
     "date": "2026-12-04T13:45:39+00:00"
-   },
-   {
-    "title": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
-    "date": "2026-12-04T13:39:52+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "John Wayne’s son eyes welcoming new home for iconic statue after California Dems strip airport honor",
+    "date": "2026-12-04T14:54:59+00:00"
+   },
    {
     "title": "GOP midterm bloodbath deepens as Minnesota House Republican falls",
     "date": "2026-12-04T14:47:47+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Antisemitism concerns spark increased security measures for Jewish institutions ahead of Hanukkah",
     "date": "2026-12-04T13:00:01+00:00"
-   },
-   {
-    "title": "Sarah Spain said ESPN was wrong to pass on her women’s sports show, so how’s it doing at iHeart?",
-    "date": "2026-12-04T12:51:31+00:00"
    }
   ]
  }
