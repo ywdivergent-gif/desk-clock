@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:11:49.625723+00:00",
+ "updated": "2026-12-04T17:16:49.903828+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
-    "date": "2026-12-04T17:09:23+00:00"
+    "title": "Stocks making the biggest moves Friday: CoreWeave, Arm, Nvidia & more",
+    "date": "2026-12-04T17:13:44+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Friday: CoreWeave, Arm, Nvidia & more",
-    "date": "2026-12-04T17:08:07+00:00"
+    "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
+    "date": "2026-12-04T17:09:23+00:00"
    },
    {
     "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Four officers injured in Texas shooting in suburbs north of Houston",
+    "date": "2026-12-04T17:05:30+00:00"
+   },
+   {
     "title": "UConn retreats on race-focused dorms under federal deal with major strings attached",
     "date": "2026-12-04T16:58:25+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "New details released about upcoming 'Harry Potter' TV series and the schedule indicates key planning strategy",
     "date": "2026-12-04T15:14:29+00:00"
-   },
-   {
-    "title": "Taylor Swift pregnancy rumors take off as suburban moms spot major clue at Chiefs-Rams game",
-    "date": "2026-12-04T15:12:31+00:00"
    }
   ]
  }
