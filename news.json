@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T15:06:38.834026+00:00",
+ "updated": "2026-12-04T15:11:38.890887+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+    "date": "2026-12-04T15:11:15+00:00"
+   },
+   {
+    "title": "S&P 500 falls after Nvidia shares drop, report of lackluster growth at OpenAI: Live updates",
+    "date": "2026-12-04T15:11:06+00:00"
+   },
+   {
+    "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+    "date": "2026-12-04T15:10:47+00:00"
+   },
+   {
     "title": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
     "date": "2026-12-04T15:02:30+00:00"
    },
    {
     "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
     "date": "2026-12-04T14:55:02+00:00"
-   },
-   {
-    "title": "S&P 500 falls after Nvidia shares drop, report of lackluster growth at OpenAI: Live updates",
-    "date": "2026-12-04T14:46:42+00:00"
-   },
-   {
-    "title": "Jobs market hits the brakes with 6,000 drop in November, clouding the picture for the Fed",
-    "date": "2026-12-04T14:39:57+00:00"
    },
    {
     "title": "Stocks making the biggest moves early Friday: CoreWeave, Arm, Nvidia & more",
@@ -145,13 +149,17 @@
    {
     "title": "SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say: Reuters",
     "date": "2026-12-04T13:53:11+00:00"
-   },
-   {
-    "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
-    "date": "2026-12-04T13:45:39+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "'Harry Potter' director calls JK Rowling's legacy 'slightly tainted' from speaking out on trans issues",
+    "date": "2026-12-04T15:00:55+00:00"
+   },
+   {
+    "title": "Willie Nelson warned his band ‘if you’re wired, you’re fired’ over cocaine use: book",
+    "date": "2026-12-04T15:00:32+00:00"
+   },
    {
     "title": "John Wayne’s son eyes welcoming new home for iconic statue after California Dems strip airport honor",
     "date": "2026-12-04T14:54:59+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "WATCH: Coast Guard fires on Colombian drug smugglers’ boat, seizes 7 million lethal doses of cocaine",
     "date": "2026-12-04T13:00:26+00:00"
-   },
-   {
-    "title": "You don't want to wait until it's too late. Learn from Warren Buffett's will",
-    "date": "2026-12-04T13:00:23+00:00"
-   },
-   {
-    "title": "Antisemitism concerns spark increased security measures for Jewish institutions ahead of Hanukkah",
-    "date": "2026-12-04T13:00:01+00:00"
    }
   ]
  }
