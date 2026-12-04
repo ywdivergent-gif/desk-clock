@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:06:50.120380+00:00",
+ "updated": "2026-12-04T20:11:49.918741+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Warren Buffett said buying his home was one of his best investments—but not because of how much money it made him",
+    "date": "2026-12-04T20:11:40+00:00"
+   },
+   {
+    "title": "Nvidia, Micron and Broadcom are driving S&P 500 profits. What could go wrong?",
+    "date": "2026-12-04T20:07:45+00:00"
+   },
+   {
     "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
     "date": "2026-12-04T20:00:01+00:00"
    },
@@ -141,17 +149,13 @@
    {
     "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
     "date": "2026-12-04T18:58:12+00:00"
-   },
-   {
-    "title": "Bitcoin faces a race against time to prepare for quantum threat",
-    "date": "2026-12-04T18:42:58+00:00"
-   },
-   {
-    "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-    "date": "2026-12-04T18:25:37+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "ELI STEELE: Our film 'White Guilt' tells the full Black story the Smithsonian ignored",
+    "date": "2026-12-04T20:04:40+00:00"
+   },
    {
     "title": "BetMGM Bonus Code FOXNEWS Unlocks $1500 in First Bet Cover for Texas Tech vs Utah in the Big 12 Championship",
     "date": "2026-12-04T19:49:22+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "MLB could reportedly target Latin players for salary cap support",
     "date": "2026-12-04T18:50:36+00:00"
-   },
-   {
-    "title": "Jet flies low over Havana in 'provocation' denounced by Cuban government",
-    "date": "2026-12-04T18:47:43+00:00"
    }
   ]
  }
