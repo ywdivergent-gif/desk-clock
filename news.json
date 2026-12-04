@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T13:06:38.766835+00:00",
+ "updated": "2026-12-04T13:11:38.800787+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "date": "2026-12-04T13:11:14+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves premarket: CoreWeave, Arm, Nvidia & more",
-    "date": "2026-12-04T13:03:45+00:00"
+    "date": "2026-12-04T13:08:08+00:00"
    },
    {
     "title": "Why this venture capitalist is betting on a token for U.S. home prices",
@@ -145,13 +149,25 @@
    {
     "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
     "date": "2026-12-04T10:35:14+00:00"
-   },
-   {
-    "title": "AI, quantum computing and encryption security explained",
-    "date": "2026-12-04T07:19:31+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Tired of 'slop bowls'? Lunch spots are branching out to win you back",
+    "date": "2026-12-04T13:00:41+00:00"
+   },
+   {
+    "title": "WATCH: Coast Guard fires on Colombian drug smugglers’ boat, seizes 7 million lethal doses of cocaine",
+    "date": "2026-12-04T13:00:26+00:00"
+   },
+   {
+    "title": "You don't want to wait until it's too late. Learn from Warren Buffett's will",
+    "date": "2026-12-04T13:00:23+00:00"
+   },
+   {
+    "title": "Antisemitism concerns spark increased security measures for Jewish institutions ahead of Hanukkah",
+    "date": "2026-12-04T13:00:01+00:00"
+   },
    {
     "title": "Sarah Spain said ESPN was wrong to pass on her women’s sports show, so how’s it doing at iHeart?",
     "date": "2026-12-04T12:51:31+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "JFK assassination was payback, mob boss’s nephew behind Travolta film claims: ‘We on the inside kind of knew’",
     "date": "2026-12-04T12:00:52+00:00"
-   },
-   {
-    "title": "Killing in AOC’s ‘red-light' district: Furious locals accuse Dem leaders of turning blind eye to crime",
-    "date": "2026-12-04T12:00:34+00:00"
-   },
-   {
-    "title": "Dietary supplement may have unexpected brain health benefit, new research suggests",
-    "date": "2026-12-04T12:00:28+00:00"
-   },
-   {
-    "title": "Democrats are about to make the very same mistake Republicans just made",
-    "date": "2026-12-04T11:50:00+00:00"
-   },
-   {
-    "title": "Washington girl, female Olympian react to judge's ruling to block state's measure to protect girls' sports",
-    "date": "2026-12-04T11:47:30+00:00"
    }
   ]
  }
