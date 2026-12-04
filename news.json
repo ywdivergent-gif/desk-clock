@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T17:01:49.765090+00:00",
+ "updated": "2026-12-04T17:06:50.070798+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-04T16:09:37+00:00"
    },
    {
-    "title": "המחבלים תועדו עשרות מטרים מהגבול: \"צה\"ל מנע פיגוע גדול\"",
+    "title": "המחבלים תועדו עשרות מטרים מהגבול, המסוק שנפגע קלות - של מפקד הטייסת",
     "date": "2026-12-04T15:39:55+00:00"
    },
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
+    "date": "2026-12-04T17:05:58+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Friday: CoreWeave, Arm, Nvidia & more",
-    "date": "2026-12-04T16:58:34+00:00"
+    "date": "2026-12-04T17:03:43+00:00"
    },
    {
     "title": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
@@ -117,10 +121,6 @@
    {
     "title": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
     "date": "2026-12-04T16:50:00+00:00"
-   },
-   {
-    "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
-    "date": "2026-12-04T16:40:25+00:00"
    },
    {
     "title": "Forget digital gold: AI encryption risks may make bullion the only true safe haven",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "UConn retreats on race-focused dorms under federal deal with major strings attached",
+    "date": "2026-12-04T16:58:25+00:00"
+   },
    {
     "title": "President Donald Trump weighs in on MLB lockout: ‘We’re going to have to let them fight’",
     "date": "2026-12-04T16:46:18+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Taylor Swift pregnancy rumors take off as suburban moms spot major clue at Chiefs-Rams game",
     "date": "2026-12-04T15:12:31+00:00"
-   },
-   {
-    "title": "'Harry Potter' director calls JK Rowling's legacy 'slightly tainted' from speaking out on trans issues",
-    "date": "2026-12-04T15:00:55+00:00"
    }
   ]
  }
