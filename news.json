@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:11:56.672630+00:00",
+ "updated": "2026-12-04T22:16:56.917835+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nvidia says quarterly earnings filing will be delayed",
-    "date": "2026-12-04T22:08:40+00:00"
+    "date": "2026-12-04T22:14:05+00:00"
    },
    {
     "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Weekly alcohol drink count could impact your lifespan in unexpected way, data shows",
+    "date": "2026-12-04T22:08:47+00:00"
+   },
+   {
+    "title": "Lego gift ideas for families, kids, collectors and longtime fans",
+    "date": "2026-12-04T22:08:26+00:00"
+   },
+   {
     "title": "Josh Hart apologizes to wife, all Black women for a joke about marrying Black women",
     "date": "2026-12-04T21:55:39+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Ohio State had a chance to play Alabama, but Buckeyes are opting-out of their postseason bowl game",
     "date": "2026-12-04T21:16:24+00:00"
-   },
-   {
-    "title": "Waitress sparks fierce tipping debate after revealing how a $0 tab actually costs her money",
-    "date": "2026-12-04T21:08:21+00:00"
-   },
-   {
-    "title": "Seattle business owner blasts mayor's encampment pause amid concerns over transgender residents' trauma",
-    "date": "2026-12-04T21:06:41+00:00"
    }
   ]
  }
