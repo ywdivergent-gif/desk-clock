@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T18:31:49.707381+00:00",
+ "updated": "2026-12-04T18:36:49.709644+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
+    "date": "2026-12-04T18:34:42+00:00"
+   },
+   {
+    "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
+    "date": "2026-12-04T18:32:44+00:00"
+   },
+   {
     "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
     "date": "2026-12-04T18:29:27+00:00"
    },
@@ -127,16 +135,8 @@
     "date": "2026-12-04T17:53:54+00:00"
    },
    {
-    "title": "S&P 500 falls 1%, Nasdaq slides nearly 2% as investors move out of Nvidia and other AI stocks: Live updates",
-    "date": "2026-12-04T17:51:34+00:00"
-   },
-   {
     "title": "How cryptography guards what matters most: Visualization",
     "date": "2026-12-04T17:38:35+00:00"
-   },
-   {
-    "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
-    "date": "2026-12-04T17:36:40+00:00"
    },
    {
     "title": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
