@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T06:11:29.729909+00:00",
+ "updated": "2026-12-04T06:16:29.532511+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq futures drop 2.5% as traders await big November jobs report: Live updates",
+    "date": "2026-12-04T06:14:33+00:00"
+   },
+   {
     "title": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
     "date": "2026-12-04T06:03:37+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
     "date": "2026-12-04T05:17:33+00:00"
-   },
-   {
-    "title": "S&P 500 futures are flat as traders await big November jobs report: Live updates",
-    "date": "2026-12-04T04:59:16+00:00"
    },
    {
     "title": "Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says",
