@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T20:51:49.991839+00:00",
+ "updated": "2026-12-04T20:56:50.186826+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "סודות הבית הלבן שדלפו - והנקמה: היועץ שהפך ליריב המושבע יישלח לכלא",
+    "date": "2026-12-04T20:49:48+00:00"
+   },
    {
     "title": "\"השאלות הקשות ביותר שיש\": טראמפ קיבל טעימה ממה שצפוי לו בקונגרס",
     "date": "2026-12-04T20:36:53+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ששת המורדים בבנט קבעו: איתן גינזבורג נבחר ליו\"ר הסיעה הזמני",
     "date": "2026-12-04T15:25:24+00:00"
-   },
-   {
-    "title": "כשהאמון אינו חלק מהמשוואה",
-    "date": "2026-12-04T15:12:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Bitcoin faces a race against time to prepare for quantum threat",
+    "date": "2026-12-04T20:52:17+00:00"
+   },
+   {
     "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
     "date": "2026-12-04T20:51:32+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
     "date": "2026-12-04T19:46:31+00:00"
-   },
-   {
-    "title": "Potential government shutdown could derail holiday travel",
-    "date": "2026-12-04T19:44:58+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Terrifying ‘ghost’ drone strikes changing the face of war in Africa",
+    "date": "2026-12-04T20:46:28+00:00"
+   },
    {
     "title": "FanDuel Promo Code: Bet $5, Get $200 Over the Conference Championship Weekend and Beyond",
     "date": "2026-12-04T20:44:30+00:00"
@@ -181,7 +185,7 @@
     "date": "2026-12-04T20:19:30+00:00"
    },
    {
-    "title": "Rubio's longtime 'trusted' adviser to exit top role at State Department: report",
+    "title": "Rubio's longtime 'trusted' advisor to exit top role at State Department: report",
     "date": "2026-12-04T20:16:53+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "BetMGM Bonus Code FOXNEWS Unlocks $1500 in First Bet Cover for Texas Tech vs Utah in the Big 12 Championship",
     "date": "2026-12-04T19:49:22+00:00"
-   },
-   {
-    "title": "Betr Promo Code FOXNEWS: Get $200 Plus 4x Free Picks for Texas Tech vs Utah, Any Other Conference Championship",
-    "date": "2026-12-04T19:37:52+00:00"
    }
   ]
  }
