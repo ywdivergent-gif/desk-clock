@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:41:50.198315+00:00",
+ "updated": "2026-12-04T20:46:49.809289+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+    "date": "2026-12-04T20:45:30+00:00"
+   },
+   {
+    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
+    "date": "2026-12-04T20:44:17+00:00"
+   },
+   {
     "title": "10-year Treasury yield slides after unexpected November decline in jobs",
     "date": "2026-12-04T20:28:01+00:00"
    },
    {
     "title": "S&P 500 falls almost 2%, Nasdaq slides nearly 3% as investors move out of Nvidia and other AI stocks: Live updates",
     "date": "2026-12-04T20:26:41+00:00"
-   },
-   {
-    "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-    "date": "2026-12-04T20:23:25+00:00"
    },
    {
     "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
@@ -145,13 +149,17 @@
    {
     "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
     "date": "2026-12-04T19:28:52+00:00"
-   },
-   {
-    "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
-    "date": "2026-12-04T19:08:18+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "BetMGM Bonus Code FOXNEWS: Get $1500 in First Bet Cover for Your Choice of Conference Championship Game This W",
+    "date": "2026-12-04T20:37:54+00:00"
+   },
+   {
+    "title": "Former Sen Ben Sasse shares candid update after brutal pancreatic cancer radiation",
+    "date": "2026-12-04T20:35:52+00:00"
+   },
    {
     "title": "Private equity wants to poach kids as young as kindergarten for voucher-funded sports academies",
     "date": "2026-12-04T20:33:21+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash Ahead of Texas Tech vs Utah - Big 12 Championsh",
     "date": "2026-12-04T19:31:56+00:00"
-   },
-   {
-    "title": "Supreme Court denies Nidal Hasan's bid to stay execution",
-    "date": "2026-12-04T19:31:54+00:00"
-   },
-   {
-    "title": "WHAT DO YOU THINK? The true cost of immigrant welfare",
-    "date": "2026-12-04T19:24:47+00:00"
    }
   ]
  }
