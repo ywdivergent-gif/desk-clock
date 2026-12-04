@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:36:57.735569+00:00",
+ "updated": "2026-12-04T22:41:56.836916+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Fenway Sports Group reportedly made an unsolicited bid to buy the Boston Bruins and TD Garden",
+    "date": "2026-12-04T22:35:03+00:00"
+   },
+   {
     "title": "BetMGM Bonus Code FOXNEWS Unlocks $1500 in First Bet Cover for Texas Tech vs Utah in the Big 12 Championship",
     "date": "2026-12-04T22:28:06+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Female athletes ask Washington Supreme Court to restore voter-approved girls school sports measure",
     "date": "2026-12-04T21:25:08+00:00"
-   },
-   {
-    "title": "Wrestling matches and 'Lion King' moments take center stage in Trump nominee's confirmation fight",
-    "date": "2026-12-04T21:21:23+00:00"
    }
   ]
  }
