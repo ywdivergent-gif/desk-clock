@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T20:46:49.809289+00:00",
+ "updated": "2026-12-04T20:51:49.991839+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
+    "date": "2026-12-04T20:51:32+00:00"
+   },
+   {
+    "title": "S&P 500 falls 1.5%, Nasdaq slides 2.5% as investors move out of Nvidia and other AI stocks: Live updates",
+    "date": "2026-12-04T20:49:06+00:00"
+   },
+   {
     "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
     "date": "2026-12-04T20:45:30+00:00"
    },
@@ -113,10 +121,6 @@
    {
     "title": "10-year Treasury yield slides after unexpected November decline in jobs",
     "date": "2026-12-04T20:28:01+00:00"
-   },
-   {
-    "title": "S&P 500 falls almost 2%, Nasdaq slides nearly 3% as investors move out of Nvidia and other AI stocks: Live updates",
-    "date": "2026-12-04T20:26:41+00:00"
    },
    {
     "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
@@ -145,13 +149,13 @@
    {
     "title": "Potential government shutdown could derail holiday travel",
     "date": "2026-12-04T19:44:58+00:00"
-   },
-   {
-    "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-    "date": "2026-12-04T19:28:52+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "FanDuel Promo Code: Bet $5, Get $200 Over the Conference Championship Weekend and Beyond",
+    "date": "2026-12-04T20:44:30+00:00"
+   },
    {
     "title": "BetMGM Bonus Code FOXNEWS: Get $1500 in First Bet Cover for Your Choice of Conference Championship Game This W",
     "date": "2026-12-04T20:37:54+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Betr Promo Code FOXNEWS: Get $200 Plus 4x Free Picks for Texas Tech vs Utah, Any Other Conference Championship",
     "date": "2026-12-04T19:37:52+00:00"
-   },
-   {
-    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash Ahead of Texas Tech vs Utah - Big 12 Championsh",
-    "date": "2026-12-04T19:31:56+00:00"
    }
   ]
  }
