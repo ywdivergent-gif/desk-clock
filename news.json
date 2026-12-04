@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T03:21:19.453138+00:00",
+ "updated": "2026-12-04T03:26:18.089586+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Jensen Huang tells Congress 'I don't remember' as senators question him on alleged Chinese spy ties",
+    "date": "2026-12-04T03:15:28+00:00"
+   },
+   {
     "title": "China’s space weapon test raises stakes for a Taiwan crisis, former US arms control official warns",
     "date": "2026-12-04T02:41:25+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "China targets humanoid-robot romance with proposed 'one-click' emotional shutoff standard",
     "date": "2026-12-04T00:53:22+00:00"
-   },
-   {
-    "title": "Sen Tim Scott accuses Nvidia's Jensen Huang of not telling the ‘whole story’ after fiery hearing",
-    "date": "2026-12-04T00:52:12+00:00"
    }
   ]
  }
