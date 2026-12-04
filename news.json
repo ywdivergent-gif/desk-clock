@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-04T10:06:39.075545+00:00",
+ "updated": "2026-12-04T10:11:38.608352+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "צעדי צה\"ל נגד הטרור היהודי, והאזהרה: \"מסיטים כוחות שאמורים להילחם בטרור\"",
+    "date": "2026-12-04T10:05:22+00:00"
+   },
    {
     "title": "שלג ראשון בחרמון - ו\"נקודות אדומות\" על המכ\"ם בגוש דן",
     "date": "2026-12-04T09:29:19+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "לא על היהדות הזאת שמרנו בגלות",
     "date": "2026-12-04T04:22:00+00:00"
-   },
-   {
-    "title": "האיש שמטיל אימה על תושבי הרצליה: \"אירוע שצריך לטפל בו ברמת המדינה\"",
-    "date": "2026-12-04T04:00:00+00:00"
    }
   ],
   "ynetnews": [
@@ -107,12 +107,16 @@
     "date": "2026-12-04T10:02:26+00:00"
    },
    {
-    "title": "Neocloud stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
-    "date": "2026-12-04T09:32:06+00:00"
+    "title": "Treasury yields move lower as investors await jobs data",
+    "date": "2026-12-04T09:51:03+00:00"
    },
    {
     "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
     "date": "2026-12-04T09:07:43+00:00"
+   },
+   {
+    "title": "AI, quantum computing and encryption security explained",
+    "date": "2026-12-04T07:19:31+00:00"
    },
    {
     "title": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
@@ -145,13 +149,25 @@
    {
     "title": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
     "date": "2026-12-04T02:48:30+00:00"
-   },
-   {
-    "title": "Jensen Huang testimony shows national security commitment, Nvidia says",
-    "date": "2026-12-04T01:57:58+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Explosive report sparks online uproar over data showing true cost of immigrant household welfare",
+    "date": "2026-12-04T10:00:51+00:00"
+   },
+   {
+    "title": "Helping parents build stable homes also helps them in another huge way",
+    "date": "2026-12-04T10:00:46+00:00"
+   },
+   {
+    "title": "I was at USAID and saw the horrible abuses. Congress has a simple fix",
+    "date": "2026-12-04T10:00:16+00:00"
+   },
+   {
+    "title": "Trump opens door to arming Syria as expert warns of repeating Taliban 'mistakes'",
+    "date": "2026-12-04T10:00:03+00:00"
+   },
    {
     "title": "Christmas is coming. Don’t make air travel a pawn in another partisan shutdown",
     "date": "2026-12-04T09:50:31+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "Jensen Huang tells Congress 'I don't remember' as senators question him on alleged Chinese spy ties",
     "date": "2026-12-04T03:15:28+00:00"
-   },
-   {
-    "title": "China’s space weapon test raises stakes for a Taiwan crisis, former US arms control official warns",
-    "date": "2026-12-04T02:41:25+00:00"
-   },
-   {
-    "title": "Amazon warns Mamdani-backed delivery bill threatens 5,000 NYC jobs as 180,000 New Yorkers voice opposition",
-    "date": "2026-12-04T02:37:13+00:00"
-   },
-   {
-    "title": "ICE arrests Canadian streamer who went viral for rafting through LA floodwaters",
-    "date": "2026-12-04T02:05:45+00:00"
-   },
-   {
-    "title": "Von Miller still has 'some gas left in the tank' after joining Giants from rival Cowboys",
-    "date": "2026-12-04T01:52:04+00:00"
    }
   ]
  }
