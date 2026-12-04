@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:51:18.370528+00:00",
+ "updated": "2026-12-04T02:56:18.641836+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "China’s space weapon test raises stakes for a Taiwan crisis, former US arms control official warns",
+    "date": "2026-12-04T02:41:25+00:00"
+   },
+   {
     "title": "Amazon warns Mamdani-backed delivery bill threatens 5,000 NYC jobs as 180,000 New Yorkers voice opposition",
     "date": "2026-12-04T02:37:13+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Sen Tim Scott accuses Nvidia's Jensen Huang of not telling the ‘whole story’ after fiery hearing",
     "date": "2026-12-04T00:52:12+00:00"
-   },
-   {
-    "title": "'Hawaii Five-O' star Chi McBride dead at 66",
-    "date": "2026-12-04T00:48:22+00:00"
    }
   ]
  }
