@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T08:22:04.401497+00:00",
+ "updated": "2026-12-05T08:27:04.613952+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. F-16 pilot in good condition after fighter downed near Iran, U.S. military says",
+    "date": "2026-12-05T08:21:56+00:00"
+   },
+   {
+    "title": "Trump names Michael Waltz as White House press secretary",
+    "date": "2026-12-05T06:23:33+00:00"
+   },
+   {
     "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
     "date": "2026-12-05T06:00:01+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "10-year Treasury yield slides after unexpected November decline in jobs",
     "date": "2026-12-04T21:11:46+00:00"
-   },
-   {
-    "title": "Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead",
-    "date": "2026-12-04T21:09:31+00:00"
-   },
-   {
-    "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
-    "date": "2026-12-04T21:05:59+00:00"
    }
   ],
   "fox": [
