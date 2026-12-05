@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T01:21:56.750025+00:00",
+ "updated": "2026-12-05T01:26:57.269324+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Huang transcript shows Nvidia CEO unaware of key company details: Live updates",
-    "date": "2026-12-05T01:21:45+00:00"
+    "date": "2026-12-05T01:26:26+00:00"
    },
    {
     "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "U.S. F-16 fighter jet goes down near the Strait of Hormuz, pilot rescued by drone boat",
+    "date": "2026-12-05T01:18:40+00:00"
+   },
+   {
     "title": "Liberal media turns on Ossoff as his refusal to vote for Senate leadership irks left, fuels 2028 uncertainty",
     "date": "2026-12-05T01:11:01+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ella Langley's dramatic hair transformation has fans raving she's 'still a knock out'",
     "date": "2026-12-04T23:00:59+00:00"
-   },
-   {
-    "title": "Museum mocked for lamenting that Greek, Roman art’s idealized face shapes were used to promote 'racist' ideals",
-    "date": "2026-12-04T22:54:11+00:00"
    }
   ]
  }
