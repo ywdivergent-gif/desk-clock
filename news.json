@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:42:19.469794+00:00",
+ "updated": "2026-12-05T19:47:19.453350+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+    "date": "2026-12-05T19:45:10+00:00"
+   },
+   {
     "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
     "date": "2026-12-05T17:47:58+00:00"
    },
@@ -145,16 +149,16 @@
    {
     "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
     "date": "2026-12-05T13:52:30+00:00"
-   },
-   {
-    "title": "State Department's new passport agencies — its first in over a decade — may save money for last-minute travelers",
-    "date": "2026-12-05T13:35:01+00:00"
    }
   ],
   "fox": [
    {
     "title": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
     "date": "2026-12-07T10:00:38+00:00"
+   },
+   {
+    "title": "RFK Jr announces plans to update school lunch standards, says new rules will 'revolutionize' how kids eat",
+    "date": "2026-12-05T19:36:18+00:00"
    },
    {
     "title": "Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown",
@@ -195,10 +199,6 @@
    {
     "title": "Trump fires back at James Carville over profanity-laced podcast attack, resignation prediction",
     "date": "2026-12-05T17:32:29+00:00"
-   },
-   {
-    "title": "Boise State Head Coach says \"no doubt\" they'll be in the College Football Playoff",
-    "date": "2026-12-05T17:26:56+00:00"
    }
   ]
  }
