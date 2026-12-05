@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:02:11.997994+00:00",
+ "updated": "2026-12-05T14:07:12.657161+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Trump names Michael Waltz as White House press secretary",
+    "date": "2026-12-05T14:05:32+00:00"
+   },
+   {
+    "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
+    "date": "2026-12-05T13:54:33+00:00"
+   },
+   {
     "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
     "date": "2026-12-05T13:52:30+00:00"
    },
@@ -131,10 +139,6 @@
     "date": "2026-12-05T12:15:49+00:00"
    },
    {
-    "title": "Trump names Michael Waltz as White House press secretary",
-    "date": "2026-12-05T12:01:15+00:00"
-   },
-   {
     "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
     "date": "2026-12-05T12:00:01+00:00"
    },
@@ -144,10 +148,6 @@
    },
    {
     "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-    "date": "2026-12-05T06:00:01+00:00"
-   },
-   {
-    "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
     "date": "2026-12-05T06:00:01+00:00"
    }
   ],
