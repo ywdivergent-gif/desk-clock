@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-05T16:32:19.813203+00:00",
+ "updated": "2026-12-05T16:37:19.446310+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "צה\"ל: חגורות נפץ אותרו על גופות המחבלים בסוריה",
+    "date": "2026-12-05T16:26:42+00:00"
+   },
    {
     "title": "רבני דגל התורה ייפגשו ל\"סגירות אחרונות\" - ובוחנים לדרוש שינויים",
     "date": "2026-12-05T16:11:09+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בין עריפת ראשים לגז חנקן: כך מוציאים להורג בעולם - ומה צפוי בישראל",
     "date": "2026-12-05T12:39:02+00:00"
-   },
-   {
-    "title": "כשח\"כ בוחר למרוד: משישיית \"ביחד\" שהדהימה את נפתלי בנט - ועד משה דיין",
-    "date": "2026-12-05T12:00:07+00:00"
    }
   ],
   "ynetnews": [
@@ -157,6 +157,10 @@
     "date": "2026-12-07T10:00:38+00:00"
    },
    {
+    "title": "Test your pop culture: From Hollywood to the Heartland",
+    "date": "2026-12-05T16:30:11+00:00"
+   },
+   {
     "title": "Deadly attack on Canadian-operated gold mine in Pakistan leaves dozens held hostage",
     "date": "2026-12-05T16:18:46+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Suspected drunken driver in elf outfit hops curb leaving Christmas stroll before giving police unusual excuse",
     "date": "2026-12-05T14:00:05+00:00"
-   },
-   {
-    "title": "UMass basketball coach put on leave over profane rant, but if those kid's can't handle this, we're cooked",
-    "date": "2026-12-05T13:50:36+00:00"
    }
   ]
  }
