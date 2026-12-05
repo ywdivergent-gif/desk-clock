@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:42:12.259164+00:00",
+ "updated": "2026-12-05T14:47:12.259540+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+    "date": "2026-12-05T14:45:08+00:00"
+   },
+   {
     "title": "Saudi Arabia says it destroyed ballistic missile launched by Iran-backed Houthis towards Riyadh region",
     "date": "2026-12-05T14:09:31+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
     "date": "2026-12-05T13:06:29+00:00"
-   },
-   {
-    "title": "AI is changing the labor market — even if it’s not killing jobs",
-    "date": "2026-12-05T13:00:01+00:00"
    }
   ],
   "fox": [
