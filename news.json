@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:52:11.981580+00:00",
+ "updated": "2026-12-05T13:57:12.567590+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia CEO Huang told House lawmakers he couldn’t recall key details about Megaspeed, closed-hearing transcripts show",
+    "date": "2026-12-05T13:52:30+00:00"
+   },
+   {
     "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
     "date": "2026-12-05T13:40:53+00:00"
    },
@@ -113,6 +117,10 @@
    {
     "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
     "date": "2026-12-05T13:21:15+00:00"
+   },
+   {
+    "title": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
+    "date": "2026-12-05T13:06:29+00:00"
    },
    {
     "title": "AI is changing the labor market — even if it’s not killing jobs",
@@ -141,14 +149,6 @@
    {
     "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
     "date": "2026-12-05T06:00:01+00:00"
-   },
-   {
-    "title": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted",
-    "date": "2026-12-05T03:02:33+00:00"
-   },
-   {
-    "title": "TSMC adds $100 billion to Arizona chipmaking buildout ahead of Trump speech",
-    "date": "2026-12-04T22:03:36+00:00"
    }
   ],
   "fox": [
