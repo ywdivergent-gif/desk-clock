@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:26:56.748209+00:00",
+ "updated": "2026-12-05T00:31:57.219165+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Jensen Huang testimony live updates: Nvidia CEO's House transcript released",
-    "date": "2026-12-05T00:24:38+00:00"
+    "date": "2026-12-05T00:29:25+00:00"
    },
    {
     "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "China-linked hackers likely behind AI-driven breaches of CIA, FBI, and USDA networks: report",
+    "date": "2026-12-05T00:23:40+00:00"
+   },
+   {
     "title": "Chris Hemsworth shields female reporter as red carpet crasher rushes him at ‘Avengers’ event",
     "date": "2026-12-05T00:15:42+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Nayib Bukele says Salvadoran troops, Haitian forces stormed coastal gang stronghold in sea raid",
     "date": "2026-12-04T22:42:20+00:00"
-   },
-   {
-    "title": "26 festive Christmas tree toppers to buy before they sell out: stars, angels, bows and more",
-    "date": "2026-12-04T22:42:04+00:00"
    }
   ]
  }
