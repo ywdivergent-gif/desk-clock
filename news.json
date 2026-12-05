@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-05T14:47:12.259540+00:00",
+ "updated": "2026-12-05T14:52:19.745891+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הביטקוין ממשיך לצלול: צנח מתחת ל-43 אלף דולר",
+    "date": "2026-12-05T14:48:50+00:00"
+   },
    {
     "title": "מתקפה על מכרה זהב ונחושת בפקיסטן: הרוגים ועשרות בני ערובה, בהם זרים",
     "date": "2026-12-05T14:04:58+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בדרך לתפנית ביחסים? הממשלה החדשה בשבדיה - ושרת החוץ שהתנדבה בצה\"ל",
     "date": "2026-12-05T09:12:15+00:00"
-   },
-   {
-    "title": "175 מ\"מ גשם בניצן, 125 מ\"מ באשקלון: סיכום ביניים - המכ\"ם והמערכת שבדרך",
-    "date": "2026-12-05T08:45:13+00:00"
    }
   ],
   "ynetnews": [
@@ -107,6 +107,10 @@
     "date": "2026-12-05T14:45:08+00:00"
    },
    {
+    "title": "How new student loan limits could upend a growing healthcare profession",
+    "date": "2026-12-05T14:30:01+00:00"
+   },
+   {
     "title": "Saudi Arabia says it destroyed ballistic missile launched by Iran-backed Houthis towards Riyadh region",
     "date": "2026-12-05T14:09:31+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
     "date": "2026-12-05T13:21:15+00:00"
-   },
-   {
-    "title": "I bought an abandoned house for $12,000 in rural Japan: I ‘found a place and a feeling I didn’t want to leave’",
-    "date": "2026-12-05T13:06:29+00:00"
    }
   ],
   "fox": [
