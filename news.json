@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T05:32:04.474006+00:00",
+ "updated": "2026-12-05T05:37:04.560324+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Utah keeps undefeated season alive with jaw-dropping comeback win in Big 12 championship game",
+    "date": "2026-12-05T05:30:03+00:00"
+   },
+   {
     "title": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
     "date": "2026-12-05T04:36:38+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "China-linked hackers likely behind AI-driven breaches of CIA, FBI and USDA networks: report",
     "date": "2026-12-05T00:23:40+00:00"
-   },
-   {
-    "title": "Chris Hemsworth shields female reporter as red carpet crasher rushes him at ‘Avengers’ event",
-    "date": "2026-12-05T00:15:42+00:00"
    }
   ]
  }
