@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:22:11.933966+00:00",
+ "updated": "2026-12-05T13:27:12.054029+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+    "date": "2026-12-05T13:21:15+00:00"
+   },
+   {
     "title": "AI is changing the labor market — even if it’s not killing jobs",
     "date": "2026-12-05T13:00:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
     "date": "2026-12-04T21:25:21+00:00"
-   },
-   {
-    "title": "Business leaders warn AI boom could be leaving Black Americans behind",
-    "date": "2026-12-04T21:24:04+00:00"
    }
   ],
   "fox": [
