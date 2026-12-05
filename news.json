@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:22:12.540473+00:00",
+ "updated": "2026-12-05T12:27:11.912859+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+    "date": "2026-12-05T12:15:49+00:00"
+   },
+   {
     "title": "Trump names Michael Waltz as White House press secretary",
     "date": "2026-12-05T12:01:15+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Business leaders warn AI boom could be leaving Black Americans behind",
     "date": "2026-12-04T21:24:04+00:00"
-   },
-   {
-    "title": "10-year Treasury yield slides after unexpected November decline in jobs",
-    "date": "2026-12-04T21:11:46+00:00"
    }
   ],
   "fox": [
