@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-05T22:02:29.541255+00:00",
+ "updated": "2026-12-05T22:07:29.931492+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ותודה  לציבור הערבי",
+    "date": "2026-12-05T22:04:00+00:00"
+   },
+   {
+    "title": "האג פינת עזה",
+    "date": "2026-12-05T22:04:00+00:00"
+   },
+   {
+    "title": "יהודה ושומרון תחילה",
+    "date": "2026-12-05T22:04:00+00:00"
+   },
+   {
+    "title": "רבותיי, מדובר בקריסת מערכות",
+    "date": "2026-12-05T22:03:00+00:00"
+   },
    {
     "title": "פרסום ראשון: לירן אבישר בן חורין תהיה שרת האוצר",
     "date": "2026-12-05T21:58:29+00:00"
@@ -33,22 +49,6 @@
    {
     "title": "\"נמנע פיגוע גדול\": חגורות נפץ אותרו על גופות המחבלים בסוריה | תיעוד החיסול",
     "date": "2026-12-05T17:45:20+00:00"
-   },
-   {
-    "title": "בנט שובר שתיקה: \"אנחנו צועדים לממשלה איומה ונוראה\"",
-    "date": "2026-12-05T17:37:03+00:00"
-   },
-   {
-    "title": "פתיחת העונה הגשומה ביותר זה 35 שנה, וזו רק ההתחלה: \"הגל המשמעותי יותר - ממחר\"",
-    "date": "2026-12-05T17:09:13+00:00"
-   },
-   {
-    "title": "חשד: גננת תקפה ילד בן 4 עם צרכים מיוחדים בחריש",
-    "date": "2026-12-05T15:59:48+00:00"
-   },
-   {
-    "title": "דיונים אינטנסיביים אצל איזנקוט: שוקל להכריז \"עלה בידי\" היום או מחר - לפני תום המנדט",
-    "date": "2026-12-05T15:51:39+00:00"
    }
   ],
   "ynetnews": [
@@ -157,6 +157,14 @@
     "date": "2026-12-07T10:00:38+00:00"
    },
    {
+    "title": "Built from Scratch: How a shared parking garage and a pair of gloves turned into a nationwide apparel brand",
+    "date": "2026-12-05T21:55:46+00:00"
+   },
+   {
+    "title": "Wake Forest wins wacky ACC Championship Game as Miami's CFP aspirations hang in the balance",
+    "date": "2026-12-05T21:52:14+00:00"
+   },
+   {
     "title": "Eva Longoria shows off toned figure in bikini photos from Dominican Republic trip",
     "date": "2026-12-05T21:45:21+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Actress Justine Bateman calls Taylor Swift's Hollywood sexism claims 'utter bulls---'",
     "date": "2026-12-05T20:41:44+00:00"
-   },
-   {
-    "title": "Billie Holiday pardoned by President Donald Trump nearly 80 years after notorious hotel room drug raid",
-    "date": "2026-12-05T20:26:50+00:00"
-   },
-   {
-    "title": "Nancy Mace calls for impeachment as Washington GOP urges judge’s removal over girls’ sports ruling",
-    "date": "2026-12-05T20:24:58+00:00"
    }
   ]
  }
