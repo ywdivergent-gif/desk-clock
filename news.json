@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T19:52:19.884374+00:00",
+ "updated": "2026-12-05T19:57:19.667078+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-    "date": "2026-12-05T19:45:10+00:00"
+    "date": "2026-12-05T19:53:50+00:00"
    },
    {
     "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
@@ -157,6 +157,10 @@
     "date": "2026-12-07T10:00:38+00:00"
    },
    {
+    "title": "British spy chief warns of 'potentially catastrophic risks' with AI, calls for crisis hotlines with China",
+    "date": "2026-12-05T19:53:09+00:00"
+   },
+   {
     "title": "RFK Jr announces plans to update school lunch standards, says new rules will 'revolutionize' how kids eat",
     "date": "2026-12-05T19:36:18+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Relive some of the best conference championship games one last time before they're gone for good",
     "date": "2026-12-05T17:51:48+00:00"
-   },
-   {
-    "title": "Trump fires back at James Carville over profanity-laced podcast attack, resignation prediction",
-    "date": "2026-12-05T17:32:29+00:00"
    }
   ]
  }
