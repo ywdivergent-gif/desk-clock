@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-05T19:02:19.385857+00:00",
+ "updated": "2026-12-05T19:07:19.109045+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נתניהו במסע לחצים על החרדים, אשר והרבנים ייפגשו הערב",
+    "date": "2026-12-05T19:01:35+00:00"
+   },
    {
     "title": "מתקפה על מכרה זהב ונחושת בפקיסטן: הרוגים במבצע לחילוץ בני ערובה, בהם זרים",
     "date": "2026-12-05T18:31:19+00:00"
@@ -17,10 +21,6 @@
    {
     "title": "פתיחת העונה הגשומה ביותר זה 35 שנה, וזו רק ההתחלה: \"הגל המשמעותי יותר - ממחר\"",
     "date": "2026-12-05T17:09:13+00:00"
-   },
-   {
-    "title": "נתניהו במסע לחצים על החרדים, אשר והרבנים ייפגשו הערב",
-    "date": "2026-12-05T16:11:09+00:00"
    },
    {
     "title": "חשד: גננת תקפה ילד בן 4 עם צרכים מיוחדים בחריש",
@@ -161,6 +161,14 @@
     "date": "2026-12-05T19:00:42+00:00"
    },
    {
+    "title": "‘Hart to Hart’ star Stefanie Powers says sizzling ’80s chemistry with Robert Wagner was like a ‘tennis match’",
+    "date": "2026-12-05T19:00:17+00:00"
+   },
+   {
+    "title": "Heated debate over bathroom hygiene has experts warning about one common mistake",
+    "date": "2026-12-05T18:56:32+00:00"
+   },
+   {
     "title": "Arch Manning and the Longhorns enter championship week as underdogs with playoff hopes in jeopardy",
     "date": "2026-12-05T18:50:24+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Trader Joe's new $4.49 ravioli asks shoppers to boil dessert, drawing mixed reviews",
     "date": "2026-12-05T17:26:45+00:00"
-   },
-   {
-    "title": "You should never ignore these 7 hidden warning signs of identity theft",
-    "date": "2026-12-05T17:23:22+00:00"
-   },
-   {
-    "title": "Morgan Fairchild admits she ditched her real name after messy divorce at 23",
-    "date": "2026-12-05T17:14:59+00:00"
    }
   ]
  }
