@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T04:37:05.600119+00:00",
+ "updated": "2026-12-05T04:42:05.701136+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump taps UN Ambassador Mike Waltz for White House press secretary role",
+    "date": "2026-12-05T04:36:38+00:00"
+   },
+   {
     "title": "Brock Purdy does not travel with 49ers as wife is expecting their second child: reports",
     "date": "2026-12-05T02:37:44+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Chris Hemsworth shields female reporter as red carpet crasher rushes him at ‘Avengers’ event",
     "date": "2026-12-05T00:15:42+00:00"
-   },
-   {
-    "title": "EXCLUSIVE: Christian convert faces possible execution in Egypt as US lawmakers demand his freedom",
-    "date": "2026-12-05T00:11:55+00:00"
    }
   ]
  }
