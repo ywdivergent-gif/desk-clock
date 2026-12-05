@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-05T19:27:19.157804+00:00",
+ "updated": "2026-12-05T19:32:19.236129+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המחבל ממוצא פלסטיני הוצא להורג בידי כיתת יורים בארה\"ב",
+    "date": "2026-12-05T19:24:06+00:00"
+   },
    {
     "title": "נתניהו במסע לחצים על החרדים, הח\"כים מיהדות התורה בפגישה עם הרבנים",
     "date": "2026-12-05T19:01:35+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הביטקוין ממשיך לצלול: צנח מתחת ל-43 אלף דולר",
     "date": "2026-12-05T14:48:50+00:00"
-   },
-   {
-    "title": "המהומות בלבנון: מנהיג חיזבאללה הכריז על \"מערכה להגנת קיומנו\"",
-    "date": "2026-12-05T13:23:16+00:00"
    }
   ],
   "ynetnews": [
@@ -157,6 +157,10 @@
     "date": "2026-12-07T10:00:38+00:00"
    },
    {
+    "title": "Trump pumps brakes on 35,000 truckers who failed English checks in sweeping crackdown",
+    "date": "2026-12-05T19:21:02+00:00"
+   },
+   {
     "title": "Former ‘Family Feud’ host John O’Hurley says show’s crude humor went too far",
     "date": "2026-12-05T19:00:42+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Boise State Head Coach says \"no doubt\" they'll be in the College Football Playoff",
     "date": "2026-12-05T17:26:56+00:00"
-   },
-   {
-    "title": "Trader Joe's new $4.49 ravioli asks shoppers to boil dessert, drawing mixed reviews",
-    "date": "2026-12-05T17:26:45+00:00"
    }
   ]
  }
