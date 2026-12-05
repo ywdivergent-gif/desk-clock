@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:57:29.564468+00:00",
+ "updated": "2026-12-05T21:02:29.660645+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-05T19:24:06+00:00"
    },
    {
-    "title": "הח\"כים מיהדות התורה פוגשים את הרב לנדו, איזנקוט ביקר את לפיד לעדכונים",
+    "title": "הח\"כים מיהדות התורה נפגשו עם הרב לנדו, איזנקוט ביקר את לפיד לעדכונים",
     "date": "2026-12-05T19:01:35+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+    "date": "2026-12-05T21:00:50+00:00"
+   },
+   {
     "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
     "date": "2026-12-05T19:53:50+00:00"
    },
@@ -145,16 +149,16 @@
    {
     "title": "AI notetakers are spreading at work. The legal risks are growing",
     "date": "2026-12-05T14:00:01+00:00"
-   },
-   {
-    "title": "Buy these stocks before 2026 ends, Bank of America says",
-    "date": "2026-12-05T13:55:45+00:00"
    }
   ],
   "fox": [
    {
     "title": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
     "date": "2026-12-07T10:00:38+00:00"
+   },
+   {
+    "title": "Fairfield, Manhattan college basketball game devolves into chaos as nine players get ejected after brawl",
+    "date": "2026-12-05T20:44:54+00:00"
    },
    {
     "title": "Actress Justine Bateman calls Taylor Swift's Hollywood sexism claims 'utter bulls---'",
@@ -195,10 +199,6 @@
    {
     "title": "‘Hart to Hart’ star Stefanie Powers says sizzling ’80s chemistry with Robert Wagner was like a ‘tennis match’",
     "date": "2026-12-05T19:00:17+00:00"
-   },
-   {
-    "title": "Heated debate over bathroom hygiene has experts warning about one common mistake",
-    "date": "2026-12-05T18:56:32+00:00"
    }
   ]
  }
