@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T00:06:56.995677+00:00",
+ "updated": "2026-12-05T00:11:56.879195+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Jensen Huang testimony live updates: Nvidia CEO's House transcript released",
-    "date": "2026-12-05T00:03:02+00:00"
+    "date": "2026-12-05T00:11:15+00:00"
    },
    {
     "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "NBC accused of scrubbing reference to Christopher Columbus during broadcast of 'Frosty the Snowman'",
+    "date": "2026-12-05T00:00:48+00:00"
+   },
+   {
     "title": "ICE shooting leaves man in critical condition, triggers dual investigations in Texas",
     "date": "2026-12-04T23:41:46+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Weekly alcohol drink count could impact your lifespan in unexpected way, data shows",
     "date": "2026-12-04T22:08:47+00:00"
-   },
-   {
-    "title": "Lego gift ideas for families, kids, collectors and longtime fans",
-    "date": "2026-12-04T22:08:26+00:00"
    }
   ]
  }
