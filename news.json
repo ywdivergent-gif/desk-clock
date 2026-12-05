@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:06:57.000776+00:00",
+ "updated": "2026-12-05T02:11:56.578875+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Huang transcript shows Nvidia CEO unaware of key company details: Live updates",
-    "date": "2026-12-05T01:56:24+00:00"
+    "date": "2026-12-05T02:09:39+00:00"
    },
    {
     "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Bomb threat forces evacuation of New York City Jewish school just hours before Hanukkah",
+    "date": "2026-12-05T02:04:05+00:00"
+   },
+   {
     "title": "Russian allies demand repatriation of citizens recruited to military under false pretenses: report",
     "date": "2026-12-05T01:26:09+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "ICE shooting leaves man in critical condition, triggers dual investigations in Texas",
     "date": "2026-12-04T23:41:46+00:00"
-   },
-   {
-    "title": "Alabama reportedly seeks to skip SEC's top bowl games, school AD says it's inaccurate",
-    "date": "2026-12-04T23:30:50+00:00"
    }
   ]
  }
