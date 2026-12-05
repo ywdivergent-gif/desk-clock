@@ -1,17 +1,17 @@
 {
- "updated": "2026-12-05T22:17:29.868285+00:00",
+ "updated": "2026-12-05T22:22:29.538746+00:00",
  "feeds": {
   "ynet": [
-   {
-    "title": "ותודה  לציבור הערבי",
-    "date": "2026-12-05T22:04:00+00:00"
-   },
    {
     "title": "האג פינת עזה",
     "date": "2026-12-05T22:04:00+00:00"
    },
    {
     "title": "יהודה ושומרון תחילה",
+    "date": "2026-12-05T22:04:00+00:00"
+   },
+   {
+    "title": "ותודה  לציבור הערבי",
     "date": "2026-12-05T22:04:00+00:00"
    },
    {
@@ -157,6 +157,10 @@
     "date": "2026-12-07T10:00:38+00:00"
    },
    {
+    "title": "Crowds gather in Cincinnati to honor Fiona the hippopotamus after habitat safety changes",
+    "date": "2026-12-05T22:12:09+00:00"
+   },
+   {
     "title": "Built from Scratch: How a shared parking garage and a pair of gloves turned into a nationwide apparel brand",
     "date": "2026-12-05T21:55:46+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fairfield, Manhattan college basketball game devolves into chaos as nine players get ejected after brawl",
     "date": "2026-12-05T20:44:54+00:00"
-   },
-   {
-    "title": "Actress Justine Bateman calls Taylor Swift's Hollywood sexism claims 'utter bulls---'",
-    "date": "2026-12-05T20:41:44+00:00"
    }
   ]
  }
