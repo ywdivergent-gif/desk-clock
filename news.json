@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T13:42:12.080157+00:00",
+ "updated": "2026-12-05T13:47:12.142539+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
+    "date": "2026-12-05T13:40:53+00:00"
+   },
+   {
     "title": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
     "date": "2026-12-05T13:21:15+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Bitcoin faces a race against time to prepare for quantum threat",
     "date": "2026-12-04T21:28:07+00:00"
-   },
-   {
-    "title": "Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off",
-    "date": "2026-12-04T21:25:21+00:00"
    }
   ],
   "fox": [
