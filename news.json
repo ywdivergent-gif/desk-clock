@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-05T14:07:12.657161+00:00",
+ "updated": "2026-12-05T14:12:11.964244+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מתקפה על מכרה זהב ונחושת בפקיסטן: הרוגים ועשרות בני ערובה, בהם זרים",
+    "date": "2026-12-05T14:04:58+00:00"
+   },
    {
     "title": "המהומות בלבנון: מנהיג חיזבאללה הכריז על \"מערכה להגנת קיומנו\"",
     "date": "2026-12-05T13:23:16+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "175 מ\"מ גשם בניצן, 125 מ\"מ באשקלון: סיכום ביניים - המכ\"ם והמערכת שבדרך",
     "date": "2026-12-05T08:45:13+00:00"
-   },
-   {
-    "title": "העתירה האחרונה נדחתה: המחבל ממוצא פלסטיני יועמד מול כיתת יורים",
-    "date": "2026-12-05T08:06:12+00:00"
    }
   ],
   "ynetnews": [
@@ -107,6 +107,18 @@
     "date": "2026-12-05T14:05:32+00:00"
    },
    {
+    "title": "Bitcoin drop just triggered a chart pattern that portends further losses",
+    "date": "2026-12-05T14:00:27+00:00"
+   },
+   {
+    "title": "AI notetakers are spreading at work. The legal risks are growing",
+    "date": "2026-12-05T14:00:01+00:00"
+   },
+   {
+    "title": "Buy these stocks before 2026 ends, Bank of America says",
+    "date": "2026-12-05T13:55:45+00:00"
+   },
+   {
     "title": "Trump just signed a law to speed up energy projects. What it means for customers and businesses",
     "date": "2026-12-05T13:54:33+00:00"
    },
@@ -137,24 +149,28 @@
    {
     "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
     "date": "2026-12-05T12:15:49+00:00"
-   },
-   {
-    "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
-    "date": "2026-12-05T12:00:01+00:00"
-   },
-   {
-    "title": "U.S. F-16 pilot in good condition after fighter downed near Iran, U.S. military says",
-    "date": "2026-12-05T08:21:56+00:00"
-   },
-   {
-    "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-    "date": "2026-12-05T06:00:01+00:00"
    }
   ],
   "fox": [
    {
     "title": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
     "date": "2026-12-07T10:00:38+00:00"
+   },
+   {
+    "title": "California honeymooners stranded overseas for weeks after airline bars husband from flight home",
+    "date": "2026-12-05T14:00:47+00:00"
+   },
+   {
+    "title": "What the backlash against Clarence Thomas reveals about academic freedom in America",
+    "date": "2026-12-05T14:00:32+00:00"
+   },
+   {
+    "title": "Erika Kirk says TPUSA will fulfill Charlie Kirk's vision for campus he called 'Universal Studios of the right'",
+    "date": "2026-12-05T14:00:22+00:00"
+   },
+   {
+    "title": "Suspected drunken driver in elf outfit hops curb leaving Christmas stroll before giving police unusual excuse",
+    "date": "2026-12-05T14:00:05+00:00"
    },
    {
     "title": "UMass basketball coach put on leave over profane rant, but if those kid's can't handle this, we're cooked",
@@ -183,22 +199,6 @@
    {
     "title": "California woman on parole for killing boyfriend arrested after alleged Victoria’s Secret Black Friday attack",
     "date": "2026-12-05T13:00:14+00:00"
-   },
-   {
-    "title": "Seattle students chant 'pedophiles' while protesting girls' sports law — what are adults teaching them?",
-    "date": "2026-12-05T12:58:02+00:00"
-   },
-   {
-    "title": "NFL great Devin Hester says Kyle Juszczyk broke an unwritten rule by airing trash talk with media",
-    "date": "2026-12-05T12:38:16+00:00"
-   },
-   {
-    "title": "Nidal Hasan’s firing squad execution set for Saturday after latest appeal is denied",
-    "date": "2026-12-05T12:38:14+00:00"
-   },
-   {
-    "title": "Miami Hurricanes favored to win ACC Championship over Wake Forest Demon Deacons with Malachi Toney returning",
-    "date": "2026-12-05T12:36:41+00:00"
    }
   ]
  }
