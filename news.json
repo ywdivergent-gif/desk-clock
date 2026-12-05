@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:42:04.498670+00:00",
+ "updated": "2026-12-05T06:47:04.454682+00:00",
  "feeds": {
   "ynet": [
    {
@@ -15,7 +15,7 @@
     "date": "2026-12-05T06:27:25+00:00"
    },
    {
-    "title": "גבר ואישה כבני 70 נמצאו מתים בבית באשקלון, הנסיבות בבדיקה",
+    "title": "גבר ואישה כבני 70 נמצאו מתים בבית באשקלון",
     "date": "2026-12-05T06:19:37+00:00"
    },
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+    "date": "2026-12-05T06:00:01+00:00"
+   },
+   {
+    "title": "'Granny core' is the hobby economy's hottest new trend as 'funflation' bites",
+    "date": "2026-12-05T06:00:01+00:00"
+   },
+   {
     "title": "Huang transcript shows Nvidia CEO unaware of key company details, unsure why Megaspeed was blacklisted",
     "date": "2026-12-05T03:02:33+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
     "date": "2026-12-04T21:05:59+00:00"
-   },
-   {
-    "title": "Bitcoin drops below $50,000 for the first time in 2 years on fears AI will crack its encryption",
-    "date": "2026-12-04T20:52:36+00:00"
-   },
-   {
-    "title": "OpenAI tells employees it must ‘lean into the pressures’ of being public company",
-    "date": "2026-12-04T20:51:32+00:00"
    }
   ],
   "fox": [
