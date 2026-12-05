@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-05T14:52:19.745891+00:00",
+ "updated": "2026-12-05T14:57:19.248912+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "הביטקוין ממשיך לצלול: צנח מתחת ל-43 אלף דולר",
+    "title": "הביטקוין ממשיך לצלול: צנח ל-43 אלף דולר",
     "date": "2026-12-05T14:48:50+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump names Michael Waltz as White House press secretary",
+    "date": "2026-12-05T14:53:39+00:00"
+   },
+   {
     "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
     "date": "2026-12-05T14:45:08+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Saudi Arabia says it destroyed ballistic missile launched by Iran-backed Houthis towards Riyadh region",
     "date": "2026-12-05T14:09:31+00:00"
-   },
-   {
-    "title": "Trump names Michael Waltz as White House press secretary",
-    "date": "2026-12-05T14:05:32+00:00"
    },
    {
     "title": "Bitcoin drop just triggered a chart pattern that portends further losses",
@@ -157,6 +157,10 @@
     "date": "2026-12-07T10:00:38+00:00"
    },
    {
+    "title": "Texas Tech choked away a Big 12 title. What Joey McGuire told Utah’s coach made it even worse",
+    "date": "2026-12-05T14:50:07+00:00"
+   },
+   {
     "title": "Ring girl Sydney Thomas should get a starring role in the new Bond film, OSU fan is mad & crazy food prices",
     "date": "2026-12-05T14:13:37+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Tribe battling Trump’s border wall in court abruptly cancels talks, draws blunt reply from Border Patrol chief",
     "date": "2026-12-05T13:00:23+00:00"
-   },
-   {
-    "title": "Ignore what some in Washington say about immigration. We can’t afford amnesty",
-    "date": "2026-12-05T13:00:20+00:00"
    }
   ]
  }
