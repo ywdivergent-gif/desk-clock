@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-06T14:02:55.705933+00:00",
+ "updated": "2026-12-06T14:07:55.720646+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "הכרזת איזנקוט תוכננה לצהריים. הוא עוד עובד על ציפוף השורות: \"יש פערים שצריך לסגור\"",
+    "title": "הכרזת איזנקוט תוכננה לצהריים. הוא עוד עובד על ציפוף השורות - ושוקל לבקש ארכה",
     "date": "2026-12-06T12:58:23+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+    "date": "2026-12-06T14:07:31+00:00"
+   },
+   {
     "title": "I've studied over 200 kids: 6 ways parents accidentally make school way more stressful—what to do instead",
     "date": "2026-12-06T13:53:01+00:00"
    },
@@ -131,6 +135,10 @@
     "date": "2026-12-06T06:00:01+00:00"
    },
    {
+    "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+    "date": "2026-12-06T06:00:01+00:00"
+   },
+   {
     "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
     "date": "2026-12-05T21:33:46+00:00"
    },
@@ -141,20 +149,20 @@
    {
     "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
     "date": "2026-12-05T19:16:29+00:00"
-   },
-   {
-    "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
-    "date": "2026-12-05T17:47:58+00:00"
-   },
-   {
-    "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-    "date": "2026-12-05T16:58:33+00:00"
    }
   ],
   "fox": [
    {
     "title": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
     "date": "2026-12-07T10:00:38+00:00"
+   },
+   {
+    "title": "Murdered Florida teen ID'd decades after mom's desperate plea – now police hunt for 2 men who may have answers",
+    "date": "2026-12-06T14:00:42+00:00"
+   },
+   {
+    "title": "Connecticut allows Nativity scene at state Capitol following First Amendment challenge",
+    "date": "2026-12-06T14:00:05+00:00"
    },
    {
     "title": "GOP leader, 28, takes on the affordability crisis threatening Gen Z's American dream",
@@ -191,14 +199,6 @@
    {
     "title": "NFL touchdown scorer picks target Emeka Egbuka, Khalil Shakir, Kyle Pitts and Travis Etienne Jr.",
     "date": "2026-12-06T12:41:07+00:00"
-   },
-   {
-    "title": "Netanyahu rival looks to secure leadership in final hours before deadline",
-    "date": "2026-12-06T12:39:16+00:00"
-   },
-   {
-    "title": "Pro Football Hall of Famer Devin Hester urges the Bears to keep playing at Soldier Field",
-    "date": "2026-12-06T12:31:13+00:00"
    }
   ]
  }
