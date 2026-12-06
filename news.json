@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T10:32:47.287261+00:00",
+ "updated": "2026-12-06T10:37:47.088190+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
+    "date": "2026-12-06T10:24:14+00:00"
+   },
+   {
     "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
     "date": "2026-12-06T06:00:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "How new student loan limits could upend a growing healthcare profession",
     "date": "2026-12-05T14:30:01+00:00"
-   },
-   {
-    "title": "Saudi Arabia says it destroyed ballistic missile launched by Iran-backed Houthis towards Riyadh region",
-    "date": "2026-12-05T14:09:31+00:00"
    }
   ],
   "fox": [
