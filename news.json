@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:18:03.844130+00:00",
+ "updated": "2026-12-06T20:23:03.811859+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-    "date": "2026-12-06T20:12:30+00:00"
+    "date": "2026-12-06T20:22:30+00:00"
    },
    {
     "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
@@ -157,6 +157,10 @@
     "date": "2026-12-07T10:00:38+00:00"
    },
    {
+    "title": "Florida teen catches record-breaking tilapia using nothing more than bread balls for bait",
+    "date": "2026-12-06T20:06:05+00:00"
+   },
+   {
     "title": "Netanyahu’s grip on power set to end as former Israeli military chief forms coalition",
     "date": "2026-12-06T19:59:12+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Week 14 AP Top 25 Poll features two significant differences with College Football Playoff bracket",
     "date": "2026-12-06T18:47:38+00:00"
-   },
-   {
-    "title": "Obama, Ocasio-Cortez lead Democratic praise as Chuck Schumer announces 2028 retirement",
-    "date": "2026-12-06T18:43:01+00:00"
    }
   ]
  }
