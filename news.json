@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:13:03.949771+00:00",
+ "updated": "2026-12-06T21:18:03.904873+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. F-16 went down in the Middle East after ‘incorrect targeting’ by another American aircraft, military says",
+    "date": "2026-12-06T21:12:27+00:00"
+   },
+   {
     "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
     "date": "2026-12-06T20:36:32+00:00"
    },
@@ -145,16 +149,24 @@
    {
     "title": "Thousands gather on Sydney's Bondi Beach for anniversary of deadly attack",
     "date": "2026-12-06T11:30:31+00:00"
-   },
-   {
-    "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
-    "date": "2026-12-06T10:24:14+00:00"
    }
   ],
   "fox": [
    {
     "title": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
     "date": "2026-12-07T10:00:38+00:00"
+   },
+   {
+    "title": "'Saturday Night Live' mocks fiery Senate Nvidia hearing over alleged Chinese spy affair",
+    "date": "2026-12-06T21:12:26+00:00"
+   },
+   {
+    "title": "TNA's Harley Hudson describes the difference between wrestling in the US vs overseas",
+    "date": "2026-12-06T21:04:31+00:00"
+   },
+   {
+    "title": "22-year-old surfer killed in suspected shark attack at Australian beach as searchers find broken board",
+    "date": "2026-12-06T21:04:02+00:00"
    },
    {
     "title": "Fetterman warns Democrats against eliminating filibuster as party prepares to take power",
@@ -187,18 +199,6 @@
    {
     "title": "Penei Sewell out with knee injury feared to be serious as Detroit Lions injuries to best players mount",
     "date": "2026-12-06T19:54:54+00:00"
-   },
-   {
-    "title": "If you thought the Chargers’ 1-10 record was ugly, wait until you see what they wore against the Bucs",
-    "date": "2026-12-06T19:33:30+00:00"
-   },
-   {
-    "title": "Georgia fan goes viral as she screams F-bomb at referees during the SEC Championship game",
-    "date": "2026-12-06T19:15:53+00:00"
-   },
-   {
-    "title": "Missing 6-year-old boy found safe after overnight search in Arizona mountains, sheriff says",
-    "date": "2026-12-06T19:06:55+00:00"
    }
   ]
  }
