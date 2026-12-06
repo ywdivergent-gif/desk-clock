@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-06T10:02:47.209293+00:00",
+ "updated": "2026-12-06T10:07:47.735614+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שקיפות במו\"מ קואליציוני – מפתח לחיזוק אמון הציבור",
+    "date": "2026-12-06T10:01:32+00:00"
+   },
    {
     "title": "המחלוקת בין הרבנים הבכירים - וטענת יהדות התורה: \"לא דנו על תיקים\"",
     "date": "2026-12-06T09:27:16+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ארה\"ב חוקרת: מטוס הקרב הופל מעל הורמוז כתוצאה מ\"אש ידידותית\"",
     "date": "2026-12-06T05:42:51+00:00"
-   },
-   {
-    "title": "החורף כאן כדי להישאר: כמויות הגשם החריגות, והנתון ההיסטורי | התחזית לחג - והמכ\"ם",
-    "date": "2026-12-06T04:59:51+00:00"
    }
   ],
   "ynetnews": [
@@ -157,6 +157,14 @@
     "date": "2026-12-07T10:00:38+00:00"
    },
    {
+    "title": "American Culture Quiz: Test yourself on midnight munchies and tipping traditions",
+    "date": "2026-12-06T10:00:59+00:00"
+   },
+   {
+    "title": "Illegal immigration debate engulfs affluent NYC suburb after Republican mayor's controversial veto sparks fury",
+    "date": "2026-12-06T10:00:39+00:00"
+   },
+   {
     "title": "Lauren Boebert announces retirement from politics as she recaps her time, promises to ‘stay loud’",
     "date": "2026-12-06T09:00:01+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "National Guard brings Christmas cheer to DC children as Trump's capital safety crackdown tops 20,000 arrests",
     "date": "2026-12-06T01:28:16+00:00"
-   },
-   {
-    "title": "Best Sportsbook Promos for Israel Adesanya vs Roman Kopylov: Claim $2000+ in Bonuses",
-    "date": "2026-12-06T01:21:54+00:00"
-   },
-   {
-    "title": "WEIGH IN! Man grabs first class for himself, leaves family behind in economy: Would you do that?",
-    "date": "2026-12-06T01:19:46+00:00"
    }
   ]
  }
