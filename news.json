@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-06T14:52:56.362521+00:00",
+ "updated": "2026-12-06T14:57:55.498641+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מסע הבטחות מרשים בבחירות - שהסתיים במסע הונאה",
+    "date": "2026-12-06T14:51:46+00:00"
+   },
    {
     "title": "אסון בבית שמש: ירד להכווין נהג שהגיע ממול - ונמחץ למוות בין שני אוטובוסים",
     "date": "2026-12-06T14:33:45+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"הגיע הזמן להעביר את הלפיד\": מנהיג הדמוקרטים בסנאט פורש",
     "date": "2026-12-06T10:37:47+00:00"
-   },
-   {
-    "title": "צילמו אתרים רגישים ובסיס: 5 ישראלים, אחד מהם חייל, נאשמים בריגול עבור איראן",
-    "date": "2026-12-06T10:14:41+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
+    "date": "2026-12-06T14:55:04+00:00"
+   },
+   {
     "title": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits that can make school more stressful",
     "date": "2026-12-06T14:42:38+00:00"
+   },
+   {
+    "title": "First student loan bills are coming due for recent college grads. Here are 5 steps to prepare",
+    "date": "2026-12-06T14:30:02+00:00"
    },
    {
     "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
@@ -141,20 +149,20 @@
    {
     "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
     "date": "2026-12-05T21:33:46+00:00"
-   },
-   {
-    "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
-    "date": "2026-12-05T21:18:36+00:00"
-   },
-   {
-    "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-    "date": "2026-12-05T19:16:29+00:00"
    }
   ],
   "fox": [
    {
     "title": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
     "date": "2026-12-07T10:00:38+00:00"
+   },
+   {
+    "title": "Wall Street wins, Main Street pays -- the rail merger the GOP must reject",
+    "date": "2026-12-06T14:50:12+00:00"
+   },
+   {
+    "title": "Michigan fires coach Kyle Whittingham, all eyes turn to Kalen DeBoer",
+    "date": "2026-12-06T14:44:21+00:00"
    },
    {
     "title": "Kayak angler rescues stranded dog while practicing for tournament on Dale Hollow Lake",
@@ -191,14 +199,6 @@
    {
     "title": "Off-duty police officer charged with DWI after boozy holiday party ends in crash with victim in coma",
     "date": "2026-12-06T13:00:49+00:00"
-   },
-   {
-    "title": "John Wayne’s son says dad’s ‘timeless’ values still inspire Americans nearly 50 years after his death",
-    "date": "2026-12-06T13:00:38+00:00"
-   },
-   {
-    "title": "Trump’s former casino town didn’t buy into ‘defund the police,’ betting on ex-cons to fight crime 5 years on",
-    "date": "2026-12-06T13:00:26+00:00"
    }
   ]
  }
