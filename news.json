@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-06T13:02:47.066508+00:00",
+ "updated": "2026-12-06T13:07:47.721865+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הכרזת איזנקוט תוכננה לצהריים. הוא עוד עובד על ציפוף השורות: \"יש פערים שצריך לסגור\"",
+    "date": "2026-12-06T12:58:23+00:00"
+   },
    {
     "title": "הם לא יהיו אחים לנשק - אבל אולי אחים לשלום",
     "date": "2026-12-06T12:54:49+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "המחלוקת בין הרבנים הבכירים - וטענת יהדות התורה: \"לא דנו על תיקים\"",
     "date": "2026-12-06T09:27:16+00:00"
-   },
-   {
-    "title": "עוד יורש חוסל, אך חמאס לא מתמוטט במהרה",
-    "date": "2026-12-06T09:22:48+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
-    "date": "2026-12-06T12:34:05+00:00"
+    "title": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party",
+    "date": "2026-12-06T13:05:30+00:00"
    },
    {
     "title": "Thousands gather on Sydney's Bondi Beach for anniversary of deadly attack",
@@ -157,6 +157,34 @@
     "date": "2026-12-07T10:00:38+00:00"
    },
    {
+    "title": "GOP leader, 28, takes on the affordability crisis threatening Gen Z's American dream",
+    "date": "2026-12-06T13:00:56+00:00"
+   },
+   {
+    "title": "Advent asks us to wait with our eyes open for a peace that leaves no one out",
+    "date": "2026-12-06T13:00:51+00:00"
+   },
+   {
+    "title": "Off-duty police officer charged with DWI after boozy holiday party ends in crash with victim in coma",
+    "date": "2026-12-06T13:00:49+00:00"
+   },
+   {
+    "title": "John Wayne’s son says dad’s ‘timeless’ values still inspire Americans nearly 50 years after his death",
+    "date": "2026-12-06T13:00:38+00:00"
+   },
+   {
+    "title": "Trump’s former casino town didn’t buy into ‘defund the police,’ betting on ex-cons to fight crime 5 years on",
+    "date": "2026-12-06T13:00:26+00:00"
+   },
+   {
+    "title": "Ex-police chief revealed as Missouri man who died of rare reaction after eating cheesesteak",
+    "date": "2026-12-06T13:00:22+00:00"
+   },
+   {
+    "title": "Human vs ChatGPT NFL Week 13 betting picks: The only team both sides can agree on is the 1-10 Dolphins",
+    "date": "2026-12-06T12:55:22+00:00"
+   },
+   {
     "title": "NFL Week 13 Sunday Best Bets and Props: Five plays led by a home dog in Cleveland",
     "date": "2026-12-06T12:44:00+00:00"
    },
@@ -171,34 +199,6 @@
    {
     "title": "Pro Football Hall of Famer Devin Hester urges the Bears to keep playing at Soldier Field",
     "date": "2026-12-06T12:31:13+00:00"
-   },
-   {
-    "title": "California citrus quarantine grows as 'destructive' disease discovered in new area",
-    "date": "2026-12-06T12:00:20+00:00"
-   },
-   {
-    "title": "Why the under looks like the play as Joe Burrow and the Bengals visit the Cleveland Browns",
-    "date": "2026-12-06T12:00:17+00:00"
-   },
-   {
-    "title": "Are we alone in the universe? The more we learn, the more we find a surprising answer",
-    "date": "2026-12-06T12:00:07+00:00"
-   },
-   {
-    "title": "Fast food chains’ foreign burger-flipper hiring spree boxes out American labor: expert",
-    "date": "2026-12-06T12:00:03+00:00"
-   },
-   {
-    "title": "Anti-aging trend has wealthy elites ‘washing’ their blood, but doctors warn of limits",
-    "date": "2026-12-06T12:00:01+00:00"
-   },
-   {
-    "title": "Lost Pearl Harbor telegram notifying War Department of Japan attack discovered 85 years later",
-    "date": "2026-12-06T11:30:18+00:00"
-   },
-   {
-    "title": "Chuck Schumer to retire in 2028 after nearly 50 years in Congress",
-    "date": "2026-12-06T11:18:08+00:00"
    }
   ]
  }
