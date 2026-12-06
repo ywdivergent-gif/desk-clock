@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-06T14:37:55.482087+00:00",
+ "updated": "2026-12-06T14:42:55.713114+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אסון בבית שמש: ירד להכווין נהג שהגיע ממול - ונמחץ למוות בין שני אוטובוסים",
+    "date": "2026-12-06T14:33:45+00:00"
+   },
    {
     "title": "הפרת ההבטחות שוברת את לבי, אך נתניהו לא רוצה אחדות",
     "date": "2026-12-06T14:26:26+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "צילמו אתרים רגישים ובסיס: 5 ישראלים, אחד מהם חייל, נאשמים בריגול עבור איראן",
     "date": "2026-12-06T10:14:41+00:00"
-   },
-   {
-    "title": "המלכוד הנורבגי של פורשי ביחד: כך הם עלולים להכניס לכנסת \"אנשים של בנט\"",
-    "date": "2026-12-06T10:07:52+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
-    "date": "2026-12-06T14:19:33+00:00"
+    "title": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits that can make school more stressful",
+    "date": "2026-12-06T14:42:38+00:00"
    },
    {
-    "title": "I've studied over 200 kids: 6 ways parents accidentally make school way more stressful—what to do instead",
-    "date": "2026-12-06T13:53:01+00:00"
+    "title": "U.S. stock exchanges begin 23/5 trading, moving ever closer to continuous equity market",
+    "date": "2026-12-06T14:19:33+00:00"
    },
    {
     "title": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
@@ -157,6 +157,10 @@
     "date": "2026-12-07T10:00:38+00:00"
    },
    {
+    "title": "Our favorite golfer and SI swim model Charley Hull does date night, Karin Hart's favorite memory & smoker meat",
+    "date": "2026-12-06T14:31:11+00:00"
+   },
+   {
     "title": "Indiana's Curt Cignetti needles critics after Big Ten Championship win over UCLA",
     "date": "2026-12-06T14:11:10+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ex-police chief revealed as Missouri man who died of rare reaction after eating cheesesteak",
     "date": "2026-12-06T13:00:22+00:00"
-   },
-   {
-    "title": "Human vs ChatGPT NFL Week 13 betting picks: The only team both sides can agree on is the 1-10 Dolphins",
-    "date": "2026-12-06T12:55:22+00:00"
    }
   ]
  }
