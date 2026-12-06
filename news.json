@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:07:55.696225+00:00",
+ "updated": "2026-12-06T16:12:55.541604+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "5 big things we're watching in the stock market in the week ahead",
+    "date": "2026-12-06T16:09:14+00:00"
+   },
+   {
     "title": "AI is changing the labor market — even if it’s not killing jobs",
     "date": "2026-12-06T15:06:45+00:00"
    },
@@ -145,16 +149,16 @@
    {
     "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
     "date": "2026-12-06T06:00:01+00:00"
-   },
-   {
-    "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
-    "date": "2026-12-06T06:00:01+00:00"
    }
   ],
   "fox": [
    {
     "title": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
     "date": "2026-12-07T10:00:38+00:00"
+   },
+   {
+    "title": "BetMGM Bonus Code FOXNEWS: Claim $1500 First Bet Cover for the 1pm NFL KickOffs",
+    "date": "2026-12-06T16:04:22+00:00"
    },
    {
     "title": "Betr Promo Code FOXNEWS: Get a $200 Bonus and 4x Free Picks for the 1pm NFL Slate",
@@ -195,10 +199,6 @@
    {
     "title": "Michigan fires coach Kyle Whittingham, all eyes turn to Kalen DeBoer",
     "date": "2026-12-06T14:44:21+00:00"
-   },
-   {
-    "title": "Kayak angler rescues stranded dog while practicing for tournament on Dale Hollow Lake",
-    "date": "2026-12-06T14:37:05+00:00"
    }
   ]
  }
