@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-06T06:12:38.665660+00:00",
+ "updated": "2026-12-06T06:17:38.515441+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הקטל בכבישים: שלושה הרוגים תוך שעות בבית שמש, בכביש 1 וברמת הגולן",
+    "date": "2026-12-06T06:13:01+00:00"
+   },
+   {
+    "title": "שעות אחרונות למנדט: איזנקוט מתכנן להכריז \"עלה בידי\" - גם בלי אור ירוק מהחרדים",
+    "date": "2026-12-06T06:09:43+00:00"
+   },
    {
     "title": "המפקד הבכיר שנשאר בצללים: צה\"ל ניסה לחסל את מנהיג חמאס בעזה",
     "date": "2026-12-06T05:59:37+00:00"
@@ -13,10 +21,6 @@
    {
     "title": "החורף כאן כדי להישאר: כמויות הגשם המטורפות, והנתון ההיסטורי | התחזית לחג - והמכ\"ם",
     "date": "2026-12-06T04:59:51+00:00"
-   },
-   {
-    "title": "רוכב אופנוע נהרג מפגיעת משאית בכביש 1, צעיר נהרג בתאונה ברמת הגולן",
-    "date": "2026-12-06T04:58:08+00:00"
    },
    {
     "title": "מוקפים באנשים רעילים? המצב ישתפר. בינתיים: כך תימנעו מזוגיות עם פסיכופת",
@@ -45,10 +49,6 @@
    {
     "title": "גדלה בבית שמאלני, מובילה קו לאומני: הכוכבת החדשה של הימין בספרד",
     "date": "2026-12-06T04:24:15+00:00"
-   },
-   {
-    "title": "כלת דאעש התנצלה בבית המשפט בצרפת: \"הייתי טרוריסטית\"",
-    "date": "2026-12-06T04:13:03+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "From drugmakers to IVF clinics, cyberattacks put sensitive patient data at risk",
+    "date": "2026-12-06T06:00:01+00:00"
+   },
+   {
+    "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
+    "date": "2026-12-06T06:00:01+00:00"
+   },
+   {
     "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
     "date": "2026-12-05T21:33:46+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Saudi Arabia says it destroyed ballistic missile launched by Iran-backed Houthis towards Riyadh region",
     "date": "2026-12-05T14:09:31+00:00"
-   },
-   {
-    "title": "Bitcoin drop just triggered a chart pattern that portends further losses",
-    "date": "2026-12-05T14:00:27+00:00"
-   },
-   {
-    "title": "AI notetakers are spreading at work. The legal risks are growing",
-    "date": "2026-12-05T14:00:01+00:00"
    }
   ],
   "fox": [
