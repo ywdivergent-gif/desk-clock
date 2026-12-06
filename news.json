@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T21:18:03.904873+00:00",
+ "updated": "2026-12-06T21:23:03.989219+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Israel's Eisenkot says he has formed a new government for parliament approval",
+    "date": "2026-12-06T21:19:11+00:00"
+   },
+   {
     "title": "U.S. F-16 went down in the Middle East after ‘incorrect targeting’ by another American aircraft, military says",
     "date": "2026-12-06T21:12:27+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
     "date": "2026-12-06T13:15:01+00:00"
-   },
-   {
-    "title": "Thousands gather on Sydney's Bondi Beach for anniversary of deadly attack",
-    "date": "2026-12-06T11:30:31+00:00"
    }
   ],
   "fox": [
