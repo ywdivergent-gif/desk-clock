@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:32:55.801284+00:00",
+ "updated": "2026-12-06T15:37:55.479929+00:00",
  "feeds": {
   "ynet": [
    {
@@ -157,6 +157,10 @@
     "date": "2026-12-07T10:00:38+00:00"
    },
    {
+    "title": "Tunnel brawl spoils UTSA's overtime win over North Texas in conference title game with CFP hopes on the line",
+    "date": "2026-12-06T15:23:01+00:00"
+   },
+   {
     "title": "DoorDash data breach exposes personal info in AI attack",
     "date": "2026-12-06T15:09:38+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Indiana's Curt Cignetti needles critics after Big Ten Championship win over UCLA",
     "date": "2026-12-06T14:11:10+00:00"
-   },
-   {
-    "title": "US Air Force investigating whether F16 pilot was shot down by friendly fire over Strait of Hormuz",
-    "date": "2026-12-06T14:04:09+00:00"
    }
   ]
  }
