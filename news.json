@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:32:47.122281+00:00",
+ "updated": "2026-12-06T11:37:47.226665+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Chuck Schumer will not seek reelection in 2028 after bid to oust him as Senate Democratic leader",
+    "date": "2026-12-06T11:35:11+00:00"
+   },
+   {
     "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
     "date": "2026-12-06T10:24:14+00:00"
    },
@@ -145,16 +149,16 @@
    {
     "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
     "date": "2026-12-05T14:45:08+00:00"
-   },
-   {
-    "title": "How new student loan limits could upend a growing healthcare profession",
-    "date": "2026-12-05T14:30:01+00:00"
    }
   ],
   "fox": [
    {
     "title": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
     "date": "2026-12-07T10:00:38+00:00"
+   },
+   {
+    "title": "Lost Pearl Harbor telegram notifying War Department of Japan attack discovered 85 years later",
+    "date": "2026-12-06T11:30:18+00:00"
    },
    {
     "title": "Chuck Schumer to retire in 2028 after nearly 50 years in Congress",
@@ -195,10 +199,6 @@
    {
     "title": "Kansas coach Bill Self undergoes heart procedure, will miss the team's next game",
     "date": "2026-12-06T03:34:15+00:00"
-   },
-   {
-    "title": "Stephen Baldwin says Sean Penn called his sobriety a sign of weakness and got him fired",
-    "date": "2026-12-06T02:43:35+00:00"
    }
   ]
  }
