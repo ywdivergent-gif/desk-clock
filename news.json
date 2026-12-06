@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-06T07:12:38.535061+00:00",
+ "updated": "2026-12-06T07:17:38.491225+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "צילמו אתרים תמורת כסף: שישה ישראלים, אחד מהם חייל, נעצרו בחשד לריגול לאיראן",
+    "date": "2026-12-06T07:12:27+00:00"
+   },
    {
     "title": "תפקיד לכל פורש: חלוקת השלל לחברי הכנסת שעזבו את בנט",
     "date": "2026-12-06T07:05:28+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"שמענו את הכדורים והמשכנו להסתער\": השקט השברירי בסוריה, וקולות הקשר מהקרב מול המחבלים",
     "date": "2026-12-06T04:44:33+00:00"
-   },
-   {
-    "title": "בכירה בפרקליטות מקבלת החלטות בתיקים של שותפה הפוליטי - בלשכת עורכי הדין",
-    "date": "2026-12-06T04:41:55+00:00"
    }
   ],
   "ynetnews": [
@@ -157,6 +157,10 @@
     "date": "2026-12-07T10:00:38+00:00"
    },
    {
+    "title": "CIA director reveals warning to Cuban regime as Trump administration turns its attention to Havana",
+    "date": "2026-12-06T07:01:57+00:00"
+   },
+   {
     "title": "Indiana tops UCLA to win second-straight Big Ten title, punches ticket to College Football Playoff",
     "date": "2026-12-06T04:57:40+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Texas, Arch Manning unable to overcome early deficit as Georgia wins SEC championship",
     "date": "2026-12-06T01:04:11+00:00"
-   },
-   {
-    "title": "Thousands march across Brooklyn Bridge, chant 'Where is Mamdani?' after chef's brutal death",
-    "date": "2026-12-06T00:34:51+00:00"
    }
   ]
  }
