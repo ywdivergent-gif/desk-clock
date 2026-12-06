@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-06T20:38:05.543295+00:00",
+ "updated": "2026-12-06T20:43:03.717126+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הימור חייו של איזנקוט",
+    "date": "2026-12-06T20:40:27+00:00"
+   },
    {
     "title": "הברכות אחרי הכרזת איזנקוט, והזעם: \"הישר הפך עקום\"",
     "date": "2026-12-06T19:51:38+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "לפני הכרעה, הדרישה ביהדות התורה: 61 חתימות מראש לתמיכה בחוק הפטור מגיוס",
     "date": "2026-12-06T17:11:48+00:00"
-   },
-   {
-    "title": "זעזוע בניו יורק: מהגר סיני הוכה למוות ברכבת התחתית, אחד החשודים - ילד בן 12",
-    "date": "2026-12-06T16:47:38+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+    "date": "2026-12-06T20:36:32+00:00"
+   },
+   {
     "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
     "date": "2026-12-06T20:23:06+00:00"
    },
    {
     "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
     "date": "2026-12-06T17:21:36+00:00"
-   },
-   {
-    "title": "5 big things we're watching in the stock market in the week ahead",
-    "date": "2026-12-06T16:09:14+00:00"
    },
    {
     "title": "AI is changing the labor market — even if it’s not killing jobs",
