@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T11:37:47.226665+00:00",
+ "updated": "2026-12-06T11:42:47.473519+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,6 +107,10 @@
     "date": "2026-12-06T11:35:11+00:00"
    },
    {
+    "title": "Thousands gather on Sydney's Bondi Beach for anniversary of deadly attack",
+    "date": "2026-12-06T11:30:31+00:00"
+   },
+   {
     "title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks",
     "date": "2026-12-06T10:24:14+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
     "date": "2026-12-05T15:00:01+00:00"
-   },
-   {
-    "title": "British spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
-    "date": "2026-12-05T14:45:08+00:00"
    }
   ],
   "fox": [
