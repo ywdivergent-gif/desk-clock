@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T13:32:47.524661+00:00",
+ "updated": "2026-12-06T13:37:47.144286+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
+    "date": "2026-12-06T13:15:01+00:00"
+   },
+   {
     "title": "Senate Democratic leader Chuck Schumer won't run in 2028, ending a career that's shaped his party",
     "date": "2026-12-06T13:05:30+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump names Michael Waltz as White House press secretary",
     "date": "2026-12-05T15:01:02+00:00"
-   },
-   {
-    "title": "I told my cousin he had 'over $250' in unclaimed funds—it was nearly $30,000. Now my passion is reuniting people with their missing money",
-    "date": "2026-12-05T15:00:01+00:00"
    }
   ],
   "fox": [
