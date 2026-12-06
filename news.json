@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:38:05.183284+00:00",
+ "updated": "2026-12-06T22:43:04.118255+00:00",
  "feeds": {
   "ynet": [
    {
@@ -15,6 +15,10 @@
     "date": "2026-12-06T22:04:00+00:00"
    },
    {
+    "title": "הקרב רק מתחיל",
+    "date": "2026-12-06T22:03:00+00:00"
+   },
+   {
     "title": "במה אתם טובים יותר?",
     "date": "2026-12-06T22:03:00+00:00"
    },
@@ -24,10 +28,6 @@
    },
    {
     "title": "הדילמה החרדית",
-    "date": "2026-12-06T22:03:00+00:00"
-   },
-   {
-    "title": "הקרב רק מתחיל",
     "date": "2026-12-06T22:03:00+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "NSA is weighing restrictions on AI-powered cryptography work",
+    "date": "2026-12-06T22:41:45+00:00"
+   },
+   {
     "title": "I’ve studied over 200 kids—these 6 parenting habits add to school stress: 'Good intentions can turn into pressure'",
     "date": "2026-12-06T21:51:06+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Opportunity Zone tax rules change in 2027: What wealthy investors need to know",
     "date": "2026-12-06T13:50:35+00:00"
-   },
-   {
-    "title": "30-year-old started a Jane Austen-themed bookstore in a landscaping trailer—now her events draw thousands of readers",
-    "date": "2026-12-06T13:15:01+00:00"
    }
   ],
   "fox": [
