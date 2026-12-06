@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T15:02:55.757391+00:00",
+ "updated": "2026-12-06T15:07:55.473988+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "AI is changing the labor market — even if it’s not killing jobs",
+    "date": "2026-12-06T15:06:45+00:00"
+   },
+   {
     "title": "I’ve worked with over 200 families—to raise happy kids, avoid these 6 parenting habits: 'Good intentions can turn into pressure'",
     "date": "2026-12-06T14:59:59+00:00"
    },
@@ -145,16 +149,16 @@
    {
     "title": "AI is changing engineering’s grunt work. Could that help solve its skills shortage?",
     "date": "2026-12-06T06:00:01+00:00"
-   },
-   {
-    "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-    "date": "2026-12-05T21:33:46+00:00"
    }
   ],
   "fox": [
    {
     "title": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
     "date": "2026-12-07T10:00:38+00:00"
+   },
+   {
+    "title": "Bryson DeChambeau appears very unamused after fan pretends to be hit by his tee shot in odd scene",
+    "date": "2026-12-06T14:55:22+00:00"
    },
    {
     "title": "Wall Street wins, Main Street pays -- the rail merger the GOP must reject",
@@ -195,10 +199,6 @@
    {
     "title": "Advent asks us to wait with our eyes open for a peace that leaves no one out",
     "date": "2026-12-06T13:00:51+00:00"
-   },
-   {
-    "title": "Off-duty police officer charged with DWI after boozy holiday party ends in crash with victim in coma",
-    "date": "2026-12-06T13:00:49+00:00"
    }
   ]
  }
