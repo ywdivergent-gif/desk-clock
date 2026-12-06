@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-06T19:38:04.829549+00:00",
+ "updated": "2026-12-06T19:43:04.192121+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הקלפי מצלצלת בכל הצבעה: באפריקה בוחרים נשיא באמצעות גולות",
+    "date": "2026-12-06T19:38:58+00:00"
+   },
    {
     "title": "איזנקוט: אין מנוס אלא להקים ממשלה חדשה תחילה, ומשם להמשיך מו\"מ להרחבתה",
     "date": "2026-12-06T19:30:14+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ההזנקה הזריזה ואתגר מזג האוויר: כך חוסל ראש הזרוע הצבאית של חמאס | פרטים חדשים",
     "date": "2026-12-06T16:26:14+00:00"
-   },
-   {
-    "title": "מתן כהנא: אתמוך ב\"ממשלת 47\". אם לא תורחב או שלא נצא לבחירות - נחשוב שוב",
-    "date": "2026-12-06T16:20:58+00:00"
    }
   ],
   "ynetnews": [
@@ -157,6 +157,10 @@
     "date": "2026-12-07T10:00:38+00:00"
    },
    {
+    "title": "If you thought the Chargers’ 1-10 record was ugly, wait until you see what they wore against the Bucs",
+    "date": "2026-12-06T19:33:30+00:00"
+   },
+   {
     "title": "Georgia fan goes viral as she screams F-bomb at referees during the SEC Championship game",
     "date": "2026-12-06T19:15:53+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NFL fines Tyler Shough $50,000 for taking a knee on the field after suffering shoulder injury",
     "date": "2026-12-06T18:09:35+00:00"
-   },
-   {
-    "title": "Indiana's Curt Cignetti furious with selection committee after missing out on CFP home game",
-    "date": "2026-12-06T18:04:41+00:00"
    }
   ]
  }
