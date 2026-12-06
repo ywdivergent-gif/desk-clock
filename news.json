@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-06T20:58:03.722063+00:00",
+ "updated": "2026-12-06T21:03:03.927802+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אירוע נקודתי שהפך למשפט זוטא: סיכום עדות מנדלבליט, שבלבלה גם את השופטים",
+    "date": "2026-12-06T20:59:10+00:00"
+   },
    {
     "title": "הימור חייו של איזנקוט",
     "date": "2026-12-06T20:40:27+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "פרץ מזהיר מ\"אסון\", יורם כהן: \"חייבים למהר\" | הישיבה המתוחה, רגע לפני פקיעת המנדט",
     "date": "2026-12-06T18:06:59+00:00"
-   },
-   {
-    "title": "לפני הכרעה, הדרישה ביהדות התורה: 61 חתימות מראש לתמיכה בחוק הפטור מגיוס",
-    "date": "2026-12-06T17:11:48+00:00"
    }
   ],
   "ynetnews": [
@@ -157,6 +157,14 @@
     "date": "2026-12-07T10:00:38+00:00"
    },
    {
+    "title": "Notre Dame's plan to get back to the College Football Playoff worked exactly as intended | Ian Miller",
+    "date": "2026-12-06T20:58:46+00:00"
+   },
+   {
+    "title": "Taco Bell prepares to introduce Indian flavors to US restaurants with bold menu additions",
+    "date": "2026-12-06T20:49:01+00:00"
+   },
+   {
     "title": "Florida teen catches record-breaking tilapia using nothing more than bread balls for bait",
     "date": "2026-12-06T20:06:05+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Jayden Daniels suffers another injury scare that forces Commanders to juggle at quarterback",
     "date": "2026-12-06T18:58:26+00:00"
-   },
-   {
-    "title": "Top US military official surprised at China's 'brazenness' in testing space-based weapons",
-    "date": "2026-12-06T18:58:25+00:00"
-   },
-   {
-    "title": "Week 14 AP Top 25 Poll features two significant differences with College Football Playoff bracket",
-    "date": "2026-12-06T18:47:38+00:00"
    }
   ]
  }
