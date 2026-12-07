@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:48:33.111359+00:00",
+ "updated": "2026-12-07T15:53:32.647949+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
+    "date": "2026-12-07T15:50:14+00:00"
+   },
+   {
     "title": "New York City Council to consider prediction market bills at Dec. 14 hearing",
     "date": "2026-12-07T15:32:15+00:00"
    },
@@ -143,15 +147,19 @@
     "date": "2026-12-07T14:09:44+00:00"
    },
    {
-    "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
-    "date": "2026-12-07T13:49:33+00:00"
-   },
-   {
     "title": "'Grand Theft Auto VI' unlikely to derail Roblox recovery, Bank of America says",
     "date": "2026-12-07T13:49:05+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Tiny BrainBots could change how we treat brain cancer",
+    "date": "2026-12-07T15:45:19+00:00"
+   },
+   {
+    "title": "BetMGM Bonus Code FOXNEWS: Cover Your First Seahawks-Cowboys Bet up to $1500 on MNF",
+    "date": "2026-12-07T15:45:19+00:00"
+   },
    {
     "title": "NBA star says league contacted him about his brother's betting habits years before extent came to light",
     "date": "2026-12-07T15:42:27+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Bills coach drops cryptic reason for stud wide receiver's absence in loss to Patriots",
     "date": "2026-12-07T13:36:01+00:00"
-   },
-   {
-    "title": "WHAT DO YOU THINK? HOA hikes monthly fees to $2,500",
-    "date": "2026-12-07T13:16:43+00:00"
-   },
-   {
-    "title": "TV star Patricia Heaton asked God for help with drinking, went on to create non-alcoholic wine",
-    "date": "2026-12-07T13:00:38+00:00"
    }
   ]
  }
