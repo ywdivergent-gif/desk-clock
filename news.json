@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:08:32.444843+00:00",
+ "updated": "2026-12-07T18:13:32.520887+00:00",
  "feeds": {
   "ynet": [
    {
@@ -15,7 +15,7 @@
     "date": "2026-12-07T17:41:48+00:00"
    },
    {
-    "title": "הקצינים הבכירים והאישה שעשויה לעשות היסטוריה: כך נראית הכוורת המסתמנת של איזנקוט",
+    "title": "כך נראית הכוורת המסתמנת של איזנקוט",
     "date": "2026-12-07T17:12:57+00:00"
    },
    {
@@ -103,8 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+    "date": "2026-12-07T18:11:56+00:00"
+   },
+   {
     "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
-    "date": "2026-12-07T18:01:05+00:00"
+    "date": "2026-12-07T18:10:34+00:00"
+   },
+   {
+    "title": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+    "date": "2026-12-07T18:09:44+00:00"
+   },
+   {
+    "title": "Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments",
+    "date": "2026-12-07T18:08:54+00:00"
    },
    {
     "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
@@ -127,16 +139,8 @@
     "date": "2026-12-07T17:25:28+00:00"
    },
    {
-    "title": "What's working and not working in this market, and what we're doing about it",
-    "date": "2026-12-07T17:20:37+00:00"
-   },
-   {
     "title": "New York Times to acquire film review platform Letterboxd",
     "date": "2026-12-07T17:15:51+00:00"
-   },
-   {
-    "title": "Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments",
-    "date": "2026-12-07T16:54:44+00:00"
    },
    {
     "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
@@ -145,13 +149,13 @@
    {
     "title": "IBM bucks tech sell-off as quantum security bets pick up on Wall Street",
     "date": "2026-12-07T16:24:27+00:00"
-   },
-   {
-    "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-    "date": "2026-12-07T16:23:00+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
+    "date": "2026-12-07T18:00:11+00:00"
+   },
    {
     "title": "Brock Purdy should be considered greatest NFL success story since Kurt Warner not a \"system QB\"",
     "date": "2026-12-07T17:59:32+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Patriots quarterback Tommy DeVito defers to female reporters, just like his coach Mike Vrabel",
     "date": "2026-12-07T16:19:53+00:00"
-   },
-   {
-    "title": "Bet365 Bonus Code: Get $200 in Bonus Bets for Seahawks vs Cowboys on MNF",
-    "date": "2026-12-07T16:16:07+00:00"
    }
   ]
  }
