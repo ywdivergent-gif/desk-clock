@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:13:24.314613+00:00",
+ "updated": "2026-12-07T12:18:24.255806+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Schumer opens door to Senate overhaul that could strip Republicans of key leverage and more top headlines",
+    "date": "2026-12-07T12:12:06+00:00"
+   },
+   {
     "title": "Aaron Rodgers more of a memory and less of a ghost haunting the Steelers who are undefeated since his release",
     "date": "2026-12-07T12:05:58+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "North Carolina HOA jacks up fees to $2,500 a month as fed up homeowners fear losing their houses",
     "date": "2026-12-07T11:00:39+00:00"
-   },
-   {
-    "title": "Prince Harry preaches ‘service’ in DC as Prince William’s holiday freeze-out leaves Sussexes snubbed: experts",
-    "date": "2026-12-07T11:00:38+00:00"
    }
   ]
  }
