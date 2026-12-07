@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-07T10:48:24.526442+00:00",
+ "updated": "2026-12-07T10:53:24.178696+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אליסף פרץ דורש התחייבות: בחירות אחרי ההשבעה - או שאתנגד; החינוך לטרופר ממתין להכרעה",
+    "date": "2026-12-07T10:51:47+00:00"
+   },
    {
     "title": "איזנקוט לא ישביע ממשלה לפני חמישי, הדדליין: יום שני הבא",
     "date": "2026-12-07T10:40:05+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "החקירה החדשה נגד המאהבת של מנכ\"ל אנבידיה",
     "date": "2026-12-07T04:16:26+00:00"
-   },
-   {
-    "title": "החיילים פתחו את הדלת ונתקלו ב״קיר״ שלג: התיעוד המדהים והתחזית",
-    "date": "2026-12-07T03:24:31+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Bain-backed software firm WHI pulls IPO after cyberattack",
+    "date": "2026-12-07T10:53:13+00:00"
+   },
+   {
     "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
     "date": "2026-12-07T10:38:40+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
     "date": "2026-12-07T10:25:36+00:00"
-   },
-   {
-    "title": "Bain-backed software firm WHI pulls IPO after cyberattack",
-    "date": "2026-12-07T10:19:07+00:00"
    },
    {
     "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
