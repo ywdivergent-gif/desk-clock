@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:33:32.352482+00:00",
+ "updated": "2026-12-07T18:38:42.102763+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
+    "date": "2026-12-07T18:37:30+00:00"
+   },
+   {
     "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
     "date": "2026-12-07T18:31:19+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
     "date": "2026-12-07T18:16:06+00:00"
-   },
-   {
-    "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
-    "date": "2026-12-07T18:10:34+00:00"
    },
    {
     "title": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Stock trading showdown in Congress has top Republican daring Dems to stand in his way",
+    "date": "2026-12-07T18:34:21+00:00"
+   },
+   {
+    "title": "Buck takes out neighborhood reindeer decorations and appears to leave behind a gift of his own",
+    "date": "2026-12-07T18:33:16+00:00"
+   },
    {
     "title": "Massachusetts officials break up alleged ‘fight club’ with hundreds in attendance",
     "date": "2026-12-07T18:19:24+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Todd Blanche clashes with ABC's Stephanopoulos over Nvidia CEO, insists he operates on 'evidence'",
     "date": "2026-12-07T17:32:42+00:00"
-   },
-   {
-    "title": "Sam Darnold's struggles and Dallas Cowboys' road woes point to the under on Monday Night Football",
-    "date": "2026-12-07T17:29:51+00:00"
-   },
-   {
-    "title": "Arnold Schwarzenegger says OJ Simpson lost 'Terminator' role for not seeming like a 'killing machine'",
-    "date": "2026-12-07T17:14:02+00:00"
    }
   ]
  }
