@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:28:32.430804+00:00",
+ "updated": "2026-12-07T13:33:32.256811+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+    "date": "2026-12-07T13:32:35+00:00"
+   },
+   {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
     "date": "2026-12-07T13:21:32+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
     "date": "2026-12-07T11:30:01+00:00"
-   },
-   {
-    "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-    "date": "2026-12-07T11:08:31+00:00"
    }
   ],
   "fox": [
