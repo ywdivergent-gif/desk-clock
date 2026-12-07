@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:28:41.514444+00:00",
+ "updated": "2026-12-07T23:33:41.573532+00:00",
  "feeds": {
   "ynet": [
    {
@@ -35,11 +35,11 @@
     "date": "2026-12-07T22:02:00+00:00"
    },
    {
-    "title": "מהפכה עם כוכבית: מה קורה בסוריה - שנתיים אחרי נפילת משטר אסד?",
+    "title": "דת ומדינה, התקציב, הביטחון והגיוס: המוקשים שבדרך להקמת הממשלה",
     "date": "2026-12-07T22:00:00+00:00"
    },
    {
-    "title": "דת ומדינה, התקציב, הביטחון והגיוס: המוקשים שבדרך להקמת הממשלה",
+    "title": "מהפכה עם כוכבית: מה קורה בסוריה - שנתיים אחרי נפילת משטר אסד?",
     "date": "2026-12-07T22:00:00+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
+    "date": "2026-12-07T23:30:37+00:00"
+   },
+   {
     "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
     "date": "2026-12-07T23:10:17+00:00"
    },
@@ -129,10 +133,6 @@
    {
     "title": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
     "date": "2026-12-07T21:25:21+00:00"
-   },
-   {
-    "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
-    "date": "2026-12-07T20:45:45+00:00"
    },
    {
     "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
