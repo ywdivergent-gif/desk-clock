@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:58:24.289528+00:00",
+ "updated": "2026-12-07T12:03:24.279222+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "SpaceX and Tesla terminate merger talks",
+    "date": "2026-12-07T12:01:58+00:00"
+   },
+   {
     "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
     "date": "2026-12-07T11:54:38+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
     "date": "2026-12-07T07:26:07+00:00"
-   },
-   {
-    "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
-    "date": "2026-12-07T06:47:44+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "NFL Week 13 Sunday takeaways: The Bears exposed the Jaguars and the Eagles learned how the Cowboys felt",
+    "date": "2026-12-07T11:57:19+00:00"
+   },
    {
     "title": "Olympic legend Gary Hall Jr speaks out against Gavin Newsom, Karen Bass after losing home to LA fires",
     "date": "2026-12-07T11:47:23+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
     "date": "2026-12-07T10:00:38+00:00"
-   },
-   {
-    "title": "Uncle Sam has $5 trillion in its loan portfolio and can’t even pass its own lending test",
-    "date": "2026-12-07T10:00:37+00:00"
    }
   ]
  }
