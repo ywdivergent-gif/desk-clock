@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-07T11:38:24.414666+00:00",
+ "updated": "2026-12-07T11:43:24.317484+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המורה למוזיקה שחשוד בפגיעה מינית מסתבך: נעצר בגלל תלונות חדשות",
+    "date": "2026-12-07T11:42:34+00:00"
+   },
    {
     "title": "פרץ דורש בחירות אחרי ההשבעה, ישר לח\"כים: מי שלא יתמוך בממשלה - שיתפטר היום",
     "date": "2026-12-07T10:51:47+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"נבנה את המורשת מחדש\": הקצין שנפצע קשה בלבנון חוזר - ומקים גדוד בגולני",
     "date": "2026-12-07T04:27:52+00:00"
-   },
-   {
-    "title": "החקירה החדשה נגד המאהבת של מנכ\"ל אנבידיה",
-    "date": "2026-12-07T04:16:26+00:00"
    }
   ],
   "ynetnews": [
@@ -153,15 +153,19 @@
   ],
   "fox": [
    {
+    "title": "Mamdani says Trump to secure visas for family of NYC subway homicide victim",
+    "date": "2026-12-07T11:34:01+00:00"
+   },
+   {
     "title": "North Carolina HOA jacks up fees to $2,500 a month as fed up homeowners fear losing their houses",
     "date": "2026-12-07T11:00:39+00:00"
    },
    {
-    "title": "Prince Harry preaches ‘service’ in DC as Prince William’s holiday freeze-out leaves Sussexes snubbed: experts",
+    "title": "Canada’s push to expand assisted suicide draws stark warnings that patients could be killed against their will",
     "date": "2026-12-07T11:00:38+00:00"
    },
    {
-    "title": "Canada’s push to expand assisted suicide draws stark warnings that patients could be killed against their will",
+    "title": "Prince Harry preaches ‘service’ in DC as Prince William’s holiday freeze-out leaves Sussexes snubbed: experts",
     "date": "2026-12-07T11:00:38+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "I was told I couldn’t pray with friends in my home. Now the Supreme Court will decide",
     "date": "2026-12-07T10:00:37+00:00"
-   },
-   {
-    "title": "The Jensen Huang fiasco: How the so-called genius shredded his credibility",
-    "date": "2026-12-07T08:00:03+00:00"
    }
   ]
  }
