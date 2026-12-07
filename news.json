@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:03:32.837601+00:00",
+ "updated": "2026-12-07T15:08:32.615720+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "College water polo star stretchered out of national title match after medical episode",
+    "date": "2026-12-07T15:03:05+00:00"
+   },
+   {
     "title": "Tony Stewart takes a blowtorch to 'pansy' NASCAR & Dale Jr. gives fans another reason to hate Teresa Earnhardt",
     "date": "2026-12-07T14:37:44+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Schumer opens door to Senate overhaul that could strip Republicans of key leverage and more top headlines",
     "date": "2026-12-07T12:12:06+00:00"
-   },
-   {
-    "title": "Aaron Rodgers more of a memory and less of a ghost haunting the Steelers who are undefeated since his release",
-    "date": "2026-12-07T12:05:58+00:00"
    }
   ]
  }
