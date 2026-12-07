@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:58:24.623194+00:00",
+ "updated": "2026-12-07T11:03:24.234288+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Asset managers have bet big on the dollar. The surprise jobs miss could upend the trade",
+    "date": "2026-12-07T11:01:00+00:00"
+   },
+   {
     "title": "Bain-backed software firm WHI pulls IPO after cyberattack",
     "date": "2026-12-07T10:53:13+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
     "date": "2026-12-07T02:47:29+00:00"
-   },
-   {
-    "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
-    "date": "2026-12-07T02:20:00+00:00"
    }
   ],
   "fox": [
