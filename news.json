@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:58:41.998331+00:00",
+ "updated": "2026-12-07T21:03:42.321480+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "'The View' hosts call for New York juvenile law reform, blame parents after Jacky Liang subway attack death",
+    "date": "2026-12-07T20:58:29+00:00"
+   },
+   {
     "title": "Sophie Cunningham goes cowgirl at the Vegas rodeo, Cignetti vs ESPN & Paige Spiranac works on her golf swing",
     "date": "2026-12-07T20:35:32+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NYC chef’s brutal killing reignites debate over Bragg’s pursuit of Daniel Penny: ‘Severe error in judgment’",
     "date": "2026-12-07T19:32:04+00:00"
-   },
-   {
-    "title": "GTA 6: Chinese state media demands removal of Taiwanese flag from 'GTA 6'",
-    "date": "2026-12-07T19:30:23+00:00"
    }
   ]
  }
