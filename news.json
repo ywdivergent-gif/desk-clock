@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-07T15:33:32.402635+00:00",
+ "updated": "2026-12-07T15:38:32.712288+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בגוש השינוי מכוונים להשבעה ביום חמישי: ההתייעצויות הקדחתניות והחשש מהסופ\"ש",
+    "date": "2026-12-07T15:34:26+00:00"
+   },
    {
     "title": "גרם לבן 13 לשים קץ לחייו - ממדינה אחרת: \"הטיגריס הלבן\" הורשע ברצח בשלט רחוק",
     "date": "2026-12-07T15:14:20+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "רופא מהנגב מואשם שביצע מעשים מגונים בחיילת: \"השיג הסכמה במרמה\"",
     "date": "2026-12-07T12:51:08+00:00"
-   },
-   {
-    "title": "הודו: חמישה ילדים ישראלים נפצעו בתאונת דרכים, חלקם במצב קשה",
-    "date": "2026-12-07T12:04:37+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Here are Monday's biggest analyst calls: Nvidia, Apple, Micron, Roblox, Amazon & more",
-    "date": "2026-12-07T15:23:57+00:00"
+    "title": "This tech stock could benefit as bitcoin industry races to upgrade its encryption, says Susquehanna",
+    "date": "2026-12-07T15:03:11+00:00"
    },
    {
     "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
