@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:13:43.572874+00:00",
+ "updated": "2026-12-07T19:18:42.031266+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+    "date": "2026-12-07T19:17:18+00:00"
+   },
+   {
+    "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+    "date": "2026-12-07T19:16:24+00:00"
+   },
+   {
     "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
     "date": "2026-12-07T19:13:25+00:00"
    },
@@ -127,20 +135,12 @@
     "date": "2026-12-07T18:28:22+00:00"
    },
    {
-    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-    "date": "2026-12-07T18:28:19+00:00"
-   },
-   {
     "title": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
     "date": "2026-12-07T18:09:44+00:00"
    },
    {
     "title": "Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments",
     "date": "2026-12-07T18:08:54+00:00"
-   },
-   {
-    "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-    "date": "2026-12-07T18:00:00+00:00"
    },
    {
     "title": "Stocks making the biggest moves Monday: Sandisk, CrowdStrike, CoreWeave, Shopify & more",
