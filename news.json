@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:43:24.368399+00:00",
+ "updated": "2026-12-07T09:48:24.452014+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
+    "date": "2026-12-07T09:43:34+00:00"
+   },
+   {
     "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
     "date": "2026-12-07T09:36:11+00:00"
    },
@@ -111,8 +115,8 @@
     "date": "2026-12-07T09:30:20+00:00"
    },
    {
-    "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-    "date": "2026-12-07T07:26:07+00:00"
+    "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
+    "date": "2026-12-07T08:12:19+00:00"
    },
    {
     "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
@@ -145,10 +149,6 @@
    {
     "title": "Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say",
     "date": "2026-12-07T01:06:48+00:00"
-   },
-   {
-    "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
-    "date": "2026-12-07T00:52:54+00:00"
    }
   ],
   "fox": [
