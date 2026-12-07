@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:48:41.604364+00:00",
+ "updated": "2026-12-07T22:53:42.073302+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-    "date": "2026-12-07T22:27:44+00:00"
+    "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+    "date": "2026-12-07T22:51:58+00:00"
    },
    {
-    "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
-    "date": "2026-12-07T22:22:11+00:00"
+    "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
+    "date": "2026-12-07T22:27:44+00:00"
    },
    {
     "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Popeyes turns viral gravy-dunking hack into official menu offering",
+    "date": "2026-12-07T22:42:23+00:00"
+   },
+   {
     "title": "Knicks owner James Dolan brushes off critics, delivers player-grade title ring to Donald Trump",
     "date": "2026-12-07T22:39:56+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Parents urged to check Christmas parade candy after metal screws found inside popular chocolate bars",
     "date": "2026-12-07T21:22:08+00:00"
-   },
-   {
-    "title": "Attorney Jonathan Turley torches woke Washington judge who is trying to overturn election results",
-    "date": "2026-12-07T21:12:51+00:00"
    }
   ]
  }
