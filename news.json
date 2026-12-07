@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:28:32.671342+00:00",
+ "updated": "2026-12-07T18:33:32.352482+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
+    "date": "2026-12-07T18:31:19+00:00"
+   },
+   {
+    "title": "Uncle Nearest whiskey founders charged in $250M fraud",
+    "date": "2026-12-07T18:28:22+00:00"
+   },
+   {
     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
     "date": "2026-12-07T18:28:19+00:00"
    },
@@ -131,10 +139,6 @@
     "date": "2026-12-07T17:40:03+00:00"
    },
    {
-    "title": "Uncle Nearest whiskey founders charged in $250M fraud",
-    "date": "2026-12-07T17:30:15+00:00"
-   },
-   {
     "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
     "date": "2026-12-07T17:25:28+00:00"
    },
@@ -143,12 +147,8 @@
     "date": "2026-12-07T17:15:51+00:00"
    },
    {
-    "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
-    "date": "2026-12-07T16:36:35+00:00"
-   },
-   {
-    "title": "IBM bucks tech sell-off as quantum security bets pick up on Wall Street",
-    "date": "2026-12-07T16:24:27+00:00"
+    "title": "Tesla stock sinks after SpaceX merger talks end. What investors can expect next",
+    "date": "2026-12-07T16:44:21+00:00"
    }
   ],
   "fox": [
