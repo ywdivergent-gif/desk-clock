@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:23:32.627517+00:00",
+ "updated": "2026-12-07T15:28:32.467708+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Here are Monday's biggest analyst calls: Nvidia, Apple, Micron, Roblox, Amazon & more",
+    "date": "2026-12-07T15:23:57+00:00"
+   },
+   {
     "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
     "date": "2026-12-07T14:51:53+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
     "date": "2026-12-07T13:32:35+00:00"
-   },
-   {
-    "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
-    "date": "2026-12-07T13:20:35+00:00"
    }
   ],
   "fox": [
