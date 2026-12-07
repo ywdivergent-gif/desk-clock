@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-07T21:58:41.557563+00:00",
+ "updated": "2026-12-07T22:03:41.657292+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "יו\"ר יהדות התורה לדיפלומטים הזרים: \"אורח החיים החרדי לא מתאים לצה\"ל\"",
+    "date": "2026-12-07T21:59:00+00:00"
+   },
    {
     "title": "אחרי הפיצוץ המסתורי ברוסיה: \"מרחרח הגרעין\" האמריקני נחת בבריטניה",
     "date": "2026-12-07T21:52:15+00:00"
@@ -29,10 +33,6 @@
    {
     "title": "המשטרה חסמה כבישים בשכונה שבה ירו ללא הפסקה: \"עונש קולקטיבי\"",
     "date": "2026-12-07T19:19:29+00:00"
-   },
-   {
-    "title": "יו\"ר יהדות התורה לדיפלומטים הזרים: \"אורח החיים החרדי לא מתאים לצה\"ל\"",
-    "date": "2026-12-07T19:11:37+00:00"
    },
    {
     "title": "אם יהיו שוב בחירות: 6 הפורשים מביחד ישוריינו ברשימת איזנקוט | אלו המיקומים",
@@ -147,11 +147,15 @@
     "date": "2026-12-07T19:44:55+00:00"
    },
    {
-    "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-    "date": "2026-12-07T19:41:33+00:00"
+    "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
+    "date": "2026-12-07T19:34:54+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "TV reporter's attempt to get man to talk about alleged illegal fight club is swatted away",
+    "date": "2026-12-07T21:55:42+00:00"
+   },
    {
     "title": "Houston stays No. 1 in the AP poll as Illinois takes the top spot in the first NET rankings",
     "date": "2026-12-07T21:39:15+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Dems’ crime double standard on display in wake of Chinese migrant murder, lawmakers decry",
     "date": "2026-12-07T21:01:27+00:00"
-   },
-   {
-    "title": "'The View' hosts call for New York juvenile law reform, blame parents after Jacky Liang subway attack death",
-    "date": "2026-12-07T20:58:29+00:00"
    }
   ]
  }
