@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-07T14:38:32.170125+00:00",
+ "updated": "2026-12-07T14:43:32.452238+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "צד אחד שחק מוסדות בשם \"משילות\", השני בשם \"הצלת המדינה\"",
+    "date": "2026-12-07T14:40:07+00:00"
+   },
    {
     "title": "עלה בידי להקים ממשלת השתמטות",
     "date": "2026-12-07T14:32:25+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ברית הלאומניות: לה פן ומלוני מתקרבות לקראת שנת הבחירות באירופה",
     "date": "2026-12-07T11:43:19+00:00"
-   },
-   {
-    "title": "המורה למוזיקה שחשוד בפגיעה מינית מסתבך: נעצר שוב בגלל תלונות חדשות",
-    "date": "2026-12-07T11:42:34+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Tony Stewart takes a blowtorch to 'pansy' NASCAR & Dale Jr. gives fans another reason to hate Teresa Earnhardt",
+    "date": "2026-12-07T14:37:44+00:00"
+   },
+   {
     "title": "Hochul defends New York tax hike to raise billions for free childcare, citing Trump law as justification",
     "date": "2026-12-07T14:18:02+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Aaron Rodgers more of a memory and less of a ghost haunting the Steelers who are undefeated since his release",
     "date": "2026-12-07T12:05:58+00:00"
-   },
-   {
-    "title": "Venezuelan nationals accused of using wigs, dresses in $730M healthcare fraud scheme, official says",
-    "date": "2026-12-07T12:01:11+00:00"
    }
   ]
  }
