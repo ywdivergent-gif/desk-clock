@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:08:24.182256+00:00",
+ "updated": "2026-12-07T09:13:24.231108+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-07T08:59:42+00:00"
    },
    {
-    "title": "כ\"ץ טוען: הרצוג ביקש מאיזנקוט להמתין עם הקמת הממשלה בגלל איראן",
+    "title": "כ\"ץ טוען: הרצוג ביקש להמתין עם הממשלה בגלל איראן. איזנקוט: זה שקר",
     "date": "2026-12-07T08:49:11+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "‘Unfounded rumors’: Binance CEO dismisses imminent quantum risk as bitcoin rebounds",
+    "date": "2026-12-07T09:00:33+00:00"
+   },
+   {
     "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
     "date": "2026-12-07T07:26:07+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "NSA is weighing restrictions on AI-powered cryptography work",
     "date": "2026-12-06T22:50:16+00:00"
-   },
-   {
-    "title": "Israel's Eisenkot says he has formed a new government for parliament approval",
-    "date": "2026-12-06T21:19:11+00:00"
    }
   ],
   "fox": [
