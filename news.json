@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:03:24.089931+00:00",
+ "updated": "2026-12-07T10:08:24.355153+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,10 +103,6 @@
   ],
   "cnbc": [
    {
-    "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
-    "date": "2026-12-07T09:54:29+00:00"
-   },
-   {
     "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
     "date": "2026-12-07T09:54:25+00:00"
    },
@@ -149,12 +145,36 @@
    {
     "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
     "date": "2026-12-07T02:20:00+00:00"
+   },
+   {
+    "title": "Cyberattack disrupts Bain-backed software firm WHI's IPO plan, sources say",
+    "date": "2026-12-07T01:06:48+00:00"
    }
   ],
   "fox": [
    {
+    "title": "Sleepless nights and disrupted lives: California town relaxes mosque restrictions despite neighbors' pleas",
+    "date": "2026-12-07T10:00:53+00:00"
+   },
+   {
+    "title": "Schumer eyes reshaping Washington with move Republicans refused to take on the filibuster",
+    "date": "2026-12-07T10:00:51+00:00"
+   },
+   {
+    "title": "85 years after Pearl Harbor, remember how a Jewish sailor gave his life for his country",
+    "date": "2026-12-07T10:00:50+00:00"
+   },
+   {
     "title": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
     "date": "2026-12-07T10:00:38+00:00"
+   },
+   {
+    "title": "I was told I couldn’t pray with friends in my home. Now the Supreme Court will decide",
+    "date": "2026-12-07T10:00:37+00:00"
+   },
+   {
+    "title": "Uncle Sam has $5 trillion in its loan portfolio and can’t even pass its own lending test",
+    "date": "2026-12-07T10:00:37+00:00"
    },
    {
     "title": "The Jensen Huang fiasco: How the so-called genius shredded his credibility",
@@ -179,26 +199,6 @@
    {
     "title": "Trump reveals stunning vision for Lincoln Memorial waterfront promenade",
     "date": "2026-12-07T03:51:23+00:00"
-   },
-   {
-    "title": "'Who is the boss, Trump or Putin?' Zelenskyy dares Russian leader to meet him after G20 snub",
-    "date": "2026-12-07T02:47:51+00:00"
-   },
-   {
-    "title": "Dusty Baker and Bruce Bochy, World Series-winning managers, unanimously voted into Baseball Hall of Fame",
-    "date": "2026-12-07T02:42:58+00:00"
-   },
-   {
-    "title": "Don’t blame Joe Brady for trusting Josh Allen on fourth-and-goal in the Bills’ loss to the Patriots",
-    "date": "2026-12-07T02:33:00+00:00"
-   },
-   {
-    "title": "ABC News draws backlash reporting Chinese chef 'succumbed to his injuries' after subway beating",
-    "date": "2026-12-07T02:02:44+00:00"
-   },
-   {
-    "title": "Stranded sailor rescued off Key West after 2 days adrift with giant ‘HELP’ sign on deck",
-    "date": "2026-12-07T01:55:35+00:00"
    }
   ]
  }
