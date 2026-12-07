@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:23:42.007759+00:00",
+ "updated": "2026-12-07T21:28:41.625586+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Nvidia lawyer Tim Teter to House committees: ‘I don’t know what Jensen was thinking’: Transcript",
-    "date": "2026-12-07T21:22:44+00:00"
+    "date": "2026-12-07T21:28:12+00:00"
+   },
+   {
+    "title": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
+    "date": "2026-12-07T21:25:21+00:00"
    },
    {
     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
@@ -129,10 +133,6 @@
    {
     "title": "Wells Fargo says the S&P 500 should climb for another year, even in a 'show-me' market",
     "date": "2026-12-07T20:11:08+00:00"
-   },
-   {
-    "title": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
-    "date": "2026-12-07T20:07:38+00:00"
    },
    {
     "title": "Bitcoin volatility surpasses FTX collapse turmoil",
