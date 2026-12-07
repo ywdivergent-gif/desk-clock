@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:08:41.997498+00:00",
+ "updated": "2026-12-07T20:13:42.363807+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Wells Fargo says the S&P 500 should climb for another year, even in a 'show-me' market",
+    "date": "2026-12-07T20:11:08+00:00"
+   },
+   {
     "title": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
     "date": "2026-12-07T20:07:38+00:00"
    },
@@ -145,13 +149,21 @@
    {
     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
     "date": "2026-12-07T19:17:18+00:00"
-   },
-   {
-    "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
-    "date": "2026-12-07T18:39:32+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Brooklyn chef Jacky Liang subway beating suspect faces upgraded murder charge",
+    "date": "2026-12-07T20:09:45+00:00"
+   },
+   {
+    "title": "Journey rocker Jonathan Cain reveals God gave him 'every word' to 'Faithfully,' shares backstage miracle",
+    "date": "2026-12-07T20:05:52+00:00"
+   },
+   {
+    "title": "College football bowl game to play host to All Elite Wrestling Stadium Stampede match",
+    "date": "2026-12-07T20:05:07+00:00"
+   },
    {
     "title": "Major financial data breach hits 3.3M people",
     "date": "2026-12-07T20:00:10+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Texas assistant principal found dead with gunshot wound in suspected murder-suicide",
     "date": "2026-12-07T18:54:25+00:00"
-   },
-   {
-    "title": "Reporter asks Florida coach why Moriah Murray wasn't thrown off team after video shows her being attacked",
-    "date": "2026-12-07T18:48:23+00:00"
-   },
-   {
-    "title": "America’s deadliest cancer is hitting one unexpected group harder than ever",
-    "date": "2026-12-07T18:37:23+00:00"
-   },
-   {
-    "title": "NYPD arrests suspect who allegedly hit 1-year-old girl in the face at Brooklyn mall",
-    "date": "2026-12-07T18:37:23+00:00"
    }
   ]
  }
