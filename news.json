@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:23:41.481832+00:00",
+ "updated": "2026-12-07T22:28:41.370451+00:00",
  "feeds": {
   "ynet": [
    {
@@ -35,6 +35,10 @@
     "date": "2026-12-07T22:02:00+00:00"
    },
    {
+    "title": "מהפכה עם כוכבית: מה קורה בסוריה - שנתיים אחרי נפילת משטר אסד?",
+    "date": "2026-12-07T22:00:00+00:00"
+   },
+   {
     "title": "אחרי הפיצוץ המסתורי ברוסיה: \"מרחרח הגרעין\" האמריקני נחת בבריטניה",
     "date": "2026-12-07T21:52:15+00:00"
    },
@@ -45,10 +49,6 @@
    {
     "title": "חוק הפטור ייפסל בבג\"ץ? עמדות המומחים ששכרה יהדות התורה - וחילוקי הדעות",
     "date": "2026-12-07T19:49:40+00:00"
-   },
-   {
-    "title": "התמונות המדהימות מהחרמון - והקור שרק מתגבר: התחזית המלאה, וכל נתוני הגשם",
-    "date": "2026-12-07T19:37:53+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "NASA releases first deep-space photos from 'extraordinary' new Roman telescope",
+    "date": "2026-12-07T22:15:30+00:00"
+   },
+   {
     "title": "TV reporter's attempt to get man to talk about alleged illegal fight club is swatted away",
     "date": "2026-12-07T21:55:42+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fed-up locals lash out as tourists overrun quaint village: 'Time to fight back'",
     "date": "2026-12-07T21:02:20+00:00"
-   },
-   {
-    "title": "Dems’ crime double standard on display in wake of Chinese migrant murder, lawmakers decry",
-    "date": "2026-12-07T21:01:27+00:00"
    }
   ]
  }
