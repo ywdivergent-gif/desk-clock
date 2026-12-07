@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:38:42.131971+00:00",
+ "updated": "2026-12-07T20:43:42.239427+00:00",
  "feeds": {
   "ynet": [
    {
@@ -123,10 +123,6 @@
     "date": "2026-12-07T20:07:38+00:00"
    },
    {
-    "title": "This undervalued wide-moat stock is near a 10-year-low P/E, even with record inflows and big profits",
-    "date": "2026-12-07T19:57:05+00:00"
-   },
-   {
     "title": "Bitcoin volatility surpasses FTX collapse turmoil",
     "date": "2026-12-07T19:53:26+00:00"
    },
@@ -149,9 +145,17 @@
    {
     "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
     "date": "2026-12-07T19:34:51+00:00"
+   },
+   {
+    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+    "date": "2026-12-07T19:17:18+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Sophie Cunningham goes cowgirl at the Vegas rodeo, Cignetti vs ESPN & Paige Spiranac works on her golf swing",
+    "date": "2026-12-07T20:35:32+00:00"
+   },
    {
     "title": "Cindy Crawford feels 'shattered' two months after son Presley Gerber's overdose death",
     "date": "2026-12-07T20:26:14+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "GTA 6: Chinese state media demands removal of Taiwanese flag from 'GTA 6'",
     "date": "2026-12-07T19:30:23+00:00"
-   },
-   {
-    "title": "Trump warns Democrats forcing government shutdown would trigger overseas troop withdrawals, halt foreign aid",
-    "date": "2026-12-07T19:08:47+00:00"
    }
   ]
  }
