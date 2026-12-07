@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:08:41.618856+00:00",
+ "updated": "2026-12-07T23:13:41.692408+00:00",
  "feeds": {
   "ynet": [
    {
@@ -39,16 +39,16 @@
     "date": "2026-12-07T22:00:00+00:00"
    },
    {
+    "title": "דת ומדינה, התקציב, הביטחון והגיוס: המוקשים שבדרך להקמת הממשלה",
+    "date": "2026-12-07T22:00:00+00:00"
+   },
+   {
     "title": "אחרי הפיצוץ המסתורי ברוסיה: \"מרחרח הגרעין\" האמריקני נחת בבריטניה",
     "date": "2026-12-07T21:52:15+00:00"
    },
    {
     "title": "בין המעון הרשמי לדירה הזמנית: היכן יתגורר איזנקוט?",
     "date": "2026-12-07T20:25:57+00:00"
-   },
-   {
-    "title": "חוק הפטור ייפסל בבג\"ץ? עמדות המומחים ששכרה יהדות התורה - וחילוקי הדעות",
-    "date": "2026-12-07T19:49:40+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
+    "date": "2026-12-07T23:10:17+00:00"
+   },
+   {
     "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
     "date": "2026-12-07T23:07:17+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Bitcoin volatility surpasses FTX collapse turmoil",
     "date": "2026-12-07T19:53:26+00:00"
-   },
-   {
-    "title": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
-    "date": "2026-12-07T19:47:37+00:00"
    }
   ],
   "fox": [
