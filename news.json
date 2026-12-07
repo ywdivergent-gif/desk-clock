@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:08:32.841022+00:00",
+ "updated": "2026-12-07T17:13:33.042240+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves midday: Sandisk, CrowdStrike, CoreWeave, Shopify & more",
+    "date": "2026-12-07T17:11:37+00:00"
+   },
+   {
     "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
     "date": "2026-12-07T17:07:00+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments",
     "date": "2026-12-07T16:54:44+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Monday: Tesla, CoreWeave, Modexus, GE Vernova, Roblox & more",
-    "date": "2026-12-07T16:54:12+00:00"
    },
    {
     "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
