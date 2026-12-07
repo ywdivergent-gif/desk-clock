@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:53:24.497047+00:00",
+ "updated": "2026-12-07T11:58:24.289528+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
+    "date": "2026-12-07T11:54:38+00:00"
+   },
+   {
     "title": "Micron downgraded by Bernstein on expected DRAM chip pricing peak",
     "date": "2026-12-07T11:48:22+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "Bain-backed software firm WHI pulls IPO after cyberattack",
     "date": "2026-12-07T10:53:13+00:00"
-   },
-   {
-    "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
-    "date": "2026-12-07T10:38:40+00:00"
    },
    {
     "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
