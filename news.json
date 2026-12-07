@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:43:33.207525+00:00",
+ "updated": "2026-12-07T17:48:32.725566+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+    "date": "2026-12-07T17:45:46+00:00"
+   },
+   {
+    "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
+    "date": "2026-12-07T17:44:53+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Monday: Sandisk, CrowdStrike, CoreWeave, Shopify & more",
     "date": "2026-12-07T17:40:03+00:00"
    },
@@ -115,20 +123,12 @@
     "date": "2026-12-07T17:25:28+00:00"
    },
    {
-    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-    "date": "2026-12-07T17:23:54+00:00"
-   },
-   {
     "title": "What's working and not working in this market, and what we're doing about it",
     "date": "2026-12-07T17:20:37+00:00"
    },
    {
     "title": "New York Times to acquire film review platform Letterboxd",
     "date": "2026-12-07T17:15:51+00:00"
-   },
-   {
-    "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
-    "date": "2026-12-07T17:07:00+00:00"
    },
    {
     "title": "Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments",
