@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T09:38:24.444298+00:00",
+ "updated": "2026-12-07T09:43:24.368399+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
+    "date": "2026-12-07T09:36:11+00:00"
+   },
+   {
     "title": "‘Unfounded rumors’: Binance co-CEO dismisses imminent quantum risk as bitcoin rebounds",
     "date": "2026-12-07T09:30:20+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "China’s $3 trillion succession-planning test for Beijing’s ‘common prosperity’",
     "date": "2026-12-07T00:52:54+00:00"
-   },
-   {
-    "title": "NSA is weighing restrictions on AI-powered cryptography work",
-    "date": "2026-12-06T22:50:16+00:00"
    }
   ],
   "fox": [
