@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-07T19:28:42.048596+00:00",
+ "updated": "2026-12-07T19:33:42.281172+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "תאונה קטלנית ליד נהריה: גבר נהרג, בנו נפצע קשה",
+    "date": "2026-12-07T19:26:57+00:00"
+   },
    {
     "title": "המשטרה חסמה כבישים בשכונה שבה ירו ללא הפסקה: \"עונש קולקטיבי\"",
     "date": "2026-12-07T19:19:29+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"אללה בידו\" של שרים בישראל: נחצה קו אדום שמבזה דת",
     "date": "2026-12-07T16:43:47+00:00"
-   },
-   {
-    "title": "הפגיעה ברכב, האגרוף - והלם האב: פרטים חדשים על מות המסעדן הישראלי ליד לונדון",
-    "date": "2026-12-07T16:30:59+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
+    "date": "2026-12-07T19:31:44+00:00"
+   },
+   {
     "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
     "date": "2026-12-07T19:27:41+00:00"
    },
    {
     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
     "date": "2026-12-07T19:17:18+00:00"
-   },
-   {
-    "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-    "date": "2026-12-07T19:16:24+00:00"
    },
    {
     "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
