@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T14:08:32.425188+00:00",
+ "updated": "2026-12-07T14:13:32.769057+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+    "date": "2026-12-07T14:10:40+00:00"
+   },
+   {
+    "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
+    "date": "2026-12-07T14:09:44+00:00"
+   },
+   {
     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
     "date": "2026-12-07T14:01:40+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
     "date": "2026-12-07T12:52:19+00:00"
-   },
-   {
-    "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-    "date": "2026-12-07T12:28:57+00:00"
-   },
-   {
-    "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
-    "date": "2026-12-07T12:24:53+00:00"
    }
   ],
   "fox": [
