@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:28:13.387443+00:00",
+ "updated": "2026-12-07T02:33:13.960761+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
+    "date": "2026-12-07T02:30:31+00:00"
+   },
+   {
     "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
     "date": "2026-12-07T02:20:00+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "AI is changing the labor market — even if it’s not killing jobs",
     "date": "2026-12-06T15:06:45+00:00"
-   },
-   {
-    "title": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
-    "date": "2026-12-06T14:55:04+00:00"
    }
   ],
   "fox": [
