@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-07T14:33:32.675991+00:00",
+ "updated": "2026-12-07T14:38:32.170125+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עלה בידי להקים ממשלת השתמטות",
+    "date": "2026-12-07T14:32:25+00:00"
+   },
    {
     "title": "תושב דימונה ניסה למכור זהב, התעמת עם סוחר פלסטיני - ורצח אותו בדקירות",
     "date": "2026-12-07T14:15:33+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "המורה למוזיקה שחשוד בפגיעה מינית מסתבך: נעצר שוב בגלל תלונות חדשות",
     "date": "2026-12-07T11:42:34+00:00"
-   },
-   {
-    "title": "פרץ דורש בחירות אחרי ההשבעה, ישר לח\"כים: מי שלא יתמוך בממשלה - שיתפטר היום",
-    "date": "2026-12-07T10:51:47+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves early Monday: Tesla, CoreWeave, Modexus, GE Vernova, Roblox & more",
+    "date": "2026-12-07T14:34:18+00:00"
+   },
+   {
     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
     "date": "2026-12-07T14:29:35+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
     "date": "2026-12-07T14:09:44+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves premarket: Tesla, CoreWeave, Modexus, GE Vernova, Roblox & more",
-    "date": "2026-12-07T13:57:43+00:00"
    },
    {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
