@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:33:41.573532+00:00",
+ "updated": "2026-12-07T23:38:41.581445+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Netflix adding Ryan Clark and Elle Duncan to NFL broadcast is insulting to fans | BOBBY BURACK",
+    "date": "2026-12-07T23:29:43+00:00"
+   },
+   {
     "title": "State Department global vendor payment system remains down two weeks after cyber breach",
     "date": "2026-12-07T22:50:56+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Uncle Nearest founders arrested in $250M fraud scheme built on ‘fake’ whiskey barrel sales: feds",
     "date": "2026-12-07T21:27:04+00:00"
-   },
-   {
-    "title": "NBC hit with FCC referral over 'patently false' and ‘antisemitic’ ad",
-    "date": "2026-12-07T21:22:24+00:00"
    }
   ]
  }
