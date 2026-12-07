@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-07T10:43:24.232253+00:00",
+ "updated": "2026-12-07T10:48:24.526442+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איזנקוט לא ישביע ממשלה לפני חמישי, הדדליין: יום שני הבא",
+    "date": "2026-12-07T10:40:05+00:00"
+   },
    {
     "title": "אישום: זעם על הפרידה, התנפל על בת זוגו לשעבר בזמן הקניות - ובעט בפניה",
     "date": "2026-12-07T10:17:24+00:00"
@@ -17,10 +21,6 @@
    {
     "title": "החיסולים בסוריה: זהות המחבלים מעורפלת - והשר טוען שנשלחו בידי א-שרע",
     "date": "2026-12-07T09:49:37+00:00"
-   },
-   {
-    "title": "איזנקוט לא ישביע ממשלה לפני חמישי, הדדליין: יום שני הבא",
-    "date": "2026-12-07T08:59:42+00:00"
    },
    {
     "title": "הרצוג מכחיש טענות של כ\"ץ: לא ביקשתי מאיזנקוט לחכות עם הממשלה בגלל איראן",
@@ -123,10 +123,6 @@
     "date": "2026-12-07T09:54:25+00:00"
    },
    {
-    "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
-    "date": "2026-12-07T09:36:11+00:00"
-   },
-   {
     "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
     "date": "2026-12-07T07:26:07+00:00"
    },
@@ -149,6 +145,10 @@
    {
     "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
     "date": "2026-12-07T02:47:29+00:00"
+   },
+   {
+    "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
+    "date": "2026-12-07T02:20:00+00:00"
    }
   ],
   "fox": [
