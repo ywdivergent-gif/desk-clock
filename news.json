@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T06:48:13.441193+00:00",
+ "updated": "2026-12-07T06:53:13.274203+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
+    "date": "2026-12-07T06:47:44+00:00"
+   },
+   {
     "title": "Elon Musk’s ‘solar tool shop’ deal could push SpaceX supplier 249% higher, Deutsche Bank says",
     "date": "2026-12-07T06:10:11+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Israel's Eisenkot says he has formed a new government for parliament approval",
     "date": "2026-12-06T21:19:11+00:00"
-   },
-   {
-    "title": "U.S. F-16 went down in the Middle East after ‘incorrect targeting’ by another American aircraft, military says",
-    "date": "2026-12-06T21:12:27+00:00"
    }
   ],
   "fox": [
