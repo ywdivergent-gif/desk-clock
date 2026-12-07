@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:53:13.655968+00:00",
+ "updated": "2026-12-07T05:58:13.292449+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
+    "date": "2026-12-07T05:49:05+00:00"
+   },
+   {
     "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
     "date": "2026-12-07T04:36:05+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
     "date": "2026-12-06T20:36:32+00:00"
-   },
-   {
-    "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-    "date": "2026-12-06T20:23:06+00:00"
    }
   ],
   "fox": [
