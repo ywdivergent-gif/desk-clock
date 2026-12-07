@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T14:13:32.769057+00:00",
+ "updated": "2026-12-07T14:18:32.298981+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "תושב דימונה ניסה למכור זהב, התעמת עם סוחר פלסטיני - ורצח אותו בדקירות",
+    "date": "2026-12-07T14:15:33+00:00"
+   },
+   {
+    "title": "אביו של החטוף שנרצח בשבי שובת רעב מול ביתו של איזנקוט: \"רד אליי, דבר איתי\"",
+    "date": "2026-12-07T14:12:24+00:00"
+   },
    {
     "title": "ביהדות התורה מעריכים: הסכם עד סוף השבוע | דרישתם לווטו, ולחזרה ל\"סטטוס קוו\" ששונה",
     "date": "2026-12-07T13:33:52+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "פרץ דורש בחירות אחרי ההשבעה, ישר לח\"כים: מי שלא יתמוך בממשלה - שיתפטר היום",
     "date": "2026-12-07T10:51:47+00:00"
-   },
-   {
-    "title": "איזנקוט לא ישביע ממשלה לפני חמישי, הדדליין: יום שני הבא",
-    "date": "2026-12-07T10:40:05+00:00"
-   },
-   {
-    "title": "אישום: זעם על הפרידה, התנפל על בת זוגו לשעבר בזמן הקניות - ובעט בפניה",
-    "date": "2026-12-07T10:17:24+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "CBS NFL analyst’s latest Sunday costume proves he’s still trying way too hard, Kyle Long's blanky & blood bath",
+    "date": "2026-12-07T14:12:30+00:00"
+   },
+   {
     "title": "AR-15 debate a reminder Founders could own a cannon during the Revolutionary War",
     "date": "2026-12-07T14:00:30+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Flock surveillance cameras can make or break a neighborhood for homebuyers, survey finds",
     "date": "2026-12-07T12:00:51+00:00"
-   },
-   {
-    "title": "Nearly a million students’ education is at risk as states reconsider school choice",
-    "date": "2026-12-07T12:00:47+00:00"
    }
   ]
  }
