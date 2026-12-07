@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-07T13:03:32.348511+00:00",
+ "updated": "2026-12-07T13:08:31.861036+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מתווה הפטור מגיוס של איזנקוט והחרדים: אלה הקווים האדומים של היועמ\"שית",
+    "date": "2026-12-07T12:59:52+00:00"
+   },
    {
     "title": "הגשם מתמקד באזור י-ם, צפו: נסחפו בזרם וחולצו מגג המכונית | זה מה שצפוי הלילה",
     "date": "2026-12-07T12:54:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "החיסולים בסוריה: זהות המחבלים מעורפלת - והשר טוען שנשלחו בידי א-שרע",
     "date": "2026-12-07T09:49:37+00:00"
-   },
-   {
-    "title": "הרצוג מכחיש טענות של כ\"ץ: לא ביקשתי מאיזנקוט לחכות עם הממשלה בגלל איראן",
-    "date": "2026-12-07T08:49:11+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "TV star Patricia Heaton thrives with 'beautiful' new line of non-alcoholic wines, just 35 calories a glass",
+    "date": "2026-12-07T13:00:38+00:00"
+   },
+   {
     "title": "Search for Malaysia Airlines jet restarts 12 years after airliner disappeared with 239 on board",
     "date": "2026-12-07T12:35:26+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NFL Week 13 Sunday takeaways: The Bears exposed the Jaguars and the Eagles learned how the Cowboys felt",
     "date": "2026-12-07T11:57:19+00:00"
-   },
-   {
-    "title": "Olympic legend Gary Hall Jr speaks out against Gavin Newsom, Karen Bass after losing home to LA fires",
-    "date": "2026-12-07T11:47:23+00:00"
    }
   ]
  }
