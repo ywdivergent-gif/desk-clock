@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:48:41.461299+00:00",
+ "updated": "2026-12-07T23:53:41.671930+00:00",
  "feeds": {
   "ynet": [
    {
@@ -35,11 +35,11 @@
     "date": "2026-12-07T22:02:00+00:00"
    },
    {
-    "title": "דת ומדינה, התקציב, הביטחון והגיוס: המוקשים שבדרך להקמת הממשלה",
+    "title": "מהפכה עם כוכבית: שנתיים אחרי נפילת משטר אסד - מה קורה בסוריה?",
     "date": "2026-12-07T22:00:00+00:00"
    },
    {
-    "title": "מהפכה עם כוכבית: מה קורה בסוריה - שנתיים אחרי נפילת משטר אסד?",
+    "title": "דת ומדינה, התקציב, הביטחון והגיוס: המוקשים שבדרך להקמת הממשלה",
     "date": "2026-12-07T22:00:00+00:00"
    },
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
-    "date": "2026-12-07T23:46:53+00:00"
+    "date": "2026-12-07T23:49:47+00:00"
    },
    {
     "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Jalen Hurts' blood clots have decreased as Eagles quarterback shows recovery progress, agent reveals",
+    "date": "2026-12-07T23:44:13+00:00"
+   },
+   {
     "title": "Country star Riley Green calls out rowdy fan after pausing Las Vegas concert",
     "date": "2026-12-07T23:32:54+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Houston stays No. 1 in the AP poll as Illinois takes the top spot in the first NET rankings",
     "date": "2026-12-07T21:39:15+00:00"
-   },
-   {
-    "title": "Here are the lessons this year's College Football Playoff selection committee taught us",
-    "date": "2026-12-07T21:37:41+00:00"
    }
   ]
  }
