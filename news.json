@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:13:32.520887+00:00",
+ "updated": "2026-12-07T18:18:32.857884+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-    "date": "2026-12-07T18:11:56+00:00"
+    "date": "2026-12-07T18:16:06+00:00"
    },
    {
     "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Chargers fire offensive coordinator Mike McDaniel after becoming first team eliminated from playoff contention",
+    "date": "2026-12-07T18:06:52+00:00"
+   },
+   {
     "title": "Iran-backed Hezbollah protests unleash chaos as Middle East nation fears return to civil war",
     "date": "2026-12-07T18:00:11+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Suspect in blue state police chief's fatal shooting racked up 11 convictions, walked free without bail",
     "date": "2026-12-07T16:24:15+00:00"
-   },
-   {
-    "title": "Patriots quarterback Tommy DeVito defers to female reporters, just like his coach Mike Vrabel",
-    "date": "2026-12-07T16:19:53+00:00"
    }
   ]
  }
