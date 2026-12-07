@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:28:35.936604+00:00",
+ "updated": "2026-12-07T16:33:32.904844+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,36 @@
   ],
   "cnbc": [
    {
+    "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
+    "date": "2026-12-07T16:32:46+00:00"
+   },
+   {
+    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+    "date": "2026-12-07T16:31:48+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Monday: Tesla, CoreWeave, Modexus, GE Vernova, Roblox & more",
     "date": "2026-12-07T16:26:07+00:00"
+   },
+   {
+    "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+    "date": "2026-12-07T16:23:00+00:00"
    },
    {
     "title": "Uncle Nearest whiskey founders charged in $250M fraud",
     "date": "2026-12-07T16:18:36+00:00"
    },
    {
+    "title": "This is one of the first Best Stocks ever. Josh Brown on how to trade the recent breakout",
+    "date": "2026-12-07T16:14:01+00:00"
+   },
+   {
     "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
     "date": "2026-12-07T16:12:59+00:00"
+   },
+   {
+    "title": "We're booking big profits in our other cybersecurity stock",
+    "date": "2026-12-07T16:07:53+00:00"
    },
    {
     "title": "DOJ investigates Alice Huang over potential foreign agent violations, CBS says",
@@ -129,29 +149,13 @@
    {
     "title": "New York City Council to consider prediction market bills at Dec. 14 hearing",
     "date": "2026-12-07T15:32:15+00:00"
-   },
-   {
-    "title": "This tech stock could benefit as bitcoin industry races to upgrade its encryption, says Susquehanna",
-    "date": "2026-12-07T15:03:11+00:00"
-   },
-   {
-    "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-    "date": "2026-12-07T14:51:53+00:00"
-   },
-   {
-    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-    "date": "2026-12-07T14:47:01+00:00"
-   },
-   {
-    "title": "Use Warren Buffett’s powerful trick to explain complex ideas and project confidence, says expert",
-    "date": "2026-12-07T14:34:01+00:00"
-   },
-   {
-    "title": "New York Times to acquire film review platform Letterboxd",
-    "date": "2026-12-07T14:28:35+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Latest FanDuel Promo Code Unlocks $200 on Monday Night Football, Seahawks vs Cowboys",
+    "date": "2026-12-07T16:26:23+00:00"
+   },
    {
     "title": "Suspect in blue state police chief's fatal shooting racked up 11 convictions, walked free without bail",
     "date": "2026-12-07T16:24:15+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS: Get up to $1000 in FanCash for Seahawks-Cowboys on MNF",
     "date": "2026-12-07T15:35:07+00:00"
-   },
-   {
-    "title": "College water polo star stretchered out of national title match after medical episode",
-    "date": "2026-12-07T15:03:05+00:00"
    }
   ]
  }
