@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:28:24.507043+00:00",
+ "updated": "2026-12-07T12:33:24.433411+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
-    "date": "2026-12-07T12:24:53+00:00"
+    "title": "Stocks making the biggest moves premarket: Tesla, Brighthouse Financial, Modexus, Vestas & more",
+    "date": "2026-12-07T12:29:07+00:00"
    },
    {
     "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
-    "date": "2026-12-07T12:19:31+00:00"
+    "date": "2026-12-07T12:28:57+00:00"
    },
    {
-    "title": "SpaceX and Tesla terminate merger talks",
-    "date": "2026-12-07T12:07:03+00:00"
+    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+    "date": "2026-12-07T12:28:38+00:00"
+   },
+   {
+    "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
+    "date": "2026-12-07T12:24:53+00:00"
    },
    {
     "title": "Micron downgraded by Bernstein on expected DRAM chip pricing peak",
@@ -145,10 +149,6 @@
    {
     "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
     "date": "2026-12-07T09:54:25+00:00"
-   },
-   {
-    "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
-    "date": "2026-12-07T07:26:07+00:00"
    }
   ],
   "fox": [
