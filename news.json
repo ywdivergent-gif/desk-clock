@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-07T19:38:42.099187+00:00",
+ "updated": "2026-12-07T19:43:42.061350+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "התמונות המדהימות מהחרמון - והקור שרק מתגבר: התחזית המלאה, וכל נתוני הגשם",
+    "date": "2026-12-07T19:37:53+00:00"
+   },
    {
     "title": "תאונה קטלנית ליד נהריה: גבר נהרג, בנו נפצע קשה",
     "date": "2026-12-07T19:26:57+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "האדמו\"ר מגור אישר להתקדם במו\"מ  | אלו דרישות יהדות התורה לווטו - ובנושא החינוך",
     "date": "2026-12-07T16:47:50+00:00"
-   },
-   {
-    "title": "\"אללה בידו\" של שרים בישראל: נחצה קו אדום שמבזה דת",
-    "date": "2026-12-07T16:43:47+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
+    "date": "2026-12-07T19:43:04+00:00"
+   },
+   {
     "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
-    "date": "2026-12-07T19:38:31+00:00"
+    "date": "2026-12-07T19:41:33+00:00"
    },
    {
     "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
     "date": "2026-12-07T19:37:27+00:00"
-   },
-   {
-    "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
-    "date": "2026-12-07T19:36:43+00:00"
    },
    {
     "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
@@ -153,6 +153,22 @@
   ],
   "fox": [
    {
+    "title": "Trump’s 51st state talk scoffed at by Canadian conservative leader pitching more oil for US",
+    "date": "2026-12-07T19:35:50+00:00"
+   },
+   {
+    "title": "Camo gifts are having a moment: 6 picks for holiday shopping this year",
+    "date": "2026-12-07T19:33:04+00:00"
+   },
+   {
+    "title": "NYC chef’s brutal killing reignites debate over Bragg’s pursuit of Daniel Penny: ‘Severe error in judgment’",
+    "date": "2026-12-07T19:32:04+00:00"
+   },
+   {
+    "title": "GTA 6: Chinese state media demands removal of Taiwanese flag from 'GTA 6'",
+    "date": "2026-12-07T19:30:23+00:00"
+   },
+   {
     "title": "Trump warns Democrats forcing government shutdown would trigger overseas troop withdrawals, halt foreign aid",
     "date": "2026-12-07T19:08:47+00:00"
    },
@@ -183,22 +199,6 @@
    {
     "title": "Buck takes out neighborhood reindeer decorations and appears to leave behind a gift of his own",
     "date": "2026-12-07T18:33:16+00:00"
-   },
-   {
-    "title": "Massachusetts officials break up alleged ‘fight club’ with hundreds in attendance",
-    "date": "2026-12-07T18:19:24+00:00"
-   },
-   {
-    "title": "US warns travelers to Mexico that banned items in bags, cars carry lengthy prison sentences",
-    "date": "2026-12-07T18:12:09+00:00"
-   },
-   {
-    "title": "Golden State Warriors face New Orleans Pelicans with Steph Curry's return still uncertain",
-    "date": "2026-12-07T18:12:01+00:00"
-   },
-   {
-    "title": "Chargers fire offensive coordinator Mike McDaniel after becoming first team eliminated from playoff contention",
-    "date": "2026-12-07T18:06:52+00:00"
    }
   ]
  }
