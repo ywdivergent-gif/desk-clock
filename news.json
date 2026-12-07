@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:23:32.606900+00:00",
+ "updated": "2026-12-07T17:28:33.037408+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves midday: Sandisk, CrowdStrike, CoreWeave, Shopify & more",
+    "date": "2026-12-07T17:26:01+00:00"
+   },
+   {
+    "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+    "date": "2026-12-07T17:25:28+00:00"
+   },
+   {
     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-    "date": "2026-12-07T17:22:32+00:00"
+    "date": "2026-12-07T17:23:54+00:00"
    },
    {
     "title": "Uncle Nearest whiskey founders charged in $250M fraud",
     "date": "2026-12-07T17:21:14+00:00"
    },
    {
-    "title": "Stocks making the biggest moves midday: Sandisk, CrowdStrike, CoreWeave, Shopify & more",
-    "date": "2026-12-07T17:21:02+00:00"
+    "title": "What's working and not working in this market, and what we're doing about it",
+    "date": "2026-12-07T17:20:37+00:00"
    },
    {
     "title": "New York Times to acquire film review platform Letterboxd",
@@ -141,14 +149,6 @@
    {
     "title": "This is one of the first Best Stocks ever. Josh Brown on how to trade the recent breakout",
     "date": "2026-12-07T16:14:01+00:00"
-   },
-   {
-    "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
-    "date": "2026-12-07T16:12:59+00:00"
-   },
-   {
-    "title": "We're booking big profits in our other cybersecurity stock",
-    "date": "2026-12-07T16:07:53+00:00"
    }
   ],
   "fox": [
