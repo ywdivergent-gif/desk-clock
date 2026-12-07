@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-07T17:38:32.668893+00:00",
+ "updated": "2026-12-07T17:43:33.207525+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איזנקוט נפגש עם אליסף פרץ - שעדיין לא החליט כיצד יצביע בהשבעה",
+    "date": "2026-12-07T17:41:48+00:00"
+   },
    {
     "title": "הקצינים הבכירים והאישה שעשויה לעשות היסטוריה: כך נראית הכוורת המסתמנת של איזנקוט",
     "date": "2026-12-07T17:12:57+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "צד אחד שחק מוסדות בשם \"משילות\", השני בשם \"הצלת המדינה\"",
     "date": "2026-12-07T14:40:07+00:00"
-   },
-   {
-    "title": "עלה בידי להקים ממשלת השתמטות",
-    "date": "2026-12-07T14:32:25+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Uncle Nearest whiskey founders charged in $250M fraud",
-    "date": "2026-12-07T17:30:15+00:00"
+    "title": "Stocks making the biggest moves Monday: Sandisk, CrowdStrike, CoreWeave, Shopify & more",
+    "date": "2026-12-07T17:40:03+00:00"
    },
    {
-    "title": "Stocks making the biggest moves midday: Sandisk, CrowdStrike, CoreWeave, Shopify & more",
-    "date": "2026-12-07T17:26:01+00:00"
+    "title": "Uncle Nearest whiskey founders charged in $250M fraud",
+    "date": "2026-12-07T17:30:15+00:00"
    },
    {
     "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
