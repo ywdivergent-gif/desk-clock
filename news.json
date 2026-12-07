@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:03:24.279222+00:00",
+ "updated": "2026-12-07T12:08:24.447215+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,7 @@
   "cnbc": [
    {
     "title": "SpaceX and Tesla terminate merger talks",
-    "date": "2026-12-07T12:01:58+00:00"
-   },
-   {
-    "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
-    "date": "2026-12-07T11:54:38+00:00"
+    "date": "2026-12-07T12:07:03+00:00"
    },
    {
     "title": "Micron downgraded by Bernstein on expected DRAM chip pricing peak",
@@ -121,6 +117,10 @@
    {
     "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
     "date": "2026-12-07T11:30:01+00:00"
+   },
+   {
+    "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
+    "date": "2026-12-07T11:12:41+00:00"
    },
    {
     "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
@@ -153,6 +153,30 @@
   ],
   "fox": [
    {
+    "title": "Venezuelan nationals accused of using wigs, dresses in $730M healthcare fraud scheme, official says",
+    "date": "2026-12-07T12:01:11+00:00"
+   },
+   {
+    "title": "Flock surveillance cameras can make or break a neighborhood for homebuyers, survey finds",
+    "date": "2026-12-07T12:00:51+00:00"
+   },
+   {
+    "title": "Nearly a million students’ education is at risk as states reconsider school choice",
+    "date": "2026-12-07T12:00:47+00:00"
+   },
+   {
+    "title": "Melania Trump sets sights on world's most powerful leaders at G20 as her global coalition gains momentum",
+    "date": "2026-12-07T12:00:36+00:00"
+   },
+   {
+    "title": "Memphis on track for lowest crime rate in 25 years as Trump’s task force tops 15K arrests, WH says",
+    "date": "2026-12-07T12:00:15+00:00"
+   },
+   {
+    "title": "Stop saying these 10 things to avoid pushing away adult children, experts say",
+    "date": "2026-12-07T12:00:07+00:00"
+   },
+   {
     "title": "NFL Week 13 Sunday takeaways: The Bears exposed the Jaguars and the Eagles learned how the Cowboys felt",
     "date": "2026-12-07T11:57:19+00:00"
    },
@@ -175,30 +199,6 @@
    {
     "title": "Canada’s push to expand assisted suicide draws stark warnings that patients could be killed against their will",
     "date": "2026-12-07T11:00:38+00:00"
-   },
-   {
-    "title": "Metal detectorist unearths 'bucket list' 3,000-year-old relic in ordinary field",
-    "date": "2026-12-07T11:00:34+00:00"
-   },
-   {
-    "title": "DR MARC SIEGEL: Why angels still guide and heal us at Hanukkah and Christmas",
-    "date": "2026-12-07T10:50:37+00:00"
-   },
-   {
-    "title": "Sleepless nights and disrupted lives: California town relaxes mosque restrictions despite neighbors' pleas",
-    "date": "2026-12-07T10:00:53+00:00"
-   },
-   {
-    "title": "Schumer eyes reshaping Washington with move Republicans refused to take on the filibuster",
-    "date": "2026-12-07T10:00:51+00:00"
-   },
-   {
-    "title": "85 years after Pearl Harbor, remember how a Jewish sailor gave his life for his country",
-    "date": "2026-12-07T10:00:50+00:00"
-   },
-   {
-    "title": "Corporate greed or DC red tape? What’s really driving retailers slashing American jobs and hiring overseas",
-    "date": "2026-12-07T10:00:38+00:00"
    }
   ]
  }
