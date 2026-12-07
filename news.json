@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:38:32.712288+00:00",
+ "updated": "2026-12-07T15:43:32.475147+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "New York City Council to consider prediction market bills at Dec. 14 hearing",
+    "date": "2026-12-07T15:32:15+00:00"
+   },
+   {
     "title": "This tech stock could benefit as bitcoin industry races to upgrade its encryption, says Susquehanna",
     "date": "2026-12-07T15:03:11+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "'Grand Theft Auto VI' unlikely to derail Roblox recovery, Bank of America says",
     "date": "2026-12-07T13:49:05+00:00"
-   },
-   {
-    "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
-    "date": "2026-12-07T13:32:35+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Betr Promo Code FOXNEWS: Get a $200 Bonus and 4x Free Picks for Seahawks-Cowboys on MNF",
+    "date": "2026-12-07T15:39:11+00:00"
+   },
+   {
+    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Get up to $1000 in FanCash for Seahawks-Cowboys on MNF",
+    "date": "2026-12-07T15:35:07+00:00"
+   },
    {
     "title": "College water polo star stretchered out of national title match after medical episode",
     "date": "2026-12-07T15:03:05+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Search for Malaysia Airlines jet restarts 12 years after airliner disappeared with 239 on board",
     "date": "2026-12-07T12:35:26+00:00"
-   },
-   {
-    "title": "Shedeur Sanders keeps God at the top of his mind after Browns pull off divisional victory",
-    "date": "2026-12-07T12:16:39+00:00"
-   },
-   {
-    "title": "Schumer opens door to Senate overhaul that could strip Republicans of key leverage and more top headlines",
-    "date": "2026-12-07T12:12:06+00:00"
    }
   ]
  }
