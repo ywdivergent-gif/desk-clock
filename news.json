@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-07T18:18:32.857884+00:00",
+ "updated": "2026-12-07T18:23:32.620234+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אם יהיו שוב בחירות: 6 הפורשים מביחד ישוריינו ברשימת איזנקוט | אלו המיקומים",
+    "date": "2026-12-07T18:17:13+00:00"
+   },
    {
     "title": "דר רחוב הצית פח בחניון - ונעצר. השופט מתח ביקורת על המשטרה: \"רצה להתחמם\"",
     "date": "2026-12-07T18:00:02+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בגוש השינוי מכוונים להשבעה ביום ה': החשש מהסופ\"ש, והאב השכול שייכנס במקום טרופר",
     "date": "2026-12-07T15:34:26+00:00"
-   },
-   {
-    "title": "גרם לבן 13 לשים קץ לחייו - ממדינה אחרת: \"הטיגריס הלבן\" הורשע ברצח בשלט רחוק",
-    "date": "2026-12-07T15:14:20+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "US warns travelers to Mexico that banned items in bags, cars carry lengthy prison sentences",
+    "date": "2026-12-07T18:12:09+00:00"
+   },
+   {
+    "title": "Golden State Warriors face New Orleans Pelicans with Steph Curry's return still uncertain",
+    "date": "2026-12-07T18:12:01+00:00"
+   },
+   {
     "title": "Chargers fire offensive coordinator Mike McDaniel after becoming first team eliminated from playoff contention",
     "date": "2026-12-07T18:06:52+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Tiger Woods' eagerness to 'climb' golf's mountain yet again represents an inability to accept reality",
     "date": "2026-12-07T16:58:50+00:00"
-   },
-   {
-    "title": "Latest FanDuel Promo Code Unlocks $200 on Monday Night Football, Seahawks vs Cowboys",
-    "date": "2026-12-07T16:26:23+00:00"
-   },
-   {
-    "title": "Suspect in blue state police chief's fatal shooting racked up 11 convictions, walked free without bail",
-    "date": "2026-12-07T16:24:15+00:00"
    }
   ]
  }
