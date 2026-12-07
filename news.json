@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T01:48:13.573309+00:00",
+ "updated": "2026-12-07T01:53:13.491485+00:00",
  "feeds": {
   "ynet": [
    {
@@ -43,12 +43,12 @@
     "date": "2026-12-06T22:03:00+00:00"
    },
    {
-    "title": "צבא ארה\"ב: מטוס הקרב שהתרסק במצר הורמוז נפגע ככל הנראה מ\"אש כוחותינו\"",
-    "date": "2026-12-06T21:03:12+00:00"
+    "title": "\"מוותרים על עבודה\": התגים מתרבים, האכיפה מועטה - ונכים נותרים ללא חניה",
+    "date": "2026-12-06T22:00:00+00:00"
    },
    {
-    "title": "אירוע נקודתי שהפך למשפט זוטא: סיכום עדות מנדלבליט, שבלבלה גם את השופטים",
-    "date": "2026-12-06T20:59:10+00:00"
+    "title": "צבא ארה\"ב: מטוס הקרב שהתרסק במצר הורמוז נפגע ככל הנראה מ\"אש כוחותינו\"",
+    "date": "2026-12-06T21:03:12+00:00"
    }
   ],
   "ynetnews": [
@@ -157,6 +157,10 @@
     "date": "2026-12-07T10:00:38+00:00"
    },
    {
+    "title": "California city manager on paid leave after charges tie sprawling $9M scheme to cannabis shop",
+    "date": "2026-12-07T01:48:53+00:00"
+   },
+   {
     "title": "'West Wing' actor Timothy Busfield breaks silence after child sex abuse charges dropped",
     "date": "2026-12-07T01:37:46+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Stunning details of Brock Purdy's weekend childbirth adventures reveal the real hero was his wife Jenna",
     "date": "2026-12-07T00:02:51+00:00"
-   },
-   {
-    "title": "The Execution: A firsthand account of Nidal Hasan's firing squad death",
-    "date": "2026-12-06T23:59:51+00:00"
    }
   ]
  }
