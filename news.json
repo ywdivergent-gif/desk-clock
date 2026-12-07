@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:38:24.255353+00:00",
+ "updated": "2026-12-07T12:43:24.046219+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves premarket: Tesla, Brighthouse Financial, Modexus, Vestas & more",
-    "date": "2026-12-07T12:35:01+00:00"
+    "date": "2026-12-07T12:38:43+00:00"
    },
    {
     "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Search for Malaysia Airlines jet restarts 12 years after airliner disappeared with 239 on board",
+    "date": "2026-12-07T12:35:26+00:00"
+   },
+   {
     "title": "Shedeur Sanders keeps God at the top of his mind after Browns pull off divisional victory",
     "date": "2026-12-07T12:16:39+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Olympic legend Gary Hall Jr speaks out against Gavin Newsom, Karen Bass after losing home to LA fires",
     "date": "2026-12-07T11:47:23+00:00"
-   },
-   {
-    "title": "Mamdani says Trump to secure visas for family of NYC subway homicide victim",
-    "date": "2026-12-07T11:34:01+00:00"
    }
   ]
  }
