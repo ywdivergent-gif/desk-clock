@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:58:13.292449+00:00",
+ "updated": "2026-12-07T06:03:13.630069+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Elon Musk’s ‘solar tool shop’ deal could push SpaceX supplier 249% higher, Deutsche Bank says",
+    "date": "2026-12-07T06:00:01+00:00"
+   },
+   {
     "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
     "date": "2026-12-07T05:49:05+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "U.S. F-16 went down in the Middle East after ‘incorrect targeting’ by another American aircraft, military says",
     "date": "2026-12-06T21:12:27+00:00"
-   },
-   {
-    "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
-    "date": "2026-12-06T20:36:32+00:00"
    }
   ],
   "fox": [
