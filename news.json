@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:28:33.037408+00:00",
+ "updated": "2026-12-07T17:33:32.618796+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Uncle Nearest whiskey founders charged in $250M fraud",
+    "date": "2026-12-07T17:30:15+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves midday: Sandisk, CrowdStrike, CoreWeave, Shopify & more",
     "date": "2026-12-07T17:26:01+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
     "date": "2026-12-07T17:23:54+00:00"
-   },
-   {
-    "title": "Uncle Nearest whiskey founders charged in $250M fraud",
-    "date": "2026-12-07T17:21:14+00:00"
    },
    {
     "title": "What's working and not working in this market, and what we're doing about it",
