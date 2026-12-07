@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:23:42.123071+00:00",
+ "updated": "2026-12-07T20:28:42.162913+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Family of Nevada woman killed by abusive ex-boyfriend says they begged police for help before slaying",
+    "date": "2026-12-07T20:23:45+00:00"
+   },
+   {
     "title": "Brooklyn chef Jacky Liang subway beating suspect faces upgraded murder charge",
     "date": "2026-12-07T20:09:45+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Alito flips the script on Kagan in Supreme Court showdown over transgender laws",
     "date": "2026-12-07T19:02:03+00:00"
-   },
-   {
-    "title": "Texas assistant principal found dead with gunshot wound in suspected murder-suicide",
-    "date": "2026-12-07T18:54:25+00:00"
    }
   ]
  }
