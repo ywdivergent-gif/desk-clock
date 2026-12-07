@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:43:42.239427+00:00",
+ "updated": "2026-12-07T20:48:42.219213+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
-    "date": "2026-12-07T20:37:55+00:00"
+    "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
+    "date": "2026-12-07T20:45:45+00:00"
+   },
+   {
+    "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
+    "date": "2026-12-07T20:42:19+00:00"
    },
    {
     "title": "DoorDash linked to breach involving 274 million email addresses, service says",
@@ -145,10 +149,6 @@
    {
     "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
     "date": "2026-12-07T19:34:51+00:00"
-   },
-   {
-    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-    "date": "2026-12-07T19:17:18+00:00"
    }
   ],
   "fox": [
