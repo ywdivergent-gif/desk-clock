@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-07T11:43:24.317484+00:00",
+ "updated": "2026-12-07T11:48:24.314734+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "המורה למוזיקה שחשוד בפגיעה מינית מסתבך: נעצר בגלל תלונות חדשות",
+    "title": "ברית הלאומניות: לה פן ומלוני מתקרבות לקראת שנת הבחירות באירופה",
+    "date": "2026-12-07T11:43:19+00:00"
+   },
+   {
+    "title": "המורה למוזיקה שחשוד בפגיעה מינית מסתבך: נעצר שוב בגלל תלונות חדשות",
     "date": "2026-12-07T11:42:34+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "חשד: הצעיר היה בדרכו לחיסול - ונתפס עם M-16 ורכב גנוב | תיעוד",
     "date": "2026-12-07T05:27:43+00:00"
-   },
-   {
-    "title": "\"נבנה את המורשת מחדש\": הקצין שנפצע קשה בלבנון חוזר - ומקים גדוד בגולני",
-    "date": "2026-12-07T04:27:52+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
+    "date": "2026-12-07T11:45:34+00:00"
+   },
+   {
     "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
     "date": "2026-12-07T11:30:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Elon Musk’s ‘solar tool shop’ deal could push SpaceX supplier 249% higher, Deutsche Bank says",
     "date": "2026-12-07T06:10:11+00:00"
-   },
-   {
-    "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
-    "date": "2026-12-07T05:49:05+00:00"
    }
   ],
   "fox": [
@@ -161,11 +161,11 @@
     "date": "2026-12-07T11:00:39+00:00"
    },
    {
-    "title": "Canada’s push to expand assisted suicide draws stark warnings that patients could be killed against their will",
+    "title": "Prince Harry preaches ‘service’ in DC as Prince William’s holiday freeze-out leaves Sussexes snubbed: experts",
     "date": "2026-12-07T11:00:38+00:00"
    },
    {
-    "title": "Prince Harry preaches ‘service’ in DC as Prince William’s holiday freeze-out leaves Sussexes snubbed: experts",
+    "title": "Canada’s push to expand assisted suicide draws stark warnings that patients could be killed against their will",
     "date": "2026-12-07T11:00:38+00:00"
    },
    {
