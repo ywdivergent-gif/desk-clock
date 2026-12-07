@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T16:03:32.525927+00:00",
+ "updated": "2026-12-07T16:08:32.854812+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Uncle Nearest whiskey founders charged in $250M fraud",
+    "date": "2026-12-07T16:07:29+00:00"
+   },
+   {
     "title": "DOJ investigates Alice Huang over potential foreign agent violations, CBS says",
     "date": "2026-12-07T16:00:18+00:00"
    },
    {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
     "date": "2026-12-07T15:55:38+00:00"
+   },
+   {
+    "title": "Michael Jordan donates $20 million to NBA Players Legacy Fund",
+    "date": "2026-12-07T15:52:45+00:00"
    },
    {
     "title": "New York City Council to consider prediction market bills at Dec. 14 hearing",
@@ -141,14 +149,6 @@
    {
     "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
     "date": "2026-12-07T14:22:47+00:00"
-   },
-   {
-    "title": "We're cutting our position in this embattled stock by more than a third",
-    "date": "2026-12-07T14:17:32+00:00"
-   },
-   {
-    "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
-    "date": "2026-12-07T14:09:44+00:00"
    }
   ],
   "fox": [
