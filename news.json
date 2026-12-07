@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T21:03:42.321480+00:00",
+ "updated": "2026-12-07T21:08:41.613865+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia lawyer Tim Teter: ‘I don’t know what Jensen was thinking’",
+    "date": "2026-12-07T21:06:01+00:00"
+   },
+   {
+    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+    "date": "2026-12-07T21:04:23+00:00"
+   },
+   {
     "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
     "date": "2026-12-07T20:45:45+00:00"
    },
@@ -141,17 +149,21 @@
    {
     "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
     "date": "2026-12-07T19:41:33+00:00"
-   },
-   {
-    "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
-    "date": "2026-12-07T19:34:54+00:00"
-   },
-   {
-    "title": "AMD is under scrutiny over China, but analysts say it’s not another Nvidia",
-    "date": "2026-12-07T19:34:51+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Roberts catches liberal lawyer off guard, courtroom erupts in laughter: 'I have to admit'",
+    "date": "2026-12-07T21:04:26+00:00"
+   },
+   {
+    "title": "Fed-up locals lash out as tourists overrun quaint village: 'Time to fight back'",
+    "date": "2026-12-07T21:02:20+00:00"
+   },
+   {
+    "title": "Dems’ crime double standard on display in wake of Chinese migrant murder, lawmakers decry",
+    "date": "2026-12-07T21:01:27+00:00"
+   },
    {
     "title": "'The View' hosts call for New York juvenile law reform, blame parents after Jacky Liang subway attack death",
     "date": "2026-12-07T20:58:29+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "SPEAK UP! Man dies after eating cheesesteak: Have you had scary food allergy reactions?",
     "date": "2026-12-07T19:55:30+00:00"
-   },
-   {
-    "title": "Trump’s 51st state talk scoffed at by Canadian conservative leader pitching more oil for US",
-    "date": "2026-12-07T19:35:50+00:00"
-   },
-   {
-    "title": "Camo gifts are having a moment: 6 picks for holiday shopping this year",
-    "date": "2026-12-07T19:33:04+00:00"
-   },
-   {
-    "title": "NYC chef’s brutal killing reignites debate over Bragg’s pursuit of Daniel Penny: ‘Severe error in judgment’",
-    "date": "2026-12-07T19:32:04+00:00"
    }
   ]
  }
