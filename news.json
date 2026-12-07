@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-07T16:08:32.854812+00:00",
+ "updated": "2026-12-07T16:13:33.168928+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "בגוש השינוי מכוונים להשבעה ביום חמישי: ההתייעצויות הקדחתניות והחשש מהסופ\"ש",
+    "title": "בגוש השינוי מכוונים להשבעה ביום ה': החשש מהסופ\"ש, והאב השכול שייכנס במקום טרופר",
     "date": "2026-12-07T15:34:26+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
+    "date": "2026-12-07T16:12:59+00:00"
+   },
+   {
     "title": "Uncle Nearest whiskey founders charged in $250M fraud",
     "date": "2026-12-07T16:07:29+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "New York Times to acquire film review platform Letterboxd",
     "date": "2026-12-07T14:28:35+00:00"
-   },
-   {
-    "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-    "date": "2026-12-07T14:22:47+00:00"
    }
   ],
   "fox": [
