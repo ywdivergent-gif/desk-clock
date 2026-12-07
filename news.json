@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:43:32.568307+00:00",
+ "updated": "2026-12-07T13:48:32.366933+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+    "date": "2026-12-07T13:46:18+00:00"
+   },
+   {
     "title": "Musk says SpaceX shares could reach Trump Accounts within a week",
     "date": "2026-12-07T13:32:35+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "Here are Monday's biggest analyst calls: Nvidia, Apple, Micron, Roblox, Amazon & more",
     "date": "2026-12-07T13:02:54+00:00"
-   },
-   {
-    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-    "date": "2026-12-07T12:58:50+00:00"
    },
    {
     "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
