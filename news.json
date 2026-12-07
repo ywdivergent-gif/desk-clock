@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T02:08:13.488761+00:00",
+ "updated": "2026-12-07T02:13:13.444547+00:00",
  "feeds": {
   "ynet": [
    {
@@ -157,6 +157,10 @@
     "date": "2026-12-07T10:00:38+00:00"
    },
    {
+    "title": "ABC News draws backlash reporting Chinese chef 'succumbed to his injuries' after subway beating",
+    "date": "2026-12-07T02:02:44+00:00"
+   },
+   {
     "title": "Stranded sailor rescued off Key West after 2 days adrift with giant ‘HELP’ sign on deck",
     "date": "2026-12-07T01:55:35+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "CDC issues urgent warning over 4 superbugs killing thousands of Americans each year",
     "date": "2026-12-07T00:33:21+00:00"
-   },
-   {
-    "title": "Biden inaugural poet Amanda Gorman links Brooklyn chef's tragic murder to White supremacy",
-    "date": "2026-12-07T00:33:11+00:00"
    }
   ]
  }
