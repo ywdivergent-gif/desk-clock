@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-07T16:23:32.301543+00:00",
+ "updated": "2026-12-07T16:28:35.936604+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נער התנגש עם קורקינט ברכבת הקלה, החברה תבעה - וביהמ\"ש פסק לו פיצויים",
+    "date": "2026-12-07T16:17:26+00:00"
+   },
    {
     "title": "בגוש השינוי מכוונים להשבעה ביום ה': החשש מהסופ\"ש, והאב השכול שייכנס במקום טרופר",
     "date": "2026-12-07T15:34:26+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הגשם מתמקד באזור י-ם, צפו: נסחפו בזרם וחולצו מגג המכונית | זה מה שצפוי הלילה",
     "date": "2026-12-07T12:54:00+00:00"
-   },
-   {
-    "title": "רופא מהנגב מואשם שביצע מעשים מגונים בחיילת: \"השיג הסכמה במרמה\"",
-    "date": "2026-12-07T12:51:08+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Monday: Tesla, CoreWeave, Modexus, GE Vernova, Roblox & more",
+    "date": "2026-12-07T16:26:07+00:00"
+   },
+   {
     "title": "Uncle Nearest whiskey founders charged in $250M fraud",
     "date": "2026-12-07T16:18:36+00:00"
    },
@@ -139,10 +143,6 @@
     "date": "2026-12-07T14:47:01+00:00"
    },
    {
-    "title": "Stocks making the biggest moves early Monday: Tesla, CoreWeave, Modexus, GE Vernova, Roblox & more",
-    "date": "2026-12-07T14:34:18+00:00"
-   },
-   {
     "title": "Use Warren Buffett’s powerful trick to explain complex ideas and project confidence, says expert",
     "date": "2026-12-07T14:34:01+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Suspect in blue state police chief's fatal shooting racked up 11 convictions, walked free without bail",
+    "date": "2026-12-07T16:24:15+00:00"
+   },
+   {
+    "title": "Patriots quarterback Tommy DeVito defers to female reporters, just like his coach Mike Vrabel",
+    "date": "2026-12-07T16:19:53+00:00"
+   },
    {
     "title": "Bet365 Bonus Code: Get $200 in Bonus Bets for Seahawks vs Cowboys on MNF",
     "date": "2026-12-07T16:16:07+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "College water polo star stretchered out of national title match after medical episode",
     "date": "2026-12-07T15:03:05+00:00"
-   },
-   {
-    "title": "Tony Stewart takes a blowtorch to 'pansy' NASCAR & Dale Jr. gives fans another reason to hate Teresa Earnhardt",
-    "date": "2026-12-07T14:37:44+00:00"
-   },
-   {
-    "title": "Hochul defends New York tax hike to raise billions for free childcare, citing Trump law as justification",
-    "date": "2026-12-07T14:18:02+00:00"
    }
   ]
  }
