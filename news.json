@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:18:24.255806+00:00",
+ "updated": "2026-12-07T12:23:24.330701+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
+    "date": "2026-12-07T12:20:09+00:00"
+   },
+   {
+    "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+    "date": "2026-12-07T12:19:31+00:00"
+   },
+   {
     "title": "SpaceX and Tesla terminate merger talks",
     "date": "2026-12-07T12:07:03+00:00"
    },
@@ -111,16 +119,8 @@
     "date": "2026-12-07T11:48:22+00:00"
    },
    {
-    "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
-    "date": "2026-12-07T11:45:34+00:00"
-   },
-   {
     "title": "Eli Lilly's next-generation obesity drug is first to beat Zepbound on weight loss in a direct late-stage trial",
     "date": "2026-12-07T11:30:01+00:00"
-   },
-   {
-    "title": "Wall Street is no longer going to sleep. What does that mean for global investors?",
-    "date": "2026-12-07T11:12:41+00:00"
    },
    {
     "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Shedeur Sanders keeps God at the top of his mind after Browns pull off divisional victory",
+    "date": "2026-12-07T12:16:39+00:00"
+   },
    {
     "title": "Schumer opens door to Senate overhaul that could strip Republicans of key leverage and more top headlines",
     "date": "2026-12-07T12:12:06+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Mamdani says Trump to secure visas for family of NYC subway homicide victim",
     "date": "2026-12-07T11:34:01+00:00"
-   },
-   {
-    "title": "North Carolina HOA jacks up fees to $2,500 a month as fed up homeowners fear losing their houses",
-    "date": "2026-12-07T11:00:39+00:00"
    }
   ]
  }
