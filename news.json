@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-07T21:53:41.494198+00:00",
+ "updated": "2026-12-07T21:58:41.557563+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אחרי הפיצוץ המסתורי ברוסיה: \"מרחרח הגרעין\" האמריקני נחת בבריטניה",
+    "date": "2026-12-07T21:52:15+00:00"
+   },
    {
     "title": "סדר במספרים: מה יקרה אם יהדות התורה תתנגד, ומתי לא תושבע ממשלה",
     "date": "2026-12-07T21:06:20+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט נפגש עם אליסף פרץ - שעדיין לא החליט כיצד יצביע בהשבעה",
     "date": "2026-12-07T17:41:48+00:00"
-   },
-   {
-    "title": "כך נראית הכוורת המסתמנת של איזנקוט",
-    "date": "2026-12-07T17:12:57+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-    "date": "2026-12-07T21:44:32+00:00"
+    "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+    "date": "2026-12-07T21:57:37+00:00"
    },
    {
-    "title": "Nvidia lawyer Tim Teter to House committees: ‘I don’t know what Jensen was thinking’: Transcript",
-    "date": "2026-12-07T21:36:58+00:00"
+    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+    "date": "2026-12-07T21:44:32+00:00"
    },
    {
     "title": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
