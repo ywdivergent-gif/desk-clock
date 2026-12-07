@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:38:41.581445+00:00",
+ "updated": "2026-12-07T23:43:41.868729+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
-    "date": "2026-12-07T23:30:37+00:00"
+    "date": "2026-12-07T23:43:32+00:00"
    },
    {
     "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Country star Riley Green calls out rowdy fan after pausing Las Vegas concert",
+    "date": "2026-12-07T23:32:54+00:00"
+   },
+   {
     "title": "Netflix adding Ryan Clark and Elle Duncan to NFL broadcast is insulting to fans | BOBBY BURACK",
     "date": "2026-12-07T23:29:43+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Here are the lessons this year's College Football Playoff selection committee taught us",
     "date": "2026-12-07T21:37:41+00:00"
-   },
-   {
-    "title": "Uncle Nearest founders arrested in $250M fraud scheme built on ‘fake’ whiskey barrel sales: feds",
-    "date": "2026-12-07T21:27:04+00:00"
    }
   ]
  }
