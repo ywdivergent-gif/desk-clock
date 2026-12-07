@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:53:41.899638+00:00",
+ "updated": "2026-12-07T19:58:41.909042+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
+    "date": "2026-12-07T19:57:51+00:00"
+   },
+   {
+    "title": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
+    "date": "2026-12-07T19:47:37+00:00"
+   },
+   {
+    "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
+    "date": "2026-12-07T19:44:55+00:00"
+   },
+   {
     "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
     "date": "2026-12-07T19:43:58+00:00"
    },
@@ -135,20 +147,8 @@
     "date": "2026-12-07T18:28:22+00:00"
    },
    {
-    "title": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
-    "date": "2026-12-07T18:09:44+00:00"
-   },
-   {
-    "title": "Eli Lilly unveils early data for monthly obesity drug, targets quarterly dosing for multiple treatments",
-    "date": "2026-12-07T18:08:54+00:00"
-   },
-   {
     "title": "Stocks making the biggest moves Monday: Sandisk, CrowdStrike, CoreWeave, Shopify & more",
     "date": "2026-12-07T17:40:03+00:00"
-   },
-   {
-    "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-    "date": "2026-12-07T17:25:28+00:00"
    }
   ],
   "fox": [
