@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T18:38:42.102763+00:00",
+ "updated": "2026-12-07T18:43:41.945334+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
+    "date": "2026-12-07T18:39:32+00:00"
+   },
+   {
     "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
     "date": "2026-12-07T18:37:30+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "New York Times to acquire film review platform Letterboxd",
     "date": "2026-12-07T17:15:51+00:00"
-   },
-   {
-    "title": "Tesla stock sinks after SpaceX merger talks end. What investors can expect next",
-    "date": "2026-12-07T16:44:21+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "America’s deadliest cancer is hitting one unexpected group harder than ever",
+    "date": "2026-12-07T18:37:23+00:00"
+   },
+   {
+    "title": "NYPD arrests suspect who allegedly hit 1-year-old girl in the face at Brooklyn mall",
+    "date": "2026-12-07T18:37:23+00:00"
+   },
    {
     "title": "Stock trading showdown in Congress has top Republican daring Dems to stand in his way",
     "date": "2026-12-07T18:34:21+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "MLB pitchers convicted on charges in gambling scheme",
     "date": "2026-12-07T17:49:44+00:00"
-   },
-   {
-    "title": "Trump praises Steelers' Mason Rudolph as QB leads team to second straight win after Aaron Rodgers release",
-    "date": "2026-12-07T17:34:08+00:00"
-   },
-   {
-    "title": "Todd Blanche clashes with ABC's Stephanopoulos over Nvidia CEO, insists he operates on 'evidence'",
-    "date": "2026-12-07T17:32:42+00:00"
    }
   ]
  }
