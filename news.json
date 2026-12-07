@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-07T16:48:32.641702+00:00",
+ "updated": "2026-12-07T16:53:32.385076+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ביהדות התורה מעריכים: הסכם עד סוף השבוע | דרישתם לווטו, ולחזרה ל\"סטטוס קוו\" ששונה",
+    "date": "2026-12-07T16:47:50+00:00"
+   },
    {
     "title": "\"אללה בידו\" של שרים בישראל: נחצה קו אדום שמבזה דת",
     "date": "2026-12-07T16:43:47+00:00"
    },
    {
-    "title": "\"אריה הוכה ומת בגלל ריב על נזק לרכב\": פרטים חדשים על מות המסעדן ליד לונדון",
+    "title": "הפגיעה ברכב, האגרוף - והלם האב: פרטים חדשים על מות המסעדן הישראלי ליד לונדון",
     "date": "2026-12-07T16:30:59+00:00"
    },
    {
@@ -41,10 +45,6 @@
    {
     "title": "אביו של החטוף שנרצח בשבי שובת רעב מול ביתו של איזנקוט: \"רד אליי, דבר איתי\"",
     "date": "2026-12-07T14:12:24+00:00"
-   },
-   {
-    "title": "ביהדות התורה מעריכים: הסכם עד סוף השבוע | דרישתם לווטו, ולחזרה ל\"סטטוס קוו\" ששונה",
-    "date": "2026-12-07T13:33:52+00:00"
    },
    {
     "title": "התחפשה לבתה בת ה-15 ונמלטה מהכלא: מצוד בבלגיה אחרי פסיכיאטרית שרצחה את בעלה",
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Uncle Nearest whiskey founders charged in $250M fraud",
-    "date": "2026-12-07T16:46:56+00:00"
+    "title": "Stocks making the biggest moves Monday: Tesla, CoreWeave, Modexus, GE Vernova, Roblox & more",
+    "date": "2026-12-07T16:50:38+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Monday: Tesla, CoreWeave, Modexus, GE Vernova, Roblox & more",
-    "date": "2026-12-07T16:46:15+00:00"
+    "title": "Uncle Nearest whiskey founders charged in $250M fraud",
+    "date": "2026-12-07T16:46:56+00:00"
    },
    {
     "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
