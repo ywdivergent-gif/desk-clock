@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T22:58:41.382838+00:00",
+ "updated": "2026-12-07T23:03:41.596150+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "State Department global vendor payment system remains down two weeks after cyber breach",
+    "date": "2026-12-07T22:50:56+00:00"
+   },
+   {
     "title": "Popeyes turns viral gravy-dunking hack into official menu offering",
     "date": "2026-12-07T22:42:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NBC hit with FCC referral over 'patently false' and ‘antisemitic’ ad",
     "date": "2026-12-07T21:22:24+00:00"
-   },
-   {
-    "title": "Parents urged to check Christmas parade candy after metal screws found inside popular chocolate bars",
-    "date": "2026-12-07T21:22:08+00:00"
    }
   ]
  }
