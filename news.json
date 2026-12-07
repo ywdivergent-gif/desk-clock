@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T13:08:31.861036+00:00",
+ "updated": "2026-12-07T13:13:32.529002+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "התחפשה לבתה בת ה-15 ונמלטה מהכלא: מצוד בבלגיה אחרי פסיכיאטרית שרצחה את בעלה",
+    "date": "2026-12-07T13:11:40+00:00"
+   },
+   {
+    "title": "מה עובר בראש של גדי",
+    "date": "2026-12-07T13:08:28+00:00"
+   },
    {
     "title": "מתווה הפטור מגיוס של איזנקוט והחרדים: אלה הקווים האדומים של היועמ\"שית",
     "date": "2026-12-07T12:59:52+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "מימון המונים, גרסת צפון קוריאה: קים מבקש מהאזרחים כסף לספינות מלחמה",
     "date": "2026-12-07T10:14:57+00:00"
-   },
-   {
-    "title": "האב השכול לגוש השינוי: \"מה עשיתי שלא אוכל לשבת איתכם? הרחובות יבערו, כמו בומרנג\"",
-    "date": "2026-12-07T10:13:51+00:00"
-   },
-   {
-    "title": "החיסולים בסוריה: זהות המחבלים מעורפלת - והשר טוען שנשלחו בידי א-שרע",
-    "date": "2026-12-07T09:49:37+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves premarket: Tesla, CoreWeave, Modexus, GE Vernova & more",
+    "date": "2026-12-07T13:09:56+00:00"
+   },
+   {
+    "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
+    "date": "2026-12-07T13:09:02+00:00"
+   },
+   {
+    "title": "Here are Monday's biggest analyst calls: Nvidia, Apple, Micron, Roblox, Amazon & more",
+    "date": "2026-12-07T13:02:54+00:00"
+   },
+   {
     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
     "date": "2026-12-07T12:58:50+00:00"
    },
    {
     "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
     "date": "2026-12-07T12:52:19+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves premarket: Tesla, Brighthouse Financial, Modexus, Vestas & more",
-    "date": "2026-12-07T12:47:48+00:00"
    },
    {
     "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
@@ -141,14 +149,6 @@
    {
     "title": "Bain-backed software firm WHI pulls IPO after cyberattack",
     "date": "2026-12-07T10:53:13+00:00"
-   },
-   {
-    "title": "Binance co-CEO dismisses imminent quantum risk, says bitcoin is ‘near the bottom’",
-    "date": "2026-12-07T10:25:36+00:00"
-   },
-   {
-    "title": "CIA chief says Putin unlikely to end Ukraine war this winter as Zelenskyy urges U.S. rethink",
-    "date": "2026-12-07T09:54:25+00:00"
    }
   ],
   "fox": [
