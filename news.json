@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:23:42.180504+00:00",
+ "updated": "2026-12-07T19:28:42.048596+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
+    "date": "2026-12-07T19:27:41+00:00"
+   },
+   {
     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
     "date": "2026-12-07T19:17:18+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
     "date": "2026-12-07T19:07:59+00:00"
-   },
-   {
-    "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
-    "date": "2026-12-07T19:01:53+00:00"
    },
    {
     "title": "The Fed is likely to raise interest rates on Dec. 9 — here's what that means for borrowers",
