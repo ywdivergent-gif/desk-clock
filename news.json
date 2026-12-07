@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:33:42.053330+00:00",
+ "updated": "2026-12-07T20:38:42.131971+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
+    "date": "2026-12-07T20:37:55+00:00"
+   },
+   {
     "title": "DoorDash linked to breach involving 274 million email addresses, service says",
     "date": "2026-12-07T20:20:26+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
     "date": "2026-12-07T20:07:38+00:00"
-   },
-   {
-    "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
-    "date": "2026-12-07T20:02:05+00:00"
    },
    {
     "title": "This undervalued wide-moat stock is near a 10-year-low P/E, even with record inflows and big profits",
