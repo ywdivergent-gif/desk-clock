@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-07T12:53:32.424882+00:00",
+ "updated": "2026-12-07T12:58:32.415824+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הגשם מתמקד באזור י-ם, צפו: נסחפו בזרם וחולצו מגג המכונית | זה מה שצפוי הלילה",
+    "date": "2026-12-07T12:54:00+00:00"
+   },
+   {
+    "title": "רופא מהנגב מואשם שביצע מעשים מגונים בחיילת: \"השיג הסכמה במרמה\"",
+    "date": "2026-12-07T12:51:08+00:00"
+   },
    {
     "title": "הודו: חמישה ילדים ישראלים נפצעו בתאונת דרכים, חלקם במצב קשה",
     "date": "2026-12-07T12:04:37+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "הרצוג מכחיש טענות של כ\"ץ: לא ביקשתי מאיזנקוט לחכות עם הממשלה בגלל איראן",
     "date": "2026-12-07T08:49:11+00:00"
-   },
-   {
-    "title": "איזנקוט שוקל: ניצן אלון יהיה ראש המל\"ל",
-    "date": "2026-12-07T07:00:38+00:00"
-   },
-   {
-    "title": "טרנר במקום רגב, ליברמן במקום כ\"ץ: השרים בממשלת איזנקוט - וסימני השאלה",
-    "date": "2026-12-07T06:12:42+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
-    "date": "2026-12-07T12:52:19+00:00"
+    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+    "date": "2026-12-07T12:58:06+00:00"
    },
    {
-    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-    "date": "2026-12-07T12:47:54+00:00"
+    "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
+    "date": "2026-12-07T12:52:19+00:00"
    },
    {
     "title": "Stocks making the biggest moves premarket: Tesla, Brighthouse Financial, Modexus, Vestas & more",
