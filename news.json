@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T20:13:42.363807+00:00",
+ "updated": "2026-12-07T20:18:42.132710+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+    "date": "2026-12-07T20:14:20+00:00"
+   },
+   {
     "title": "Wells Fargo says the S&P 500 should climb for another year, even in a 'show-me' market",
     "date": "2026-12-07T20:11:08+00:00"
    },
@@ -133,10 +137,6 @@
    {
     "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
     "date": "2026-12-07T19:41:33+00:00"
-   },
-   {
-    "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-    "date": "2026-12-07T19:37:27+00:00"
    },
    {
     "title": "Kalshi traders caught holding ‘worthless’ Tesla-SpaceX merger tickets after deal talks fail",
