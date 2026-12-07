@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:23:24.312746+00:00",
+ "updated": "2026-12-07T07:28:23.903138+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
+    "date": "2026-12-07T07:26:07+00:00"
+   },
+   {
     "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
     "date": "2026-12-07T06:47:44+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "DOJ investigates Alice Huang over potential foreign-agent violations, CBS says",
     "date": "2026-12-07T03:54:38+00:00"
-   },
-   {
-    "title": "Bitcoin rebounds past $46,000 as AI labs calm encryption panic, but choppy trading ahead",
-    "date": "2026-12-07T03:22:58+00:00"
    },
    {
     "title": "U.S. says it disabled tanker trying to run Iran blockade as Hormuz talks stall",
