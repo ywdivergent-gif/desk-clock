@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:48:24.314734+00:00",
+ "updated": "2026-12-07T11:53:24.497047+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Micron downgraded by Bernstein on expected DRAM chip pricing peak",
+    "date": "2026-12-07T11:48:22+00:00"
+   },
+   {
     "title": "TikTok's $300 million settlement reportedly used for Trump's D.C. makeover, NYT says",
     "date": "2026-12-07T11:45:34+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "China has the world’s highest carbon emissions. It’s also the world's biggest exporter of green technology — by miles",
     "date": "2026-12-07T06:47:44+00:00"
-   },
-   {
-    "title": "Elon Musk’s ‘solar tool shop’ deal could push SpaceX supplier 249% higher, Deutsche Bank says",
-    "date": "2026-12-07T06:10:11+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Olympic legend Gary Hall Jr speaks out against Gavin Newsom, Karen Bass after losing home to LA fires",
+    "date": "2026-12-07T11:47:23+00:00"
+   },
    {
     "title": "Mamdani says Trump to secure visas for family of NYC subway homicide victim",
     "date": "2026-12-07T11:34:01+00:00"
@@ -194,10 +198,6 @@
    },
    {
     "title": "Uncle Sam has $5 trillion in its loan portfolio and can’t even pass its own lending test",
-    "date": "2026-12-07T10:00:37+00:00"
-   },
-   {
-    "title": "I was told I couldn’t pray with friends in my home. Now the Supreme Court will decide",
     "date": "2026-12-07T10:00:37+00:00"
    }
   ]
