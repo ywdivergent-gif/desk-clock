@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:38:24.364836+00:00",
+ "updated": "2026-12-07T10:43:24.232253+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
+    "date": "2026-12-07T10:38:40+00:00"
+   },
+   {
     "title": "Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round",
     "date": "2026-12-07T10:30:01+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Hormuz disruption has cost Qatar 'billions and billions of dollars,' energy minister tells CNBC",
     "date": "2026-12-07T09:36:11+00:00"
-   },
-   {
-    "title": "Nasdaq futures fall as traders eye tech trade and wait for Fed rate decision: Live updates",
-    "date": "2026-12-07T08:12:19+00:00"
    },
    {
     "title": "Bitcoin rebounds past $48,000 as AI labs calm encryption panic, but choppy trading ahead",
