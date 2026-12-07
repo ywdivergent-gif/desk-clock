@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:58:32.742897+00:00",
+ "updated": "2026-12-07T16:03:32.525927+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "DOJ investigates Alice Huang over potential foreign agent violations, CBS says",
+    "date": "2026-12-07T16:00:18+00:00"
+   },
+   {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
     "date": "2026-12-07T15:55:38+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
     "date": "2026-12-07T14:09:44+00:00"
-   },
-   {
-    "title": "'Grand Theft Auto VI' unlikely to derail Roblox recovery, Bank of America says",
-    "date": "2026-12-07T13:49:05+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Best Sportsbook Promo Codes for Monday Night Football: $2000+ up for Grabs Ahead of Seahawks-Cowboys",
+    "date": "2026-12-07T15:57:55+00:00"
+   },
+   {
+    "title": "Police probe second death at elite college student co-op days after student dies in campus library: report",
+    "date": "2026-12-07T15:57:34+00:00"
+   },
    {
     "title": "Tiny BrainBots could change how we treat brain cancer",
     "date": "2026-12-07T15:45:19+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "AR-15 debate a reminder Founders could own a cannon during the Revolutionary War",
     "date": "2026-12-07T14:00:30+00:00"
-   },
-   {
-    "title": "Transgender YouTuber sides with parents against minor transition procedures ahead of Supreme Court case",
-    "date": "2026-12-07T13:59:37+00:00"
-   },
-   {
-    "title": "Bills coach drops cryptic reason for stud wide receiver's absence in loss to Patriots",
-    "date": "2026-12-07T13:36:01+00:00"
    }
   ]
  }
