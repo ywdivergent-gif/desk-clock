@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-07T16:43:32.920425+00:00",
+ "updated": "2026-12-07T16:48:32.641702+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"אללה בידו\" של שרים בישראל: נחצה קו אדום שמבזה דת",
+    "date": "2026-12-07T16:43:47+00:00"
+   },
    {
     "title": "\"אריה הוכה ומת בגלל ריב על נזק לרכב\": פרטים חדשים על מות המסעדן ליד לונדון",
     "date": "2026-12-07T16:30:59+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "התחפשה לבתה בת ה-15 ונמלטה מהכלא: מצוד בבלגיה אחרי פסיכיאטרית שרצחה את בעלה",
     "date": "2026-12-07T13:11:40+00:00"
-   },
-   {
-    "title": "מה עובר בראש של גדי",
-    "date": "2026-12-07T13:08:28+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Uncle Nearest whiskey founders charged in $250M fraud",
+    "date": "2026-12-07T16:46:56+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Monday: Tesla, CoreWeave, Modexus, GE Vernova, Roblox & more",
+    "date": "2026-12-07T16:46:15+00:00"
+   },
+   {
     "title": "China tested space weapon that can intercept missiles from orbit in 'first ever,' top U.S. official says",
     "date": "2026-12-07T16:36:35+00:00"
    },
    {
     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
     "date": "2026-12-07T16:31:48+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Monday: Tesla, CoreWeave, Modexus, GE Vernova, Roblox & more",
-    "date": "2026-12-07T16:26:07+00:00"
    },
    {
     "title": "IBM bucks tech sell-off as quantum security bets pick up on Wall Street",
@@ -123,8 +127,8 @@
     "date": "2026-12-07T16:23:00+00:00"
    },
    {
-    "title": "Uncle Nearest whiskey founders charged in $250M fraud",
-    "date": "2026-12-07T16:18:36+00:00"
+    "title": "Stocks fall as Tesla and SpaceX scrap merger talks, Nvidia pressured again: Live updates",
+    "date": "2026-12-07T16:14:09+00:00"
    },
    {
     "title": "This is one of the first Best Stocks ever. Josh Brown on how to trade the recent breakout",
@@ -145,10 +149,6 @@
    {
     "title": "Mercedes staff agree to work more without extra pay to keep German factories open",
     "date": "2026-12-07T15:55:38+00:00"
-   },
-   {
-    "title": "Michael Jordan donates $20 million to NBA Players Legacy Fund",
-    "date": "2026-12-07T15:52:45+00:00"
    }
   ],
   "fox": [
