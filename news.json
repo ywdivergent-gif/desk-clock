@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-07T12:08:24.447215+00:00",
+ "updated": "2026-12-07T12:13:24.314613+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הודו: חמישה ילדים ישראלים נפצעו בתאונת דרכים, חלקם במצב קשה",
+    "date": "2026-12-07T12:04:37+00:00"
+   },
    {
     "title": "ברית הלאומניות: לה פן ומלוני מתקרבות לקראת שנת הבחירות באירופה",
     "date": "2026-12-07T11:43:19+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "טרנר במקום רגב, ליברמן במקום כ\"ץ: השרים בממשלת איזנקוט - וסימני השאלה",
     "date": "2026-12-07T06:12:42+00:00"
-   },
-   {
-    "title": "חשד: הצעיר היה בדרכו לחיסול - ונתפס עם M-16 ורכב גנוב | תיעוד",
-    "date": "2026-12-07T05:27:43+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Aaron Rodgers more of a memory and less of a ghost haunting the Steelers who are undefeated since his release",
+    "date": "2026-12-07T12:05:58+00:00"
+   },
+   {
     "title": "Venezuelan nationals accused of using wigs, dresses in $730M healthcare fraud scheme, official says",
     "date": "2026-12-07T12:01:11+00:00"
    },
@@ -194,10 +198,6 @@
    },
    {
     "title": "Prince Harry preaches ‘service’ in DC as Prince William’s holiday freeze-out leaves Sussexes snubbed: experts",
-    "date": "2026-12-07T11:00:38+00:00"
-   },
-   {
-    "title": "Canada’s push to expand assisted suicide draws stark warnings that patients could be killed against their will",
     "date": "2026-12-07T11:00:38+00:00"
    }
   ]
