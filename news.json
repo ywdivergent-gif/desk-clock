@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:54:20.431961+00:00",
+ "updated": "2026-12-08T19:59:18.882630+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+    "date": "2026-12-08T19:59:07+00:00"
+   },
+   {
     "title": "We're buying more shares of this chipmaker ahead of a key catalyst",
     "date": "2026-12-08T19:52:39+00:00"
    },
@@ -127,10 +131,6 @@
     "date": "2026-12-08T19:48:08+00:00"
    },
    {
-    "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-    "date": "2026-12-08T19:44:13+00:00"
-   },
-   {
     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
     "date": "2026-12-08T19:42:28+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "US, Israel question UN official for urging Gaza rebuilding without saying Hamas must disarm",
+    "date": "2026-12-08T19:49:49+00:00"
+   },
+   {
+    "title": "Land acknowledgments enter new territory as one state makes them mandatory — and others could follow",
+    "date": "2026-12-08T19:48:46+00:00"
+   },
    {
     "title": "Tren de Aragua-linked men allegedly beat family, pistol-whip boy defending mom in $20K extortion plot: feds",
     "date": "2026-12-08T19:46:47+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Biden won more votes than any US president — now his legacy is set to share a century-old library branch",
     "date": "2026-12-08T18:43:19+00:00"
-   },
-   {
-    "title": "NIL, transfer portal killed the magic of Signing Day, says former Rivals recruiting expert Josh Newberg",
-    "date": "2026-12-08T18:32:34+00:00"
-   },
-   {
-    "title": "How many satellites have your home in their sights?",
-    "date": "2026-12-08T18:28:26+00:00"
    }
   ]
  }
