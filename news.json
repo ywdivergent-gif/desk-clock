@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:34:00.331496+00:00",
+ "updated": "2026-12-08T11:39:00.223362+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Sen. Chris Murphy says he is leaving rehabilitation facility amid hemorrhagic stroke recovery",
+    "date": "2026-12-08T11:29:41+00:00"
+   },
+   {
     "title": "MICHAEL RUIZ: Viral subway video undercuts NYC crime victory lap days after chef's beating death",
     "date": "2026-12-08T11:00:46+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Supreme Court showdown could upend states’ ability to prevent noncitizen voting, expert warns",
     "date": "2026-12-08T09:00:46+00:00"
-   },
-   {
-    "title": "Trump defends using funds from TikTok settlement to build triumphal arch: 'We're allowed to use that money'",
-    "date": "2026-12-08T08:12:17+00:00"
    }
   ]
  }
