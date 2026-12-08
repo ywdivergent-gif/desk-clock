@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:24:18.732525+00:00",
+ "updated": "2026-12-08T20:29:18.979196+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
-    "date": "2026-12-08T20:15:47+00:00"
+    "date": "2026-12-08T20:27:15+00:00"
+   },
+   {
+    "title": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
+    "date": "2026-12-08T20:26:50+00:00"
    },
    {
     "title": "Citigroup drops on report regulators to keep consent order in place for longer",
@@ -113,10 +117,6 @@
    {
     "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
     "date": "2026-12-08T20:09:30+00:00"
-   },
-   {
-    "title": "We're buying more shares of this chipmaker ahead of a key catalyst",
-    "date": "2026-12-08T20:05:20+00:00"
    },
    {
     "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Washington attorneys, appointed by Democrat AG, challenge Seattle judge who blocked girls’ sports measure",
+    "date": "2026-12-08T20:23:20+00:00"
+   },
+   {
+    "title": "'GTA 6' is so popular that it's costing the NFL viewership, per new study",
+    "date": "2026-12-08T20:20:11+00:00"
+   },
+   {
+    "title": "NY Dem who backed defunding police calls criticism a 'sickness' after chef's killing",
+    "date": "2026-12-08T20:19:08+00:00"
+   },
+   {
     "title": "FanDuel Promo Code: Bet $5, Get $200 on the NBA Cup Semi-Finals, Celtics vs Hawks, Spurs vs Grizzlies",
     "date": "2026-12-08T20:13:12+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Latest 'Harry Potter and the Philosopher’s Stone' trailer gets fans hyped: 'Perfect casting'",
     "date": "2026-12-08T19:10:43+00:00"
-   },
-   {
-    "title": "Couple enjoying time in a back porch hot tub at their cabin have unexpected Bigfoot encounter",
-    "date": "2026-12-08T19:03:44+00:00"
-   },
-   {
-    "title": "Outraged locals in famed neighborhood move to block tour groups from visiting",
-    "date": "2026-12-08T18:55:34+00:00"
-   },
-   {
-    "title": "UFC CEO Dana White dunks on Knicks over Trump White House snub, reveals secret apology to Barack Obama",
-    "date": "2026-12-08T18:49:29+00:00"
    }
   ]
  }
