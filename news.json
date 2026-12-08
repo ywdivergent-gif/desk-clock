@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:29:18.681690+00:00",
+ "updated": "2026-12-08T22:34:18.514484+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Vikings star defender Andrew Van Ginkel is out for season with shoulder injury, coach says",
+    "date": "2026-12-08T22:27:01+00:00"
+   },
+   {
     "title": "Craig Carton praises New York Knicks owner James Dolan for visiting the White House to celebrate championship",
     "date": "2026-12-08T22:11:56+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Newsom draws criticism for addressing NYC chef’s murder 13 days after brutal subway beating",
     "date": "2026-12-08T21:37:46+00:00"
-   },
-   {
-    "title": "Hackers infect home and travel routers with malware",
-    "date": "2026-12-08T21:30:35+00:00"
    }
   ]
  }
