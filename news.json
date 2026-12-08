@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:39:09.567297+00:00",
+ "updated": "2026-12-08T13:44:09.202799+00:00",
  "feeds": {
   "ynet": [
    {
@@ -127,6 +127,10 @@
     "date": "2026-12-08T13:04:58+00:00"
    },
    {
+    "title": "Why one CEO argues that this real estate sector is 'almost immune to the economic cycle'",
+    "date": "2026-12-08T13:00:40+00:00"
+   },
+   {
     "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
     "date": "2026-12-08T12:37:25+00:00"
    },
@@ -145,13 +149,21 @@
    {
     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
     "date": "2026-12-08T12:00:01+00:00"
-   },
-   {
-    "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
-    "date": "2026-12-08T09:57:31+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Cranky Jerry Jones refusing to make Cowboys coaching changes following disastrous loss: 'I just won't do it'",
+    "date": "2026-12-08T13:35:53+00:00"
+   },
+   {
+    "title": "GOP candidate seeks clarity after bizarre ballot-counting debacle flips race in Dem’s favor",
+    "date": "2026-12-08T13:35:19+00:00"
+   },
+   {
+    "title": "CBS anchor insists he has editorial independence from Skydance CEO David Ellison, editor-in-chief Bari Weiss",
+    "date": "2026-12-08T13:32:46+00:00"
+   },
    {
     "title": "Alexandria Ocasio-Cortez announces Senate campaign",
     "date": "2026-12-08T13:22:18+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Pro wrestling legends' 3-year-old grandson died from gunshot wound: report",
     "date": "2026-12-08T12:13:50+00:00"
-   },
-   {
-    "title": "Supreme Court hears case that could upend states’ ability to prevent noncitizen voting and more top headlines",
-    "date": "2026-12-08T12:11:47+00:00"
-   },
-   {
-    "title": "MLB Commissioner Rob Manfred in 2025 accidentally told fans the truth about the current lockout | Ian Miller",
-    "date": "2026-12-08T12:05:45+00:00"
-   },
-   {
-    "title": "Only two states earn 'exemplary' ratings in ADL's new antisemitism index as 40 fall short",
-    "date": "2026-12-08T12:01:10+00:00"
    }
   ]
  }
