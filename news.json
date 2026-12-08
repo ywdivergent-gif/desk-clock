@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T14:04:09.352732+00:00",
+ "updated": "2026-12-08T14:09:09.343461+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "תושב מזרח י-ם איתר פעוט בגשם ודאג לשלומו – אך לא הוזכר בהודעת המשטרה",
+    "date": "2026-12-08T14:04:29+00:00"
+   },
    {
     "title": "מאחז \"חלוצי עזה\" הוקם בשדרות, ראש העיר נמנע מפינוי: \"יעד ביניים לרצועה\"",
     "date": "2026-12-08T13:56:50+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"חזר עם סכין - ודקר שוב ושוב\": 28 שנות מאסר לרוצח בן זוגה של אחותו",
     "date": "2026-12-08T10:42:18+00:00"
-   },
-   {
-    "title": "התיקים שנשמרים לש\"ס - ומטרת דרעי: הצהרה נגד כניסה לממשלה",
-    "date": "2026-12-08T10:41:27+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Progressive Ocasio-Cortez launches bid to succeed Schumer in U.S. Senate",
+    "date": "2026-12-08T14:05:25+00:00"
+   },
+   {
     "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
     "date": "2026-12-08T13:58:26+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Why one CEO argues that this real estate sector is 'almost immune to the economic cycle'",
     "date": "2026-12-08T13:00:40+00:00"
-   },
-   {
-    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-    "date": "2026-12-08T12:35:41+00:00"
    }
   ],
   "fox": [
