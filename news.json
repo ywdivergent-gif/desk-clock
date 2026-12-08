@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:44:09.222305+00:00",
+ "updated": "2026-12-08T15:49:09.425340+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+    "date": "2026-12-08T15:48:48+00:00"
+   },
+   {
     "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
     "date": "2026-12-08T15:27:32+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Progressive Ocasio-Cortez launches bid to succeed Schumer in U.S. Senate",
     "date": "2026-12-08T14:35:37+00:00"
-   },
-   {
-    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-    "date": "2026-12-08T14:32:57+00:00"
    }
   ],
   "fox": [
