@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:14:18.578477+00:00",
+ "updated": "2026-12-08T19:19:18.711671+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+    "date": "2026-12-08T19:18:57+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Tuesday: Strategy, Toll Brothers, Cogent Biosciences, Thor Industries, Comcast & more",
     "date": "2026-12-08T19:13:17+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
     "date": "2026-12-08T16:58:06+00:00"
-   },
-   {
-    "title": "Amazon testing four-legged delivery robots in Austin",
-    "date": "2026-12-08T16:56:42+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Latest 'Harry Potter and the Philosopher’s Stone' trailer gets fans hyped: 'Perfect casting'",
+    "date": "2026-12-08T19:10:43+00:00"
+   },
    {
     "title": "Couple enjoying time in a back porch hot tub at their cabin have unexpected Bigfoot encounter",
     "date": "2026-12-08T19:03:44+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Pop-Tarts Bowl goes beyond its team trophy with a functioning toaster as the new MVP award",
     "date": "2026-12-08T17:31:48+00:00"
-   },
-   {
-    "title": "Jalen Hurts' future with the Eagles uncertain as he consults lawyers who won malpractice suit vs team doctors",
-    "date": "2026-12-08T17:30:56+00:00"
    }
   ]
  }
