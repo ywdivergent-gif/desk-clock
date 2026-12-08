@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T12:54:09.577863+00:00",
+ "updated": "2026-12-08T12:59:09.099970+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שגריר ארה\"ב במתקפה חריפה: \"הממשלה החדשה תצטרך לאכוף את החוק ביו\"ש\"",
+    "date": "2026-12-08T12:51:57+00:00"
+   },
    {
     "title": "בלבנון מתמקדים במחאות, בסוריה הנוצרים חוששים - ובירדן ביטלו | חג המולד במזה\"ת",
     "date": "2026-12-08T12:36:05+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "18 שנות מאסר לראש חוליית הברחות מירדן: \"איום ביטחוני משמעותי\"",
     "date": "2026-12-08T09:08:19+00:00"
-   },
-   {
-    "title": "גדי איזנקוט הוא לא הראשון ולא האחרון להפר הבטחה",
-    "date": "2026-12-08T09:01:46+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
-    "date": "2026-12-08T12:52:02+00:00"
+    "date": "2026-12-08T12:56:11+00:00"
    },
    {
     "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "RNC presses Supreme Court to uphold proof of citizenship in push to 'protect the vote for 2028'",
+    "date": "2026-12-08T12:50:28+00:00"
+   },
+   {
     "title": "Buss family set to sell remaining Lakers stake to Josh Kushner, Bob Iger amid drama: report",
     "date": "2026-12-08T12:41:25+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Washington officials fear girls will quit sports over I-638 — what about those who already did? | Matt Calkins",
     "date": "2026-12-08T11:56:21+00:00"
-   },
-   {
-    "title": "Raiders receiver Jack Bech had a heartrending bye week; Is Jayden Daniels injury prone? Monken enters COY chat",
-    "date": "2026-12-08T11:40:46+00:00"
    }
   ]
  }
