@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-08T07:54:00.219617+00:00",
+ "updated": "2026-12-08T07:59:00.138550+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "בדרך לממשלת איזנקוט: הרב לנדו הורה ליהדות התורה להתקדם במו\"מ. הרב הירש לא יתנגד",
+    "title": "בדרך לממשלת איזנקוט: הרב לנדו הורה ליהדות התורה להתקדם במו\"מ. הרב הירש לא יסכל",
     "date": "2026-12-08T07:08:17+00:00"
    },
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures rise after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
+    "date": "2026-12-08T07:57:54+00:00"
+   },
+   {
+    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+    "date": "2026-12-08T07:53:49+00:00"
+   },
+   {
     "title": "Nvidia investor sues board for damage caused by rehiring Huang",
     "date": "2026-12-08T07:32:39+00:00"
    },
@@ -113,10 +121,6 @@
    {
     "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
     "date": "2026-12-08T07:14:13+00:00"
-   },
-   {
-    "title": "Stock futures rise after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
-    "date": "2026-12-08T06:48:30+00:00"
    },
    {
     "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
@@ -145,10 +149,6 @@
    {
     "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
     "date": "2026-12-08T02:14:58+00:00"
-   },
-   {
-    "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
-    "date": "2026-12-08T01:46:07+00:00"
    }
   ],
   "fox": [
