@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:04:09.114561+00:00",
+ "updated": "2026-12-08T12:09:09.127784+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+    "date": "2026-12-08T12:00:01+00:00"
+   },
+   {
     "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
     "date": "2026-12-08T12:00:01+00:00"
    },
@@ -145,13 +149,25 @@
    {
     "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
     "date": "2026-12-08T04:48:03+00:00"
-   },
-   {
-    "title": "China’s November import growth hit five-year high, outpacing exports for second month",
-    "date": "2026-12-08T04:22:53+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Only two states earn 'exemplary' ratings in ADL's new antisemitism index as 40 fall short",
+    "date": "2026-12-08T12:01:10+00:00"
+   },
+   {
+    "title": "Family warns killer who lured and butchered teen girl in 1986 is too dangerous to be released on parole",
+    "date": "2026-12-08T12:00:47+00:00"
+   },
+   {
+    "title": "Trump puts underperforming federal workers on the clock as administration overhauls firing rules",
+    "date": "2026-12-08T12:00:43+00:00"
+   },
+   {
+    "title": "Millions with high blood pressure may have an overlooked, curable health condition",
+    "date": "2026-12-08T12:00:32+00:00"
+   },
    {
     "title": "Washington officials fear girls will quit sports over I-638 — what about those who already did? | Matt Calkins",
     "date": "2026-12-08T11:56:21+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "Pushy checkout donation screens are driving fed-up shoppers away",
     "date": "2026-12-08T11:00:18+00:00"
-   },
-   {
-    "title": "North Korea’s nuclear weapons are a 'clear and present danger' to the USA",
-    "date": "2026-12-08T11:00:14+00:00"
-   },
-   {
-    "title": "Meghan Markle accused of copying Kate Middleton with kids' voice notes in 'height of hypocrisy': expert",
-    "date": "2026-12-08T11:00:11+00:00"
-   },
-   {
-    "title": "Rising quantum threat poses a danger to everything from banking to national security",
-    "date": "2026-12-08T10:00:39+00:00"
-   },
-   {
-    "title": "Schumer is retiring. Will he work with Trump or surrender to the far left?",
-    "date": "2026-12-08T10:00:36+00:00"
    }
   ]
  }
