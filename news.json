@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:04:09.451747+00:00",
+ "updated": "2026-12-08T16:09:09.762843+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Dow gives up earlier gains, falls for fourth straight day as Nvidia wavers: Live updates",
-    "date": "2026-12-08T15:57:14+00:00"
+    "date": "2026-12-08T16:08:22+00:00"
+   },
+   {
+    "title": "Peterson: Why this could be the last boring Fed meeting",
+    "date": "2026-12-08T16:05:05+00:00"
    },
    {
     "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
@@ -145,10 +149,6 @@
    {
     "title": "This safety equipment stock is trading at a discount. But, it’s unlikely to remain this cheap, Baird says",
     "date": "2026-12-08T15:04:41+00:00"
-   },
-   {
-    "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-    "date": "2026-12-08T14:40:10+00:00"
    }
   ],
   "fox": [
