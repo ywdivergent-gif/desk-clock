@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:49:09.245514+00:00",
+ "updated": "2026-12-08T13:54:09.271550+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Congress eyes first farm bill passage since 2018",
+    "date": "2026-12-08T13:51:48+00:00"
+   },
+   {
+    "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
+    "date": "2026-12-08T13:51:22+00:00"
+   },
+   {
+    "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+    "date": "2026-12-08T13:47:26+00:00"
+   },
+   {
     "title": "Peterson: Why this could be the last boring Fed meeting",
     "date": "2026-12-08T13:44:05+00:00"
    },
@@ -123,14 +135,6 @@
     "date": "2026-12-08T13:25:13+00:00"
    },
    {
-    "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
-    "date": "2026-12-08T13:19:48+00:00"
-   },
-   {
-    "title": "2026 farm bill deal would delay SNAP cost shift, allow year-round E15",
-    "date": "2026-12-08T13:13:00+00:00"
-   },
-   {
     "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
     "date": "2026-12-08T13:12:17+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
     "date": "2026-12-08T12:35:41+00:00"
-   },
-   {
-    "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-    "date": "2026-12-08T12:33:16+00:00"
    }
   ],
   "fox": [
