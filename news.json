@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:29:18.979196+00:00",
+ "updated": "2026-12-08T20:34:18.595216+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
+    "date": "2026-12-08T20:29:54+00:00"
+   },
+   {
     "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
     "date": "2026-12-08T20:27:15+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Amazon testing four-legged delivery robots in Austin",
     "date": "2026-12-08T19:33:16+00:00"
-   },
-   {
-    "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
-    "date": "2026-12-08T19:31:25+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Trump declares 2009 Fort Hood shooting an 'Act of Terrorism,' updates death toll to 14",
+    "date": "2026-12-08T20:28:16+00:00"
+   },
+   {
+    "title": "India touts 'advanced stage' of trade talks with US as new threat of 25% tariff looms",
+    "date": "2026-12-08T20:26:16+00:00"
+   },
    {
     "title": "Washington attorneys, appointed by Democrat AG, challenge Seattle judge who blocked girls’ sports measure",
     "date": "2026-12-08T20:23:20+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Steven Cheung to leave White House for private sector at start of new year",
     "date": "2026-12-08T19:33:10+00:00"
-   },
-   {
-    "title": "Chris Beard delivers perfect quote about expectations as Ole Miss continues its surprise run to start season",
-    "date": "2026-12-08T19:24:57+00:00"
-   },
-   {
-    "title": "Latest 'Harry Potter and the Philosopher’s Stone' trailer gets fans hyped: 'Perfect casting'",
-    "date": "2026-12-08T19:10:43+00:00"
    }
   ]
  }
