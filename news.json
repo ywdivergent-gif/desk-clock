@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:59:18.510357+00:00",
+ "updated": "2026-12-08T19:04:18.549445+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Outraged locals in famed neighborhood move to block tour groups from visiting",
+    "date": "2026-12-08T18:55:34+00:00"
+   },
+   {
     "title": "UFC CEO Dana White dunks on Knicks over Trump White House snub, reveals secret apology to Barack Obama",
     "date": "2026-12-08T18:49:29+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Records linked to Ilhan Omar’s husband under subpoena in fraud suit tied to cannabis business: report",
     "date": "2026-12-08T17:29:47+00:00"
-   },
-   {
-    "title": "SJSU volleyball faces player exodus amid continued fallout over trans scandal, head coach allegations",
-    "date": "2026-12-08T17:20:04+00:00"
    }
   ]
  }
