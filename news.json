@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-08T14:24:09.705559+00:00",
+ "updated": "2026-12-08T14:29:09.654918+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מתווה הפטור מגיוס: מי שלימוד תורה הוא מרכז חייו - לא יתגייס",
+    "date": "2026-12-08T14:26:08+00:00"
+   },
    {
     "title": "על ממשלת איזנקוט והמפלגות הערביות",
     "date": "2026-12-08T14:15:51+00:00"
    },
    {
-    "title": "משפחות 7/10 במפגן למען איזנקוט: \"מכונת הרעל סימנה אותו\" | שידור ישיר מכיכר רבין",
+    "title": "משפחות 7/10 במפגן למען איזנקוט: \"מכונת הרעל סימנה אותו\"",
     "date": "2026-12-08T14:11:26+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "היסטוריה בגרמניה: הימין הקיצוני עולה לשלטון במדינת מחוז - לראשונה ממלחמת העולם השנייה",
     "date": "2026-12-08T12:10:10+00:00"
-   },
-   {
-    "title": "בלי צווי מעצר, עם משבר תדמיתי עמוק: האתגרים שמחכים לאיזנקוט ולפיד",
-    "date": "2026-12-08T11:50:49+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+    "date": "2026-12-08T14:24:19+00:00"
+   },
+   {
+    "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+    "date": "2026-12-08T14:24:05+00:00"
+   },
+   {
     "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
     "date": "2026-12-08T14:21:12+00:00"
    },
@@ -141,17 +149,17 @@
    {
     "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
     "date": "2026-12-08T13:37:21+00:00"
-   },
-   {
-    "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
-    "date": "2026-12-08T13:35:52+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
-    "date": "2026-12-08T13:34:46+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Pentagon preps ‘serious’ plan to cut Ukraine aid, pull nearly all troops from Europe if government shuts down",
+    "date": "2026-12-08T14:21:39+00:00"
+   },
+   {
+    "title": "House Dem backtracks after using the word 'genocide' to describe Israel's actions in Gaza",
+    "date": "2026-12-08T14:19:04+00:00"
+   },
    {
     "title": "After going viral at Bucs game, comedian Crystal Marie calls out the Lions, mad Jerry Jones & Bird turns 70",
     "date": "2026-12-08T14:12:10+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Princess Diana’s ‘revenge dress’ goes up for auction as expert warns against it becoming a ‘celebrity trophy’",
     "date": "2026-12-08T13:00:07+00:00"
-   },
-   {
-    "title": "RNC presses Supreme Court to uphold proof of citizenship in push to 'protect the vote for 2028'",
-    "date": "2026-12-08T12:50:28+00:00"
-   },
-   {
-    "title": "Buss family set to sell remaining Lakers stake to Josh Kushner, Bob Iger amid drama: report",
-    "date": "2026-12-08T12:41:25+00:00"
    }
   ]
  }
