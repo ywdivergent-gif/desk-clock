@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:59:18.778930+00:00",
+ "updated": "2026-12-08T23:04:20.144467+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+    "date": "2026-12-08T22:56:25+00:00"
+   },
+   {
     "title": "Lululemon says it will exit footwear category, reports declining sales",
     "date": "2026-12-08T22:40:47+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
     "date": "2026-12-08T20:00:01+00:00"
-   },
-   {
-    "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-    "date": "2026-12-08T19:59:07+00:00"
    }
   ],
   "fox": [
