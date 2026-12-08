@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T11:49:00.214030+00:00",
+ "updated": "2026-12-08T11:54:09.239548+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בלי צווי מעצר, עם משבר תדמיתי עמוק: האתגרים שמחכים לאיזנקוט ולפיד",
+    "date": "2026-12-08T11:50:49+00:00"
+   },
    {
     "title": "בהסכם המתגבש עם יהדות התורה: רבנים יקראו לראשונה לצעירים שלא לומדים תורה להתגייס",
     "date": "2026-12-08T10:59:05+00:00"
@@ -45,63 +49,63 @@
    {
     "title": "ניידת סטתה מהנתיב - ופגעה ברכב אביו של בר קופרשטיין: \"ניצלתי בנס\" | תיעוד",
     "date": "2026-12-08T08:27:22+00:00"
-   },
-   {
-    "title": "\"האיסלאם - רוע שרוצה להחריב אותנו\": זו המועמדת של טראמפ לשגרירה לחופש דת",
-    "date": "2026-12-08T08:23:17+00:00"
    }
   ],
   "ynetnews": [
    {
-    "title": "Trump’s incoming White House press secretary on Israel’s political transition: ‘The people have spoken’",
-    "date": "2026-12-08T09:19:21+00:00"
+    "title": "Pope Leo calls for protection of Palestinian Christians after attacks on West Bank churches",
+    "date": "2026-12-02T09:53:38+00:00"
    },
    {
-    "title": "Gadi Eisenkot clears major hurdle to forming government with ultra-Orthodox support",
-    "date": "2026-12-08T09:15:38+00:00"
+    "title": "Israel successfully completes first flight test of Arrow 4, set to eventually replace Arrow 2 interceptors",
+    "date": "2026-12-02T08:42:32+00:00"
    },
    {
-    "title": "Israeli Navy prepares for the next war: Submarines, missile ships and C-Dome air defense",
-    "date": "2026-12-08T05:46:25+00:00"
+    "title": "Bishop Robert Stearns condemns attacks on Christian holy sites by Jewish extremists, calls for justice",
+    "date": "2026-12-02T07:43:34+00:00"
    },
    {
-    "title": "Two years after Assad's fall, Syria's new leader faces unrest, minority tensions and Israel",
-    "date": "2026-12-08T04:41:49+00:00"
+    "title": "Four days to form a government: Eisenkot still at odds with ultra-Orthodox parties over military draft",
+    "date": "2026-12-02T07:11:19+00:00"
    },
    {
-    "title": "US military halted major Iran operation as doubts grow over Trump's war strategy and what is victory",
-    "date": "2026-12-08T02:21:10+00:00"
+    "title": "Lapid announces ministerial picks for prospective Eisenkot government as coalition talks drag on",
+    "date": "2026-12-02T06:53:40+00:00"
    },
    {
-    "title": "UN condemns attacks on hospitals during conflicts and demands a halt; US and Russia abstain",
-    "date": "2026-12-08T01:31:13+00:00"
+    "title": "Likud minister breaks Knesset record with 12-hour filibuster in bid to stop judicial overhaul rollback",
+    "date": "2026-12-02T06:15:37+00:00"
    },
    {
-    "title": "Eisenkot's fragile government faces a minefield of disputes over military draft, religion and budget",
-    "date": "2026-12-08T00:57:03+00:00"
+    "title": "Gun violence in Israel’s Arab communities surges 376% in a decade as residents fear leaving home",
+    "date": "2026-12-02T05:35:19+00:00"
    },
    {
-    "title": "US 'nuke sniffer' plane lands in UK days after deadly explosion at Russian nuclear facility",
-    "date": "2026-12-08T00:18:13+00:00"
+    "title": "Three wounded in shooting outside Tel Aviv nightclub, police arrest three suspects",
+    "date": "2026-12-02T05:21:48+00:00"
    },
    {
-    "title": "Jerry Nadler, longtime Israel ally in Congress, accuses Israel of genocide",
-    "date": "2026-12-07T23:35:46+00:00"
+    "title": "‘Serious concerns’: Nvidia CEO Jensen Huang grilled in Congress over affair with alleged Chinese spy",
+    "date": "2026-12-02T05:16:57+00:00"
    },
    {
-    "title": "Eisenkot’s numbers game: the Knesset vote that could make or break his bid to replace Netanyahu",
-    "date": "2026-12-07T21:29:17+00:00"
+    "title": "From Be’eri to Angola: Remembering the Israeli architect who helped former enemies build a new life",
+    "date": "2026-12-02T04:10:54+00:00"
    },
    {
-    "title": "Trump to use $300 million from TikTok settlement to fund his Washington makeover",
-    "date": "2026-12-07T20:18:23+00:00"
+    "title": "Warren Buffett, billionaire investor known as the ‘Oracle of Omaha,’ dies at 96",
+    "date": "2026-12-02T00:03:12+00:00"
    },
    {
-    "title": "Eisenkot’s housing dilemma: where will Israel’s next prime minister live?",
-    "date": "2026-12-07T20:13:20+00:00"
+    "title": "Jewish rioters open fire on fellow Israelis mistaken for Arabs as US warns of West Bank instability",
+    "date": "2026-12-01T21:27:42+00:00"
    }
   ],
   "cnbc": [
+   {
+    "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+    "date": "2026-12-08T11:53:36+00:00"
+   },
    {
     "title": "2026 farm bill deal would delay SNAP cost shift, allow year-round E15",
     "date": "2026-12-08T11:30:01+00:00"
@@ -109,10 +113,6 @@
    {
     "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
     "date": "2026-12-08T11:17:47+00:00"
-   },
-   {
-    "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-    "date": "2026-12-08T11:00:01+00:00"
    },
    {
     "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
