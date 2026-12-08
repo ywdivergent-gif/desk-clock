@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:34:18.762597+00:00",
+ "updated": "2026-12-08T21:39:18.646556+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,15 +104,15 @@
   "cnbc": [
    {
     "title": "Citigroup drops on report regulators to keep consent order in place for longer",
-    "date": "2026-12-08T21:29:34+00:00"
+    "date": "2026-12-08T21:37:31+00:00"
+   },
+   {
+    "title": "Lululemon says it will exit footwear category, reports declining sales",
+    "date": "2026-12-08T21:36:51+00:00"
    },
    {
     "title": "Dow gains 300 points to end three-day slide, aided by tech sector: Live updates",
     "date": "2026-12-08T21:20:50+00:00"
-   },
-   {
-    "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-    "date": "2026-12-08T21:17:10+00:00"
    },
    {
     "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Hackers infect home and travel routers with malware",
+    "date": "2026-12-08T21:30:35+00:00"
+   },
    {
     "title": "5 heart attack and stroke red flags may appear decades before an emergency",
     "date": "2026-12-08T21:24:41+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Kate Spade Outlet bags make great gifts — shop totes, crossbodies and more up to 76% off",
     "date": "2026-12-08T20:43:05+00:00"
-   },
-   {
-    "title": "Chloe Kim loves Myles Garrett's 'slutty' tank tops, Mariah Carey gets Super Bowl gig & a hero dog",
-    "date": "2026-12-08T20:41:15+00:00"
    }
   ]
  }
