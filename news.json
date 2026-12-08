@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T19:04:18.549445+00:00",
+ "updated": "2026-12-08T19:09:18.541528+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"הלגיטימיות של בית לאומי לעם היהודי נשחקת\": האזהרה של ראש המל\"ל לשעבר",
+    "date": "2026-12-08T19:03:36+00:00"
+   },
    {
     "title": "לקראת השבעת הממשלה: חילי טרופר התפטר מהכנסת",
     "date": "2026-12-08T18:26:58+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בדקו את המספרים: מתי לא תושבע ממשלה, ומה קורה אם החרדים תומכים",
     "date": "2026-12-08T15:19:10+00:00"
-   },
-   {
-    "title": "עד שתצטרף גם ש\"ס: המשא ומתן על המשרד שתקבל יהדות התורה",
-    "date": "2026-12-08T14:32:18+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "'Apologize, apologize' — a fiery Cramer on Jensen Huang's misstep with senators",
-    "date": "2026-12-08T18:54:15+00:00"
+    "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
+    "date": "2026-12-08T19:04:59+00:00"
    },
    {
-    "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
-    "date": "2026-12-08T18:47:36+00:00"
+    "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
+    "date": "2026-12-08T19:01:06+00:00"
+   },
+   {
+    "title": "'Apologize, apologize' — a fiery Cramer on Jensen Huang's misstep with senators",
+    "date": "2026-12-08T18:54:15+00:00"
    },
    {
     "title": "Anthropic restricts Claude AI models from being used to break cryptography",
@@ -145,10 +149,6 @@
    {
     "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
     "date": "2026-12-08T16:55:04+00:00"
-   },
-   {
-    "title": "Jim Cramer's advice on AMD shares — plus, J&J offers upbeat targets at investor day",
-    "date": "2026-12-08T16:54:37+00:00"
    }
   ],
   "fox": [
