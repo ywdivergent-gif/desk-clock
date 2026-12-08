@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T09:04:00.334554+00:00",
+ "updated": "2026-12-08T09:09:00.187096+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גדי איזנקוט הוא לא הראשון ולא האחרון להפר הבטחה",
+    "date": "2026-12-08T09:01:46+00:00"
+   },
    {
     "title": "האיום שבאמת מטריד את כ\"ץ, ואזהרת הבכיר: \"רוקחים מלחמה כדי לסכל ממשלה\"",
     "date": "2026-12-08T08:42:31+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "חייל חשוד בהסתה נגד איזנקוט: \"שלחו אנשים שמוכנים לקחת את החוק לידיים\"",
     "date": "2026-12-08T05:33:37+00:00"
-   },
-   {
-    "title": "אם ל-8 נרצחה ביריות בשפרעם כשחזרה מהעבודה",
-    "date": "2026-12-08T05:01:28+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Supreme Court showdown could upend states’ ability to prevent noncitizen voting, expert warns",
+    "date": "2026-12-08T09:00:46+00:00"
+   },
+   {
     "title": "Trump defends using funds from TikTok settlement to build triumphal arch: 'We're allowed to use that money'",
     "date": "2026-12-08T08:12:17+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Jeremiah Smith leads Heisman Trophy finalists alongside 3 quarterbacks for 2026 award",
     "date": "2026-12-08T02:07:22+00:00"
-   },
-   {
-    "title": "Dr. Oz sounds alarm: Key Medicare fund could run dry in just six years without reform",
-    "date": "2026-12-08T01:47:55+00:00"
    }
   ]
  }
