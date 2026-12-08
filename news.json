@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:49:18.755037+00:00",
+ "updated": "2026-12-08T20:54:18.818787+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
+    "date": "2026-12-08T20:50:50+00:00"
+   },
+   {
     "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
     "date": "2026-12-08T20:29:54+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "NYC pied-à-terre tax: The biggest bills and taxpayers",
     "date": "2026-12-08T19:50:30+00:00"
-   },
-   {
-    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-    "date": "2026-12-08T19:42:28+00:00"
    }
   ],
   "fox": [
@@ -173,6 +173,10 @@
     "date": "2026-12-08T20:35:09+00:00"
    },
    {
+    "title": "BetMGM Bonus Code FOXNEWS: Claim $1500 in First Bet Cover for Your Spurs vs Grizzlies NBA Cup Semi Final Bet",
+    "date": "2026-12-08T20:34:56+00:00"
+   },
+   {
     "title": "Trump declares 2009 Fort Hood shooting an 'Act of Terrorism,' updates death toll to 14",
     "date": "2026-12-08T20:28:16+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "FanDuel Promo Code: Bet $5, Get $200 on the NBA Cup Semi-Finals, Celtics vs Hawks, Spurs vs Grizzlies",
     "date": "2026-12-08T20:13:12+00:00"
-   },
-   {
-    "title": "Alcohol service gets major shakeup on popular US airline for select seats only",
-    "date": "2026-12-08T20:12:54+00:00"
    }
   ]
  }
