@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T10:14:00.364732+00:00",
+ "updated": "2026-12-08T10:19:00.211389+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,6 +107,10 @@
     "date": "2026-12-08T10:10:20+00:00"
    },
    {
+    "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+    "date": "2026-12-08T10:00:01+00:00"
+   },
+   {
     "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
     "date": "2026-12-08T09:57:31+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
     "date": "2026-12-08T02:17:56+00:00"
-   },
-   {
-    "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
-    "date": "2026-12-08T02:14:58+00:00"
    }
   ],
   "fox": [
