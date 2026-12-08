@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:33:51.640566+00:00",
+ "updated": "2026-12-08T02:38:51.314817+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. State Department payment system hacked, shut down: NBC",
+    "date": "2026-12-08T02:33:29+00:00"
+   },
+   {
     "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
     "date": "2026-12-08T02:17:56+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "SpaceX and Tesla terminate merger talks after valuation clash",
     "date": "2026-12-07T21:44:32+00:00"
-   },
-   {
-    "title": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
-    "date": "2026-12-07T21:25:21+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "James Carville dismisses 'Medicare for All' as impractical, 'nothing but a slogan' for progressives",
+    "date": "2026-12-08T02:26:43+00:00"
+   },
    {
     "title": "South Africa scrambles to restore operations at major port after cyberattack on terminals",
     "date": "2026-12-08T02:26:11+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Bold black bear sidles up to Dollywood ride in front of stunned guests",
     "date": "2026-12-08T00:21:55+00:00"
-   },
-   {
-    "title": "Laura Rutledge does it again, co-host worried for food segment's future: 'Wipe the damn thing off your mouth'",
-    "date": "2026-12-08T00:15:36+00:00"
    }
   ]
  }
