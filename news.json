@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T10:59:00.195088+00:00",
+ "updated": "2026-12-08T11:04:00.165937+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בהסכם המתגבש עם יהדות התורה: רבנים יקראו לראשונה לצעירים שלא לומדים תורה להתגייס",
+    "date": "2026-12-08T10:59:05+00:00"
+   },
    {
     "title": "\"חזר עם סכין - ודקר שוב ושוב\": 28 שנות מאסר לרוצח בן זוגה של אחותו",
     "date": "2026-12-08T10:42:18+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"האיסלאם - רוע שרוצה להחריב אותנו\": זו המועמדת של טראמפ לשגרירה לחופש דת",
     "date": "2026-12-08T08:23:17+00:00"
-   },
-   {
-    "title": "בדרך לממשלת איזנקוט: הרב לנדו הורה ליהדות התורה להתקדם במו\"מ. הרב הירש לא יסכל",
-    "date": "2026-12-08T07:08:17+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures rise after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
+    "date": "2026-12-08T11:02:41+00:00"
+   },
+   {
     "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
     "date": "2026-12-08T10:10:20+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
     "date": "2026-12-08T09:57:31+00:00"
-   },
-   {
-    "title": "Stock futures rise after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
-    "date": "2026-12-08T09:46:40+00:00"
    },
    {
     "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
