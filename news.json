@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:49:09.476734+00:00",
+ "updated": "2026-12-08T16:54:09.519657+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "‘Apologize, apologize’ — a fiery Cramer on Jensen Huang’s misstep with senators",
+    "date": "2026-12-08T16:53:04+00:00"
+   },
+   {
+    "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+    "date": "2026-12-08T16:49:19+00:00"
+   },
+   {
     "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
     "date": "2026-12-08T16:48:19+00:00"
    },
@@ -113,10 +121,6 @@
    {
     "title": "Amazon testing four-legged delivery robots in Austin",
     "date": "2026-12-08T16:40:56+00:00"
-   },
-   {
-    "title": "‘Apologize, apologize’ — a fiery Cramer on Jensen Huang’s misstep with senators",
-    "date": "2026-12-08T16:33:05+00:00"
    },
    {
     "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
@@ -145,10 +149,6 @@
    {
     "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
     "date": "2026-12-08T15:27:32+00:00"
-   },
-   {
-    "title": "We're taking more profits in one of the market's biggest winners this year",
-    "date": "2026-12-08T15:16:54+00:00"
    }
   ],
   "fox": [
