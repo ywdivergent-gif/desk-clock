@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:14:09.342514+00:00",
+ "updated": "2026-12-08T16:19:09.125237+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
+    "date": "2026-12-08T16:18:31+00:00"
+   },
+   {
     "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
     "date": "2026-12-08T16:09:45+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
     "date": "2026-12-08T15:12:30+00:00"
-   },
-   {
-    "title": "Stock market risks are still plentiful. What would lessen them",
-    "date": "2026-12-08T15:09:55+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "LIVE CHAT: Mamdani's 'Tax the Rich' rally to fund socialist agenda",
+    "date": "2026-12-08T16:12:28+00:00"
+   },
    {
     "title": "RFK Racing signs Supercars champion Broc Feeney for part-time NASCAR Cup Series debut in 2027",
     "date": "2026-12-08T16:03:30+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "'Landman' Season 3 release window should get fans fired up",
     "date": "2026-12-08T14:40:58+00:00"
-   },
-   {
-    "title": "Mamdani unveils proposal to raise New York’s already high taxes to fund socialist agenda",
-    "date": "2026-12-08T14:40:02+00:00"
    }
   ]
  }
