@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:09:09.654010+00:00",
+ "updated": "2026-12-08T15:14:09.128477+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-08T14:32:18+00:00"
    },
    {
-    "title": "מתווה הפטור: מי שלימוד תורה הוא מרכז חייו - לא יתגייס | הפרטים - והכחשת ישר",
+    "title": "מתווה הפטור: מי שלימוד תורה הוא מרכז חייו - לא יתגייס | הפרטים - ותגובת ישר",
     "date": "2026-12-08T14:26:08+00:00"
    },
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+    "date": "2026-12-08T15:12:30+00:00"
+   },
+   {
     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
     "date": "2026-12-08T15:07:35+00:00"
+   },
+   {
+    "title": "This safety equipment stock is trading at a discount. But, it’s unlikely to remain this cheap, Baird says",
+    "date": "2026-12-08T15:04:41+00:00"
    },
    {
     "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
@@ -141,17 +149,13 @@
    {
     "title": "KKR's Eric Mogelof: The Blue Wave won't stop the rising tide of alts",
     "date": "2026-12-08T14:00:01+00:00"
-   },
-   {
-    "title": "Congress eyes first farm bill passage since 2018",
-    "date": "2026-12-08T13:51:48+00:00"
-   },
-   {
-    "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-    "date": "2026-12-08T13:47:26+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Rory McIlroy is already weighing a sabbatical and 'disappearing' after the 2027 Ryder Cup",
+    "date": "2026-12-08T15:07:06+00:00"
+   },
    {
     "title": "‘The Office’ star Kate Flannery says living apart is the ‘secret’ to 20-year relationship",
     "date": "2026-12-08T15:00:23+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Cranky Jerry Jones refusing to make Cowboys coaching changes following disastrous loss: 'I just won't do it'",
     "date": "2026-12-08T13:35:53+00:00"
-   },
-   {
-    "title": "GOP candidate seeks clarity after bizarre ballot-counting debacle flips race in Dem’s favor",
-    "date": "2026-12-08T13:35:19+00:00"
    }
   ]
  }
