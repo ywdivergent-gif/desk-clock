@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:49:18.518907+00:00",
+ "updated": "2026-12-08T22:54:18.622224+00:00",
  "feeds": {
   "ynet": [
    {
@@ -123,10 +123,6 @@
     "date": "2026-12-08T21:47:36+00:00"
    },
    {
-    "title": "Congress scrambles to avoid government shutdown looming days away",
-    "date": "2026-12-08T21:38:30+00:00"
-   },
-   {
     "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
     "date": "2026-12-08T20:54:56+00:00"
    },
@@ -149,9 +145,17 @@
    {
     "title": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
     "date": "2026-12-08T20:00:01+00:00"
+   },
+   {
+    "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+    "date": "2026-12-08T19:59:07+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately'",
+    "date": "2026-12-08T22:46:14+00:00"
+   },
    {
     "title": "Vikings star defender Andrew Van Ginkel is out for season with shoulder injury, coach says",
     "date": "2026-12-08T22:27:01+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Desmond Howard won't interview Jeremiah Smith, or any Heisman finalists, at New York ceremony: report",
     "date": "2026-12-08T21:38:37+00:00"
-   },
-   {
-    "title": "Newsom draws criticism for addressing NYC chef’s murder 13 days after brutal subway beating",
-    "date": "2026-12-08T21:37:46+00:00"
    }
   ]
  }
