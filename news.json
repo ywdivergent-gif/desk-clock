@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:39:34.607610+00:00",
+ "updated": "2026-12-08T23:44:34.623066+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+    "date": "2026-12-08T23:26:02+00:00"
+   },
+   {
     "title": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
     "date": "2026-12-08T23:24:53+00:00"
    },
@@ -123,16 +127,8 @@
     "date": "2026-12-08T22:38:45+00:00"
    },
    {
-    "title": "Dow gains 300 points to end three-day slide, aided by tech sector: Live updates",
-    "date": "2026-12-08T21:59:42+00:00"
-   },
-   {
     "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
     "date": "2026-12-08T21:49:12+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves after hours: AeroVironment, Lululemon, Synopsys & more",
-    "date": "2026-12-08T21:47:36+00:00"
    },
    {
     "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
@@ -149,6 +145,10 @@
    {
     "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
     "date": "2026-12-08T20:09:30+00:00"
+   },
+   {
+    "title": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
+    "date": "2026-12-08T20:00:01+00:00"
    }
   ],
   "fox": [
