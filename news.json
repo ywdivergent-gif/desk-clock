@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:18:51.811033+00:00",
+ "updated": "2026-12-08T02:23:50.799445+00:00",
  "feeds": {
   "ynet": [
    {
@@ -47,7 +47,7 @@
     "date": "2026-12-07T22:00:00+00:00"
    },
    {
-    "title": "מאחורי הקלעים של חיל הים: המספנה שמכינה את המערכה הבאה",
+    "title": "צוללות, ספינות ו\"כיפה ימית\": בתוך המערך שמכין את חיל הים למערכה הבאה",
     "date": "2026-12-07T22:00:00+00:00"
    }
   ],
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
+    "date": "2026-12-08T02:17:56+00:00"
+   },
+   {
     "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
     "date": "2026-12-08T02:14:58+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "New conditions, less frequent doses: Eli Lilly CEO tells CNBC how the drugmaker plans to build on rapid growth",
     "date": "2026-12-07T21:25:21+00:00"
-   },
-   {
-    "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
-    "date": "2026-12-07T20:42:19+00:00"
    }
   ],
   "fox": [
