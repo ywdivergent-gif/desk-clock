@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T01:08:51.120222+00:00",
+ "updated": "2026-12-08T01:13:51.239021+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בצבא ארה\"ב נערכו ל\"מבצע משמעותי\" באיראן - ונבלמו: \"אין אסטרטגיה\"",
+    "date": "2026-12-08T01:10:06+00:00"
+   },
    {
     "title": "אפשר עדיין לבלום",
     "date": "2026-12-07T22:04:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מאחורי הקלעים של חיל הים: המספנה שמכינה את המערכה הבאה",
     "date": "2026-12-07T22:00:00+00:00"
-   },
-   {
-    "title": "אחרי הפיצוץ המסתורי ברוסיה: \"מרחרח הגרעין\" האמריקני נחת בבריטניה",
-    "date": "2026-12-07T21:52:15+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington",
+    "date": "2026-12-08T01:12:37+00:00"
+   },
+   {
     "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
     "date": "2026-12-08T00:14:12+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
     "date": "2026-12-07T23:43:32+00:00"
-   },
-   {
-    "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
-    "date": "2026-12-07T23:10:17+00:00"
    },
    {
     "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Nigerian president warned of 'unpredictable' Trump at G20 as attacks on Christians mount",
+    "date": "2026-12-08T01:03:14+00:00"
+   },
    {
     "title": "Missouri Tigers quarterback Austin Simmons declares for 2027 NFL Draft",
     "date": "2026-12-08T00:59:07+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Country star Riley Green calls out rowdy fan after pausing Las Vegas concert",
     "date": "2026-12-07T23:32:54+00:00"
-   },
-   {
-    "title": "Netflix adding Ryan Clark and Elle Duncan to NFL broadcast is insulting to fans | BOBBY BURACK",
-    "date": "2026-12-07T23:29:43+00:00"
    }
   ]
  }
