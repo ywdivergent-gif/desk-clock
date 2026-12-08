@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:09:09.343461+00:00",
+ "updated": "2026-12-08T14:14:09.094643+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "date": "2026-12-08T14:13:23+00:00"
+   },
+   {
+    "title": "Jim Cramer's Top 10 things to watch in the stock market Tuesday",
+    "date": "2026-12-08T14:08:42+00:00"
+   },
+   {
     "title": "Progressive Ocasio-Cortez launches bid to succeed Schumer in U.S. Senate",
     "date": "2026-12-08T14:05:25+00:00"
+   },
+   {
+    "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
+    "date": "2026-12-08T14:00:01+00:00"
+   },
+   {
+    "title": "KKR's Eric Mogelof: The Blue Wave won't stop the rising tide of alts",
+    "date": "2026-12-08T14:00:01+00:00"
    },
    {
     "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
@@ -133,25 +149,13 @@
    {
     "title": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
     "date": "2026-12-08T13:34:46+00:00"
-   },
-   {
-    "title": "Here are Tuesday's biggest analyst calls: Nvidia, SpaceX, Tesla, Apple, Amazon, Ulta & more",
-    "date": "2026-12-08T13:25:13+00:00"
-   },
-   {
-    "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
-    "date": "2026-12-08T13:12:17+00:00"
-   },
-   {
-    "title": "AI agents are disrupting the travel industry. Guggenheim says they could boost this stock",
-    "date": "2026-12-08T13:04:58+00:00"
-   },
-   {
-    "title": "Why one CEO argues that this real estate sector is 'almost immune to the economic cycle'",
-    "date": "2026-12-08T13:00:40+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Anti-immigration conservative party wins German state governor race in rebuke to chancellor",
+    "date": "2026-12-08T14:06:30+00:00"
+   },
    {
     "title": "Cranky Jerry Jones refusing to make Cowboys coaching changes following disastrous loss: 'I just won't do it'",
     "date": "2026-12-08T13:35:53+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Judge sentences cocaine-carrying American Airlines pilot who showed up to busy airport drunk",
     "date": "2026-12-08T12:40:11+00:00"
-   },
-   {
-    "title": "Pro wrestling legends' 3-year-old grandson died from gunshot wound: report",
-    "date": "2026-12-08T12:13:50+00:00"
    }
   ]
  }
