@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:09:18.541528+00:00",
+ "updated": "2026-12-08T19:14:18.578477+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Tuesday: Strategy, Toll Brothers, Cogent Biosciences, Thor Industries, Comcast & more",
+    "date": "2026-12-08T19:13:17+00:00"
+   },
+   {
     "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
-    "date": "2026-12-08T19:04:59+00:00"
+    "date": "2026-12-08T19:10:21+00:00"
    },
    {
     "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
     "date": "2026-12-08T19:01:06+00:00"
+   },
+   {
+    "title": "Nike has lost nearly half its value this year. Why I'm buying the stock now",
+    "date": "2026-12-08T18:56:25+00:00"
    },
    {
     "title": "'Apologize, apologize' — a fiery Cramer on Jensen Huang's misstep with senators",
@@ -127,10 +135,6 @@
     "date": "2026-12-08T18:33:07+00:00"
    },
    {
-    "title": "Stocks making the biggest moves midday: Strategy, Toll Brothers, Cogent Biosciences, Thor Industries, Comcast & more",
-    "date": "2026-12-08T18:04:46+00:00"
-   },
-   {
     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
     "date": "2026-12-08T17:13:26+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Amazon testing four-legged delivery robots in Austin",
     "date": "2026-12-08T16:56:42+00:00"
-   },
-   {
-    "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-    "date": "2026-12-08T16:55:04+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Couple enjoying time in a back porch hot tub at their cabin have unexpected Bigfoot encounter",
+    "date": "2026-12-08T19:03:44+00:00"
+   },
    {
     "title": "Outraged locals in famed neighborhood move to block tour groups from visiting",
     "date": "2026-12-08T18:55:34+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Jalen Hurts' future with the Eagles uncertain as he consults lawyers who won malpractice suit vs team doctors",
     "date": "2026-12-08T17:30:56+00:00"
-   },
-   {
-    "title": "Records linked to Ilhan Omar’s husband under subpoena in fraud suit tied to cannabis business: report",
-    "date": "2026-12-08T17:29:47+00:00"
    }
   ]
  }
