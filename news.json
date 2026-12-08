@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:33:51.145217+00:00",
+ "updated": "2026-12-08T00:38:50.829107+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "AOC finally responds to NYC chef’s murder 12 days after attack following Daniel Penny callout",
+    "date": "2026-12-08T00:30:22+00:00"
+   },
+   {
     "title": "Bold black bear sidles up to Dollywood ride in front of stunned guests",
     "date": "2026-12-08T00:21:55+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Popeyes turns viral gravy-dunking hack into official menu offering",
     "date": "2026-12-07T22:42:23+00:00"
-   },
-   {
-    "title": "Knicks owner James Dolan brushes off critics, delivers player-grade title ring to Donald Trump",
-    "date": "2026-12-07T22:39:56+00:00"
    }
   ]
  }
