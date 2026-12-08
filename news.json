@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T12:14:09.158529+00:00",
+ "updated": "2026-12-08T12:19:09.185279+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שוחררו המטפלות שנחשדו בתקיפת פעוטות בחיפה: \"אין עדות לאלימות\"",
+    "date": "2026-12-08T12:14:48+00:00"
+   },
    {
     "title": "היסטוריה בגרמניה: הימין הקיצוני עולה לשלטון במדינת מחוז - לראשונה ממלחמת העולם השנייה",
     "date": "2026-12-08T12:10:10+00:00"
@@ -41,10 +45,6 @@
    {
     "title": "האיום שבאמת מטריד את כ\"ץ, ואזהרת הבכיר: \"רוקחים מלחמה כדי לסכל ממשלה\"",
     "date": "2026-12-08T08:42:31+00:00"
-   },
-   {
-    "title": "חשד לתקיפת פעוטות במעון פרטי בחיפה, המטפלות שוחררו",
-    "date": "2026-12-08T08:38:27+00:00"
    },
    {
     "title": "ערי האוהלים בעזה שוב הוצפו: \"האוהל כולו עף ברוח. איפה נישן?\"",
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Amazon has withstood the tech wreckage. Stifel says buy it",
+    "date": "2026-12-08T12:11:22+00:00"
+   },
+   {
     "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
     "date": "2026-12-08T12:10:35+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
     "date": "2026-12-08T06:31:53+00:00"
-   },
-   {
-    "title": "Indian carrier SpiceJet's auditor quits, flights grounded as Iran war takes a toll",
-    "date": "2026-12-08T04:48:03+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Supreme Court hears case that could upend states’ ability to prevent noncitizen voting and more top headlines",
+    "date": "2026-12-08T12:11:47+00:00"
+   },
    {
     "title": "MLB Commissioner Rob Manfred in 2025 accidentally told fans the truth about the current lockout | Ian Miller",
     "date": "2026-12-08T12:05:45+00:00"
@@ -167,6 +171,10 @@
    {
     "title": "Trump puts underperforming federal workers on the clock as administration overhauls firing rules",
     "date": "2026-12-08T12:00:43+00:00"
+   },
+   {
+    "title": "I served my country as a Marine. Now I’m defending my rights as a Christian mother",
+    "date": "2026-12-08T12:00:42+00:00"
    },
    {
     "title": "Millions with high blood pressure may have an overlooked, curable health condition",
@@ -191,14 +199,6 @@
    {
     "title": "British spy chief under scrutiny over report she fears far-right more than Islamist terrorism",
     "date": "2026-12-08T11:00:42+00:00"
-   },
-   {
-    "title": "North Carolina HOA nightmare ‘could happen to anybody’ as homeowners hammered with $2,500 fees, family warns",
-    "date": "2026-12-08T11:00:40+00:00"
-   },
-   {
-    "title": "Subway homicides tie NYC record during first year of Mamdani reign after chef's beating death",
-    "date": "2026-12-08T11:00:21+00:00"
    }
   ]
  }
