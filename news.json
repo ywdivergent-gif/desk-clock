@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T16:59:09.002273+00:00",
+ "updated": "2026-12-08T17:04:09.405851+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נתניהו קורא להגיע להפגנה מחר: \"אני לא מוותר, אלחם עד הסוף\"",
+    "date": "2026-12-08T16:58:18+00:00"
+   },
    {
     "title": "עובדי החברה של המאהבת - והקשר למודיעין הסיני: אנבידיה ממשיכה להסתבך",
     "date": "2026-12-08T16:45:29+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "תושב מזרח י-ם איתר פעוט בגשם ודאג לשלומו – אך לא הוזכר בהודעת המשטרה",
     "date": "2026-12-08T14:04:29+00:00"
-   },
-   {
-    "title": "מאחז \"חלוצי עזה\" הוקם בשדרות, ראש העיר נמנע מפינוי: \"יעד ביניים לרצועה\"",
-    "date": "2026-12-08T13:56:50+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-    "date": "2026-12-08T16:58:06+00:00"
+    "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
+    "date": "2026-12-08T17:01:00+00:00"
    },
    {
     "title": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
-    "date": "2026-12-08T16:58:01+00:00"
+    "date": "2026-12-08T16:59:24+00:00"
+   },
+   {
+    "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+    "date": "2026-12-08T16:58:06+00:00"
    },
    {
     "title": "Amazon testing four-legged delivery robots in Austin",
@@ -119,12 +123,20 @@
     "date": "2026-12-08T16:55:04+00:00"
    },
    {
+    "title": "Jim Cramer's advice on AMD shares — plus, J&J offers upbeat targets at investor day",
+    "date": "2026-12-08T16:54:37+00:00"
+   },
+   {
     "title": "‘Apologize, apologize’ — a fiery Cramer on Jensen Huang’s misstep with senators",
     "date": "2026-12-08T16:53:04+00:00"
    },
    {
     "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
     "date": "2026-12-08T16:48:19+00:00"
+   },
+   {
+    "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
+    "date": "2026-12-08T16:27:27+00:00"
    },
    {
     "title": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
@@ -137,21 +149,17 @@
    {
     "title": "Peterson: Why this could be the last boring Fed meeting",
     "date": "2026-12-08T16:05:05+00:00"
-   },
-   {
-    "title": "Where to invest in cybersecurity beyond CrowdStrike and Palo Alto Networks",
-    "date": "2026-12-08T16:00:01+00:00"
-   },
-   {
-    "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
-    "date": "2026-12-08T15:48:48+00:00"
-   },
-   {
-    "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
-    "date": "2026-12-08T15:27:32+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Sam's Club Plus now comes with Walmart+: Here's what you get",
+    "date": "2026-12-08T16:55:06+00:00"
+   },
+   {
+    "title": "Socialite vanishes after ritzy holiday gala as deputies search nearby lake with sonar, drones and helicopter",
+    "date": "2026-12-08T16:53:47+00:00"
+   },
    {
     "title": "Sunny Hostin says Kamala Harris shouldn't run in 2028, names her Democratic frontrunner",
     "date": "2026-12-08T16:39:12+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "James Taylor's Massachusetts estate destroyed by fire, home called a 'total loss'",
     "date": "2026-12-08T15:33:44+00:00"
-   },
-   {
-    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash Ahead of Celtics vs Hawks in the First NBA Cup",
-    "date": "2026-12-08T15:25:40+00:00"
-   },
-   {
-    "title": "Rory McIlroy is already weighing a sabbatical and 'disappearing' after the 2027 Ryder Cup",
-    "date": "2026-12-08T15:07:06+00:00"
    }
   ]
  }
