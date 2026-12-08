@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:39:08.909821+00:00",
+ "updated": "2026-12-08T12:44:09.160200+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
+    "date": "2026-12-08T12:41:37+00:00"
+   },
+   {
     "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
     "date": "2026-12-08T12:37:25+00:00"
    },
@@ -133,10 +137,6 @@
    {
     "title": "2026 farm bill deal would delay SNAP cost shift, allow year-round E15",
     "date": "2026-12-08T11:30:01+00:00"
-   },
-   {
-    "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
-    "date": "2026-12-08T11:17:47+00:00"
    },
    {
     "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
