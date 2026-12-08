@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T19:39:19.135388+00:00",
+ "updated": "2026-12-08T19:44:18.647056+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לייטר Out? אלה המועמדים של ממשלת איזנקוט לתפקיד שגריר ישראל בארה\"ב",
+    "date": "2026-12-08T19:38:06+00:00"
+   },
    {
     "title": "\"הלגיטימיות של בית לאומי לעם היהודי נשחקת\": האזהרה של ראש המל\"ל לשעבר",
     "date": "2026-12-08T19:03:36+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הנאשם בהחזקת גופתו של אורון שאול יותר מעשור בעזה: \"החוקרים חשמלו אותי\"",
     "date": "2026-12-08T15:36:25+00:00"
-   },
-   {
-    "title": "בדקו את המספרים: מתי לא תושבע ממשלה, ומה קורה אם החרדים תומכים",
-    "date": "2026-12-08T15:19:10+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+    "date": "2026-12-08T19:42:28+00:00"
+   },
+   {
     "title": "Amazon testing four-legged delivery robots in Austin",
     "date": "2026-12-08T19:33:16+00:00"
    },
@@ -139,10 +143,6 @@
     "date": "2026-12-08T18:46:38+00:00"
    },
    {
-    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-    "date": "2026-12-08T18:44:42+00:00"
-   },
-   {
     "title": "NYC pied-à-terre tax: The biggest bills and taxpayers",
     "date": "2026-12-08T18:33:07+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Jim Caviezel says new film 'Zero AD: The Birth of Christ' doesn’t 'whitewash' Nativity story",
+    "date": "2026-12-08T19:37:45+00:00"
+   },
    {
     "title": "Steven Cheung to leave White House for private sector at start of new year",
     "date": "2026-12-08T19:33:10+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Reporter's Notebook: Nvidia probe ruffles feathers as Congress subpoenas Lutnick",
     "date": "2026-12-08T18:28:22+00:00"
-   },
-   {
-    "title": "GOP civil war brewing as Senate, House clash while shutdown deadline looms",
-    "date": "2026-12-08T18:15:14+00:00"
    }
   ]
  }
