@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:14:18.743641+00:00",
+ "updated": "2026-12-08T22:19:18.752715+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Craig Carton praises New York Knicks owner James Dolan for visiting the White House to celebrate championship",
+    "date": "2026-12-08T22:11:56+00:00"
+   },
+   {
+    "title": "US intelligence agencies manipulated 'Havana Syndrome' medical evidence, House report alleges",
+    "date": "2026-12-08T22:10:34+00:00"
+   },
+   {
     "title": "Falcons reporters grill Kevin Stefanski after Atlanta’s fifth straight loss, and good for them",
     "date": "2026-12-08T22:06:07+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Hackers infect home and travel routers with malware",
     "date": "2026-12-08T21:30:35+00:00"
-   },
-   {
-    "title": "5 heart attack and stroke red flags may appear decades before an emergency",
-    "date": "2026-12-08T21:24:41+00:00"
-   },
-   {
-    "title": "Indiana Fever reportedly hire NBA exec Becky Bonner as new GM to build around Caitlin Clark",
-    "date": "2026-12-08T21:11:39+00:00"
    }
   ]
  }
