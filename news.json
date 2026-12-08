@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T14:14:09.094643+00:00",
+ "updated": "2026-12-08T14:19:09.308977+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "משפחות 7/10 במפגן למען איזנקוט: \"מכונת הרעל סימנה אותו\" | שידור ישיר מכיכר רבין",
+    "date": "2026-12-08T14:11:26+00:00"
+   },
    {
     "title": "תושב מזרח י-ם איתר פעוט בגשם ודאג לשלומו – אך לא הוזכר בהודעת המשטרה",
     "date": "2026-12-08T14:04:29+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בהסכם המתגבש עם יהדות התורה: רבנים יקראו לראשונה לצעירים שלא לומדים תורה להתגייס",
     "date": "2026-12-08T10:59:05+00:00"
-   },
-   {
-    "title": "\"חזר עם סכין - ודקר שוב ושוב\": 28 שנות מאסר לרוצח בן זוגה של אחותו",
-    "date": "2026-12-08T10:42:18+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "After going viral at Bucs game, comedian Crystal Marie calls out the Lions, mad Jerry Jones & Bird turns 70",
+    "date": "2026-12-08T14:12:10+00:00"
+   },
+   {
     "title": "Anti-immigration conservative party wins German state governor race in rebuke to chancellor",
     "date": "2026-12-08T14:06:30+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Buss family set to sell remaining Lakers stake to Josh Kushner, Bob Iger amid drama: report",
     "date": "2026-12-08T12:41:25+00:00"
-   },
-   {
-    "title": "Judge sentences cocaine-carrying American Airlines pilot who showed up to busy airport drunk",
-    "date": "2026-12-08T12:40:11+00:00"
    }
   ]
  }
