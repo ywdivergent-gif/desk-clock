@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T17:09:09.222145+00:00",
+ "updated": "2026-12-08T17:14:09.116294+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "במקום לבית הלבן, בדרך לסנאט: אוקסיו-קורטז רוצה לרשת את שומר",
+    "date": "2026-12-08T17:08:02+00:00"
+   },
    {
     "title": "נתניהו לא מוותר, אבל מצהיר: \"אשאר גם באופוזיציה\"",
     "date": "2026-12-08T16:58:18+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "משפחות מ-7/10 במפגן למען איזנקוט: \"מכונת הרעל סימנה אותו\"",
     "date": "2026-12-08T14:11:26+00:00"
-   },
-   {
-    "title": "תושב מזרח י-ם איתר פעוט בגשם ודאג לשלומו – אך לא הוזכר בהודעת המשטרה",
-    "date": "2026-12-08T14:04:29+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+    "date": "2026-12-08T17:13:26+00:00"
+   },
+   {
     "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
     "date": "2026-12-08T17:01:00+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Dow gives up earlier gains, falls for fourth straight day as Nvidia wavers: Live updates",
     "date": "2026-12-08T16:08:22+00:00"
-   },
-   {
-    "title": "Peterson: Why this could be the last boring Fed meeting",
-    "date": "2026-12-08T16:05:05+00:00"
    }
   ],
   "fox": [
