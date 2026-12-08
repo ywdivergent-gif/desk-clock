@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:54:09.583667+00:00",
+ "updated": "2026-12-08T14:59:10.462725+00:00",
  "feeds": {
   "ynet": [
    {
@@ -15,7 +15,7 @@
     "date": "2026-12-08T14:15:51+00:00"
    },
    {
-    "title": "משפחות 7/10 במפגן למען איזנקוט: \"מכונת הרעל סימנה אותו\"",
+    "title": "משפחות מ-7/10 במפגן למען איזנקוט: \"מכונת הרעל סימנה אותו\"",
     "date": "2026-12-08T14:11:26+00:00"
    },
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stocks rise as Dow tries to snap three-day losing streak: Live updates",
-    "date": "2026-12-08T14:41:25+00:00"
+    "date": "2026-12-08T14:57:17+00:00"
    },
    {
     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Even the Grinch had more heart than JB Pritzker on school scholarships",
+    "date": "2026-12-08T14:50:21+00:00"
+   },
+   {
     "title": "How much of your paycheck goes to taxes? New map reveals the states that bleed your wallet",
     "date": "2026-12-08T14:44:28+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "CBS anchor insists he has editorial independence from Skydance CEO David Ellison, editor-in-chief Bari Weiss",
     "date": "2026-12-08T13:32:46+00:00"
-   },
-   {
-    "title": "AOC ditches White House hopes, jumps in to replace Schumer in the Senate",
-    "date": "2026-12-08T13:22:18+00:00"
    }
   ]
  }
