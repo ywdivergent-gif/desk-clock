@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:29:18.491480+00:00",
+ "updated": "2026-12-08T19:34:18.530947+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Amazon testing four-legged delivery robots in Austin",
+    "date": "2026-12-08T19:33:16+00:00"
+   },
+   {
     "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
     "date": "2026-12-08T19:20:04+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
     "date": "2026-12-08T17:01:00+00:00"
-   },
-   {
-    "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
-    "date": "2026-12-08T16:58:06+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Chris Beard delivers perfect quote about expectations as Ole Miss continues its surprise run to start season",
+    "date": "2026-12-08T19:24:57+00:00"
+   },
    {
     "title": "Latest 'Harry Potter and the Philosopher’s Stone' trailer gets fans hyped: 'Perfect casting'",
     "date": "2026-12-08T19:10:43+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "CFP Title Odds and Best Bets: Why Georgia Is Worth a Sprinkle and Three Sleepers Are Worth a Ticket",
     "date": "2026-12-08T17:56:13+00:00"
-   },
-   {
-    "title": "Pop-Tarts Bowl goes beyond its team trophy with a functioning toaster as the new MVP award",
-    "date": "2026-12-08T17:31:48+00:00"
    }
   ]
  }
