@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:39:11.367396+00:00",
+ "updated": "2026-12-08T14:44:09.233241+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Stocks rise as Dow tries to snap three-day losing streak: Live updates",
-    "date": "2026-12-08T14:36:33+00:00"
+    "date": "2026-12-08T14:41:25+00:00"
+   },
+   {
+    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+    "date": "2026-12-08T14:40:53+00:00"
    },
    {
     "title": "Progressive Ocasio-Cortez launches bid to succeed Schumer in U.S. Senate",
@@ -117,10 +121,6 @@
    {
     "title": "Trafigura to pay a record $8 billion to its 1,400 traders on Iran war windfall",
     "date": "2026-12-08T14:31:14+00:00"
-   },
-   {
-    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-    "date": "2026-12-08T14:24:19+00:00"
    },
    {
     "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
