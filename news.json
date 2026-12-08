@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:04:09.507894+00:00",
+ "updated": "2026-12-08T13:09:09.311986+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "AI agents are disrupting the travel industry. Guggenheim says they could boost this stock",
+    "date": "2026-12-08T13:04:58+00:00"
+   },
+   {
     "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
     "date": "2026-12-08T12:59:15+00:00"
    },
@@ -145,13 +149,25 @@
    {
     "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
     "date": "2026-12-08T09:57:31+00:00"
-   },
-   {
-    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
-    "date": "2026-12-08T07:53:49+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "TSA officers spot suspicious coffee can, foil $28,000 drug smuggling plot",
+    "date": "2026-12-08T13:00:47+00:00"
+   },
+   {
+    "title": "Trump education tax credit has some bipartisan state support, but some Dem governors are opposed",
+    "date": "2026-12-08T13:00:40+00:00"
+   },
+   {
+    "title": "WWE building new Performance Center, bringing future WrestleMania and Royal Rumble to Orlando",
+    "date": "2026-12-08T13:00:09+00:00"
+   },
+   {
+    "title": "Princess Diana’s ‘revenge dress’ goes up for auction as expert warns against it becoming a ‘celebrity trophy’",
+    "date": "2026-12-08T13:00:07+00:00"
+   },
    {
     "title": "RNC presses Supreme Court to uphold proof of citizenship in push to 'protect the vote for 2028'",
     "date": "2026-12-08T12:50:28+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "Family warns killer who lured and butchered teen girl in 1986 is too dangerous to be released on parole",
     "date": "2026-12-08T12:00:47+00:00"
-   },
-   {
-    "title": "Trump puts underperforming federal workers on the clock as administration overhauls firing rules",
-    "date": "2026-12-08T12:00:43+00:00"
-   },
-   {
-    "title": "I served my country as a Marine. Now I’m defending my rights as a Christian mother",
-    "date": "2026-12-08T12:00:42+00:00"
-   },
-   {
-    "title": "Millions with high blood pressure may have an overlooked, curable health condition",
-    "date": "2026-12-08T12:00:32+00:00"
-   },
-   {
-    "title": "Washington officials fear girls will quit sports over I-638 — what about those who already did? | Matt Calkins",
-    "date": "2026-12-08T11:56:21+00:00"
    }
   ]
  }
