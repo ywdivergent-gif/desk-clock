@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:43:51.606191+00:00",
+ "updated": "2026-12-08T00:48:50.900090+00:00",
  "feeds": {
   "ynet": [
    {
@@ -43,12 +43,12 @@
     "date": "2026-12-07T22:00:00+00:00"
    },
    {
-    "title": "אחרי הפיצוץ המסתורי ברוסיה: \"מרחרח הגרעין\" האמריקני נחת בבריטניה",
-    "date": "2026-12-07T21:52:15+00:00"
+    "title": "מאחורי הקלעים של חיל הים: המספנה שמכינה את המערכה הבאה",
+    "date": "2026-12-07T22:00:00+00:00"
    },
    {
-    "title": "בין המעון הרשמי לדירה הזמנית: היכן יתגורר איזנקוט?",
-    "date": "2026-12-07T20:25:57+00:00"
+    "title": "אחרי הפיצוץ המסתורי ברוסיה: \"מרחרח הגרעין\" האמריקני נחת בבריטניה",
+    "date": "2026-12-07T21:52:15+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Kalen DeBoer is staying at Alabama, but his silence during Michigan speculation is not sitting well with fans",
+    "date": "2026-12-08T00:37:55+00:00"
+   },
+   {
     "title": "AOC finally responds to NYC chef’s murder 12 days after attack following Daniel Penny callout",
     "date": "2026-12-08T00:30:22+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "State Department global vendor payment system remains down two weeks after cyber breach",
     "date": "2026-12-07T22:50:56+00:00"
-   },
-   {
-    "title": "Popeyes turns viral gravy-dunking hack into official menu offering",
-    "date": "2026-12-07T22:42:23+00:00"
    }
   ]
  }
