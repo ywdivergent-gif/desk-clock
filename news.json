@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-08T20:59:18.971715+00:00",
+ "updated": "2026-12-08T21:04:18.682057+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עליית הימין הקיצוני לשלטון במדינת מחוז בגרמניה: \"תחילת הסוף\"",
+    "date": "2026-12-08T21:00:19+00:00"
+   },
+   {
+    "title": "שיאני הגשם מתחילת המערכת, בכמה עלה מפלס הכינרת - והתחזית",
+    "date": "2026-12-08T21:00:14+00:00"
+   },
+   {
+    "title": "הלו\"ז הלחוץ של איזנקוט - השאלות שנותרו פתוחות והמו\"מ הלילי",
+    "date": "2026-12-08T21:00:08+00:00"
+   },
    {
     "title": "תקרית חמורה בקו הצהוב בעזה: מ\"פ בגבעתי דרך את נשקו בעימות עם חייליו",
     "date": "2026-12-08T20:13:59+00:00"
@@ -37,18 +49,6 @@
    {
     "title": "נתניהו לא מוותר, אבל מצהיר: \"אשאר גם באופוזיציה\"",
     "date": "2026-12-08T16:58:18+00:00"
-   },
-   {
-    "title": "עובדי החברה של המאהבת - והקשר למודיעין הסיני: אנבידיה ממשיכה להסתבך",
-    "date": "2026-12-08T16:45:29+00:00"
-   },
-   {
-    "title": "טרגדיה בארגנטינה: ישראלי בן 61 נמצא ללא רוח חיים במלון בבואנוס איירס",
-    "date": "2026-12-08T16:44:03+00:00"
-   },
-   {
-    "title": "אזהרה מהדמוקרטים בוושינגטון: הישארות נתניהו כראש ממשלת מעבר תוביל לסנקציות",
-    "date": "2026-12-08T16:23:51+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Dow gains 300 points to end three-day slide, aided by tech sector: Live updates",
+    "date": "2026-12-08T21:02:32+00:00"
+   },
+   {
     "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
     "date": "2026-12-08T20:54:56+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
     "date": "2026-12-08T20:29:54+00:00"
-   },
-   {
-    "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
-    "date": "2026-12-08T20:27:15+00:00"
    },
    {
     "title": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "New York Times sues Elon Musk's SpaceX, accuses AI chatbot Grok of copyright infringement",
+    "date": "2026-12-08T20:58:19+00:00"
+   },
    {
     "title": "Michelle Pfeiffer admits to ‘creepy’ childhood habit she compares to Charles Manson’s followers",
     "date": "2026-12-08T20:52:49+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "'GTA VI' is so popular that it's costing the NFL viewership, per new study",
     "date": "2026-12-08T20:20:11+00:00"
-   },
-   {
-    "title": "NY Dem who backed defunding police calls criticism a 'sickness' after chef's killing",
-    "date": "2026-12-08T20:19:08+00:00"
    }
   ]
  }
