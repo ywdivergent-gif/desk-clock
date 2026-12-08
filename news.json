@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:34:00.390664+00:00",
+ "updated": "2026-12-08T07:39:00.168632+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia investor sues board for damage caused by rehiring Huang",
+    "date": "2026-12-08T07:32:39+00:00"
+   },
+   {
     "title": "Treasury yields little changed ahead of Fed’s December meeting",
     "date": "2026-12-08T07:17:47+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
     "date": "2026-12-08T01:46:07+00:00"
-   },
-   {
-    "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
-    "date": "2026-12-08T00:55:47+00:00"
    }
   ],
   "fox": [
