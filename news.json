@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:49:09.425340+00:00",
+ "updated": "2026-12-08T15:54:09.963505+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Dow gives up earlier gains, falls for fourth straight day as Nvidia wavers: Live updates",
+    "date": "2026-12-08T15:52:07+00:00"
+   },
+   {
     "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
     "date": "2026-12-08T15:48:48+00:00"
    },
    {
-    "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
-    "date": "2026-12-08T15:27:32+00:00"
+    "title": "Amazon testing four-legged delivery robots in Austin",
+    "date": "2026-12-08T15:45:06+00:00"
    },
    {
-    "title": "Stocks rise as Dow tries to snap three-day losing streak: Live updates",
-    "date": "2026-12-08T15:22:10+00:00"
+    "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+    "date": "2026-12-08T15:27:32+00:00"
    },
    {
     "title": "We're taking more profits in one of the market's biggest winners this year",
@@ -145,13 +149,13 @@
    {
     "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
     "date": "2026-12-08T14:40:10+00:00"
-   },
-   {
-    "title": "Progressive Ocasio-Cortez launches bid to succeed Schumer in U.S. Senate",
-    "date": "2026-12-08T14:35:37+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Photo of Arch Manning's arm in a sling has Texas fans melting down",
+    "date": "2026-12-08T15:47:40+00:00"
+   },
    {
     "title": "James Taylor's Massachusetts estate destroyed by fire, home called a 'total loss'",
     "date": "2026-12-08T15:33:44+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "House Dem backtracks after using the word 'genocide' to describe Israel's actions in Gaza",
     "date": "2026-12-08T14:19:04+00:00"
-   },
-   {
-    "title": "After going viral at Bucs game, comedian Crystal Marie calls out the Lions, mad Jerry Jones & Bird turns 70",
-    "date": "2026-12-08T14:12:10+00:00"
    }
   ]
  }
