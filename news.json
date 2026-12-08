@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T13:54:09.271550+00:00",
+ "updated": "2026-12-08T13:59:09.220640+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מאחז \"חלוצי עזה\" הוקם בשדרות, ראש העיר נמנע מפינוי: \"יעד ביניים לרצועה\"",
+    "date": "2026-12-08T13:56:50+00:00"
+   },
    {
     "title": "סמנכ\"ל לשעבר ברשות לתחב\"צ: זה המינוי של קרן טרנר למנכ\"ל משרד התחבורה",
     "date": "2026-12-08T13:23:02+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "התיקים שנשמרים לש\"ס - ומטרת דרעי: הצהרה נגד כניסה לממשלה",
     "date": "2026-12-08T10:41:27+00:00"
-   },
-   {
-    "title": "הלחץ המסיבי על טרופר: \"תישאר בכנסת\" | חלוקת התיקים המסתמנת של יהדות התורה",
-    "date": "2026-12-08T09:49:55+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Congress eyes first farm bill passage since 2018",
-    "date": "2026-12-08T13:51:48+00:00"
+    "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
+    "date": "2026-12-08T13:58:26+00:00"
    },
    {
-    "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
-    "date": "2026-12-08T13:51:22+00:00"
+    "title": "Congress eyes first farm bill passage since 2018",
+    "date": "2026-12-08T13:51:48+00:00"
    },
    {
     "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
