@@ -1,10 +1,14 @@
 {
- "updated": "2026-12-08T22:39:18.870170+00:00",
+ "updated": "2026-12-08T22:44:18.684574+00:00",
  "feeds": {
   "ynet": [
    {
     "title": "המשא ומתן נכנס לתוך הלילה: מסתמן הסכם בין ישר ליהדות התורה",
     "date": "2026-12-08T22:07:15+00:00"
+   },
+   {
+    "title": "היישוב הפך למוקד המבול - והצמחייה התעוררה: \"אירופה הקלאסית קטנה עלינו\"",
+    "date": "2026-12-08T22:00:00+00:00"
    },
    {
     "title": "מבחן בג\"ץ של חוק הפטור מגיוס: התנאים שיקבעו את גורל הממשלה המסתמנת",
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט: \"המטרה שלי היא לחזק את צה״ל, ואני הבן אדם האחרון שייתן יד להחלשתו\"",
     "date": "2026-12-08T17:27:13+00:00"
-   },
-   {
-    "title": "במקום לבית הלבן, בדרך לסנאט: אוקסיו-קורטז רוצה לרשת את שומר",
-    "date": "2026-12-08T17:08:02+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-    "date": "2026-12-08T22:38:45+00:00"
+    "title": "Lululemon says it will exit footwear category, reports declining sales",
+    "date": "2026-12-08T22:40:47+00:00"
    },
    {
-    "title": "Lululemon says it will exit footwear category, reports declining sales",
-    "date": "2026-12-08T22:01:48+00:00"
+    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+    "date": "2026-12-08T22:38:45+00:00"
    },
    {
     "title": "Dow gains 300 points to end three-day slide, aided by tech sector: Live updates",
