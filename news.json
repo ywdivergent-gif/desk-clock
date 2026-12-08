@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T12:09:09.127784+00:00",
+ "updated": "2026-12-08T12:14:09.158529+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "היסטוריה בגרמניה: הימין הקיצוני עולה לשלטון במדינת מחוז - לראשונה ממלחמת העולם השנייה",
+    "date": "2026-12-08T12:10:10+00:00"
+   },
    {
     "title": "בלי צווי מעצר, עם משבר תדמיתי עמוק: האתגרים שמחכים לאיזנקוט ולפיד",
     "date": "2026-12-08T11:50:49+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ערי האוהלים בעזה שוב הוצפו: \"האוהל כולו עף ברוח. איפה נישן?\"",
     "date": "2026-12-08T08:28:58+00:00"
-   },
-   {
-    "title": "ניידת סטתה מהנתיב - ופגעה ברכב אביו של בר קופרשטיין: \"ניצלתי בנס\" | תיעוד",
-    "date": "2026-12-08T08:27:22+00:00"
    }
   ],
   "ynetnews": [
@@ -103,11 +103,11 @@
   ],
   "cnbc": [
    {
-    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-    "date": "2026-12-08T12:00:01+00:00"
+    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "date": "2026-12-08T12:10:35+00:00"
    },
    {
-    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
     "date": "2026-12-08T12:00:01+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "MLB Commissioner Rob Manfred in 2025 accidentally told fans the truth about the current lockout | Ian Miller",
+    "date": "2026-12-08T12:05:45+00:00"
+   },
+   {
     "title": "Only two states earn 'exemplary' ratings in ADL's new antisemitism index as 40 fall short",
     "date": "2026-12-08T12:01:10+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Subway homicides tie NYC record during first year of Mamdani reign after chef's beating death",
     "date": "2026-12-08T11:00:21+00:00"
-   },
-   {
-    "title": "Pushy checkout donation screens are driving fed-up shoppers away",
-    "date": "2026-12-08T11:00:18+00:00"
    }
   ]
  }
