@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T04:03:51.577929+00:00",
+ "updated": "2026-12-08T04:08:51.434266+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "דובר הבית הלבן הבא ל-ynet: \"עוקבים אחר ההתפתחויות בישראל, העם אמר את דברו\"",
+    "date": "2026-12-08T04:07:56+00:00"
+   },
    {
     "title": "התמונות המדהימות מהחרמון - וגל הקור: לקראת הפוגה בגשמים בסופ\"ש | התחזית",
     "date": "2026-12-08T03:23:30+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בא לשכונה כוח זר חדש",
     "date": "2026-12-07T22:02:00+00:00"
-   },
-   {
-    "title": "מהפכה עם כוכבית: שנתיים אחרי נפילת משטר אסד - מה קורה בסוריה?",
-    "date": "2026-12-07T22:00:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Australia charges man who allegedly hired private investigator to spy for China",
-    "date": "2026-12-08T04:02:20+00:00"
-   },
-   {
     "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-    "date": "2026-12-08T03:39:10+00:00"
+    "date": "2026-12-08T04:08:35+00:00"
    },
    {
     "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
-    "date": "2026-12-08T03:36:16+00:00"
+    "date": "2026-12-08T04:04:07+00:00"
+   },
+   {
+    "title": "Australia charges man who allegedly hired private investigator to spy for China",
+    "date": "2026-12-08T04:02:20+00:00"
    },
    {
     "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
