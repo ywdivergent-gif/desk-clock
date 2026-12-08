@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T15:39:09.258322+00:00",
+ "updated": "2026-12-08T15:44:09.222305+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הנאשם בהחזקת גופתו של אורון שאול יותר מעשור בעזה: \"החוקרים חשמלו אותי\"",
+    "date": "2026-12-08T15:36:25+00:00"
+   },
    {
     "title": "בדקו את המספרים: מתי לא תושבע ממשלה, ומה קורה אם החרדים תומכים",
     "date": "2026-12-08T15:19:10+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בלבנון מתמקדים במחאות, בסוריה הנוצרים חוששים - ובירדן ביטלו | חג המולד במזה\"ת",
     "date": "2026-12-08T12:36:05+00:00"
-   },
-   {
-    "title": "פעוט נחנק למוות בביתו בירושלים, החשד: איבד הכרה במהלך משחק",
-    "date": "2026-12-08T12:19:00+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "James Taylor's Massachusetts estate destroyed by fire, home called a 'total loss'",
+    "date": "2026-12-08T15:33:44+00:00"
+   },
+   {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash Ahead of Celtics vs Hawks in the First NBA Cup",
     "date": "2026-12-08T15:25:40+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "After going viral at Bucs game, comedian Crystal Marie calls out the Lions, mad Jerry Jones & Bird turns 70",
     "date": "2026-12-08T14:12:10+00:00"
-   },
-   {
-    "title": "Anti-immigration conservative party wins German state governor race in rebuke to chancellor",
-    "date": "2026-12-08T14:06:30+00:00"
    }
   ]
  }
