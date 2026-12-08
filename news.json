@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:44:09.202799+00:00",
+ "updated": "2026-12-08T13:49:09.245514+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Peterson: Why this could be the last boring Fed meeting",
+    "date": "2026-12-08T13:44:05+00:00"
+   },
+   {
     "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
     "date": "2026-12-08T13:37:21+00:00"
    },
    {
+    "title": "Santoli: S&P 500 heads for just an average return year after Nvidia, Tesla and bitcoin turmoil",
+    "date": "2026-12-08T13:35:52+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
     "date": "2026-12-08T13:34:46+00:00"
+   },
+   {
+    "title": "Here are Tuesday's biggest analyst calls: Nvidia, SpaceX, Tesla, Apple, Amazon, Ulta & more",
+    "date": "2026-12-08T13:25:13+00:00"
    },
    {
     "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
@@ -131,24 +143,12 @@
     "date": "2026-12-08T13:00:40+00:00"
    },
    {
-    "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-    "date": "2026-12-08T12:37:25+00:00"
-   },
-   {
     "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
     "date": "2026-12-08T12:35:41+00:00"
    },
    {
     "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
     "date": "2026-12-08T12:33:16+00:00"
-   },
-   {
-    "title": "Amazon has withstood the tech wreckage. Stifel says buy it",
-    "date": "2026-12-08T12:11:22+00:00"
-   },
-   {
-    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-    "date": "2026-12-08T12:00:01+00:00"
    }
   ],
   "fox": [
