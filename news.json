@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T19:49:18.641674+00:00",
+ "updated": "2026-12-08T19:54:20.431961+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "פי 5 מהממשלה: האמון בצה\"ל בהחלטות המבצעיות - ושחיקת תפיסת הממלכתיות",
+    "date": "2026-12-08T19:46:05+00:00"
+   },
    {
     "title": "לייטר Out? אלה המועמדים של ממשלת איזנקוט לתפקיד שגריר ישראל בארה\"ב",
     "date": "2026-12-08T19:38:06+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "10 יריות מול שתי מצלמות: הרוצח תועד נכנס לחניית הקורבן - ובורח ברכב מילוט",
     "date": "2026-12-08T16:10:25+00:00"
-   },
-   {
-    "title": "הנאשם בהחזקת גופתו של אורון שאול יותר מעשור בעזה: \"החוקרים חשמלו אותי\"",
-    "date": "2026-12-08T15:36:25+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,26 @@
   ],
   "cnbc": [
    {
+    "title": "We're buying more shares of this chipmaker ahead of a key catalyst",
+    "date": "2026-12-08T19:52:39+00:00"
+   },
+   {
+    "title": "White House communications director Steven Cheung to step down",
+    "date": "2026-12-08T19:52:18+00:00"
+   },
+   {
+    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+    "date": "2026-12-08T19:52:12+00:00"
+   },
+   {
+    "title": "'Apologize, apologize' — A fiery Cramer on Jensen Huang's misstep with senators",
+    "date": "2026-12-08T19:51:02+00:00"
+   },
+   {
+    "title": "NYC pied-à-terre tax: The biggest bills and taxpayers",
+    "date": "2026-12-08T19:50:30+00:00"
+   },
+   {
     "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
     "date": "2026-12-08T19:48:08+00:00"
    },
@@ -129,29 +149,13 @@
    {
     "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
     "date": "2026-12-08T19:01:06+00:00"
-   },
-   {
-    "title": "Nike has lost nearly half its value this year. Why I'm buying the stock now",
-    "date": "2026-12-08T18:56:25+00:00"
-   },
-   {
-    "title": "'Apologize, apologize' — a fiery Cramer on Jensen Huang's misstep with senators",
-    "date": "2026-12-08T18:54:15+00:00"
-   },
-   {
-    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-    "date": "2026-12-08T18:46:38+00:00"
-   },
-   {
-    "title": "NYC pied-à-terre tax: The biggest bills and taxpayers",
-    "date": "2026-12-08T18:33:07+00:00"
-   },
-   {
-    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-    "date": "2026-12-08T17:13:26+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Tren de Aragua-linked men allegedly beat family, pistol-whip boy defending mom in $20K extortion plot: feds",
+    "date": "2026-12-08T19:46:47+00:00"
+   },
    {
     "title": "Jim Caviezel says new film 'Zero AD: The Birth of Christ' doesn’t 'whitewash' Nativity story",
     "date": "2026-12-08T19:37:45+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "How many satellites have your home in their sights?",
     "date": "2026-12-08T18:28:26+00:00"
-   },
-   {
-    "title": "Reporter's Notebook: Nvidia probe ruffles feathers as Congress subpoenas Lutnick",
-    "date": "2026-12-08T18:28:22+00:00"
    }
   ]
  }
