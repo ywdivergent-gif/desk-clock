@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T20:14:18.819172+00:00",
+ "updated": "2026-12-08T20:19:18.511298+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "תקרית חמורה בקו הצהוב בעזה: מ\"פ בגבעתי דרך את נשקו בעימות עם חייליו",
+    "date": "2026-12-08T20:13:59+00:00"
+   },
    {
     "title": "פי 5 מהממשלה: האמון בצה\"ל בהחלטות המבצעיות - ושחיקת תפיסת הממלכתיות",
     "date": "2026-12-08T19:46:05+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אזהרה מהדמוקרטים בוושינגטון: הישארות נתניהו כראש ממשלת מעבר תוביל לסנקציות",
     "date": "2026-12-08T16:23:51+00:00"
-   },
-   {
-    "title": "10 יריות מול שתי מצלמות: הרוצח תועד נכנס לחניית הקורבן - ובורח ברכב מילוט",
-    "date": "2026-12-08T16:10:25+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
+    "date": "2026-12-08T20:15:47+00:00"
+   },
+   {
     "title": "Citigroup drops on report regulators to keep consent order in place for longer",
     "date": "2026-12-08T20:11:28+00:00"
    },
@@ -135,10 +139,6 @@
     "date": "2026-12-08T19:50:30+00:00"
    },
    {
-    "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
-    "date": "2026-12-08T19:48:08+00:00"
-   },
-   {
     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
     "date": "2026-12-08T19:42:28+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "FanDuel Promo Code: Bet $5, Get $200 on the NBA Cup Semi-Finals, Celtics vs Hawks, Spurs vs Grizzlies",
+    "date": "2026-12-08T20:13:12+00:00"
+   },
+   {
+    "title": "Alcohol service gets major shakeup on popular US airline for select seats only",
+    "date": "2026-12-08T20:12:54+00:00"
+   },
    {
     "title": "US, Israel question UN official for urging Gaza rebuilding without saying Hamas must disarm",
     "date": "2026-12-08T19:49:49+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "UFC CEO Dana White dunks on Knicks over Trump White House snub, reveals secret apology to Barack Obama",
     "date": "2026-12-08T18:49:29+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: TPUSA chapter president gets teeth broken in latest violence against conservative youth group",
-    "date": "2026-12-08T18:44:46+00:00"
-   },
-   {
-    "title": "Biden won more votes than any US president — now his legacy is set to share a century-old library branch",
-    "date": "2026-12-08T18:43:19+00:00"
    }
   ]
  }
