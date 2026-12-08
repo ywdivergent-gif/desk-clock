@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T15:19:09.474035+00:00",
+ "updated": "2026-12-08T15:24:09.754249+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בדקו את המספרים: מתי לא תושבע ממשלה, ומה קורה אם החרדים תומכים",
+    "date": "2026-12-08T15:19:10+00:00"
+   },
    {
     "title": "עד שתצטרף גם ש\"ס: המשא ומתן על המשרד שתקבל יהדות התורה",
     "date": "2026-12-08T14:32:18+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "פעוט נחנק למוות בביתו בירושלים, החשד: איבד הכרה במהלך משחק",
     "date": "2026-12-08T12:19:00+00:00"
-   },
-   {
-    "title": "שוחררו המטפלות שנחשדו בתקיפת פעוטות בחיפה: \"אין עדות לאלימות\"",
-    "date": "2026-12-08T12:14:48+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,28 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks rise as Dow tries to snap three-day losing streak: Live updates",
+    "date": "2026-12-08T15:22:10+00:00"
+   },
+   {
+    "title": "We're taking more profits in one of the market's biggest winners this year",
+    "date": "2026-12-08T15:16:54+00:00"
+   },
+   {
     "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
     "date": "2026-12-08T15:16:12+00:00"
    },
    {
-    "title": "Stocks rise as Dow tries to snap three-day losing streak: Live updates",
-    "date": "2026-12-08T15:15:20+00:00"
+    "title": "How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP",
+    "date": "2026-12-08T15:15:01+00:00"
    },
    {
     "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
     "date": "2026-12-08T15:12:30+00:00"
+   },
+   {
+    "title": "Stock market risks are still plentiful. What would lessen them",
+    "date": "2026-12-08T15:09:55+00:00"
    },
    {
     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
@@ -137,18 +149,6 @@
    {
     "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
     "date": "2026-12-08T14:32:57+00:00"
-   },
-   {
-    "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-    "date": "2026-12-08T14:24:05+00:00"
-   },
-   {
-    "title": "Jim Cramer's Top 10 things to watch in the stock market Tuesday",
-    "date": "2026-12-08T14:08:42+00:00"
-   },
-   {
-    "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
-    "date": "2026-12-08T14:00:01+00:00"
    }
   ],
   "fox": [
