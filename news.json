@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:13:51.479301+00:00",
+ "updated": "2026-12-08T03:18:51.139174+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Australia charges man over alleged China foreign interference",
-    "date": "2026-12-08T03:05:00+00:00"
+    "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
+    "date": "2026-12-08T03:13:55+00:00"
    },
    {
-    "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
-    "date": "2026-12-08T02:50:33+00:00"
+    "title": "Australia charges man over alleged China foreign interference",
+    "date": "2026-12-08T03:05:00+00:00"
    },
    {
     "title": "U.S. State Department payment system hacked, shut down: NBC",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump demands 'retribution' after fatal NYC subway attack on chef: 'This kid is an animal'",
+    "date": "2026-12-08T03:06:44+00:00"
+   },
+   {
     "title": "Former Amazon employee admits to bilking company out of $24M in major embezzlement scheme",
     "date": "2026-12-08T03:01:06+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Nigerian president warned of 'unpredictable' Trump at G20 as attacks on Christians mount",
     "date": "2026-12-08T01:03:14+00:00"
-   },
-   {
-    "title": "Missouri Tigers quarterback Austin Simmons declares for 2027 NFL Draft",
-    "date": "2026-12-08T00:59:07+00:00"
    }
   ]
  }
