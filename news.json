@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T13:19:09.087525+00:00",
+ "updated": "2026-12-08T13:24:09.158802+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "12 שנה אחרי שנעלם עם 239 בני אדם: חודשו החיפושים אחר המטוס המלזי",
+    "date": "2026-12-08T13:19:51+00:00"
+   },
    {
     "title": "שגריר ארה\"ב במתקפה חריפה: \"הממשלה החדשה תצטרך לאכוף את החוק ביו\"ש\"",
     "date": "2026-12-08T12:51:57+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בעבר לעג לביידן, עכשיו צוחקים עליו: פליטות הפה המביכות של טראמפ בן ה-80",
     "date": "2026-12-08T09:41:44+00:00"
-   },
-   {
-    "title": "18 שנות מאסר לראש חוליית הברחות מירדן: \"איום ביטחוני משמעותי\"",
-    "date": "2026-12-08T09:08:19+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
+    "date": "2026-12-08T13:19:48+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
     "date": "2026-12-08T13:14:38+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "AI agents are disrupting the travel industry. Guggenheim says they could boost this stock",
     "date": "2026-12-08T13:04:58+00:00"
-   },
-   {
-    "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
-    "date": "2026-12-08T12:59:15+00:00"
    },
    {
     "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
