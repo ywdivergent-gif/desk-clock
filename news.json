@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:24:18.656980+00:00",
+ "updated": "2026-12-08T18:29:18.533832+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
+    "date": "2026-12-08T18:27:22+00:00"
+   },
+   {
     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-    "date": "2026-12-08T18:23:41+00:00"
+    "date": "2026-12-08T18:25:40+00:00"
    },
    {
     "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
@@ -145,10 +149,6 @@
    {
     "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
     "date": "2026-12-08T16:48:19+00:00"
-   },
-   {
-    "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
-    "date": "2026-12-08T16:27:27+00:00"
    }
   ],
   "fox": [
