@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T09:54:00.289576+00:00",
+ "updated": "2026-12-08T09:59:00.278941+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הלחץ המסיבי על טרופר: \"תישאר בכנסת\". חלוקת התיקים ביהדות התורה - ומה תעשה ש\"ס?",
+    "date": "2026-12-08T09:49:55+00:00"
+   },
    {
     "title": "בעבר לעג לביידן, עכשיו צוחקים עליו: פליטות הפה המביכות של טראמפ בן ה-80",
     "date": "2026-12-08T09:41:44+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "לא נגמר בהשבעה: שדה המוקשים ביום שאחרי, והחשש מהחוק שפירק את ממשלת השינוי",
     "date": "2026-12-08T06:23:26+00:00"
-   },
-   {
-    "title": "בשיא גל הקור: פעוט אותר מסתובב לבד בלילה בירושלים",
-    "date": "2026-12-08T06:04:10+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+    "date": "2026-12-08T09:58:40+00:00"
+   },
+   {
+    "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
+    "date": "2026-12-08T09:57:31+00:00"
+   },
+   {
     "title": "Stock futures rise after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
     "date": "2026-12-08T09:46:40+00:00"
    },
@@ -141,17 +149,13 @@
    {
     "title": "Australia charges man who allegedly hired private investigator to spy for China",
     "date": "2026-12-08T04:02:20+00:00"
-   },
-   {
-    "title": "U.S. State Department payment system hacked, shut down: NBC",
-    "date": "2026-12-08T02:33:29+00:00"
-   },
-   {
-    "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
-    "date": "2026-12-08T02:14:58+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Democrat shutdown chaos is coming — troops will be left without a paycheck",
+    "date": "2026-12-08T09:50:18+00:00"
+   },
    {
     "title": "Supreme Court showdown could upend states’ ability to prevent noncitizen voting, expert warns",
     "date": "2026-12-08T09:00:46+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "South Africa scrambles to restore operations at major port after cyberattack on terminals",
     "date": "2026-12-08T02:26:11+00:00"
-   },
-   {
-    "title": "Jeremiah Smith leads Heisman Trophy finalists alongside 3 quarterbacks for 2026 award",
-    "date": "2026-12-08T02:07:22+00:00"
    }
   ]
  }
