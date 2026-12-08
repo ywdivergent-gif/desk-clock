@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T16:09:09.762843+00:00",
+ "updated": "2026-12-08T16:14:09.342514+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "10 יריות מול שתי מצלמות: הרוצח תועד נכנס לחניית הקורבן - ובורח ברכב מילוט",
+    "date": "2026-12-08T16:10:25+00:00"
+   },
    {
     "title": "הנאשם בהחזקת גופתו של אורון שאול יותר מעשור בעזה: \"החוקרים חשמלו אותי\"",
     "date": "2026-12-08T15:36:25+00:00"
@@ -15,7 +19,7 @@
     "date": "2026-12-08T14:32:18+00:00"
    },
    {
-    "title": "מתווה הפטור: מי שלימוד תורה הוא מרכז חייו - לא יתגייס | הפרטים - ותגובת ישר",
+    "title": "מתווה הפטור שהודלף: בלי מכסות, אין סנקציות מוגדרות | הפרטים - ותגובת ישר",
     "date": "2026-12-08T14:26:08+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "שגריר ארה\"ב במתקפה חריפה: \"הממשלה החדשה תצטרך לאכוף את החוק ביו\"ש\"",
     "date": "2026-12-08T12:51:57+00:00"
-   },
-   {
-    "title": "בלבנון מתמקדים במחאות, בסוריה הנוצרים חוששים - ובירדן ביטלו | חג המולד במזה\"ת",
-    "date": "2026-12-08T12:36:05+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
+    "date": "2026-12-08T16:09:45+00:00"
+   },
+   {
     "title": "Dow gives up earlier gains, falls for fourth straight day as Nvidia wavers: Live updates",
     "date": "2026-12-08T16:08:22+00:00"
    },
    {
     "title": "Peterson: Why this could be the last boring Fed meeting",
     "date": "2026-12-08T16:05:05+00:00"
+   },
+   {
+    "title": "Where to invest in cybersecurity beyond CrowdStrike and Palo Alto Networks",
+    "date": "2026-12-08T16:00:01+00:00"
    },
    {
     "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
@@ -141,17 +149,13 @@
    {
     "title": "Stock market risks are still plentiful. What would lessen them",
     "date": "2026-12-08T15:09:55+00:00"
-   },
-   {
-    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-    "date": "2026-12-08T15:07:35+00:00"
-   },
-   {
-    "title": "This safety equipment stock is trading at a discount. But, it’s unlikely to remain this cheap, Baird says",
-    "date": "2026-12-08T15:04:41+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "RFK Racing signs Supercars champion Broc Feeney for part-time NASCAR Cup Series debut in 2027",
+    "date": "2026-12-08T16:03:30+00:00"
+   },
    {
     "title": "Betr Promo Code FOXNEWS: Get $200 and 4x Free Picks for Tonight's NBA Cup Semi-Finals, Celtics-Hawks, Spurs-Gr",
     "date": "2026-12-08T15:56:49+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Mamdani unveils proposal to raise New York’s already high taxes to fund socialist agenda",
     "date": "2026-12-08T14:40:02+00:00"
-   },
-   {
-    "title": "Pilot who dropped pro-democracy leaflets on Cuba survives crash landing in Florida Everglades",
-    "date": "2026-12-08T14:27:31+00:00"
    }
   ]
  }
