@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:48:51.137077+00:00",
+ "updated": "2026-12-08T01:53:50.851429+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+    "date": "2026-12-08T01:46:07+00:00"
+   },
+   {
     "title": "Trump defends planned use of TikTok settlement funds to build triumphal arch in Washington",
     "date": "2026-12-08T01:12:37+00:00"
+   },
+   {
+    "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
+    "date": "2026-12-08T00:55:47+00:00"
    },
    {
     "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
@@ -141,14 +149,6 @@
    {
     "title": "DoorDash linked to breach involving 274 million email addresses, service says",
     "date": "2026-12-07T20:20:26+00:00"
-   },
-   {
-    "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
-    "date": "2026-12-07T20:14:20+00:00"
-   },
-   {
-    "title": "Wells Fargo says the S&P 500 should climb for another year, even in a 'show-me' market",
-    "date": "2026-12-07T20:11:08+00:00"
    }
   ],
   "fox": [
