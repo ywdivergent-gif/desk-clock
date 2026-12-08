@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:04:18.682057+00:00",
+ "updated": "2026-12-08T21:09:18.575482+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Dow gains 300 points to end three-day slide, aided by tech sector: Live updates",
-    "date": "2026-12-08T21:02:32+00:00"
+    "date": "2026-12-08T21:08:44+00:00"
    },
    {
     "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Former UNC football staffer alleges racism by Michael Lombardi, says Bill Belichick brushed off his complaint",
+    "date": "2026-12-08T20:59:30+00:00"
+   },
+   {
     "title": "New York Times sues Elon Musk's SpaceX, accuses AI chatbot Grok of copyright infringement",
     "date": "2026-12-08T20:58:19+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Washington attorneys, appointed by Democrat AG, challenge Seattle judge who blocked girls’ sports measure",
     "date": "2026-12-08T20:23:20+00:00"
-   },
-   {
-    "title": "'GTA VI' is so popular that it's costing the NFL viewership, per new study",
-    "date": "2026-12-08T20:20:11+00:00"
    }
   ]
  }
