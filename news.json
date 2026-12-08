@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:08:41.521592+00:00",
+ "updated": "2026-12-08T00:13:41.688553+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Broncos QB Bo Nix pulls off secret, heartwarming Christmas surprise with his offensive line's former coaches",
+    "date": "2026-12-08T00:02:49+00:00"
+   },
+   {
     "title": "John Lithgow shares hope new 'Harry Potter' series 'sweeps away' JK Rowling controversies on trans ideology",
     "date": "2026-12-07T23:56:04+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Nine winter hiking mistakes that can turn a simple day hike into a dangerous situation",
     "date": "2026-12-07T22:24:28+00:00"
-   },
-   {
-    "title": "Washington captain and his mullet announce return to the Huskies and relationship with Kalen DeBoer's daughter",
-    "date": "2026-12-07T22:22:26+00:00"
    }
   ]
  }
