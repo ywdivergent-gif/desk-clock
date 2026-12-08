@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:49:09.367216+00:00",
+ "updated": "2026-12-08T14:54:09.583667+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-08T14:32:18+00:00"
    },
    {
-    "title": "מתווה הפטור מגיוס: מי שלימוד תורה הוא מרכז חייו - לא יתגייס",
+    "title": "מתווה הפטור: מי שלימוד תורה הוא מרכז חייו - לא יתגייס | הפרטים - והכחשת ישר",
     "date": "2026-12-08T14:26:08+00:00"
    },
    {
@@ -111,6 +111,10 @@
     "date": "2026-12-08T14:40:53+00:00"
    },
    {
+    "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+    "date": "2026-12-08T14:40:10+00:00"
+   },
+   {
     "title": "Progressive Ocasio-Cortez launches bid to succeed Schumer in U.S. Senate",
     "date": "2026-12-08T14:35:37+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
     "date": "2026-12-08T13:47:26+00:00"
-   },
-   {
-    "title": "Peterson: Why this could be the last boring Fed meeting",
-    "date": "2026-12-08T13:44:05+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "How much of your paycheck goes to taxes? New map reveals the states that bleed your wallet",
+    "date": "2026-12-08T14:44:28+00:00"
+   },
    {
     "title": "'Landman' Season 3 release window should get fans fired up",
     "date": "2026-12-08T14:40:58+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "AOC ditches White House hopes, jumps in to replace Schumer in the Senate",
     "date": "2026-12-08T13:22:18+00:00"
-   },
-   {
-    "title": "TSA officers spot suspicious coffee can, foil $28,000 drug smuggling plot",
-    "date": "2026-12-08T13:00:47+00:00"
    }
   ]
  }
