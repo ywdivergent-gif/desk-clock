@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T22:09:18.583611+00:00",
+ "updated": "2026-12-08T22:14:18.743641+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המשא ומתן נכנס לתוך הלילה: מסתמן הסכם בין ישר ליהדות התורה",
+    "date": "2026-12-08T22:07:15+00:00"
+   },
    {
     "title": "מבחן בג\"ץ של חוק הפטור מגיוס: התנאים שיקבעו את גורל הממשלה המסתמנת",
     "date": "2026-12-08T21:23:14+00:00"
@@ -13,10 +17,6 @@
    {
     "title": "שיאני הגשם מתחילת המערכת, בכמה עלה מפלס הכינרת - והתחזית",
     "date": "2026-12-08T21:00:14+00:00"
-   },
-   {
-    "title": "המשא ומתן נכנס לתוך הלילה: מסתמן הסכם בין ישר ליהדות התורה",
-    "date": "2026-12-08T21:00:08+00:00"
    },
    {
     "title": "תקרית חמורה בקו הצהוב בעזה: מ\"פ בגבעתי דרך את נשקו בעימות עם חייליו",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Falcons reporters grill Kevin Stefanski after Atlanta’s fifth straight loss, and good for them",
+    "date": "2026-12-08T22:06:07+00:00"
+   },
+   {
     "title": "Josie Canseco is a free agent after the model and Atlanta Braves pitcher AJ Smith-Shawver call it quits",
     "date": "2026-12-08T21:54:50+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Indiana Fever reportedly hire NBA exec Becky Bonner as new GM to build around Caitlin Clark",
     "date": "2026-12-08T21:11:39+00:00"
-   },
-   {
-    "title": "NATO ally digs Cold War-style trenches on Russia's border as fears of war by 2028 mount",
-    "date": "2026-12-08T21:11:29+00:00"
    }
   ]
  }
