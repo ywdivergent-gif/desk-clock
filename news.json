@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:44:18.942156+00:00",
+ "updated": "2026-12-08T18:49:18.940142+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
+    "date": "2026-12-08T18:47:36+00:00"
+   },
+   {
     "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-    "date": "2026-12-08T18:36:38+00:00"
+    "date": "2026-12-08T18:46:38+00:00"
+   },
+   {
+    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+    "date": "2026-12-08T18:44:42+00:00"
    },
    {
     "title": "NYC pied-à-terre tax: The biggest bills and taxpayers",
     "date": "2026-12-08T18:33:07+00:00"
-   },
-   {
-    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-    "date": "2026-12-08T18:25:40+00:00"
-   },
-   {
-    "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
-    "date": "2026-12-08T18:17:56+00:00"
    },
    {
     "title": "Stocks making the biggest moves midday: Strategy, Toll Brothers, Cogent Biosciences, Thor Industries, Comcast & more",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Biden won more votes than any US president — now his legacy is set to share a century-old library branch",
+    "date": "2026-12-08T18:43:19+00:00"
+   },
    {
     "title": "NIL, transfer portal killed the magic of Signing Day, says former Rivals recruiting expert Josh Newberg",
     "date": "2026-12-08T18:32:34+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Chinese nationals indicted for allegedly diverting Nvidia tech to China for Megaspeed, others",
     "date": "2026-12-08T17:00:37+00:00"
-   },
-   {
-    "title": "Thank your Christmas host with these 15 gifts they'll actually use",
-    "date": "2026-12-08T16:58:27+00:00"
    }
   ]
  }
