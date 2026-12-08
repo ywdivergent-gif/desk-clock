@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:03:51.296940+00:00",
+ "updated": "2026-12-08T01:08:51.120222+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Missouri Tigers quarterback Austin Simmons declares for 2027 NFL Draft",
+    "date": "2026-12-08T00:59:07+00:00"
+   },
+   {
     "title": "Kalen DeBoer is staying at Alabama, but his silence during Michigan speculation is not sitting well with fans",
     "date": "2026-12-08T00:37:55+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Netflix adding Ryan Clark and Elle Duncan to NFL broadcast is insulting to fans | BOBBY BURACK",
     "date": "2026-12-07T23:29:43+00:00"
-   },
-   {
-    "title": "State Department global vendor payment system remains down two weeks after cyber breach",
-    "date": "2026-12-07T22:50:56+00:00"
    }
   ]
  }
