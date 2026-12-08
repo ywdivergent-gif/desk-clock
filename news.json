@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:09:09.311986+00:00",
+ "updated": "2026-12-08T13:14:09.564198+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "2026 farm bill deal would delay SNAP cost shift, allow year-round E15",
+    "date": "2026-12-08T13:13:00+00:00"
+   },
+   {
+    "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
+    "date": "2026-12-08T13:12:17+00:00"
+   },
+   {
     "title": "AI agents are disrupting the travel industry. Guggenheim says they could boost this stock",
     "date": "2026-12-08T13:04:58+00:00"
    },
@@ -137,14 +145,6 @@
    {
     "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
     "date": "2026-12-08T11:53:36+00:00"
-   },
-   {
-    "title": "2026 farm bill deal would delay SNAP cost shift, allow year-round E15",
-    "date": "2026-12-08T11:30:01+00:00"
-   },
-   {
-    "title": "Trump threatens to pull overseas troops, cut Ukraine aid if government shuts down",
-    "date": "2026-12-08T10:10:20+00:00"
    },
    {
     "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
