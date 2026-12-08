@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:38:51.634155+00:00",
+ "updated": "2026-12-08T04:43:51.207470+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Dallas Cowboys melt down with costly errors in Seattle primetime loss that effectively ends their season",
+    "date": "2026-12-08T04:31:50+00:00"
+   },
+   {
     "title": "Trump demands 'retribution' after fatal NYC subway attack on chef: 'This kid is an animal'",
     "date": "2026-12-08T03:06:44+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "13-year-old suspect in Jacky Liang Brooklyn subway beating had 2 other open cases",
     "date": "2026-12-08T01:07:36+00:00"
-   },
-   {
-    "title": "Nigerian president warned of 'unpredictable' Trump at G20 as attacks on Christians mount",
-    "date": "2026-12-08T01:03:14+00:00"
    }
   ]
  }
