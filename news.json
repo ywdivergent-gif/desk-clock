@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T19:44:18.647056+00:00",
+ "updated": "2026-12-08T19:49:18.641674+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
+    "date": "2026-12-08T19:48:08+00:00"
+   },
+   {
+    "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+    "date": "2026-12-08T19:44:13+00:00"
+   },
+   {
     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
     "date": "2026-12-08T19:42:28+00:00"
    },
@@ -115,16 +123,8 @@
     "date": "2026-12-08T19:31:25+00:00"
    },
    {
-    "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-    "date": "2026-12-08T19:20:04+00:00"
-   },
-   {
     "title": "Stocks making the biggest moves Tuesday: Strategy, Toll Brothers, Cogent Biosciences, Thor Industries, Comcast & more",
     "date": "2026-12-08T19:13:17+00:00"
-   },
-   {
-    "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
-    "date": "2026-12-08T19:10:21+00:00"
    },
    {
     "title": "Congressional Republicans race to pass stock trading ban before Democrats take power",
