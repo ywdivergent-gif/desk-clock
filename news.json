@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T01:33:51.797715+00:00",
+ "updated": "2026-12-08T01:38:50.751823+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Heart-stopping video captures gym owner narrowly escaping car crashing through storefront glass",
+    "date": "2026-12-08T01:29:51+00:00"
+   },
+   {
     "title": "13-year-old suspect in Jacky Liang Brooklyn subway beating had 2 other open cases",
     "date": "2026-12-08T01:07:36+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "United flight attendant chasing dream of becoming a commercial pilot dies in fiery aircraft training crash",
     "date": "2026-12-07T23:51:32+00:00"
-   },
-   {
-    "title": "Jalen Hurts' blood clots have decreased as Eagles quarterback shows recovery progress, agent reveals",
-    "date": "2026-12-07T23:44:13+00:00"
    }
   ]
  }
