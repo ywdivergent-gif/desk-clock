@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T17:39:18.663276+00:00",
+ "updated": "2026-12-08T17:44:18.733567+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איזנקוט ייפגש עם מרים פרץ, כדי שתשפיע על בנה לתמוך בממשלה",
+    "date": "2026-12-08T17:39:27+00:00"
+   },
    {
     "title": "איזנקוט: \"המטרה שלי היא לחזק את צה״ל, ואני הבן אדם האחרון שייתן יד להחלשתו\"",
     "date": "2026-12-08T17:27:13+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מתווה הפטור שהודלף: בלי מכסות, אין סנקציות מוגדרות | הפרטים - ותגובת ישר",
     "date": "2026-12-08T14:26:08+00:00"
-   },
-   {
-    "title": "על ממשלת איזנקוט והמפלגות הערביות",
-    "date": "2026-12-08T14:15:51+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
-    "date": "2026-12-08T17:32:41+00:00"
+    "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
+    "date": "2026-12-08T17:44:01+00:00"
    },
    {
-    "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
-    "date": "2026-12-08T17:27:49+00:00"
+    "title": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
+    "date": "2026-12-08T17:43:40+00:00"
    },
    {
     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
