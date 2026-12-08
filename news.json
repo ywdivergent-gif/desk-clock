@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:49:18.540226+00:00",
+ "updated": "2026-12-08T21:54:18.797400+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Roseanne Barr says there is 'no such thing as friends' in Hollywood when money is involved",
+    "date": "2026-12-08T21:48:35+00:00"
+   },
+   {
     "title": "Why Nebraska basketball should cover the first half spread in Big Ten road game at Penn State",
     "date": "2026-12-08T21:42:58+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Former UNC football staffer alleges racism by Michael Lombardi, says Bill Belichick brushed off his complaint",
     "date": "2026-12-08T20:59:30+00:00"
-   },
-   {
-    "title": "New York Times sues Elon Musk's SpaceX, accuses AI chatbot Grok of copyright infringement",
-    "date": "2026-12-08T20:58:19+00:00"
    }
   ]
  }
