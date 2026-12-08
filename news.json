@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:29:00.089928+00:00",
+ "updated": "2026-12-08T11:34:00.331496+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "2026 farm bill deal would delay SNAP cost shift, allow year-round E15",
+    "date": "2026-12-08T11:30:01+00:00"
+   },
+   {
     "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
     "date": "2026-12-08T11:17:47+00:00"
    },
@@ -123,6 +127,10 @@
     "date": "2026-12-08T09:57:31+00:00"
    },
    {
+    "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
+    "date": "2026-12-08T07:53:49+00:00"
+   },
+   {
     "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
     "date": "2026-12-08T07:14:13+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
     "date": "2026-12-08T04:08:35+00:00"
-   },
-   {
-    "title": "U.S. State Department payment system hacked, shut down: NBC",
-    "date": "2026-12-08T02:33:29+00:00"
-   },
-   {
-    "title": "Nvidia lawyer says earliest China chip diversion concern he recalls likely involved Supermicro",
-    "date": "2026-12-08T02:17:56+00:00"
    }
   ],
   "fox": [
