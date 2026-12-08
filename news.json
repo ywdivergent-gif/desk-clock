@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:04:09.353525+00:00",
+ "updated": "2026-12-08T15:09:09.654010+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+    "date": "2026-12-08T15:07:35+00:00"
+   },
+   {
     "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
     "date": "2026-12-08T15:03:57+00:00"
    },
    {
     "title": "Stocks rise as Dow tries to snap three-day losing streak: Live updates",
     "date": "2026-12-08T15:03:42+00:00"
-   },
-   {
-    "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
-    "date": "2026-12-08T14:40:53+00:00"
    },
    {
     "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "‘The Office’ star Kate Flannery says living apart is the ‘secret’ to 20-year relationship",
+    "date": "2026-12-08T15:00:23+00:00"
+   },
    {
     "title": "Even the Grinch had more heart than JB Pritzker on school scholarships",
     "date": "2026-12-08T14:50:21+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "GOP candidate seeks clarity after bizarre ballot-counting debacle flips race in Dem’s favor",
     "date": "2026-12-08T13:35:19+00:00"
-   },
-   {
-    "title": "CBS anchor insists he has editorial independence from Skydance CEO David Ellison, editor-in-chief Bari Weiss",
-    "date": "2026-12-08T13:32:46+00:00"
    }
   ]
  }
