@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:54:09.963505+00:00",
+ "updated": "2026-12-08T15:59:09.547424+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Dow gives up earlier gains, falls for fourth straight day as Nvidia wavers: Live updates",
-    "date": "2026-12-08T15:52:07+00:00"
+    "date": "2026-12-08T15:57:14+00:00"
    },
    {
     "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Get $1000 in FanCash Before the NBA Cup Semi-Final - Spurs vs Grizzlie",
+    "date": "2026-12-08T15:48:32+00:00"
+   },
+   {
     "title": "Photo of Arch Manning's arm in a sling has Texas fans melting down",
     "date": "2026-12-08T15:47:40+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Pentagon preps ‘serious’ plan to cut Ukraine aid, pull nearly all troops from Europe if government shuts down",
     "date": "2026-12-08T14:21:39+00:00"
-   },
-   {
-    "title": "House Dem backtracks after using the word 'genocide' to describe Israel's actions in Gaza",
-    "date": "2026-12-08T14:19:04+00:00"
    }
   ]
  }
