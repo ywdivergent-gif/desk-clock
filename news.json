@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:03:51.294836+00:00",
+ "updated": "2026-12-08T03:08:51.472636+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Australia charges man over alleged China foreign interference",
+    "date": "2026-12-08T03:05:00+00:00"
+   },
+   {
     "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
     "date": "2026-12-08T02:50:33+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
     "date": "2026-12-07T22:19:46+00:00"
-   },
-   {
-    "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-    "date": "2026-12-07T21:44:32+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Former Amazon employee admits to bilking company out of $24M in major embezzlement scheme",
+    "date": "2026-12-08T03:01:06+00:00"
+   },
    {
     "title": "Woman convicted of murdering ex-husband reportedly walks out of prison in teen daughter’s clothes",
     "date": "2026-12-08T02:53:54+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Missouri Tigers quarterback Austin Simmons declares for 2027 NFL Draft",
     "date": "2026-12-08T00:59:07+00:00"
-   },
-   {
-    "title": "Kalen DeBoer is staying at Alabama, but his silence during Michigan speculation is not sitting well with fans",
-    "date": "2026-12-08T00:37:55+00:00"
    }
   ]
  }
