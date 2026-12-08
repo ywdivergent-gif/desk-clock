@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:44:00.282451+00:00",
+ "updated": "2026-12-08T11:49:00.214030+00:00",
  "feeds": {
   "ynet": [
    {
@@ -35,7 +35,7 @@
     "date": "2026-12-08T08:42:31+00:00"
    },
    {
-    "title": "עוד פרשת התעללות: חשד לתקיפת פעוטות במעון פרטי בחיפה, שבע נעצרו",
+    "title": "עוד פרשת התעללות: חשד לתקיפת פעוטות במעון פרטי בחיפה, המטפלות שוחררו",
     "date": "2026-12-08T08:38:27+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Raiders receiver Jack Bech had a heartrending bye week; Is Jayden Daniels injury prone? Monken enters COY chat",
+    "date": "2026-12-08T11:40:46+00:00"
+   },
+   {
     "title": "Sen. Chris Murphy says he is leaving rehabilitation facility amid hemorrhagic stroke recovery",
     "date": "2026-12-08T11:29:41+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Democrat shutdown chaos is coming — troops will be left without a paycheck",
     "date": "2026-12-08T09:50:18+00:00"
-   },
-   {
-    "title": "Supreme Court showdown could upend states’ ability to prevent noncitizen voting, expert warns",
-    "date": "2026-12-08T09:00:46+00:00"
    }
   ]
  }
