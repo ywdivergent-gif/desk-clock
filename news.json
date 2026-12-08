@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T18:29:18.533832+00:00",
+ "updated": "2026-12-08T18:34:19.014927+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לקראת השבעת הממשלה: חילי טרופר התפטר מהכנסת",
+    "date": "2026-12-08T18:26:58+00:00"
+   },
    {
     "title": "איזנקוט נפגש עם מרים פרץ, כדי שתשפיע על בנה לתמוך בממשלה",
     "date": "2026-12-08T17:39:27+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "עד שתצטרף גם ש\"ס: המשא ומתן על המשרד שתקבל יהדות התורה",
     "date": "2026-12-08T14:32:18+00:00"
-   },
-   {
-    "title": "מתווה הפטור שהודלף: בלי מכסות, אין סנקציות מוגדרות | הפרטים - ותגובת ישר",
-    "date": "2026-12-08T14:26:08+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-    "date": "2026-12-08T18:27:22+00:00"
+    "date": "2026-12-08T18:32:18+00:00"
    },
    {
     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
@@ -153,7 +153,7 @@
   ],
   "fox": [
    {
-    "title": "GOP civil war brewing over as Senate, House clash while shutdown deadline looms",
+    "title": "GOP civil war brewing as Senate, House clash while shutdown deadline looms",
     "date": "2026-12-08T18:15:14+00:00"
    },
    {
