@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:39:18.891462+00:00",
+ "updated": "2026-12-08T20:44:19.026677+00:00",
  "feeds": {
   "ynet": [
    {
@@ -123,6 +123,10 @@
     "date": "2026-12-08T20:09:30+00:00"
    },
    {
+    "title": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
+    "date": "2026-12-08T20:00:01+00:00"
+   },
+   {
     "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
     "date": "2026-12-08T19:59:07+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
     "date": "2026-12-08T19:42:28+00:00"
-   },
-   {
-    "title": "Amazon testing four-legged delivery robots in Austin",
-    "date": "2026-12-08T19:33:16+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "MLW star Matt Riddle talks goals for 2027 and beyond, explains why he debuted shorter haircut",
+    "date": "2026-12-08T20:36:04+00:00"
+   },
+   {
+    "title": "Obama judge with long history of Trump rulings halts release of more USAID files",
+    "date": "2026-12-08T20:35:09+00:00"
+   },
    {
     "title": "Trump declares 2009 Fort Hood shooting an 'Act of Terrorism,' updates death toll to 14",
     "date": "2026-12-08T20:28:16+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Tren de Aragua-linked men allegedly beat family, pistol-whip boy defending mom in $20K extortion plot: feds",
     "date": "2026-12-08T19:46:47+00:00"
-   },
-   {
-    "title": "Jim Caviezel says new film 'Zero AD: The Birth of Christ' doesn’t 'whitewash' Nativity story",
-    "date": "2026-12-08T19:37:45+00:00"
-   },
-   {
-    "title": "Steven Cheung to leave White House for private sector at start of new year",
-    "date": "2026-12-08T19:33:10+00:00"
    }
   ]
  }
