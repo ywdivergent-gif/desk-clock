@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T16:34:09.152415+00:00",
+ "updated": "2026-12-08T16:39:10.052730+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Death row killer Christa Pike, who carved up teen, demands inmate access after prison alters deal",
+    "date": "2026-12-08T16:32:34+00:00"
+   },
+   {
     "title": "Bernie Sanders blames owners for MLB lockout, immediately gets called out on social media for ridiculous idea",
     "date": "2026-12-08T16:28:03+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "‘The Office’ star Kate Flannery says living apart is the ‘secret’ to 20-year relationship",
     "date": "2026-12-08T15:00:23+00:00"
-   },
-   {
-    "title": "Even the Grinch had more heart than JB Pritzker on school scholarships",
-    "date": "2026-12-08T14:50:21+00:00"
    }
   ]
  }
