@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:54:18.797400+00:00",
+ "updated": "2026-12-08T21:59:18.631296+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+    "date": "2026-12-08T21:54:50+00:00"
+   },
+   {
     "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
     "date": "2026-12-08T21:49:12+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
     "date": "2026-12-08T20:00:01+00:00"
-   },
-   {
-    "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-    "date": "2026-12-08T19:59:07+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Olympic legend Gary Hall Jr warns China could threaten US dominance  at LA Olympics in 2028",
+    "date": "2026-12-08T21:51:53+00:00"
+   },
+   {
+    "title": "TGI Fridays brings oversized garlic parmesan mozzarella sticks to Walmart freezers",
+    "date": "2026-12-08T21:51:04+00:00"
+   },
    {
     "title": "Roseanne Barr says there is 'no such thing as friends' in Hollywood when money is involved",
     "date": "2026-12-08T21:48:35+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Dodgers star Freddie Freeman's son has terrifying overnight health scare, wife reveals",
     "date": "2026-12-08T21:04:11+00:00"
-   },
-   {
-    "title": "F1 star tries to drive home point about wealth disparity after beefing with Elon Musk on social media",
-    "date": "2026-12-08T21:03:57+00:00"
-   },
-   {
-    "title": "Former UNC football staffer alleges racism by Michael Lombardi, says Bill Belichick brushed off his complaint",
-    "date": "2026-12-08T20:59:30+00:00"
    }
   ]
  }
