@@ -1,9 +1,17 @@
 {
- "updated": "2026-12-08T16:44:09.097283+00:00",
+ "updated": "2026-12-08T16:49:09.476734+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "אזהרה מוושינגטון: הישארות נתניהו כראש ממשלת מעבר תוביל לסנקציות נגד ישראל",
+    "title": "עובדי החברה של המאהבת - והקשר למודיעין הסיני: אנבידיה ממשיכה להסתבך",
+    "date": "2026-12-08T16:45:29+00:00"
+   },
+   {
+    "title": "טרגדיה בארגנטינה: ישראלי בן 61 נמצא ללא רוח חיים במלון בבואנוס איירס",
+    "date": "2026-12-08T16:44:03+00:00"
+   },
+   {
+    "title": "אזהרה מהדמוקרטים בוושינגטון: הישארות נתניהו כראש ממשלת מעבר תוביל לסנקציות",
     "date": "2026-12-08T16:23:51+00:00"
    },
    {
@@ -41,14 +49,6 @@
    {
     "title": "מאחז \"חלוצי עזה\" הוקם בשדרות, ראש העיר נמנע מפינוי: \"יעד ביניים לרצועה\"",
     "date": "2026-12-08T13:56:50+00:00"
-   },
-   {
-    "title": "סמנכ\"ל לשעבר ברשות לתחב\"צ: זה המינוי של קרן טרנר למנכ\"ל משרד התחבורה",
-    "date": "2026-12-08T13:23:02+00:00"
-   },
-   {
-    "title": "12 שנה אחרי שנעלם עם 239 בני אדם: חודשו החיפושים אחר המטוס המלזי",
-    "date": "2026-12-08T13:19:51+00:00"
    }
   ],
   "ynetnews": [
@@ -104,15 +104,19 @@
   "cnbc": [
    {
     "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
-    "date": "2026-12-08T16:43:32+00:00"
+    "date": "2026-12-08T16:48:19+00:00"
    },
    {
     "title": "Chinese CEO charged in conspiracy to divert Nvidia tech to China",
-    "date": "2026-12-08T16:41:06+00:00"
+    "date": "2026-12-08T16:46:35+00:00"
    },
    {
     "title": "Amazon testing four-legged delivery robots in Austin",
     "date": "2026-12-08T16:40:56+00:00"
+   },
+   {
+    "title": "‘Apologize, apologize’ — a fiery Cramer on Jensen Huang’s misstep with senators",
+    "date": "2026-12-08T16:33:05+00:00"
    },
    {
     "title": "Bessent says 'Iran is in a depression' as U.S. ratchets up economic pressure",
@@ -145,13 +149,13 @@
    {
     "title": "We're taking more profits in one of the market's biggest winners this year",
     "date": "2026-12-08T15:16:54+00:00"
-   },
-   {
-    "title": "How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP",
-    "date": "2026-12-08T15:15:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Sunny Hostin says Kamala Harris shouldn't run in 2028, names her Democratic frontrunner",
+    "date": "2026-12-08T16:39:12+00:00"
+   },
    {
     "title": "Death row killer Christa Pike, who carved up teen, demands inmate access after prison alters deal",
     "date": "2026-12-08T16:32:34+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Rory McIlroy is already weighing a sabbatical and 'disappearing' after the 2027 Ryder Cup",
     "date": "2026-12-08T15:07:06+00:00"
-   },
-   {
-    "title": "‘The Office’ star Kate Flannery says living apart is the ‘secret’ to 20-year relationship",
-    "date": "2026-12-08T15:00:23+00:00"
    }
   ]
  }
