@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:13:51.337093+00:00",
+ "updated": "2026-12-08T02:18:51.811033+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+    "date": "2026-12-08T02:14:58+00:00"
+   },
+   {
     "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
     "date": "2026-12-08T01:54:55+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "The Fed's looming interest rate increase is the easy part. What comes next will be harder",
     "date": "2026-12-07T20:42:19+00:00"
-   },
-   {
-    "title": "DoorDash linked to breach involving 274 million email addresses, service says",
-    "date": "2026-12-07T20:20:26+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Jeremiah Smith leads Heisman Trophy finalists alongside 3 quarterbacks for 2026 award",
+    "date": "2026-12-08T02:07:22+00:00"
+   },
    {
     "title": "Dr. Oz sounds alarm: Key Medicare fund could run dry in just six years without reform",
     "date": "2026-12-08T01:47:55+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Broncos QB Bo Nix pulls off secret, heartwarming Christmas surprise with his offensive line's former coaches",
     "date": "2026-12-08T00:02:49+00:00"
-   },
-   {
-    "title": "John Lithgow shares hope new 'Harry Potter' series 'sweeps away' JK Rowling controversies on trans ideology",
-    "date": "2026-12-07T23:56:04+00:00"
    }
   ]
  }
