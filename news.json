@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T13:24:09.158802+00:00",
+ "updated": "2026-12-08T13:29:09.388100+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "סמנכ\"ל לשעבר ברשות לתחב\"צ: זה המינוי של קרן טרנר למנכ\"ל משרד התחבורה",
+    "date": "2026-12-08T13:23:02+00:00"
+   },
    {
     "title": "12 שנה אחרי שנעלם עם 239 בני אדם: חודשו החיפושים אחר המטוס המלזי",
     "date": "2026-12-08T13:19:51+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הלחץ המסיבי על טרופר: \"תישאר בכנסת\" | חלוקת התיקים המסתמנת של יהדות התורה",
     "date": "2026-12-08T09:49:55+00:00"
-   },
-   {
-    "title": "בעבר לעג לביידן, עכשיו צוחקים עליו: פליטות הפה המביכות של טראמפ בן ה-80",
-    "date": "2026-12-08T09:41:44+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Alexandria Ocasio-Cortez announces Senate campaign",
+    "date": "2026-12-08T13:22:18+00:00"
+   },
+   {
     "title": "TSA officers spot suspicious coffee can, foil $28,000 drug smuggling plot",
     "date": "2026-12-08T13:00:47+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Only two states earn 'exemplary' ratings in ADL's new antisemitism index as 40 fall short",
     "date": "2026-12-08T12:01:10+00:00"
-   },
-   {
-    "title": "Family warns killer who lured and butchered teen girl in 1986 is too dangerous to be released on parole",
-    "date": "2026-12-08T12:00:47+00:00"
    }
   ]
  }
