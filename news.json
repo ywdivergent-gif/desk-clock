@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T12:34:09.447354+00:00",
+ "updated": "2026-12-08T12:39:08.909821+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בלבנון מתמקדים במחאות, בסוריה הנוצרים חוששים - ובירדן ביטלו | חג המולד במזה\"ת",
+    "date": "2026-12-08T12:36:05+00:00"
+   },
    {
     "title": "פעוט נחנק למוות בביתו בירושלים, החשד: איבד הכרה במהלך משחק",
     "date": "2026-12-08T12:19:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "גדי איזנקוט הוא לא הראשון ולא האחרון להפר הבטחה",
     "date": "2026-12-08T09:01:46+00:00"
-   },
-   {
-    "title": "האיום שבאמת מטריד את כ\"ץ, ואזהרת הבכיר: \"רוקחים מלחמה כדי לסכל ממשלה\"",
-    "date": "2026-12-08T08:42:31+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+    "date": "2026-12-08T12:37:25+00:00"
+   },
+   {
+    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "date": "2026-12-08T12:35:41+00:00"
+   },
+   {
     "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
     "date": "2026-12-08T12:33:16+00:00"
    },
    {
-    "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-    "date": "2026-12-08T12:30:39+00:00"
-   },
-   {
-    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-    "date": "2026-12-08T12:23:41+00:00"
+    "title": "Stocks making the biggest moves premarket: Uber, Johnson & Johnson, Tesla, Comcast & more",
+    "date": "2026-12-08T12:33:09+00:00"
    },
    {
     "title": "Amazon has withstood the tech wreckage. Stifel says buy it",
@@ -145,10 +149,6 @@
    {
     "title": "LNG tanker attacked in Hormuz as Vance says U.S. not eyeing ‘major combat operations’ against Iran",
     "date": "2026-12-08T07:53:49+00:00"
-   },
-   {
-    "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
-    "date": "2026-12-08T07:14:13+00:00"
    }
   ],
   "fox": [
