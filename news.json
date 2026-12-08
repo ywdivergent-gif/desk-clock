@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T17:19:09.191029+00:00",
+ "updated": "2026-12-08T17:24:09.468040+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
-    "date": "2026-12-08T17:17:05+00:00"
+    "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
+    "date": "2026-12-08T17:23:37+00:00"
    },
    {
     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-    "date": "2026-12-08T17:16:06+00:00"
+    "date": "2026-12-08T17:20:05+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Tuesday: Uber, Johnson & Johnson, Tesla, Comcast & more",
+    "date": "2026-12-08T17:17:05+00:00"
    },
    {
     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
@@ -145,10 +149,6 @@
    {
     "title": "‘Take your 5%’: Why the market may keep moving into bonds through the Fed's next rate hike",
     "date": "2026-12-08T16:27:27+00:00"
-   },
-   {
-    "title": "Dow gives up earlier gains, falls for fourth straight day as Nvidia wavers: Live updates",
-    "date": "2026-12-08T16:08:22+00:00"
    }
   ],
   "fox": [
