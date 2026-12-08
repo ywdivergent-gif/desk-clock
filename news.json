@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T12:44:09.160200+00:00",
+ "updated": "2026-12-08T12:49:09.286901+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
-    "date": "2026-12-08T12:41:37+00:00"
+    "date": "2026-12-08T12:47:18+00:00"
    },
    {
     "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Buss family set to sell remaining Lakers stake to Josh Kushner, Bob Iger amid drama: report",
+    "date": "2026-12-08T12:41:25+00:00"
+   },
+   {
+    "title": "Judge sentences cocaine-carrying American Airlines pilot who showed up to busy airport drunk",
+    "date": "2026-12-08T12:40:11+00:00"
+   },
+   {
     "title": "Pro wrestling legends' 3-year-old grandson died from gunshot wound: report",
     "date": "2026-12-08T12:13:50+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Raiders receiver Jack Bech had a heartrending bye week; Is Jayden Daniels injury prone? Monken enters COY chat",
     "date": "2026-12-08T11:40:46+00:00"
-   },
-   {
-    "title": "Sen. Chris Murphy says he is leaving rehabilitation facility amid hemorrhagic stroke recovery",
-    "date": "2026-12-08T11:29:41+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Viral subway video undercuts NYC crime victory lap days after chef's beating death",
-    "date": "2026-12-08T11:00:46+00:00"
    }
   ]
  }
