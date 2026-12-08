@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:19:18.887525+00:00",
+ "updated": "2026-12-08T18:24:18.656980+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+    "date": "2026-12-08T18:23:41+00:00"
+   },
+   {
     "title": "Stocks rise as Dow tries to snap 3-day losing streak: Live updates",
     "date": "2026-12-08T18:17:56+00:00"
    },
    {
     "title": "Stocks making the biggest moves midday: Strategy, Toll Brothers, Cogent Biosciences, Thor Industries, Comcast & more",
     "date": "2026-12-08T18:04:46+00:00"
-   },
-   {
-    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-    "date": "2026-12-08T17:20:05+00:00"
    },
    {
     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "GOP civil war brewing over as Senate, House clash while shutdown deadline looms",
+    "date": "2026-12-08T18:15:14+00:00"
+   },
    {
     "title": "CFP Title Odds and Best Bets: Why Georgia Is Worth a Sprinkle and Three Sleepers Are Worth a Ticket",
     "date": "2026-12-08T17:56:13+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "After Calling CFP ‘Corrupted And Rigged,’ Curt Cignetti Turns Focus To BYU",
     "date": "2026-12-08T16:45:20+00:00"
-   },
-   {
-    "title": "Sunny Hostin says Kamala Harris shouldn't run in 2028, names her Democratic frontrunner",
-    "date": "2026-12-08T16:39:12+00:00"
    }
   ]
  }
