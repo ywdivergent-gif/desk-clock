@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T14:29:09.654918+00:00",
+ "updated": "2026-12-08T14:34:09.055822+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עד שתצטרף גם ש\"ס: המשא ומתן על המשרד שתקבל יהדות התורה",
+    "date": "2026-12-08T14:32:18+00:00"
+   },
    {
     "title": "מתווה הפטור מגיוס: מי שלימוד תורה הוא מרכז חייו - לא יתגייס",
     "date": "2026-12-08T14:26:08+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שוחררו המטפלות שנחשדו בתקיפת פעוטות בחיפה: \"אין עדות לאלימות\"",
     "date": "2026-12-08T12:14:48+00:00"
-   },
-   {
-    "title": "היסטוריה בגרמניה: הימין הקיצוני עולה לשלטון במדינת מחוז - לראשונה ממלחמת העולם השנייה",
-    "date": "2026-12-08T12:10:10+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks rise as Dow tries to snap three-day losing streak: Live updates",
+    "date": "2026-12-08T14:33:29+00:00"
+   },
+   {
+    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "date": "2026-12-08T14:32:57+00:00"
+   },
+   {
     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
     "date": "2026-12-08T14:24:19+00:00"
    },
    {
     "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
     "date": "2026-12-08T14:24:05+00:00"
-   },
-   {
-    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-    "date": "2026-12-08T14:21:12+00:00"
    },
    {
     "title": "Jim Cramer's Top 10 things to watch in the stock market Tuesday",
@@ -129,10 +133,6 @@
    {
     "title": "KKR's Eric Mogelof: The Blue Wave won't stop the rising tide of alts",
     "date": "2026-12-08T14:00:01+00:00"
-   },
-   {
-    "title": "Stock futures tick higher as Wall Street tries to rebound following losing session: Live updates",
-    "date": "2026-12-08T13:58:26+00:00"
    },
    {
     "title": "Congress eyes first farm bill passage since 2018",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Pilot who dropped pro-democracy leaflets on Cuba survives crash landing in Florida Everglades",
+    "date": "2026-12-08T14:27:31+00:00"
+   },
    {
     "title": "Pentagon preps ‘serious’ plan to cut Ukraine aid, pull nearly all troops from Europe if government shuts down",
     "date": "2026-12-08T14:21:39+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "WWE building new Performance Center, bringing future WrestleMania and Royal Rumble to Orlando",
     "date": "2026-12-08T13:00:09+00:00"
-   },
-   {
-    "title": "Princess Diana’s ‘revenge dress’ goes up for auction as expert warns against it becoming a ‘celebrity trophy’",
-    "date": "2026-12-08T13:00:07+00:00"
    }
   ]
  }
