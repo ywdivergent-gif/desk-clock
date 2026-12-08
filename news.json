@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:19:00.224826+00:00",
+ "updated": "2026-12-08T07:24:00.355944+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Treasury yields little changed ahead of Fed’s December meeting",
+    "date": "2026-12-08T07:17:47+00:00"
+   },
+   {
     "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
     "date": "2026-12-08T07:14:13+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "China expands space diplomacy with first foreign astronaut mission into orbit. The Moon could be next",
     "date": "2026-12-08T00:55:47+00:00"
-   },
-   {
-    "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-    "date": "2026-12-08T00:07:59+00:00"
    }
   ],
   "fox": [
