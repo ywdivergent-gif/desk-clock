@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:34:09.055822+00:00",
+ "updated": "2026-12-08T14:39:11.367396+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,19 @@
   "cnbc": [
    {
     "title": "Stocks rise as Dow tries to snap three-day losing streak: Live updates",
-    "date": "2026-12-08T14:33:29+00:00"
+    "date": "2026-12-08T14:36:33+00:00"
+   },
+   {
+    "title": "Progressive Ocasio-Cortez launches bid to succeed Schumer in U.S. Senate",
+    "date": "2026-12-08T14:35:37+00:00"
    },
    {
     "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
     "date": "2026-12-08T14:32:57+00:00"
+   },
+   {
+    "title": "Trafigura to pay a record $8 billion to its 1,400 traders on Iran war windfall",
+    "date": "2026-12-08T14:31:14+00:00"
    },
    {
     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
@@ -121,10 +129,6 @@
    {
     "title": "Jim Cramer's Top 10 things to watch in the stock market Tuesday",
     "date": "2026-12-08T14:08:42+00:00"
-   },
-   {
-    "title": "Progressive Ocasio-Cortez launches bid to succeed Schumer in U.S. Senate",
-    "date": "2026-12-08T14:05:25+00:00"
    },
    {
     "title": "Amazon signs content creator Kai Cenat to multiyear deal spanning Twitch and Prime Video",
@@ -145,10 +149,6 @@
    {
     "title": "Peterson: Why this could be the last boring Fed meeting",
     "date": "2026-12-08T13:44:05+00:00"
-   },
-   {
-    "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-    "date": "2026-12-08T13:37:21+00:00"
    }
   ],
   "fox": [
