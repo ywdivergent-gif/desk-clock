@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:18:51.250173+00:00",
+ "updated": "2026-12-08T04:23:51.008571+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "China’s November import growth hit five-year high, outpacing exports for second month",
+    "date": "2026-12-08T04:22:53+00:00"
+   },
+   {
     "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
     "date": "2026-12-08T04:08:35+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Australia charges man who allegedly hired private investigator to spy for China",
     "date": "2026-12-08T04:02:20+00:00"
-   },
-   {
-    "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
-    "date": "2026-12-08T03:33:40+00:00"
    },
    {
     "title": "U.S. State Department payment system hacked, shut down: NBC",
