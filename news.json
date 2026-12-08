@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:28:51.933391+00:00",
+ "updated": "2026-12-08T02:33:51.640566+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "South Africa scrambles to restore operations at major port after cyberattack on terminals",
+    "date": "2026-12-08T02:26:11+00:00"
+   },
+   {
     "title": "Jeremiah Smith leads Heisman Trophy finalists alongside 3 quarterbacks for 2026 award",
     "date": "2026-12-08T02:07:22+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Laura Rutledge does it again, co-host worried for food segment's future: 'Wipe the damn thing off your mouth'",
     "date": "2026-12-08T00:15:36+00:00"
-   },
-   {
-    "title": "Broncos QB Bo Nix pulls off secret, heartwarming Christmas surprise with his offensive line's former coaches",
-    "date": "2026-12-08T00:02:49+00:00"
    }
   ]
  }
