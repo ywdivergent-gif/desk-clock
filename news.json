@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:59:08.961898+00:00",
+ "updated": "2026-12-08T12:04:09.114561+00:00",
  "feeds": {
   "ynet": [
    {
@@ -39,7 +39,7 @@
     "date": "2026-12-08T08:42:31+00:00"
    },
    {
-    "title": "עוד פרשת התעללות: חשד לתקיפת פעוטות במעון פרטי בחיפה, המטפלות שוחררו",
+    "title": "חשד לתקיפת פעוטות במעון פרטי בחיפה, המטפלות שוחררו",
     "date": "2026-12-08T08:38:27+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "date": "2026-12-08T12:00:01+00:00"
+   },
+   {
     "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
     "date": "2026-12-08T11:53:36+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "China’s November import growth hit five-year high, outpacing exports for second month",
     "date": "2026-12-08T04:22:53+00:00"
-   },
-   {
-    "title": "Australia keeps rates at 18-year high in December, pausing hikes as growth slows",
-    "date": "2026-12-08T04:08:35+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Washington officials fear girls will quit sports over I-638 — what about those who already did? | Matt Calkins",
+    "date": "2026-12-08T11:56:21+00:00"
+   },
    {
     "title": "Raiders receiver Jack Bech had a heartrending bye week; Is Jayden Daniels injury prone? Monken enters COY chat",
     "date": "2026-12-08T11:40:46+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Schumer is retiring. Will he work with Trump or surrender to the far left?",
     "date": "2026-12-08T10:00:36+00:00"
-   },
-   {
-    "title": "Democrat shutdown chaos is coming — troops will be left without a paycheck",
-    "date": "2026-12-08T09:50:18+00:00"
    }
   ]
  }
