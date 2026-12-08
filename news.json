@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T21:39:18.646556+00:00",
+ "updated": "2026-12-08T21:44:18.786843+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Citigroup drops on report regulators to keep consent order in place for longer",
-    "date": "2026-12-08T21:37:31+00:00"
+    "title": "Stocks making the biggest moves after hours: AeroVironment, Lululemon, Synopsys & more",
+    "date": "2026-12-08T21:43:12+00:00"
+   },
+   {
+    "title": "Congress scrambles to avoid government shutdown looming days away",
+    "date": "2026-12-08T21:38:30+00:00"
    },
    {
     "title": "Lululemon says it will exit footwear category, reports declining sales",
@@ -145,13 +149,17 @@
    {
     "title": "White House communications director Steven Cheung to step down",
     "date": "2026-12-08T19:52:18+00:00"
-   },
-   {
-    "title": "Anthropic restricts Claude AI models from being used to break cryptography",
-    "date": "2026-12-08T19:52:12+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Desmond Howard won't interview Jeremiah Smith, or any Heisman finalists, at New York ceremony: report",
+    "date": "2026-12-08T21:38:37+00:00"
+   },
+   {
+    "title": "Newsom draws criticism for addressing NYC chef’s murder 13 days after brutal subway beating",
+    "date": "2026-12-08T21:37:46+00:00"
+   },
    {
     "title": "Hackers infect home and travel routers with malware",
     "date": "2026-12-08T21:30:35+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Michelle Pfeiffer admits to ‘creepy’ childhood habit she compares to Charles Manson’s followers",
     "date": "2026-12-08T20:52:49+00:00"
-   },
-   {
-    "title": "Mamdani using taxpayer-funded office to push socialist-backed ‘Tax the Rich’ rally",
-    "date": "2026-12-08T20:43:09+00:00"
-   },
-   {
-    "title": "Kate Spade Outlet bags make great gifts — shop totes, crossbodies and more up to 76% off",
-    "date": "2026-12-08T20:43:05+00:00"
    }
   ]
  }
