@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:59:10.462725+00:00",
+ "updated": "2026-12-08T15:04:09.353525+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+    "date": "2026-12-08T15:03:57+00:00"
+   },
+   {
     "title": "Stocks rise as Dow tries to snap three-day losing streak: Live updates",
-    "date": "2026-12-08T14:57:17+00:00"
+    "date": "2026-12-08T15:03:42+00:00"
    },
    {
     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
@@ -121,10 +125,6 @@
    {
     "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
     "date": "2026-12-08T14:32:57+00:00"
-   },
-   {
-    "title": "Trafigura to pay a record $8 billion to its 1,400 traders on Iran war windfall",
-    "date": "2026-12-08T14:31:14+00:00"
    },
    {
     "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
