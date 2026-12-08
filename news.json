@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-08T12:19:09.185279+00:00",
+ "updated": "2026-12-08T12:24:09.201941+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "פעוט נחנק למוות בביתו בירושלים, החשד: איבד הכרה במהלך משחק",
+    "date": "2026-12-08T12:19:00+00:00"
+   },
    {
     "title": "שוחררו המטפלות שנחשדו בתקיפת פעוטות בחיפה: \"אין עדות לאלימות\"",
     "date": "2026-12-08T12:14:48+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "האיום שבאמת מטריד את כ\"ץ, ואזהרת הבכיר: \"רוקחים מלחמה כדי לסכל ממשלה\"",
     "date": "2026-12-08T08:42:31+00:00"
-   },
-   {
-    "title": "ערי האוהלים בעזה שוב הוצפו: \"האוהל כולו עף ברוח. איפה נישן?\"",
-    "date": "2026-12-08T08:28:58+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Amazon has withstood the tech wreckage. Stifel says buy it",
-    "date": "2026-12-08T12:11:22+00:00"
+    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
+    "date": "2026-12-08T12:23:41+00:00"
    },
    {
-    "title": "Fed survey: After a December hike, inflation worries point to another one by spring",
-    "date": "2026-12-08T12:10:35+00:00"
+    "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
+    "date": "2026-12-08T12:21:07+00:00"
+   },
+   {
+    "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
+    "date": "2026-12-08T12:19:50+00:00"
+   },
+   {
+    "title": "Amazon has withstood the tech wreckage. Stifel says buy it",
+    "date": "2026-12-08T12:11:22+00:00"
    },
    {
     "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
@@ -131,10 +139,6 @@
     "date": "2026-12-08T10:10:20+00:00"
    },
    {
-    "title": "Peterson: Kevin Warsh wants a more open debate behind the Fed's closed doors",
-    "date": "2026-12-08T10:00:01+00:00"
-   },
-   {
     "title": "Amazon, Microsoft ordered to comply with EU’s Big Tech gatekeeper rules",
     "date": "2026-12-08T09:57:31+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Bitcoin slump is testing its 'Tinkerbell effect,' says Deutsche Bank. Here's what to watch",
     "date": "2026-12-08T07:14:13+00:00"
-   },
-   {
-    "title": "U.S. Navy reports 14 suicides among service members deployed with aircraft carriers since Iran war began",
-    "date": "2026-12-08T06:31:53+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Pro wrestling legends' 3-year-old grandson died from gunshot wound: report",
+    "date": "2026-12-08T12:13:50+00:00"
+   },
    {
     "title": "Supreme Court hears case that could upend states’ ability to prevent noncitizen voting and more top headlines",
     "date": "2026-12-08T12:11:47+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "MICHAEL RUIZ: Viral subway video undercuts NYC crime victory lap days after chef's beating death",
     "date": "2026-12-08T11:00:46+00:00"
-   },
-   {
-    "title": "British spy chief under scrutiny over report she fears far-right more than Islamist terrorism",
-    "date": "2026-12-08T11:00:42+00:00"
    }
   ]
  }
