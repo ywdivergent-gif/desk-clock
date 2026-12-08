@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:33:51.743956+00:00",
+ "updated": "2026-12-08T03:38:51.309750+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Australia charges man over alleged China foreign interference",
-    "date": "2026-12-08T03:23:27+00:00"
+    "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
+    "date": "2026-12-08T03:36:16+00:00"
    },
    {
     "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
-    "date": "2026-12-08T03:22:06+00:00"
+    "date": "2026-12-08T03:33:40+00:00"
+   },
+   {
+    "title": "Australia charges man over alleged China foreign interference",
+    "date": "2026-12-08T03:23:27+00:00"
    },
    {
     "title": "U.S. State Department payment system hacked, shut down: NBC",
@@ -117,10 +121,6 @@
    {
     "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
     "date": "2026-12-08T02:14:58+00:00"
-   },
-   {
-    "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
-    "date": "2026-12-08T01:54:55+00:00"
    },
    {
     "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
