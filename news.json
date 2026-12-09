@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:09:50.990378+00:00",
+ "updated": "2026-12-09T12:14:51.117538+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Bill Belichick refuses to address NFL rumors as UNC faces racial discrimination lawsuit",
+    "date": "2026-12-09T12:10:34+00:00"
+   },
+   {
+    "title": "FBI’s ‘Operation Blackout’ busts 370 suspects in historic sweep and more top headlines",
+    "date": "2026-12-09T12:08:04+00:00"
+   },
+   {
     "title": "NFL Hall of Famer Drew Brees seriously considered a comeback at age 47 and reveals the reason he shut it down",
     "date": "2026-12-09T12:05:14+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Bars facing plummeting alcohol sales resurface flashy cocktails to win back today's drinkers",
     "date": "2026-12-09T11:00:28+00:00"
-   },
-   {
-    "title": "Obama draws potential 2028 presidential rivals to Chicago as White House race takes shape",
-    "date": "2026-12-09T11:00:14+00:00"
-   },
-   {
-    "title": "Jackson’s ‘absurd’ reading of voter list law draws fierce pushback from RNC lawyer",
-    "date": "2026-12-09T11:00:12+00:00"
    }
   ]
  }
