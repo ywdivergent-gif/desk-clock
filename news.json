@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T02:24:35.161673+00:00",
+ "updated": "2026-12-09T02:29:34.493062+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בטהרן מנסים ללמוד איך לקרוא את איזנקוט",
+    "date": "2026-12-09T02:25:00+00:00"
+   },
    {
     "title": "על חודו של קול: סוכל ניסיון הדמוקרטים לבלום את הסכם הגרעין עם סעודיה",
     "date": "2026-12-09T01:52:07+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "לקראת השבעת הממשלה: חילי טרופר התפטר מהכנסת",
     "date": "2026-12-08T18:26:58+00:00"
-   },
-   {
-    "title": "איזנקוט נפגש עם מרים פרץ, כדי שתשפיע על בנה לתמוך בממשלה",
-    "date": "2026-12-08T17:39:27+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
+    "date": "2026-12-09T02:25:49+00:00"
+   },
+   {
     "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
     "date": "2026-12-09T02:19:47+00:00"
+   },
+   {
+    "title": "China consumer inflation slows to four-month low in November as energy price boost loses steam",
+    "date": "2026-12-09T01:50:33+00:00"
    },
    {
     "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
@@ -141,17 +149,13 @@
    {
     "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
     "date": "2026-12-08T22:56:25+00:00"
-   },
-   {
-    "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
-    "date": "2026-12-08T21:49:12+00:00"
-   },
-   {
-    "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
-    "date": "2026-12-08T20:54:56+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
+    "date": "2026-12-09T02:22:21+00:00"
+   },
    {
     "title": "Bessent warns Iranian govt is collapsing after US intensifies economic strangulation campaign",
     "date": "2026-12-09T02:15:02+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "White House reporters brace for incoming press secretary Mike Waltz, following Trump's surprise appointment",
     "date": "2026-12-09T01:00:57+00:00"
-   },
-   {
-    "title": "SI Swimsuit model ignores question about Carlos Alcaraz dating rumors, chose to let her outfit do the talking",
-    "date": "2026-12-09T00:24:56+00:00"
    }
   ]
  }
