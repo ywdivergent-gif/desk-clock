@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:19:34.512785+00:00",
+ "updated": "2026-12-09T01:24:34.631244+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict",
-    "date": "2026-12-09T01:06:26+00:00"
+    "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+    "date": "2026-12-09T01:24:08+00:00"
    },
    {
     "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
     "date": "2026-12-09T00:45:54+00:00"
+   },
+   {
+    "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
+    "date": "2026-12-09T00:43:18+00:00"
    },
    {
     "title": "'Apologize, apologize' — A fiery Cramer on Jensen Huang's misstep with senators",
@@ -121,6 +125,10 @@
    {
     "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
     "date": "2026-12-08T23:58:53+00:00"
+   },
+   {
+    "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+    "date": "2026-12-08T23:41:07+00:00"
    },
    {
     "title": "Lululemon says it will exit footwear category, reports declining sales",
@@ -141,14 +149,6 @@
    {
     "title": "Battered in the AI sell-off: The data center buildout is only half the story for this stock",
     "date": "2026-12-08T20:54:56+00:00"
-   },
-   {
-    "title": "New York Times sues Musk's SpaceXSI for copyright infringement over AI training",
-    "date": "2026-12-08T20:50:50+00:00"
-   },
-   {
-    "title": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
-    "date": "2026-12-08T20:26:50+00:00"
    }
   ],
   "fox": [
