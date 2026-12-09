@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-09T12:49:50.935552+00:00",
+ "updated": "2026-12-09T12:54:50.773404+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "ישר ויהדות התורה חתמו על הסכם קואליציוני",
+    "title": "יממה להשבעה: ישר ויהדות התורה חתמו על הסכם קואליציוני",
     "date": "2026-12-09T12:41:30+00:00"
    },
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
+    "date": "2026-12-09T12:52:46+00:00"
+   },
+   {
+    "title": "Lululemon says it will exit footwear category, reports declining sales",
+    "date": "2026-12-09T12:51:21+00:00"
+   },
+   {
+    "title": "Robinhood has plunged 40% in three months. Why Piper Sandler thinks the sell-off is overdone",
+    "date": "2026-12-09T12:48:12+00:00"
+   },
+   {
     "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
     "date": "2026-12-09T12:45:12+00:00"
    },
@@ -137,21 +149,13 @@
    {
     "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
     "date": "2026-12-09T11:39:59+00:00"
-   },
-   {
-    "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-    "date": "2026-12-09T11:06:49+00:00"
-   },
-   {
-    "title": "Children with galactosemia saw gains from a potential treatment that fell short of FDA approval. Now they can't access it",
-    "date": "2026-12-09T11:00:01+00:00"
-   },
-   {
-    "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-    "date": "2026-12-09T10:48:36+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Yes, ESPN's relationship with the CFP selection committee played a huge rule this season | Ian Miller",
+    "date": "2026-12-09T12:49:07+00:00"
+   },
    {
     "title": "NHL best bets and props for Wednesday: Five plays across a three-game slate",
     "date": "2026-12-09T12:19:40+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "EXCLUSIVE: Iran’s secret power brokers face ticking clock as uprising threat looms under Trump pressure",
     "date": "2026-12-09T11:00:52+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Congresswoman demands federal probe into chef's subway death, family seeks change in the system",
-    "date": "2026-12-09T11:00:45+00:00"
    }
   ]
  }
