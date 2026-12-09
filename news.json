@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T12:39:51.087856+00:00",
+ "updated": "2026-12-09T12:44:50.895843+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ישר ויהדות התורה חתמו על הסכם קואליציוני",
+    "date": "2026-12-09T12:41:30+00:00"
+   },
    {
     "title": "מסתמן: שירה שפירא תמונה לשרת המורשת, החוסן הלאומי והלכידות החברתית",
     "date": "2026-12-09T12:12:05+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "יום השיתוק באיראן - והאיום בעוד 100 ימי מצור: \"הקריסה בשלב מואץ\"",
     "date": "2026-12-09T10:18:18+00:00"
-   },
-   {
-    "title": "\"ב-7/10 לא היה כוח אש בדרום\": שבטה הופכת מבסיס הכשרה לחטיבה לוחמת",
-    "date": "2026-12-09T10:07:06+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "French biotech Inventiva stock falls 86% after liver disease trial setback",
+    "date": "2026-12-09T12:44:32+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron, Nvidia & more",
     "date": "2026-12-09T12:32:58+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
     "date": "2026-12-09T12:26:13+00:00"
-   },
-   {
-    "title": "French biotech Inventiva stock falls 86% after liver disease trial setback",
-    "date": "2026-12-09T12:25:41+00:00"
    },
    {
     "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
