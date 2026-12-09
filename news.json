@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:04:34.616221+00:00",
+ "updated": "2026-12-09T00:09:34.251361+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Democratic governor clashes with successor over plans to ditch Trump education tax credit",
+    "date": "2026-12-09T00:00:35+00:00"
+   },
+   {
     "title": "US disrupts lethal narco-terror pipeline from China to violent Mexican cartels in historic meth chemical bust",
     "date": "2026-12-08T23:39:39+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately'",
     "date": "2026-12-08T22:46:14+00:00"
-   },
-   {
-    "title": "Vikings star defender Andrew Van Ginkel is out for season with shoulder injury, coach says",
-    "date": "2026-12-08T22:27:01+00:00"
    }
   ]
  }
