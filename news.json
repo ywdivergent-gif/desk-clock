@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:04:34.565425+00:00",
+ "updated": "2026-12-09T01:09:34.492678+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed rate verdict",
+    "date": "2026-12-09T01:06:26+00:00"
+   },
+   {
     "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
     "date": "2026-12-09T00:45:54+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Why we're raising our J&J price target — plus, Boeing's latest deliveries",
     "date": "2026-12-08T20:26:50+00:00"
-   },
-   {
-    "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-    "date": "2026-12-08T20:09:30+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "White House reporters brace for incoming press secretary Mike Waltz, following Trump's surprise appointment",
+    "date": "2026-12-09T01:00:57+00:00"
+   },
    {
     "title": "SI Swimsuit model ignores question about Carlos Alcaraz dating rumors, chose to let her outfit do the talking",
     "date": "2026-12-09T00:24:56+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Charles Barkley has no interest in spending time with the 'bitter women' on 'The View'",
     "date": "2026-12-08T23:31:21+00:00"
-   },
-   {
-    "title": "WWE star Bronson Reed's cause of death reportedly determined",
-    "date": "2026-12-08T23:29:44+00:00"
    }
   ]
  }
