@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:49:51.515738+00:00",
+ "updated": "2026-12-09T13:54:50.975868+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
+    "date": "2026-12-09T13:53:08+00:00"
+   },
+   {
+    "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+    "date": "2026-12-09T13:49:41+00:00"
+   },
+   {
+    "title": "Here are Wednesday's biggest analyst calls: Nvidia, SpaceX, Oracle, Citigroup, GE Aerospace & more",
+    "date": "2026-12-09T13:47:54+00:00"
+   },
+   {
     "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
     "date": "2026-12-09T13:41:58+00:00"
    },
@@ -137,18 +149,6 @@
    {
     "title": "Robinhood has plunged 40% in three months. Why Piper Sandler thinks the sell-off is overdone",
     "date": "2026-12-09T12:48:12+00:00"
-   },
-   {
-    "title": "French biotech Inventiva stock falls 86% after liver disease trial setback",
-    "date": "2026-12-09T12:44:52+00:00"
-   },
-   {
-    "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-    "date": "2026-12-09T12:26:13+00:00"
-   },
-   {
-    "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
-    "date": "2026-12-09T12:23:48+00:00"
    }
   ],
   "fox": [
