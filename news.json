@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T09:49:42.378809+00:00",
+ "updated": "2026-12-09T09:54:42.619338+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
+    "date": "2026-12-09T09:48:57+00:00"
+   },
+   {
     "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
     "date": "2026-12-09T08:49:21+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
     "date": "2026-12-09T03:22:14+00:00"
-   },
-   {
-    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-    "date": "2026-12-09T03:01:08+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "GOV BRAD LITTLE: Idaho fixed Food Stamps. Congress must make other states clean up, too",
+    "date": "2026-12-09T09:50:41+00:00"
+   },
+   {
+    "title": "China parked a weapon in orbit, and America's satellites are the target",
+    "date": "2026-12-09T09:50:15+00:00"
+   },
    {
     "title": "NATO chief downplays Trump's warning of troop withdrawals if government shuts down",
     "date": "2026-12-09T09:09:50+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "CIA reportedly sharing top-secret China intel with American AI giants in major policy shift",
     "date": "2026-12-09T02:53:09+00:00"
-   },
-   {
-    "title": "Bodycam video shows suspect hurl firebomb at Texas deputies before crawling out window",
-    "date": "2026-12-09T02:46:50+00:00"
-   },
-   {
-    "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
-    "date": "2026-12-09T02:22:21+00:00"
    }
   ]
  }
