@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:45:00.872542+00:00",
+ "updated": "2026-12-09T16:50:00.800046+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+    "date": "2026-12-09T16:47:59+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
     "date": "2026-12-09T16:44:21+00:00"
    },
    {
-    "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-    "date": "2026-12-09T16:34:23+00:00"
+    "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+    "date": "2026-12-09T16:34:47+00:00"
    },
    {
-    "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-    "date": "2026-12-09T16:33:23+00:00"
+    "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+    "date": "2026-12-09T16:34:23+00:00"
    },
    {
     "title": "Some students still can’t apply for college financial aid after a cybersecurity incident",
@@ -145,13 +149,17 @@
    {
     "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
     "date": "2026-12-09T14:36:38+00:00"
-   },
-   {
-    "title": "Baseball super-agent Scott Boras: the biggest teams deserve the best players",
-    "date": "2026-12-09T14:35:51+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Online antisemitism surged after Bondi Beach terror attack, new report reveals as anniversary nears",
+    "date": "2026-12-09T16:46:51+00:00"
+   },
+   {
+    "title": "Minnesota Dems told ICE to ‘get the f--- out’ — Now they’re silent as illegal immigrant held in police slaying",
+    "date": "2026-12-09T16:44:54+00:00"
+   },
    {
     "title": "McConnell delivers Senate floor speech for first time in months, speaking from wheelchair",
     "date": "2026-12-09T16:41:54+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Hungry diners balk at $30 price tags for nostalgic fast-food holiday meal boxes",
     "date": "2026-12-09T15:34:44+00:00"
-   },
-   {
-    "title": "Mother allegedly shoots and kills 2 girls fighting in Columbus, Ohio, leaving mayor 'furious'",
-    "date": "2026-12-09T15:33:38+00:00"
-   },
-   {
-    "title": "Mamdani leaves pointed question unanswered on slain chef after calling Penny verdict ‘not justice’",
-    "date": "2026-12-09T15:31:39+00:00"
    }
   ]
  }
