@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:20:00.714344+00:00",
+ "updated": "2026-12-09T18:25:00.865784+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+    "date": "2026-12-09T18:23:39+00:00"
+   },
+   {
+    "title": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
+    "date": "2026-12-09T18:22:10+00:00"
+   },
+   {
     "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
-    "date": "2026-12-09T18:09:57+00:00"
+    "date": "2026-12-09T18:20:23+00:00"
    },
    {
     "title": "Some students still can’t apply for college financial aid after a cybersecurity incident",
@@ -141,17 +149,13 @@
    {
     "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
     "date": "2026-12-09T17:19:19+00:00"
-   },
-   {
-    "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-    "date": "2026-12-09T17:13:41+00:00"
-   },
-   {
-    "title": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
-    "date": "2026-12-09T17:10:11+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "The Hardys staying in TNA next year despite rampant speculation about their future, company says",
+    "date": "2026-12-09T18:18:56+00:00"
+   },
    {
     "title": "Protesters attempt to block doors to AI summit in NYC",
     "date": "2026-12-09T18:16:52+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Minnesota Dems told ICE to ‘get the f--- out’ — Now they’re silent as illegal immigrant held in police slaying",
     "date": "2026-12-09T16:44:54+00:00"
-   },
-   {
-    "title": "McConnell delivers Senate floor speech for first time in months, speaking from wheelchair",
-    "date": "2026-12-09T16:41:54+00:00"
    }
   ]
  }
