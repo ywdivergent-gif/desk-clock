@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:30:01.360908+00:00",
+ "updated": "2026-12-09T18:35:00.805644+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
-    "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
-    "date": "2026-12-09T18:27:40+00:00"
+    "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+    "date": "2026-12-09T18:34:12+00:00"
    },
    {
     "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
-    "date": "2026-12-09T18:27:02+00:00"
+    "date": "2026-12-09T18:33:24+00:00"
    },
    {
-    "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-    "date": "2026-12-09T18:23:39+00:00"
+    "title": "Stocks seesaw ahead of Fed decision, chip stocks bounce: Live updates",
+    "date": "2026-12-09T18:31:59+00:00"
+   },
+   {
+    "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+    "date": "2026-12-09T18:31:49+00:00"
+   },
+   {
+    "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
+    "date": "2026-12-09T18:27:40+00:00"
    },
    {
     "title": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
@@ -121,10 +129,6 @@
    {
     "title": "Some students still can’t apply for college financial aid after a cybersecurity incident",
     "date": "2026-12-09T18:09:22+00:00"
-   },
-   {
-    "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-    "date": "2026-12-09T18:05:58+00:00"
    },
    {
     "title": "Nvidia prioritized growth over governance. Now it's paying the price",
@@ -139,10 +143,6 @@
     "date": "2026-12-09T17:55:15+00:00"
    },
    {
-    "title": "Stocks seesaw ahead of Fed decision, chip stocks bounce: Live updates",
-    "date": "2026-12-09T17:47:51+00:00"
-   },
-   {
     "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
     "date": "2026-12-09T17:40:53+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Megaspeed claims Chinese national indicted by DOJ has never worked for the company",
+    "date": "2026-12-09T18:29:24+00:00"
+   },
    {
     "title": "The Hardys staying in TNA next year despite rampant speculation about their future, company says",
     "date": "2026-12-09T18:18:56+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Online antisemitism surged after Bondi Beach terror attack, new report reveals as anniversary nears",
     "date": "2026-12-09T16:46:51+00:00"
-   },
-   {
-    "title": "Minnesota Dems told ICE to ‘get the f--- out’ — Now they’re silent as illegal immigrant held in police slaying",
-    "date": "2026-12-09T16:44:54+00:00"
    }
   ]
  }
