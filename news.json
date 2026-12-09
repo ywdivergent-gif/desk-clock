@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:14:50.996705+00:00",
+ "updated": "2026-12-09T15:19:51.443754+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+    "date": "2026-12-09T15:17:20+00:00"
+   },
+   {
     "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
-    "date": "2026-12-09T15:11:34+00:00"
+    "date": "2026-12-09T15:16:07+00:00"
    },
    {
     "title": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
@@ -145,10 +149,6 @@
    {
     "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
     "date": "2026-12-09T14:24:02+00:00"
-   },
-   {
-    "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-    "date": "2026-12-09T14:14:55+00:00"
    }
   ],
   "fox": [
