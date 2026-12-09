@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:00:01.225723+00:00",
+ "updated": "2026-12-09T20:05:00.672015+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
-    "date": "2026-12-09T19:59:51+00:00"
+    "date": "2026-12-09T20:04:18+00:00"
+   },
+   {
+    "title": "Dow drops 300 points after Fed forecasts two more hikes next year: Live updates",
+    "date": "2026-12-09T20:03:29+00:00"
    },
    {
     "title": "Nvidia prioritized growth over governance. Now it's paying the price",
@@ -113,10 +117,6 @@
    {
     "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
     "date": "2026-12-09T19:45:38+00:00"
-   },
-   {
-    "title": "Dow drops 300 points after Fed forecasts two more hikes next year: Live updates",
-    "date": "2026-12-09T19:44:25+00:00"
    },
    {
     "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Trump prepares law-and-order pitch to FBI graduates as White House touts 125-year murder low",
+    "date": "2026-12-09T19:59:12+00:00"
+   },
    {
     "title": "Rubio says Zelenskyy ‘ungrateful’ over claims Trump doesn’t want Ukraine to win",
     "date": "2026-12-09T19:35:03+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Grizzlies center Isaiah Stewart charges referee Tony Brothers after getting ejected in wild scene",
     "date": "2026-12-09T19:09:09+00:00"
-   },
-   {
-    "title": "Passing Protect College Sports Act comes down to a high-stakes showdown In the House, as the clock ticks",
-    "date": "2026-12-09T19:06:22+00:00"
    }
   ]
  }
