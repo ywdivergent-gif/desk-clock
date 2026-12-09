@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T10:14:42.434128+00:00",
+ "updated": "2026-12-09T10:19:42.299341+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "יום השיתוק באיראן - והאיום בעוד 100 ימי מצור: \"הקריסה בשלב מואץ\"",
+    "date": "2026-12-09T10:18:18+00:00"
+   },
    {
     "title": "\"ב-7/10 לא היה כוח אש בדרום\": שבטה הופכת מבסיס הכשרה לחטיבה לוחמת",
     "date": "2026-12-09T10:07:06+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הגשם ימשיך לרדת, אלה השיאנים | תיעוד: השלג נערם בחרמון, הגישה אליו נחסמה",
     "date": "2026-12-09T03:55:57+00:00"
-   },
-   {
-    "title": "סליחה אבל יכולתם לנהוג אחרת",
-    "date": "2026-12-09T03:45:00+00:00"
    }
   ],
   "ynetnews": [
@@ -135,10 +135,6 @@
     "date": "2026-12-09T04:59:38+00:00"
    },
    {
-    "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
-    "date": "2026-12-09T04:12:45+00:00"
-   },
-   {
     "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
     "date": "2026-12-09T03:58:35+00:00"
    },
@@ -149,6 +145,10 @@
    {
     "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
     "date": "2026-12-09T03:01:08+00:00"
+   },
+   {
+    "title": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
+    "date": "2026-12-09T02:25:49+00:00"
    }
   ],
   "fox": [
