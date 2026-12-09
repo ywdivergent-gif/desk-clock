@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:45:00.875774+00:00",
+ "updated": "2026-12-09T18:50:00.848956+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
+    "date": "2026-12-09T18:46:56+00:00"
+   },
+   {
+    "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+    "date": "2026-12-09T18:46:44+00:00"
+   },
+   {
     "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
     "date": "2026-12-09T18:43:35+00:00"
    },
@@ -111,16 +119,8 @@
     "date": "2026-12-09T18:41:22+00:00"
    },
    {
-    "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
-    "date": "2026-12-09T18:39:03+00:00"
-   },
-   {
     "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
     "date": "2026-12-09T18:34:12+00:00"
-   },
-   {
-    "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
-    "date": "2026-12-09T18:33:24+00:00"
    },
    {
     "title": "Stocks seesaw ahead of Fed decision, chip stocks bounce: Live updates",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Pheasant hunter sent to the hospital after using shotgun to survive grizzly bear attack in Montana",
+    "date": "2026-12-09T18:46:54+00:00"
+   },
+   {
+    "title": "What's wrong with Alabama football? It's complicated, says recruiting expert Josh Newberg",
+    "date": "2026-12-09T18:45:06+00:00"
+   },
    {
     "title": "GOP spending bill clears House as government barrels toward shutdown before Christmas",
     "date": "2026-12-09T18:38:39+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Tom Izzo's Spartans favored to cover -4.5 spread in Big Ten road test against Maryland",
     "date": "2026-12-09T17:33:53+00:00"
-   },
-   {
-    "title": "Premier League stars reportedly booted from hotel after trying to check in with a dozen women",
-    "date": "2026-12-09T17:19:13+00:00"
-   },
-   {
-    "title": "ASRA NOMANI: Behind the $1.8B tax-exempt network powering Mamdani's 'Tax the Rich' campaign",
-    "date": "2026-12-09T17:12:19+00:00"
    }
   ]
  }
