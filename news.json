@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T07:59:42.466289+00:00",
+ "updated": "2026-12-09T08:04:42.262945+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Nvidia top lawyer surprised CEO Jensen Huang brought personal phone to China",
+    "date": "2026-12-09T07:49:02+00:00"
+   },
+   {
     "title": "Lesbian bar faces backlash for asking patrons to buy drinks and not just hang out for free amid financial woes",
     "date": "2026-12-09T06:48:54+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Pro wrestling legends' daughter releases statement on tragic death of 3-year-old son",
     "date": "2026-12-09T02:12:08+00:00"
-   },
-   {
-    "title": "US, Australia conduct secretive hypersonic missile tests as China expands military might",
-    "date": "2026-12-09T02:04:52+00:00"
    }
   ]
  }
