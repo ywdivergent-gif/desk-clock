@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T17:10:01.885565+00:00",
+ "updated": "2026-12-09T17:15:00.886472+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"קיבלתי מכות אללה יוסטור\": רץ לעזור לנהגת שהותקפה - וחטף אגרופים | תיעוד",
+    "date": "2026-12-09T17:07:28+00:00"
+   },
    {
     "title": "נכנעתם לחרדים האשכנזים בשביל להוריד את נתניהו",
     "date": "2026-12-09T17:00:23+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "רק גברים, עבר ניאו-נאצי - וכסף ל\"בדלנים מסקסוניה\" שתכננו הפיכה: זה קבינט הימין הקיצוני בגרמניה",
     "date": "2026-12-09T14:50:23+00:00"
-   },
-   {
-    "title": "יממה להשבעה: ציר נתניהו ביהדות התורה טרם החליט אם לתמוך בממשלת איזנקוט",
-    "date": "2026-12-09T14:40:52+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves midday: Micron surges on buyback hopes",
-    "date": "2026-12-09T17:05:30+00:00"
+    "date": "2026-12-09T17:14:23+00:00"
+   },
+   {
+    "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+    "date": "2026-12-09T17:13:41+00:00"
    },
    {
     "title": "Alger’s Dan Chung is long AI despite sell-off. What he’s betting on in 2027",
@@ -145,13 +149,13 @@
    {
     "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "date": "2026-12-09T15:29:27+00:00"
-   },
-   {
-    "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
-    "date": "2026-12-09T15:16:07+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "ASRA NOMANI: Behind the $1.8B tax-exempt network powering Mamdani's 'Tax the Rich' campaign",
+    "date": "2026-12-09T17:12:19+00:00"
+   },
    {
     "title": "Democrats keep treating the rich like an ATM -- but the cash will run out",
     "date": "2026-12-09T16:51:05+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "SOUND OFF! What are your favorite holiday traditions and why?",
     "date": "2026-12-09T15:49:30+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Gabby Petito family challenges law in wrongful death fight that could impact Charlie Kirk case",
-    "date": "2026-12-09T15:43:25+00:00"
    }
   ]
  }
