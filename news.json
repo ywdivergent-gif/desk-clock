@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:45:10.653456+00:00",
+ "updated": "2026-12-09T23:50:10.107649+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "It's a big problem that College Football Playoff selection committee keeps getting their picks wrong",
+    "date": "2026-12-09T23:42:56+00:00"
+   },
+   {
     "title": "Giants' Kayvon Thibodeaux fires profane response at Boomer Esiason, who called him 'horrendous'",
     "date": "2026-12-09T23:30:06+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NFL suspends Tyreek Hill until 2027 season for violating personal conduct policy tied to domestic abuse",
     "date": "2026-12-09T22:23:55+00:00"
-   },
-   {
-    "title": "Russia says forces poised to storm major Ukrainian city as Kyiv mocks 'fake' war claims",
-    "date": "2026-12-09T22:21:48+00:00"
    }
   ]
  }
