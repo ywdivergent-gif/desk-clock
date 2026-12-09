@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T16:14:50.950622+00:00",
+ "updated": "2026-12-09T16:19:51.464192+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "היועמ\"שית נגד זיני: \"נעשה ניסיון להפוך את השירות הציבורי לנאמן לשלטון\"",
+    "date": "2026-12-09T16:12:24+00:00"
+   },
    {
     "title": "החוק שבוטל: ההחמצה של לוין והמבחן של מחנה השינוי",
     "date": "2026-12-09T16:05:28+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "4 כיסאות ריקים: מי יבחר את השופטים אחרי ביטול החוק - ומי המועמדים לעליון",
     "date": "2026-12-09T13:34:55+00:00"
-   },
-   {
-    "title": "איזנקוט למשרתים: \"אם לא תהיה תוספת של 10,000 חיילים חרדים בשנתיים - נכשלנו\"",
-    "date": "2026-12-09T13:34:06+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+    "date": "2026-12-09T16:15:04+00:00"
+   },
+   {
+    "title": "Some students still can’t apply for college financial aid after a cybersecurity incident",
+    "date": "2026-12-09T16:11:40+00:00"
+   },
+   {
     "title": "Buy this 'early mover' in post-quantum security on increased cyberattacks, says Deutsche Bank",
     "date": "2026-12-09T16:02:33+00:00"
    },
@@ -135,20 +143,12 @@
     "date": "2026-12-09T14:53:17+00:00"
    },
    {
-    "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-    "date": "2026-12-09T14:37:50+00:00"
-   },
-   {
     "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
     "date": "2026-12-09T14:36:38+00:00"
    },
    {
     "title": "Baseball super-agent Scott Boras: the biggest teams deserve the best players",
     "date": "2026-12-09T14:35:51+00:00"
-   },
-   {
-    "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-    "date": "2026-12-09T14:35:28+00:00"
    }
   ],
   "fox": [
