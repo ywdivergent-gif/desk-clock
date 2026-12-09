@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:10:00.991859+00:00",
+ "updated": "2026-12-09T19:15:01.104070+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Dow drops 200 points after Fed forecasts two more hikes next year: Live updates",
-    "date": "2026-12-09T19:09:31+00:00"
+    "title": "Fed approves rate hike, signals two more coming in 2027 despite Trump's protests: Live updates",
+    "date": "2026-12-09T19:14:15+00:00"
    },
    {
-    "title": "Fed approves rate hike, signals two more coming in 2027 despite Trump's protests: Live updates",
-    "date": "2026-12-09T19:08:01+00:00"
+    "title": "Dow drops 200 points after Fed forecasts two more hikes next year: Live updates",
+    "date": "2026-12-09T19:11:37+00:00"
    },
    {
     "title": "Costco has it mojo back. These two metrics will be key to the stock's next move",
@@ -117,6 +117,10 @@
    {
     "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
     "date": "2026-12-09T19:05:14+00:00"
+   },
+   {
+    "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+    "date": "2026-12-09T19:04:42+00:00"
    },
    {
     "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
@@ -145,13 +149,17 @@
    {
     "title": "Some students still can’t apply for college financial aid after a cybersecurity incident",
     "date": "2026-12-09T18:09:22+00:00"
-   },
-   {
-    "title": "Nvidia prioritized growth over governance. Now it's paying the price",
-    "date": "2026-12-09T18:00:35+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Supreme Court appears divided over deportations of noncitizens to third countries",
+    "date": "2026-12-09T19:12:02+00:00"
+   },
+   {
+    "title": "Grizzlies center Isaiah Stewart charges referee Tony Brothers after getting ejected in wild scene",
+    "date": "2026-12-09T19:09:09+00:00"
+   },
    {
     "title": "Passing Protect College Sports Act comes down to a high-stakes showdown In the House, as the clock ticks",
     "date": "2026-12-09T19:06:22+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "The Hardys staying in TNA next year despite rampant speculation about their future, company says",
     "date": "2026-12-09T18:18:56+00:00"
-   },
-   {
-    "title": "Protesters attempt to block doors to AI summit in NYC",
-    "date": "2026-12-09T18:16:52+00:00"
-   },
-   {
-    "title": "Jason Kelce leads Eagles chant while telling Christmas stories at Disney World's EPCOT",
-    "date": "2026-12-09T18:03:09+00:00"
    }
   ]
  }
