@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T14:59:51.611397+00:00",
+ "updated": "2026-12-09T15:04:51.059180+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ניפץ שמשות ואיים על עובדים: אישום נגד הגבר שהטיל אימה על תושבי הרצליה",
+    "date": "2026-12-09T14:56:13+00:00"
+   },
    {
     "title": "יתנגד לממשלה? פגישה מכרעת בין איזנקוט לאליסף פרץ | פרסום ראשון",
     "date": "2026-12-09T14:51:16+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "השבת הסמכויות למנהל האזרחי ופירוק מנהלת ההתיישבות: Undo למהפכת סמוטריץ' ביו\"ש",
     "date": "2026-12-09T12:05:32+00:00"
-   },
-   {
-    "title": "שוטר זוכה מתקיפת עיתונאי באמצעות אלה ושבירת ידו: \"פעל בהוראת מפקדיו\"",
-    "date": "2026-12-09T12:03:27+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "November home sales plunge nearly 15%, even as prices finally fall",
+    "date": "2026-12-09T15:02:52+00:00"
+   },
+   {
     "title": "Goldman predicts the S&P 500 could pop 1% if the Fed does this",
     "date": "2026-12-09T14:53:17+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
     "date": "2026-12-09T13:49:41+00:00"
-   },
-   {
-    "title": "Here are Wednesday's biggest analyst calls: Nvidia, SpaceX, Oracle, Citigroup, GE Aerospace & more",
-    "date": "2026-12-09T13:47:54+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Fake Microsoft Store apps hide dangerous malware",
+    "date": "2026-12-09T15:01:13+00:00"
+   },
    {
     "title": "Rubio faces questions amid 2028 Vance chatter as Iran war, shutdown loom over Trump agenda",
     "date": "2026-12-09T14:50:04+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Afghanistan says strikes hit Pakistani spy agency facility after deadly mine attack",
     "date": "2026-12-09T13:04:36+00:00"
-   },
-   {
-    "title": "Christian leaders point to Bible prophecy, warn UFO disclosures signal ‘spiritual deception,’ not aliens",
-    "date": "2026-12-09T13:00:10+00:00"
    }
   ]
  }
