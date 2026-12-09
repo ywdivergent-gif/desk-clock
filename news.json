@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:10:00.833056+00:00",
+ "updated": "2026-12-09T21:15:01.020124+00:00",
  "feeds": {
   "ynet": [
    {
@@ -19,7 +19,7 @@
     "date": "2026-12-09T20:13:38+00:00"
    },
    {
-    "title": "עצור פלסטיני תקף חייל במוט ברזל, נמלט מהרכב - ונורה למוות ע\"י פקח שמורת טבע",
+    "title": "עצור פלסטיני תקף חיילים במוט ברזל, ברח מהרכב - ונורה למוות ע\"י פקח שמורת טבע",
     "date": "2026-12-09T19:41:26+00:00"
    },
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
-    "date": "2026-12-09T21:05:53+00:00"
+    "date": "2026-12-09T21:13:48+00:00"
    },
    {
     "title": "How Lowe's plans to gain more market share in a slow housing market",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Dean Cain fires back at Teri Hatcher after ‘Lois & Clark’ co-star labels his politics ‘cruelty’",
+    "date": "2026-12-09T21:06:59+00:00"
+   },
+   {
     "title": "Hillary Clinton urges both parties to be 'careful' in taking action on Iran conflict",
     "date": "2026-12-09T21:00:56+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump thanks White House Political Director Matt Brasseaux for 'outstanding service' amid wave of staff exits",
     "date": "2026-12-09T20:04:47+00:00"
-   },
-   {
-    "title": "Missouri AG places blame for nationwide food price hikes in new lawsuit",
-    "date": "2026-12-09T20:04:43+00:00"
    }
   ]
  }
