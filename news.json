@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:15:36.157941+00:00",
+ "updated": "2026-12-09T13:20:05.551697+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "'Machine speed’ defense: FBI warns hackers can strike in under three hours as AI",
+    "date": "2026-12-09T13:17:28+00:00"
+   },
+   {
+    "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+    "date": "2026-12-09T13:16:33+00:00"
+   },
+   {
     "title": "Why this investment could be a 'safe harbor'",
     "date": "2026-12-09T13:11:06+00:00"
    },
    {
     "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "date": "2026-12-09T13:10:34+00:00"
-   },
-   {
-    "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
-    "date": "2026-12-09T13:09:47+00:00"
    },
    {
     "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
@@ -145,10 +149,6 @@
    {
     "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
     "date": "2026-12-09T12:23:48+00:00"
-   },
-   {
-    "title": "Options traders see historic earnings move for this Nvidia-linked giant",
-    "date": "2026-12-09T12:21:29+00:00"
    }
   ],
   "fox": [
