@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T18:35:00.805644+00:00",
+ "updated": "2026-12-09T18:40:01.313695+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נתניהו בסרטון בהפגנה בירושלים: \"אני נשאר\". סמוטריץ': נפיל את ממשלת הבגידה | ישיר",
+    "date": "2026-12-09T18:34:26+00:00"
+   },
    {
     "title": "כ-57 שעות עבודה בחודש: נחשפו נתוני העסקתה של שרה נתניהו כפסיכולוגית",
     "date": "2026-12-09T18:12:53+00:00"
@@ -9,10 +13,6 @@
    {
     "title": "אליסף פרץ לאיזנקוט: אצביע נגד הממשלה",
     "date": "2026-12-09T18:01:17+00:00"
-   },
-   {
-    "title": "נתניהו בסרטון בהפגנה בירושלים: \"אני נשאר, אנחנו רק מתחילים במאבק\" | ישיר",
-    "date": "2026-12-09T17:53:10+00:00"
    },
    {
     "title": "הוכרע סופית: שרת החינוך - עדי אלטשולר מישר",
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
+    "date": "2026-12-09T18:39:03+00:00"
+   },
+   {
     "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
     "date": "2026-12-09T18:34:12+00:00"
    },
@@ -139,10 +143,6 @@
     "date": "2026-12-09T17:59:12+00:00"
    },
    {
-    "title": "House, Senate tee up dueling proposals to avert government shutdown",
-    "date": "2026-12-09T17:55:15+00:00"
-   },
-   {
     "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
     "date": "2026-12-09T17:40:53+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Radioactive material in Iran poses troubling mystery as Trump seeks deal, UN nuclear chief warns",
+    "date": "2026-12-09T18:35:32+00:00"
+   },
    {
     "title": "Megaspeed claims Chinese national indicted by DOJ has never worked for the company",
     "date": "2026-12-09T18:29:24+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Democrats keep treating the rich like an ATM -- but the cash will run out",
     "date": "2026-12-09T16:51:05+00:00"
-   },
-   {
-    "title": "Online antisemitism surged after Bondi Beach terror attack, new report reveals as anniversary nears",
-    "date": "2026-12-09T16:46:51+00:00"
    }
   ]
  }
