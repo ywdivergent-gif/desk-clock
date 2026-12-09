@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:35:02.705286+00:00",
+ "updated": "2026-12-09T20:40:01.085245+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
-    "date": "2026-12-09T20:29:48+00:00"
+    "title": "Dow drops 400 points after Fed forecasts two more hikes next year: Live updates",
+    "date": "2026-12-09T20:39:03+00:00"
    },
    {
     "title": "Fed raises rates, signals two more hikes in 2027; Warsh says inflation isn’t worsening: Live updates",
-    "date": "2026-12-09T20:29:11+00:00"
+    "date": "2026-12-09T20:37:51+00:00"
    },
    {
-    "title": "Dow drops 500 points after Fed forecasts two more hikes next year: Live updates",
-    "date": "2026-12-09T20:28:45+00:00"
+    "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+    "date": "2026-12-09T20:29:48+00:00"
    },
    {
     "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Famous national park lakes to limit daily visitors as peak crowds top 1,000 an hour",
+    "date": "2026-12-09T20:36:23+00:00"
+   },
+   {
+    "title": "Charley Hull drains a putt and then takes aim at 'half-naked' Sweeney critics & petty college football drama!",
+    "date": "2026-12-09T20:33:59+00:00"
+   },
+   {
     "title": "Over 1 million Americans unknowingly carry a gene that raises cancer risk, experts warn",
     "date": "2026-12-09T20:28:10+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "My college coach gave me a chance. The Protect College Sports Act gives others that shot",
     "date": "2026-12-09T19:34:30+00:00"
-   },
-   {
-    "title": "Jim Furyk receives Hall of Fame inductee news from his father during trick interview in emotional scene",
-    "date": "2026-12-09T19:28:16+00:00"
-   },
-   {
-    "title": "AI toys face Christmas crackdown after safety failures",
-    "date": "2026-12-09T19:24:34+00:00"
    }
   ]
  }
