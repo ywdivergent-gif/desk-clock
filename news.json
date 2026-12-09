@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:04:34.529353+00:00",
+ "updated": "2026-12-09T05:09:42.563443+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Citi sharply lowers target for this key AI-trade-driven index — and it still offers over 40% upside",
+    "date": "2026-12-09T05:04:21+00:00"
+   },
+   {
     "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
     "date": "2026-12-09T04:59:38+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
     "date": "2026-12-08T23:58:53+00:00"
-   },
-   {
-    "title": "Lululemon says it will exit footwear category, reports declining sales",
-    "date": "2026-12-08T23:19:51+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "'I am proud of my wounds': Pelosi bids farewell to Congress after nearly 40 years",
+    "date": "2026-12-09T04:57:48+00:00"
+   },
    {
     "title": "Ana Navarro warns Marco Rubio that Latino voters will 'strike back hard' if he runs in 2028",
     "date": "2026-12-09T03:30:31+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Time Magazine names Bad Bunny 2026 Icon of the Year after Super Bowl halftime show backlash",
     "date": "2026-12-09T02:00:29+00:00"
-   },
-   {
-    "title": "Seahawks sign Pro Bowl running back Joe Mixon to practice squad as comeback commences: reports",
-    "date": "2026-12-09T01:54:11+00:00"
    }
   ]
  }
