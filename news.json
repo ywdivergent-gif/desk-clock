@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:55:00.644094+00:00",
+ "updated": "2026-12-09T19:00:00.945072+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks seesaw ahead of Fed decision, chip stocks bounce: Live updates",
+    "date": "2026-12-09T18:55:12+00:00"
+   },
+   {
     "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
     "date": "2026-12-09T18:46:56+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
     "date": "2026-12-09T18:34:12+00:00"
-   },
-   {
-    "title": "Stocks seesaw ahead of Fed decision, chip stocks bounce: Live updates",
-    "date": "2026-12-09T18:31:59+00:00"
    },
    {
     "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Cuban opposition secretly prepares for regime’s fall as Rubio turns attention to Havana",
+    "date": "2026-12-09T18:57:15+00:00"
+   },
    {
     "title": "Pheasant hunter sent to the hospital after using shotgun to survive grizzly bear attack in Montana",
     "date": "2026-12-09T18:46:54+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Obama warns Democrats not to overread midterm wins, says voters still not 'thrilled' with party",
     "date": "2026-12-09T17:43:35+00:00"
-   },
-   {
-    "title": "Tom Izzo's Spartans favored to cover -4.5 spread in Big Ten road test against Maryland",
-    "date": "2026-12-09T17:33:53+00:00"
    }
   ]
  }
