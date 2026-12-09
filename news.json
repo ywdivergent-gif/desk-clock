@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:20:05.551697+00:00",
+ "updated": "2026-12-09T13:24:51.194881+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "'Machine speed’ defense: FBI warns hackers can strike in under three hours as AI",
-    "date": "2026-12-09T13:17:28+00:00"
+    "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI",
+    "date": "2026-12-09T13:23:12+00:00"
    },
    {
     "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
-    "date": "2026-12-09T13:16:33+00:00"
+    "date": "2026-12-09T13:22:34+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
+    "date": "2026-12-09T13:21:02+00:00"
    },
    {
     "title": "Why this investment could be a 'safe harbor'",
@@ -137,10 +141,6 @@
    {
     "title": "French biotech Inventiva stock falls 86% after liver disease trial setback",
     "date": "2026-12-09T12:44:52+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron, Nvidia & more",
-    "date": "2026-12-09T12:32:58+00:00"
    },
    {
     "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
