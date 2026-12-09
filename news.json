@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T17:15:00.886472+00:00",
+ "updated": "2026-12-09T17:20:00.708212+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הוכרע סופית: שרת החינוך - עדי אלטשולר מישר | פרסום ראשון",
+    "date": "2026-12-09T17:18:57+00:00"
+   },
    {
     "title": "\"קיבלתי מכות אללה יוסטור\": רץ לעזור לנהגת שהותקפה - וחטף אגרופים | תיעוד",
     "date": "2026-12-09T17:07:28+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "יתנגד לממשלה? פגישה מכרעת בין איזנקוט לאליסף פרץ",
     "date": "2026-12-09T14:51:16+00:00"
-   },
-   {
-    "title": "רק גברים, עבר ניאו-נאצי - וכסף ל\"בדלנים מסקסוניה\" שתכננו הפיכה: זה קבינט הימין הקיצוני בגרמניה",
-    "date": "2026-12-09T14:50:23+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves midday: Micron surges on buyback hopes",
-    "date": "2026-12-09T17:14:23+00:00"
+    "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
+    "date": "2026-12-09T17:19:19+00:00"
    },
    {
     "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
     "date": "2026-12-09T17:13:41+00:00"
+   },
+   {
+    "title": "Broadcom set to report earnings as Wall Street grows more skeptical of AI buildout",
+    "date": "2026-12-09T17:10:11+00:00"
    },
    {
     "title": "Alger’s Dan Chung is long AI despite sell-off. What he’s betting on in 2027",
@@ -145,10 +149,6 @@
    {
     "title": "Options traders see historic earnings move for this Nvidia-linked giant",
     "date": "2026-12-09T15:31:37+00:00"
-   },
-   {
-    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-    "date": "2026-12-09T15:29:27+00:00"
    }
   ],
   "fox": [
