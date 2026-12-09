@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T14:49:50.819190+00:00",
+ "updated": "2026-12-09T14:54:51.271293+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "יתנגד לממשלה? פגישה מכרעת בין איזנקוט לאליסף פרץ | פרסום ראשון",
+    "date": "2026-12-09T14:51:16+00:00"
+   },
+   {
+    "title": "רק גברים, עבר ניאו-נאצי - וכסף ל\"בדלנים מסקסוניה\" שתכננו הפיכה: זה קבינט הימין הקיצוני בגרמניה",
+    "date": "2026-12-09T14:50:23+00:00"
+   },
    {
     "title": "יממה להשבעה: ציר נתניהו ביהדות התורה טרם החליט אם לתמוך בממשלת איזנקוט",
     "date": "2026-12-09T14:40:52+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "שוטר זוכה מתקיפת עיתונאי באמצעות אלה ושבירת ידו: \"פעל בהוראת מפקדיו\"",
     "date": "2026-12-09T12:03:27+00:00"
-   },
-   {
-    "title": "הגאון שיישב באופוזיציה",
-    "date": "2026-12-09T11:56:59+00:00"
-   },
-   {
-    "title": "נחשפים ההסכמים הקואליציוניים: תקציבי החרדים יוגדלו משמעותית, חוק גיוס לפני תקציב",
-    "date": "2026-12-09T11:32:54+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Goldman predicts the S&P 500 could pop 1% if the Fed does this",
+    "date": "2026-12-09T14:53:17+00:00"
+   },
+   {
     "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
     "date": "2026-12-09T14:37:50+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Here are Wednesday's biggest analyst calls: Nvidia, SpaceX, Oracle, Citigroup, GE Aerospace & more",
     "date": "2026-12-09T13:47:54+00:00"
-   },
-   {
-    "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
-    "date": "2026-12-09T13:26:27+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Rubio faces questions amid 2028 Vance chatter as Iran war, shutdown loom over Trump agenda",
+    "date": "2026-12-09T14:50:04+00:00"
+   },
    {
     "title": "Ohio State's social media team fires a direct shot at Desmond Howard over petty Jeremiah Smith beef",
     "date": "2026-12-09T14:36:36+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Christian leaders point to Bible prophecy, warn UFO disclosures signal ‘spiritual deception,’ not aliens",
     "date": "2026-12-09T13:00:10+00:00"
-   },
-   {
-    "title": "‘Incredible demand’ fuels historic nonstop flights from US to booming Asian hub",
-    "date": "2026-12-09T13:00:04+00:00"
    }
   ]
  }
