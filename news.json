@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:15:01.104070+00:00",
+ "updated": "2026-12-09T19:20:00.904595+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Fed approves rate hike, signals two more coming in 2027 despite Trump's protests: Live updates",
-    "date": "2026-12-09T19:14:15+00:00"
+    "title": "The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt",
+    "date": "2026-12-09T19:19:01+00:00"
    },
    {
-    "title": "Dow drops 200 points after Fed forecasts two more hikes next year: Live updates",
-    "date": "2026-12-09T19:11:37+00:00"
+    "title": "Dow drops 400 points after Fed forecasts two more hikes next year: Live updates",
+    "date": "2026-12-09T19:17:17+00:00"
+   },
+   {
+    "title": "Fed approves rate hike, signals two more coming in 2027 despite Trump's protests: Live updates",
+    "date": "2026-12-09T19:17:01+00:00"
    },
    {
     "title": "Costco has it mojo back. These two metrics will be key to the stock's next move",
@@ -121,6 +125,10 @@
    {
     "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
     "date": "2026-12-09T19:04:42+00:00"
+   },
+   {
+    "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+    "date": "2026-12-09T19:04:33+00:00"
    },
    {
     "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
@@ -141,17 +149,13 @@
    {
     "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
     "date": "2026-12-09T18:31:49+00:00"
-   },
-   {
-    "title": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
-    "date": "2026-12-09T18:22:10+00:00"
-   },
-   {
-    "title": "Some students still can’t apply for college financial aid after a cybersecurity incident",
-    "date": "2026-12-09T18:09:22+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "TSA bans English Christmas crackers from checked and carry-on bags",
+    "date": "2026-12-09T19:14:14+00:00"
+   },
    {
     "title": "Supreme Court appears divided over deportations of noncitizens to third countries",
     "date": "2026-12-09T19:12:02+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Megaspeed claims Chinese national indicted by DOJ has never worked for the company",
     "date": "2026-12-09T18:29:24+00:00"
-   },
-   {
-    "title": "The Hardys staying in TNA next year despite rampant speculation about their future, company says",
-    "date": "2026-12-09T18:18:56+00:00"
    }
   ]
  }
