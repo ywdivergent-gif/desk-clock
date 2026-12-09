@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:59:34.477724+00:00",
+ "updated": "2026-12-09T05:04:34.529353+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+    "date": "2026-12-09T04:59:38+00:00"
+   },
+   {
     "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
     "date": "2026-12-09T04:12:45+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
     "date": "2026-12-09T03:22:14+00:00"
-   },
-   {
-    "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
-    "date": "2026-12-09T03:14:59+00:00"
    },
    {
     "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
