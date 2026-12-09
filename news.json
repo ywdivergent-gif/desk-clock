@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:10:01.130750+00:00",
+ "updated": "2026-12-09T20:15:00.790266+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,24 +103,32 @@
   ],
   "cnbc": [
    {
+    "title": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
+    "date": "2026-12-09T20:14:45+00:00"
+   },
+   {
+    "title": "Dow drops 300 points after Fed forecasts two more hikes next year: Live updates",
+    "date": "2026-12-09T20:12:33+00:00"
+   },
+   {
     "title": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
-    "date": "2026-12-09T20:09:11+00:00"
+    "date": "2026-12-09T20:11:45+00:00"
+   },
+   {
+    "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+    "date": "2026-12-09T20:10:00+00:00"
    },
    {
     "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
     "date": "2026-12-09T20:09:01+00:00"
    },
    {
-    "title": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
-    "date": "2026-12-09T20:04:18+00:00"
+    "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
+    "date": "2026-12-09T20:08:08+00:00"
    },
    {
     "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
     "date": "2026-12-09T20:04:11+00:00"
-   },
-   {
-    "title": "Dow drops 300 points after Fed forecasts two more hikes next year: Live updates",
-    "date": "2026-12-09T20:03:29+00:00"
    },
    {
     "title": "Nvidia prioritized growth over governance. Now it's paying the price",
@@ -141,14 +149,6 @@
    {
     "title": "Tax-loss selling is adding to the pain for these stocks. It could be a buying opportunity",
     "date": "2026-12-09T19:27:32+00:00"
-   },
-   {
-    "title": "The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt",
-    "date": "2026-12-09T19:19:01+00:00"
-   },
-   {
-    "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-    "date": "2026-12-09T19:05:14+00:00"
    }
   ],
   "fox": [
