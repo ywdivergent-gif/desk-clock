@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T19:40:00.845493+00:00",
+ "updated": "2026-12-09T19:45:01.043093+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עצור פלסטיני תקף חייל במוט ברזל, נמלט מהרכב - ונורה למוות על ידי אזרח",
+    "date": "2026-12-09T19:41:26+00:00"
+   },
    {
     "title": "הבטחות מתנגשות - ואיראן: 10 נקודות שמסתתרות בהסכמים הקואליציוניים",
     "date": "2026-12-09T19:38:08+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ההסכם עם יהדות התורה: יתוקן החוק - ועסקים יוכלו לסרב לתת שירות ללהט\"בים",
     "date": "2026-12-09T16:29:30+00:00"
-   },
-   {
-    "title": "היועמ\"שית נגד זיני: \"נעשה ניסיון להפוך את השירות הציבורי לנאמן לשלטון\"",
-    "date": "2026-12-09T16:12:24+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Dow drops 300 points after Fed forecasts two more hikes next year: Live updates",
+    "date": "2026-12-09T19:44:25+00:00"
+   },
+   {
     "title": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
-    "date": "2026-12-09T19:38:04+00:00"
+    "date": "2026-12-09T19:43:15+00:00"
+   },
+   {
+    "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+    "date": "2026-12-09T19:41:29+00:00"
    },
    {
     "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
     "date": "2026-12-09T19:38:02+00:00"
-   },
-   {
-    "title": "Dow drops 400 points after Fed forecasts two more hikes next year: Live updates",
-    "date": "2026-12-09T19:33:23+00:00"
    },
    {
     "title": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
@@ -141,10 +145,6 @@
    {
     "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
     "date": "2026-12-09T19:04:33+00:00"
-   },
-   {
-    "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
-    "date": "2026-12-09T19:01:25+00:00"
    },
    {
     "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
