@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:24:42.497827+00:00",
+ "updated": "2026-12-09T06:29:42.424618+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
+    "date": "2026-12-09T06:24:15+00:00"
+   },
+   {
     "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
     "date": "2026-12-09T06:07:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
     "date": "2026-12-09T02:19:47+00:00"
-   },
-   {
-    "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-    "date": "2026-12-09T00:43:18+00:00"
    }
   ],
   "fox": [
