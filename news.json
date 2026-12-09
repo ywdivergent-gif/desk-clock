@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:35:10.567508+00:00",
+ "updated": "2026-12-09T23:40:10.167869+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Giants' Kayvon Thibodeaux fires profane response at Boomer Esiason, who called him 'horrendous'",
+    "date": "2026-12-09T23:30:06+00:00"
+   },
+   {
     "title": "Vince Neil’s private jet suffered ‘abnormal’ mechanical red flags months before fatal runway disaster",
     "date": "2026-12-09T23:21:56+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Russia says forces poised to storm major Ukrainian city as Kyiv mocks 'fake' war claims",
     "date": "2026-12-09T22:21:48+00:00"
-   },
-   {
-    "title": "Stephen A Smith's 'First Take' is no longer among the most watched shows at ESPN | Bobby Burack",
-    "date": "2026-12-09T22:20:27+00:00"
    }
   ]
  }
