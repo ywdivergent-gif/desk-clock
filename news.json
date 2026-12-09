@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:40:00.806147+00:00",
+ "updated": "2026-12-09T21:45:00.934233+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+    "date": "2026-12-09T21:40:03+00:00"
+   },
+   {
+    "title": "The closely watched CPI inflation report will be released Thursday. Here's what to expect",
+    "date": "2026-12-09T21:38:45+00:00"
+   },
+   {
     "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
     "date": "2026-12-09T21:38:39+00:00"
    },
@@ -113,6 +121,10 @@
    {
     "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
     "date": "2026-12-09T21:33:11+00:00"
+   },
+   {
+    "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+    "date": "2026-12-09T21:32:30+00:00"
    },
    {
     "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
@@ -137,21 +149,17 @@
    {
     "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
     "date": "2026-12-09T20:29:48+00:00"
-   },
-   {
-    "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-    "date": "2026-12-09T20:26:38+00:00"
-   },
-   {
-    "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
-    "date": "2026-12-09T20:15:16+00:00"
-   },
-   {
-    "title": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
-    "date": "2026-12-09T20:11:45+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Rubio broadsides Democratic Party’s left flank as socialists gain power: 'Mask is off'",
+    "date": "2026-12-09T21:36:13+00:00"
+   },
+   {
+    "title": "Judge who sentenced Larry Nassar urges Congress to reject the Protect College Sports Act",
+    "date": "2026-12-09T21:33:15+00:00"
+   },
    {
     "title": "Duh? Supreme Court offers support for Orthodox Jew's effort to pray at home with friends",
     "date": "2026-12-09T21:15:26+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Communists call for Mamdani to resign",
     "date": "2026-12-09T20:28:03+00:00"
-   },
-   {
-    "title": "Brian Windhorst addresses criticism of Christian 'blasphemy' over LeBron James book title | Bobby Burack",
-    "date": "2026-12-09T20:25:09+00:00"
-   },
-   {
-    "title": "California fitness trainer, mother of 2 killed in murder-suicide at gated retirement community",
-    "date": "2026-12-09T20:24:46+00:00"
    }
   ]
  }
