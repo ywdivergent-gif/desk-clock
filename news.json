@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:20:10.161267+00:00",
+ "updated": "2026-12-09T23:25:10.739171+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "House advances bill to curb congressional stock trading, with few legislative days left",
+    "date": "2026-12-09T23:24:29+00:00"
+   },
+   {
+    "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+    "date": "2026-12-09T23:24:09+00:00"
+   },
+   {
     "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
     "date": "2026-12-09T23:12:12+00:00"
    },
    {
     "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
     "date": "2026-12-09T23:08:58+00:00"
-   },
-   {
-    "title": "House advances bill to curb congressional stock trading, with few legislative days left",
-    "date": "2026-12-09T23:07:43+00:00"
    },
    {
     "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
@@ -125,10 +129,6 @@
    {
     "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
     "date": "2026-12-09T22:35:23+00:00"
-   },
-   {
-    "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-    "date": "2026-12-09T22:31:30+00:00"
    },
    {
     "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
