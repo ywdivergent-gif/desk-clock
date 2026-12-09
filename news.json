@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T14:09:51.054385+00:00",
+ "updated": "2026-12-09T14:14:51.039567+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הח\"כים מיש עתיד שיעמדו בראש הוועדות החשובות: \"נחזיר את המשילות והביטחון\"",
+    "date": "2026-12-09T14:09:25+00:00"
+   },
    {
     "title": "4 כיסאות ריקים: מי יבחר את השופטים אחרי ביטול החוק - ומי המועמדים לעליון",
     "date": "2026-12-09T13:34:55+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ניפוץ חלונות והשחתת הבריכה: תיעוד מהוונדליזם בקאנטרי שבו נמנעה הפרדה",
     "date": "2026-12-09T10:39:52+00:00"
-   },
-   {
-    "title": "\"אהרוג כמה שיותר\": צעיר מהרצליה מואשם בתכנון פיגוע נגד ערבים",
-    "date": "2026-12-09T10:37:15+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+    "date": "2026-12-09T14:14:12+00:00"
+   },
+   {
     "title": "Stock futures slip as traders brace for latest Fed announcement: Live updates",
     "date": "2026-12-09T14:08:14+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
     "date": "2026-12-09T12:52:46+00:00"
-   },
-   {
-    "title": "Lululemon says it will exit footwear category, reports declining sales",
-    "date": "2026-12-09T12:51:21+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Country music star Koe Wetzel delivers powerful performance of 'Ragweed'",
+    "date": "2026-12-09T14:09:02+00:00"
+   },
+   {
+    "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 in FanCash Before Tonight's 3-Game NHL Slate",
+    "date": "2026-12-09T14:08:54+00:00"
+   },
    {
     "title": "Cowgirl Sophie Cunningham slides down a railing with a beer & doesn't spill a drop, bitter Desmond & sad Jer",
     "date": "2026-12-09T13:57:38+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Bill Belichick refuses to address NFL rumors as UNC faces racial discrimination lawsuit",
     "date": "2026-12-09T12:10:34+00:00"
-   },
-   {
-    "title": "FBI’s ‘Operation Blackout’ busts 370 suspects in historic sweep and more top headlines",
-    "date": "2026-12-09T12:08:04+00:00"
-   },
-   {
-    "title": "NFL Hall of Famer Drew Brees seriously considered a comeback at age 47 and reveals the reason he shut it down",
-    "date": "2026-12-09T12:05:14+00:00"
    }
   ]
  }
