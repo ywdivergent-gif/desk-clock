@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T15:49:51.069245+00:00",
+ "updated": "2026-12-09T15:54:51.402082+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בין הישגים לאתגרים: ההסכמים הקואליציוניים בראי מגדרי",
+    "date": "2026-12-09T15:47:02+00:00"
+   },
    {
     "title": "הקבינט המסתמן של איזנקוט: שילוב של ניסיון צבאי ומדיני - ו-3 נשים סביב השולחן",
     "date": "2026-12-09T15:26:01+00:00"
@@ -23,7 +27,7 @@
     "date": "2026-12-09T14:40:52+00:00"
    },
    {
-    "title": "הממשלה תושבע מחר ב-15:30: זו חלוקת השלל לכל השותפות",
+    "title": "הממשלה תושבע מחר ב-17:30: זו חלוקת השלל לכל השותפות",
     "date": "2026-12-09T14:39:36+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "יממה להשבעה: ישר ויהדות התורה חתמו על הסכם קואליציוני",
     "date": "2026-12-09T12:41:30+00:00"
-   },
-   {
-    "title": "מסתמן: שירה שפירא תמונה לשרת המורשת, החוסן הלאומי והלכידות החברתית",
-    "date": "2026-12-09T12:12:05+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "SOUND OFF! What are your favorite holiday traditions and why?",
+    "date": "2026-12-09T15:49:30+00:00"
+   },
+   {
     "title": "MICHAEL RUIZ: Hearing today on legal roadblock for Gabby Petito's family that looms over Charlie Kirk's",
     "date": "2026-12-09T15:43:25+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "BetMGM Bonus Code FOXNEWS: Cover Your First NHL Bet up to $1500 This Evening",
     "date": "2026-12-09T14:32:35+00:00"
-   },
-   {
-    "title": "Victor Wembanyama looks like a man amongst children in must-see sequence against Grizzlies",
-    "date": "2026-12-09T14:26:06+00:00"
    }
   ]
  }
