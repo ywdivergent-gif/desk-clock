@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:00:10.628327+00:00",
+ "updated": "2026-12-09T23:05:10.495768+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+    "date": "2026-12-09T22:59:12+00:00"
+   },
+   {
     "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
     "date": "2026-12-09T22:54:22+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "How Lowe's plans to gain more market share in a slow housing market",
     "date": "2026-12-09T22:00:43+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
-    "date": "2026-12-09T21:46:26+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Ex-NBA player Malik Beasley faces prison after guilty plea in betting scandal: 'What I was doing was wrong'",
+    "date": "2026-12-09T22:56:26+00:00"
+   },
    {
     "title": "Stock trading ban for all three government branches clears House panel in final weeks of GOP majority",
     "date": "2026-12-09T22:53:01+00:00"
@@ -161,7 +165,7 @@
     "date": "2026-12-09T22:51:56+00:00"
    },
    {
-    "title": "Trump admin launches probe into foreign-owned meatpacking 'cartel'",
+    "title": "Trump administration launches probe into foreign-owned meatpacking 'cartel'",
     "date": "2026-12-09T22:44:24+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Christian doctors sue Delaware over assisted suicide law they fear threatens their medical licenses",
     "date": "2026-12-09T22:00:08+00:00"
-   },
-   {
-    "title": "Vance reveals possible 2028 decision timeline as speculation over presidential run intensifies",
-    "date": "2026-12-09T21:49:21+00:00"
    }
   ]
  }
