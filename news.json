@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:25:00.865784+00:00",
+ "updated": "2026-12-09T18:30:01.360908+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
+    "date": "2026-12-09T18:27:40+00:00"
+   },
+   {
+    "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
+    "date": "2026-12-09T18:27:02+00:00"
+   },
+   {
     "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
     "date": "2026-12-09T18:23:39+00:00"
    },
    {
     "title": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
     "date": "2026-12-09T18:22:10+00:00"
-   },
-   {
-    "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
-    "date": "2026-12-09T18:20:23+00:00"
    },
    {
     "title": "Some students still can’t apply for college financial aid after a cybersecurity incident",
@@ -145,10 +149,6 @@
    {
     "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
     "date": "2026-12-09T17:22:45+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
-    "date": "2026-12-09T17:19:19+00:00"
    }
   ],
   "fox": [
