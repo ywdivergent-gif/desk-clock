@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:25:01.583648+00:00",
+ "updated": "2026-12-09T21:30:00.770794+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Broadcom beats on earnings and revenue, issues strong guidance",
-    "date": "2026-12-09T21:24:20+00:00"
+    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+    "date": "2026-12-09T21:28:54+00:00"
    },
    {
     "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
@@ -113,6 +113,10 @@
    {
     "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
     "date": "2026-12-09T21:17:47+00:00"
+   },
+   {
+    "title": "AI chip export controls added to defense bill with days before possible shutdown",
+    "date": "2026-12-09T21:01:06+00:00"
    },
    {
     "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
@@ -145,10 +149,6 @@
    {
     "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
     "date": "2026-12-09T20:10:00+00:00"
-   },
-   {
-    "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-    "date": "2026-12-09T20:04:11+00:00"
    }
   ],
   "fox": [
