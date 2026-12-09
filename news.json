@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:19:50.780631+00:00",
+ "updated": "2026-12-09T12:24:50.945661+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
+    "date": "2026-12-09T12:23:21+00:00"
+   },
+   {
     "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
     "date": "2026-12-09T12:00:02+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
     "date": "2026-12-09T06:00:01+00:00"
-   },
-   {
-    "title": "Citi sharply lowers target for this key AI-trade-driven index — and it still offers over 40% upside",
-    "date": "2026-12-09T05:04:21+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "NHL best bets and props for Wednesday: Five plays across a three-game slate",
+    "date": "2026-12-09T12:19:40+00:00"
+   },
    {
     "title": "Bill Belichick refuses to address NFL rumors as UNC faces racial discrimination lawsuit",
     "date": "2026-12-09T12:10:34+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "MICHAEL RUIZ: Congresswoman demands federal probe into chef's subway death, family seeks change in the system",
     "date": "2026-12-09T11:00:45+00:00"
-   },
-   {
-    "title": "Bars facing plummeting alcohol sales resurface flashy cocktails to win back today's drinkers",
-    "date": "2026-12-09T11:00:28+00:00"
    }
   ]
  }
