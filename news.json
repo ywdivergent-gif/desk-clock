@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:04:42.479775+00:00",
+ "updated": "2026-12-09T06:09:42.304130+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
-    "date": "2026-12-09T06:00:01+00:00"
+    "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+    "date": "2026-12-09T06:07:01+00:00"
    },
    {
-    "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
-    "date": "2026-12-09T05:56:00+00:00"
+    "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+    "date": "2026-12-09T06:03:11+00:00"
+   },
+   {
+    "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
+    "date": "2026-12-09T06:00:01+00:00"
    },
    {
     "title": "Citi sharply lowers target for this key AI-trade-driven index — and it still offers over 40% upside",
@@ -145,10 +149,6 @@
    {
     "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
     "date": "2026-12-09T00:43:18+00:00"
-   },
-   {
-    "title": "'Apologize, apologize' — A fiery Cramer on Jensen Huang's misstep with senators",
-    "date": "2026-12-09T00:41:12+00:00"
    }
   ],
   "fox": [
