@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T19:30:00.795702+00:00",
+ "updated": "2026-12-09T19:35:00.862092+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הקבינט המסתמן של איזנקוט: שילוב של ניסיון צבאי ומדיני - ו-3 נשים סביב השולחן",
+    "date": "2026-12-09T19:31:51+00:00"
+   },
    {
     "title": "היועמ\"שית: נסגרו תיקי החקירה נגד מירי רגב, אלי כהן וגלעד קריב",
     "date": "2026-12-09T18:50:15+00:00"
@@ -19,7 +23,7 @@
     "date": "2026-12-09T18:01:17+00:00"
    },
    {
-    "title": "הוכרע סופית: שרת החינוך - עדי אלטשולר מישר",
+    "title": "הוכרע סופית: שרת החינוך - עדי אלטשולר; יורם כהן - שר במשרד רה\"מ",
     "date": "2026-12-09T17:18:57+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "החוק שבוטל: ההחמצה של לוין והמבחן של מחנה השינוי",
     "date": "2026-12-09T16:05:28+00:00"
-   },
-   {
-    "title": "בדקו את המספרים: מתי לא תושבע ממשלה, ומה קורה אם החרדים תומכים",
-    "date": "2026-12-09T15:59:16+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-    "date": "2026-12-09T19:29:48+00:00"
+    "title": "Dow drops 400 points after Fed forecasts two more hikes next year: Live updates",
+    "date": "2026-12-09T19:33:23+00:00"
    },
    {
-    "title": "Dow drops 400 points after Fed forecasts two more hikes next year: Live updates",
-    "date": "2026-12-09T19:29:26+00:00"
+    "title": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
+    "date": "2026-12-09T19:33:05+00:00"
    },
    {
     "title": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
-    "date": "2026-12-09T19:29:15+00:00"
+    "date": "2026-12-09T19:31:35+00:00"
+   },
+   {
+    "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+    "date": "2026-12-09T19:30:39+00:00"
    },
    {
     "title": "Tax-loss selling is adding to the pain for these stocks. It could be a buying opportunity",
@@ -145,13 +149,13 @@
    {
     "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
     "date": "2026-12-09T18:46:56+00:00"
-   },
-   {
-    "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
-    "date": "2026-12-09T18:46:44+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Jim Furyk receives Hall of Fame inductee news from his father during trick interview in emotional scene",
+    "date": "2026-12-09T19:28:16+00:00"
+   },
    {
     "title": "AI toys face Christmas crackdown after safety failures",
     "date": "2026-12-09T19:24:34+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Georgia House whip invites Dem who withheld campaign filings as 'strategy' to face farmers on their own turf",
     "date": "2026-12-09T19:00:15+00:00"
-   },
-   {
-    "title": "Cuban opposition secretly prepares for regime’s fall as Rubio turns attention to Havana",
-    "date": "2026-12-09T18:57:15+00:00"
    }
   ]
  }
