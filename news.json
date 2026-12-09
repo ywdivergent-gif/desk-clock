@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:54:51.402082+00:00",
+ "updated": "2026-12-09T15:59:50.897417+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "November home sales plunge nearly 15%, even as prices finally fall",
+    "date": "2026-12-09T15:58:44+00:00"
+   },
+   {
     "title": "Options traders see historic earnings move for this Nvidia-linked giant",
     "date": "2026-12-09T15:31:37+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
     "date": "2026-12-09T15:06:43+00:00"
-   },
-   {
-    "title": "November home sales plunge nearly 15%, even as prices finally fall",
-    "date": "2026-12-09T15:02:52+00:00"
    },
    {
     "title": "Nvidia and this beaten-down neocloud stock are buys, Canaccord says",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "BYU Cougars host No. 25 Utah State Aggies as Robert Wright III and Collin Chandler give BYU a scoring edge",
+    "date": "2026-12-09T15:55:37+00:00"
+   },
+   {
+    "title": "Trevor Lawrence explains why he asks Jaguars social media team not to post his offensive linemen's gifts",
+    "date": "2026-12-09T15:54:40+00:00"
+   },
    {
     "title": "SOUND OFF! What are your favorite holiday traditions and why?",
     "date": "2026-12-09T15:49:30+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Rubio faces questions amid 2028 Vance chatter as Iran war, shutdown loom over Trump agenda",
     "date": "2026-12-09T14:50:04+00:00"
-   },
-   {
-    "title": "Ohio State's social media team fires a direct shot at Desmond Howard over petty Jeremiah Smith beef",
-    "date": "2026-12-09T14:36:36+00:00"
-   },
-   {
-    "title": "BetMGM Bonus Code FOXNEWS: Cover Your First NHL Bet up to $1500 This Evening",
-    "date": "2026-12-09T14:32:35+00:00"
    }
   ]
  }
