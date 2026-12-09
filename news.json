@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T23:10:10.253257+00:00",
+ "updated": "2026-12-09T23:15:11.106651+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "פורסמה רשימת השרים המלאה: כך תיראה ממשלת איזנקוט",
+    "date": "2026-12-09T23:10:41+00:00"
+   },
    {
     "title": "יהדות התורה מתפרקת: ח\"כ אחד יצביע נגד הממשלה, אחר בסימן שאלה",
     "date": "2026-12-09T22:31:22+00:00"
@@ -21,10 +25,6 @@
    {
     "title": "צה\"ל מעלה כוננות בגבול סוריה: תוגברו כוחות, סריקות לשלילת חדירה באזור",
     "date": "2026-12-09T20:57:42+00:00"
-   },
-   {
-    "title": "פורסמה רשימת השרים המלאה: כך תיראה ממשלת איזנקוט",
-    "date": "2026-12-09T20:13:38+00:00"
    },
    {
     "title": "עצור פלסטיני תקף חיילים במוט ברזל, ברח מהרכב - ונורה למוות ע\"י פקח שמורת טבע",
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+    "date": "2026-12-09T23:12:12+00:00"
+   },
+   {
     "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
     "date": "2026-12-09T23:08:58+00:00"
    },
@@ -131,10 +135,6 @@
     "date": "2026-12-09T22:31:06+00:00"
    },
    {
-    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-    "date": "2026-12-09T22:27:03+00:00"
-   },
-   {
     "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
     "date": "2026-12-09T22:10:57+00:00"
    },
@@ -153,11 +153,19 @@
   ],
   "fox": [
    {
+    "title": "Lane Kiffin must nail coordinator hires, portal this offseason or risk the roof caving in on him at LSU",
+    "date": "2026-12-09T23:08:08+00:00"
+   },
+   {
+    "title": "Magnesium sleep craze faces new scrutiny as doctors weigh the evidence",
+    "date": "2026-12-09T23:05:17+00:00"
+   },
+   {
     "title": "Ex-NBA player Malik Beasley faces prison after guilty plea in betting scandal: 'What I was doing was wrong'",
     "date": "2026-12-09T22:56:26+00:00"
    },
    {
-    "title": "Stock trading ban for all three government branches clears House panel in final weeks of GOP majority",
+    "title": "Stock trading ban for all three government branches clears House in final weeks of GOP majority",
     "date": "2026-12-09T22:53:01+00:00"
    },
    {
@@ -191,14 +199,6 @@
    {
     "title": "Amy Klobuchar shares offbeat story of almost eating entire bowl of salad dressing in farewell address",
     "date": "2026-12-09T22:07:34+00:00"
-   },
-   {
-    "title": "Daniel Penny marks acquittal anniversary by sharing fiery subway attack video along with stark warning",
-    "date": "2026-12-09T22:06:24+00:00"
-   },
-   {
-    "title": "Christian doctors sue Delaware over assisted suicide law they fear threatens their medical licenses",
-    "date": "2026-12-09T22:00:08+00:00"
    }
   ]
  }
