@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:09:34.686144+00:00",
+ "updated": "2026-12-09T03:14:34.567380+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
+    "date": "2026-12-09T03:14:09+00:00"
+   },
+   {
     "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
     "date": "2026-12-09T03:01:08+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
     "date": "2026-12-09T02:19:47+00:00"
-   },
-   {
-    "title": "China consumer inflation slows to four-month low in November as energy price boost loses steam",
-    "date": "2026-12-09T01:50:33+00:00"
    },
    {
     "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
