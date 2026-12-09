@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:14:34.533360+00:00",
+ "updated": "2026-12-09T01:19:34.512785+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Ruby Franke's 2 youngest children testify at Utah parole hearing, ask she stay behind bars: 'Haunts me'",
+    "date": "2026-12-09T01:08:28+00:00"
+   },
+   {
     "title": "White House reporters brace for incoming press secretary Mike Waltz, following Trump's surprise appointment",
     "date": "2026-12-09T01:00:57+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam'",
     "date": "2026-12-08T23:38:07+00:00"
-   },
-   {
-    "title": "Charles Barkley has no interest in spending time with the 'bitter women' on 'The View'",
-    "date": "2026-12-08T23:31:21+00:00"
    }
   ]
  }
