@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:45:01.556293+00:00",
+ "updated": "2026-12-09T17:50:00.887802+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Obama warns Democrats not to overread midterm wins, says voters still not 'thrilled' with party",
+    "date": "2026-12-09T17:43:35+00:00"
+   },
+   {
     "title": "Tom Izzo's Spartans favored to cover -4.5 spread in Big Ten road test against Maryland",
     "date": "2026-12-09T17:33:53+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Great holiday gifts, plus deals you should know about",
     "date": "2026-12-09T16:10:37+00:00"
-   },
-   {
-    "title": "BYU Cougars host No. 25 Utah State Aggies as Robert Wright III and Collin Chandler give BYU a scoring edge",
-    "date": "2026-12-09T15:55:37+00:00"
    }
   ]
  }
