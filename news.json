@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:35:10.160452+00:00",
+ "updated": "2026-12-09T22:40:10.605927+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-    "date": "2026-12-09T22:33:07+00:00"
+    "date": "2026-12-09T22:39:36+00:00"
+   },
+   {
+    "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+    "date": "2026-12-09T22:35:23+00:00"
    },
    {
     "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
@@ -145,13 +149,13 @@
    {
     "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
     "date": "2026-12-09T21:46:26+00:00"
-   },
-   {
-    "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
-    "date": "2026-12-09T21:40:03+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Los Angeles top prosecutor taps prison and police abolitionist to lead public safety agenda",
+    "date": "2026-12-09T22:30:41+00:00"
+   },
    {
     "title": "NFL suspends Tyreek Hill until 2027 season for violating personal conduct policy tied to domestic abuse",
     "date": "2026-12-09T22:23:55+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Rubio broadsides Democratic Party’s left flank as socialists gain power: 'Mask is off'",
     "date": "2026-12-09T21:36:13+00:00"
-   },
-   {
-    "title": "Judge who sentenced Larry Nassar urges Congress to reject the Protect College Sports Act",
-    "date": "2026-12-09T21:33:15+00:00"
    }
   ]
  }
