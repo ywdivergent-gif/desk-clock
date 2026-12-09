@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T16:50:00.800046+00:00",
+ "updated": "2026-12-09T16:55:00.866459+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עבאס ל-ynet: נצביע בעד ממשלת איזנקוט",
+    "date": "2026-12-09T16:49:10+00:00"
+   },
    {
     "title": "ההסכם עם יהדות התורה: יתוקן החוק - ועסקים יוכלו לסרב לתת שירות ללהט\"בים",
     "date": "2026-12-09T16:29:30+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הממשלה תושבע מחר ב-17:30: זו חלוקת השלל לכל השותפות",
     "date": "2026-12-09T14:39:36+00:00"
-   },
-   {
-    "title": "הח\"כים מיש עתיד שיעמדו בראש הוועדות החשובות: \"נחזיר את המשילות והביטחון\"",
-    "date": "2026-12-09T14:09:25+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+    "date": "2026-12-09T16:52:43+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves midday: Micron surges on buyback hopes",
+    "date": "2026-12-09T16:51:07+00:00"
+   },
+   {
     "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
     "date": "2026-12-09T16:47:59+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
-    "date": "2026-12-09T16:44:21+00:00"
-   },
-   {
-    "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-    "date": "2026-12-09T16:34:47+00:00"
    },
    {
     "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Democrats keep treating the rich like an ATM -- but the cash will run out",
+    "date": "2026-12-09T16:51:05+00:00"
+   },
    {
     "title": "Online antisemitism surged after Bondi Beach terror attack, new report reveals as anniversary nears",
     "date": "2026-12-09T16:46:51+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "MICHAEL RUIZ: Gabby Petito family challenges law in wrongful death fight that could impact Charlie Kirk case",
     "date": "2026-12-09T15:43:25+00:00"
-   },
-   {
-    "title": "Hungry diners balk at $30 price tags for nostalgic fast-food holiday meal boxes",
-    "date": "2026-12-09T15:34:44+00:00"
    }
   ]
  }
