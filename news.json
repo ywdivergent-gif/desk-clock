@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:25:00.946038+00:00",
+ "updated": "2026-12-09T20:30:01.349821+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Dow drops 400 points after Fed forecasts two more hikes next year: Live updates",
-    "date": "2026-12-09T20:24:31+00:00"
+    "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
+    "date": "2026-12-09T20:29:48+00:00"
    },
    {
-    "title": "Fed raises rates, signals two more hikes coming in 2027. But Warsh says inflation not getting worse",
-    "date": "2026-12-09T20:23:03+00:00"
+    "title": "Fed raises rates, signals two more hikes in 2027; Warsh says inflation isn’t worsening: Live updates",
+    "date": "2026-12-09T20:29:11+00:00"
+   },
+   {
+    "title": "Dow drops 500 points after Fed forecasts two more hikes next year: Live updates",
+    "date": "2026-12-09T20:28:45+00:00"
+   },
+   {
+    "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+    "date": "2026-12-09T20:26:38+00:00"
    },
    {
     "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
@@ -121,10 +129,6 @@
    {
     "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
     "date": "2026-12-09T20:10:00+00:00"
-   },
-   {
-    "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-    "date": "2026-12-09T20:09:01+00:00"
    },
    {
     "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
@@ -145,13 +149,17 @@
    {
     "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
     "date": "2026-12-09T19:38:02+00:00"
-   },
-   {
-    "title": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
-    "date": "2026-12-09T19:33:05+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Brian Windhorst addresses criticism of Christian 'blasphemy' over LeBron James book title | Bobby Burack",
+    "date": "2026-12-09T20:25:09+00:00"
+   },
+   {
+    "title": "California fitness trainer, mother of 2 killed in murder-suicide at gated retirement community",
+    "date": "2026-12-09T20:24:46+00:00"
+   },
    {
     "title": "Social media debates whether the NFL and college football should adopt a wild piece of rugby safety gear",
     "date": "2026-12-09T20:17:20+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Russiagate target accuses Obama-era FBI of ‘jaw-dropping’ bid to derail Trump after new ‘honey pot’ doc dump",
     "date": "2026-12-09T19:21:37+00:00"
-   },
-   {
-    "title": "Firefighters rescue nine bison from muddy swamp in Poland, get chased for their trouble",
-    "date": "2026-12-09T19:18:38+00:00"
-   },
-   {
-    "title": "Rubio, when asked if he will stay at State Department as 2028 presidential race looms, says 'I love this job'",
-    "date": "2026-12-09T19:18:25+00:00"
    }
   ]
  }
