@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:09:51.447278+00:00",
+ "updated": "2026-12-09T11:14:51.250652+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
+    "date": "2026-12-09T11:08:17+00:00"
+   },
+   {
     "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
     "date": "2026-12-09T11:06:49+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
     "date": "2026-12-09T03:22:14+00:00"
-   },
-   {
-    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
-    "date": "2026-12-09T03:01:08+00:00"
    }
   ],
   "fox": [
