@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T15:59:50.897417+00:00",
+ "updated": "2026-12-09T16:04:50.878349+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בדקו את המספרים: מתי לא תושבע ממשלה, ומה קורה אם החרדים תומכים",
+    "date": "2026-12-09T15:59:16+00:00"
+   },
    {
     "title": "בין הישגים לאתגרים: ההסכמים הקואליציוניים בראי מגדרי",
     "date": "2026-12-09T15:47:02+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"לא רוצה שננצח\": המתקפה של זלנסקי - אחרי שטראמפ איים להסיג כוחות מאירופה",
     "date": "2026-12-09T12:55:03+00:00"
-   },
-   {
-    "title": "יממה להשבעה: ישר ויהדות התורה חתמו על הסכם קואליציוני",
-    "date": "2026-12-09T12:41:30+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
+    "date": "2026-12-09T16:01:01+00:00"
+   },
+   {
     "title": "November home sales plunge nearly 15%, even as prices finally fall",
     "date": "2026-12-09T15:58:44+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
     "date": "2026-12-09T15:16:07+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
-    "date": "2026-12-09T15:06:43+00:00"
    },
    {
     "title": "Nvidia and this beaten-down neocloud stock are buys, Canaccord says",
