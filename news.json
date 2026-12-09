@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:14:51.250652+00:00",
+ "updated": "2026-12-09T11:19:51.008983+00:00",
  "feeds": {
   "ynet": [
    {
@@ -111,6 +111,10 @@
     "date": "2026-12-09T11:06:49+00:00"
    },
    {
+    "title": "Children with galactosemia saw gains from a potential treatment that fell short of FDA approval. Now they can't access it",
+    "date": "2026-12-09T11:00:01+00:00"
+   },
+   {
     "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
     "date": "2026-12-09T10:48:36+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
     "date": "2026-12-09T03:58:35+00:00"
-   },
-   {
-    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-    "date": "2026-12-09T03:22:14+00:00"
    }
   ],
   "fox": [
