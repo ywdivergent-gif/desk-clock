@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T12:54:50.773404+00:00",
+ "updated": "2026-12-09T12:59:51.170613+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"לא רוצה שננצח\": המתקפה של זלנסקי - אחרי שטראמפ איים להסיג כוחות מאירופה",
+    "date": "2026-12-09T12:55:03+00:00"
+   },
    {
     "title": "יממה להשבעה: ישר ויהדות התורה חתמו על הסכם קואליציוני",
     "date": "2026-12-09T12:41:30+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שעות מכריעות: ניסיונות אחרונים לשכנע את פרץ, שטארק ופרוש נוטים להתנגד לממשלה",
     "date": "2026-12-09T10:19:14+00:00"
-   },
-   {
-    "title": "יום השיתוק באיראן - והאיום בעוד 100 ימי מצור: \"הקריסה בשלב מואץ\"",
-    "date": "2026-12-09T10:18:18+00:00"
    }
   ],
   "ynetnews": [
@@ -107,16 +107,16 @@
     "date": "2026-12-09T12:52:46+00:00"
    },
    {
+    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
+    "date": "2026-12-09T12:52:38+00:00"
+   },
+   {
     "title": "Lululemon says it will exit footwear category, reports declining sales",
     "date": "2026-12-09T12:51:21+00:00"
    },
    {
     "title": "Robinhood has plunged 40% in three months. Why Piper Sandler thinks the sell-off is overdone",
     "date": "2026-12-09T12:48:12+00:00"
-   },
-   {
-    "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
-    "date": "2026-12-09T12:45:12+00:00"
    },
    {
     "title": "French biotech Inventiva stock falls 86% after liver disease trial setback",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Rest in peace Frank Miller, the comic book writer who single-handedly made Batman cool again",
+    "date": "2026-12-09T12:55:06+00:00"
+   },
    {
     "title": "Yes, ESPN's relationship with the CFP selection committee played a huge rule this season | Ian Miller",
     "date": "2026-12-09T12:49:07+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Girls are quitting sports over trans athletes, but Sarah Spain calls it a 'fabricated panic'",
     "date": "2026-12-09T11:53:42+00:00"
-   },
-   {
-    "title": "EXCLUSIVE: Iran’s secret power brokers face ticking clock as uprising threat looms under Trump pressure",
-    "date": "2026-12-09T11:00:52+00:00"
    }
   ]
  }
