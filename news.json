@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T17:55:00.760782+00:00",
+ "updated": "2026-12-09T18:00:00.885003+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שידור ישיר: הפגנת הימין בירושלים",
+    "date": "2026-12-09T17:53:10+00:00"
+   },
    {
     "title": "הוכרע סופית: שרת החינוך - עדי אלטשולר מישר",
     "date": "2026-12-09T17:18:57+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ניפץ שמשות ואיים על עובדים: אישום נגד הגבר שהטיל אימה על תושבי הרצליה",
     "date": "2026-12-09T14:56:13+00:00"
-   },
-   {
-    "title": "יתנגד לממשלה? פגישה מכרעת בין איזנקוט לאליסף פרץ",
-    "date": "2026-12-09T14:51:16+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-    "date": "2026-12-09T17:40:53+00:00"
+    "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+    "date": "2026-12-09T17:59:12+00:00"
    },
    {
-    "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-    "date": "2026-12-09T17:39:22+00:00"
+    "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+    "date": "2026-12-09T17:40:53+00:00"
    },
    {
     "title": "Some students still can’t apply for college financial aid after a cybersecurity incident",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Delaware site picked to host Biden presidential library asks not to be chosen",
+    "date": "2026-12-09T17:56:34+00:00"
+   },
+   {
     "title": "Obama warns Democrats not to overread midterm wins, says voters still not 'thrilled' with party",
     "date": "2026-12-09T17:43:35+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Labor and delivery nurse, mom of 2 vanishes under 'suspicious' circumstances, leaves belongings behind: police",
     "date": "2026-12-09T16:23:13+00:00"
-   },
-   {
-    "title": "Great holiday gifts, plus deals you should know about",
-    "date": "2026-12-09T16:10:37+00:00"
    }
   ]
  }
