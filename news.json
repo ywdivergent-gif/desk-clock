@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:10:00.830533+00:00",
+ "updated": "2026-12-09T22:15:01.079405+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Nvidia files delayed 10-Q report after missing last week’s deadline",
-    "date": "2026-12-09T22:07:57+00:00"
+    "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
+    "date": "2026-12-09T22:14:01+00:00"
+   },
+   {
+    "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "date": "2026-12-09T22:10:57+00:00"
    },
    {
     "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
@@ -125,10 +129,6 @@
    {
     "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
     "date": "2026-12-09T21:46:26+00:00"
-   },
-   {
-    "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
-    "date": "2026-12-09T21:42:42+00:00"
    },
    {
     "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Amy Klobuchar shares offbeat story of almost eating entire bowl of salad dressing in farewell address",
+    "date": "2026-12-09T22:07:34+00:00"
+   },
+   {
+    "title": "Daniel Penny marks acquittal anniversary by sharing fiery subway attack video along with stark warning",
+    "date": "2026-12-09T22:06:24+00:00"
+   },
    {
     "title": "Christian doctors sue Delaware over assisted suicide law they fear threatens their medical licenses",
     "date": "2026-12-09T22:00:08+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Hillary Clinton urges both parties to be 'careful' in taking action on Iran conflict",
     "date": "2026-12-09T21:00:56+00:00"
-   },
-   {
-    "title": "How the Vietnam War's aftermath turned Jon Voight from antiwar protester to conservative",
-    "date": "2026-12-09T21:00:01+00:00"
-   },
-   {
-    "title": "US warns deadly Somalia clashes could embolden terrorists as NATO member denies F-16 strikes",
-    "date": "2026-12-09T20:43:13+00:00"
    }
   ]
  }
