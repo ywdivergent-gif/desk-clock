@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:05:02.670616+00:00",
+ "updated": "2026-12-09T17:10:01.885565+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves midday: Micron surges on buyback hopes",
-    "date": "2026-12-09T17:01:16+00:00"
+    "date": "2026-12-09T17:05:30+00:00"
+   },
+   {
+    "title": "Alger’s Dan Chung is long AI despite sell-off. What he’s betting on in 2027",
+    "date": "2026-12-09T17:00:01+00:00"
    },
    {
     "title": "What's behind Wednesday's chip rally — plus, a bad stock, good company debate",
@@ -145,10 +149,6 @@
    {
     "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
     "date": "2026-12-09T15:16:07+00:00"
-   },
-   {
-    "title": "Goldman predicts the S&P 500 could pop 1% if the Fed does this",
-    "date": "2026-12-09T14:53:17+00:00"
    }
   ],
   "fox": [
