@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:04:51.059180+00:00",
+ "updated": "2026-12-09T15:09:51.125751+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
+    "date": "2026-12-09T15:06:43+00:00"
+   },
+   {
     "title": "November home sales plunge nearly 15%, even as prices finally fall",
     "date": "2026-12-09T15:02:52+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
     "date": "2026-12-09T13:53:08+00:00"
-   },
-   {
-    "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
-    "date": "2026-12-09T13:49:41+00:00"
    }
   ],
   "fox": [
