@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:09:34.251361+00:00",
+ "updated": "2026-12-09T00:14:34.500298+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-    "date": "2026-12-08T23:58:53+00:00"
+    "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+    "date": "2026-12-09T00:10:51+00:00"
    },
    {
-    "title": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
-    "date": "2026-12-08T23:24:53+00:00"
+    "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
+    "date": "2026-12-08T23:58:53+00:00"
    },
    {
     "title": "Lululemon says it will exit footwear category, reports declining sales",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Colton Herta returns to IndyCar with in one-off entry with Team Penske for the 2027 Indianapolis 500",
+    "date": "2026-12-09T00:04:28+00:00"
+   },
+   {
     "title": "Democratic governor clashes with successor over plans to ditch Trump education tax credit",
     "date": "2026-12-09T00:00:35+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Best Sportsbook Promos for Tuesday's NBA Cup Semi Finals: Claim up to $2000 Betting on Celtics-Hawks, Spurs-Gr",
     "date": "2026-12-08T22:59:17+00:00"
-   },
-   {
-    "title": "Iran negotiator says he ordered US warship strike amid Vance talks: 'Target immediately'",
-    "date": "2026-12-08T22:46:14+00:00"
    }
   ]
  }
