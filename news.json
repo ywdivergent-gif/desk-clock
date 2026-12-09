@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:05:00.672015+00:00",
+ "updated": "2026-12-09T20:10:01.130750+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
+    "date": "2026-12-09T20:09:11+00:00"
+   },
+   {
+    "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+    "date": "2026-12-09T20:09:01+00:00"
+   },
+   {
     "title": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
     "date": "2026-12-09T20:04:18+00:00"
+   },
+   {
+    "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
+    "date": "2026-12-09T20:04:11+00:00"
    },
    {
     "title": "Dow drops 300 points after Fed forecasts two more hikes next year: Live updates",
@@ -113,10 +125,6 @@
    {
     "title": "Nvidia prioritized growth over governance. Now it's paying the price",
     "date": "2026-12-09T19:51:39+00:00"
-   },
-   {
-    "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
-    "date": "2026-12-09T19:45:38+00:00"
    },
    {
     "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
@@ -139,19 +147,19 @@
     "date": "2026-12-09T19:19:01+00:00"
    },
    {
-    "title": "Costco has it mojo back. These two metrics will be key to the stock's next move",
-    "date": "2026-12-09T19:06:18+00:00"
-   },
-   {
     "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
     "date": "2026-12-09T19:05:14+00:00"
-   },
-   {
-    "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
-    "date": "2026-12-09T19:04:42+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Trump thanks White House Political Director Matt Brasseaux for 'outstanding service' amid wave of staff exits",
+    "date": "2026-12-09T20:04:47+00:00"
+   },
+   {
+    "title": "Missouri AG places blame for nationwide food price hikes in new lawsuit",
+    "date": "2026-12-09T20:04:43+00:00"
+   },
    {
     "title": "Trump prepares law-and-order pitch to FBI graduates as White House touts 125-year murder low",
     "date": "2026-12-09T19:59:12+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "TSA bans English Christmas crackers from checked and carry-on bags",
     "date": "2026-12-09T19:14:14+00:00"
-   },
-   {
-    "title": "Supreme Court appears divided over deportations of noncitizens to third countries",
-    "date": "2026-12-09T19:12:02+00:00"
-   },
-   {
-    "title": "Grizzlies center Isaiah Stewart charges referee Tony Brothers after getting ejected in wild scene",
-    "date": "2026-12-09T19:09:09+00:00"
    }
   ]
  }
