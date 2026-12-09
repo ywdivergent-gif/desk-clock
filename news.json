@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T18:40:01.313695+00:00",
+ "updated": "2026-12-09T18:45:00.875774+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+    "date": "2026-12-09T18:43:35+00:00"
+   },
+   {
+    "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
+    "date": "2026-12-09T18:41:22+00:00"
+   },
+   {
     "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
     "date": "2026-12-09T18:39:03+00:00"
    },
@@ -123,10 +131,6 @@
     "date": "2026-12-09T18:31:49+00:00"
    },
    {
-    "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
-    "date": "2026-12-09T18:27:40+00:00"
-   },
-   {
     "title": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
     "date": "2026-12-09T18:22:10+00:00"
    },
@@ -139,10 +143,6 @@
     "date": "2026-12-09T18:00:35+00:00"
    },
    {
-    "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
-    "date": "2026-12-09T17:59:12+00:00"
-   },
-   {
     "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
     "date": "2026-12-09T17:40:53+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "GOP spending bill clears House as government barrels toward shutdown before Christmas",
+    "date": "2026-12-09T18:38:39+00:00"
+   },
    {
     "title": "Radioactive material in Iran poses troubling mystery as Trump seeks deal, UN nuclear chief warns",
     "date": "2026-12-09T18:35:32+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "ASRA NOMANI: Behind the $1.8B tax-exempt network powering Mamdani's 'Tax the Rich' campaign",
     "date": "2026-12-09T17:12:19+00:00"
-   },
-   {
-    "title": "Democrats keep treating the rich like an ATM -- but the cash will run out",
-    "date": "2026-12-09T16:51:05+00:00"
    }
   ]
  }
