@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T16:04:50.878349+00:00",
+ "updated": "2026-12-09T16:09:51.084077+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "החוק שבוטל: ההחמצה של לוין והמבחן של מחנה השינוי",
+    "date": "2026-12-09T16:05:28+00:00"
+   },
    {
     "title": "בדקו את המספרים: מתי לא תושבע ממשלה, ומה קורה אם החרדים תומכים",
     "date": "2026-12-09T15:59:16+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט למשרתים: \"אם לא תהיה תוספת של 10,000 חיילים חרדים בשנתיים - נכשלנו\"",
     "date": "2026-12-09T13:34:06+00:00"
-   },
-   {
-    "title": "\"לא רוצה שננצח\": המתקפה של זלנסקי - אחרי שטראמפ איים להסיג כוחות מאירופה",
-    "date": "2026-12-09T12:55:03+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Buy this 'early mover' in post-quantum security on increased cyberattacks, says Deutsche Bank",
+    "date": "2026-12-09T16:02:33+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
     "date": "2026-12-09T16:01:01+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
     "date": "2026-12-09T15:16:07+00:00"
-   },
-   {
-    "title": "Nvidia and this beaten-down neocloud stock are buys, Canaccord says",
-    "date": "2026-12-09T15:01:04+00:00"
    },
    {
     "title": "Goldman predicts the S&P 500 could pop 1% if the Fed does this",
@@ -165,7 +165,7 @@
     "date": "2026-12-09T15:49:30+00:00"
    },
    {
-    "title": "MICHAEL RUIZ: Hearing today on legal roadblock for Gabby Petito's family that looms over Charlie Kirk's",
+    "title": "MICHAEL RUIZ: Gabby Petito family challenges law in wrongful death fight that could impact Charlie Kirk case",
     "date": "2026-12-09T15:43:25+00:00"
    },
    {
