@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:49:34.588451+00:00",
+ "updated": "2026-12-09T02:54:34.711410+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Bodycam video shows suspect hurl firebomb at Texas deputies before crawling out window",
+    "date": "2026-12-09T02:46:50+00:00"
+   },
+   {
     "title": "Houthis strike iconic Kingdom Tower in Saudi capital, injuring 13 after evacuation",
     "date": "2026-12-09T02:22:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ruby Franke's 2 youngest children testify at Utah parole hearing, ask she stay behind bars: 'Haunts me'",
     "date": "2026-12-09T01:08:28+00:00"
-   },
-   {
-    "title": "White House reporters brace for incoming press secretary Mike Waltz, following Trump's surprise appointment",
-    "date": "2026-12-09T01:00:57+00:00"
    }
   ]
  }
