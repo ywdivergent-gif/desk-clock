@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:14:51.039567+00:00",
+ "updated": "2026-12-09T14:19:51.465303+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-    "date": "2026-12-09T14:14:12+00:00"
+    "title": "Stock futures slip as traders brace for a likely Fed hike: Live updates",
+    "date": "2026-12-09T14:17:40+00:00"
    },
    {
-    "title": "Stock futures slip as traders brace for latest Fed announcement: Live updates",
-    "date": "2026-12-09T14:08:14+00:00"
+    "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
+    "date": "2026-12-09T14:14:55+00:00"
+   },
+   {
+    "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
+    "date": "2026-12-09T14:06:17+00:00"
+   },
+   {
+    "title": "Baseball super-agent Scott Boras: the biggest teams deserve the best players",
+    "date": "2026-12-09T14:00:01+00:00"
    },
    {
     "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
@@ -141,14 +149,6 @@
    {
     "title": "Why this investment could be a 'safe harbor'",
     "date": "2026-12-09T13:11:06+00:00"
-   },
-   {
-    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-    "date": "2026-12-09T13:10:34+00:00"
-   },
-   {
-    "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
-    "date": "2026-12-09T12:52:46+00:00"
    }
   ],
   "fox": [
