@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:25:10.922881+00:00",
+ "updated": "2026-12-09T22:30:10.252492+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,11 @@
   "cnbc": [
    {
     "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-    "date": "2026-12-09T22:22:56+00:00"
+    "date": "2026-12-09T22:27:03+00:00"
    },
    {
     "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-    "date": "2026-12-09T22:21:05+00:00"
+    "date": "2026-12-09T22:25:19+00:00"
    },
    {
     "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Russia says forces poised to storm major Ukrainian city as Kyiv mocks 'fake' war claims",
+    "date": "2026-12-09T22:21:48+00:00"
+   },
+   {
+    "title": "Stephen A Smith's 'First Take' is no longer among the most watched shows at ESPN | Bobby Burack",
+    "date": "2026-12-09T22:20:27+00:00"
+   },
+   {
+    "title": "33 American-made gifts for everyone on your list, starting at $11",
+    "date": "2026-12-09T22:20:22+00:00"
+   },
+   {
     "title": "Amy Klobuchar shares offbeat story of almost eating entire bowl of salad dressing in farewell address",
     "date": "2026-12-09T22:07:34+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Duh? Supreme Court offers support for Orthodox Jew's effort to pray at home with friends",
     "date": "2026-12-09T21:15:26+00:00"
-   },
-   {
-    "title": "Khanna teases presidential run, ‘open’ to amending presidential birth requirement",
-    "date": "2026-12-09T21:10:36+00:00"
-   },
-   {
-    "title": "Dean Cain fires back at Teri Hatcher after ‘Lois & Clark’ co-star labels his politics ‘cruelty’",
-    "date": "2026-12-09T21:06:59+00:00"
-   },
-   {
-    "title": "Hillary Clinton urges both parties to be 'careful' in taking action on Iran conflict",
-    "date": "2026-12-09T21:00:56+00:00"
    }
   ]
  }
