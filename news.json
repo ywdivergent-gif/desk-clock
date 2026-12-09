@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:35:01.326106+00:00",
+ "updated": "2026-12-09T21:40:00.806147+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
-    "date": "2026-12-09T21:33:11+00:00"
+    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+    "date": "2026-12-09T21:38:39+00:00"
    },
    {
-    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-    "date": "2026-12-09T21:31:05+00:00"
+    "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
+    "date": "2026-12-09T21:38:18+00:00"
+   },
+   {
+    "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
+    "date": "2026-12-09T21:33:11+00:00"
    },
    {
     "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
@@ -145,10 +149,6 @@
    {
     "title": "The Fed comes out more hawkish — plus, we're making 2 price target hikes",
     "date": "2026-12-09T20:11:45+00:00"
-   },
-   {
-    "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
-    "date": "2026-12-09T20:10:00+00:00"
    }
   ],
   "fox": [
