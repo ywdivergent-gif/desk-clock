@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T10:34:42.600404+00:00",
+ "updated": "2026-12-09T10:39:42.474237+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גרמניה על הקצה",
+    "date": "2026-12-09T10:35:27+00:00"
+   },
    {
     "title": "שעות מכריעות: ניסיונות אחרונים לשכנע את פרץ, שטארק ופרוש נוטים להתנגד לממשלה",
     "date": "2026-12-09T10:19:14+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "האיש שעבר מנתניהו לאיזנקוט: \"ב-7/10 ראיתי את שירי ביבס והבנתי שצריך שינוי\"",
     "date": "2026-12-09T04:54:02+00:00"
-   },
-   {
-    "title": "החות'ים איימו - ותקפו: 13 נפצעו במגדל \"מרכז הממלכה\" בריאד",
-    "date": "2026-12-09T04:46:58+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+    "date": "2026-12-09T10:33:14+00:00"
+   },
+   {
     "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
     "date": "2026-12-09T10:27:38+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
     "date": "2026-12-09T03:01:08+00:00"
-   },
-   {
-    "title": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
-    "date": "2026-12-09T02:25:49+00:00"
    }
   ],
   "fox": [
