@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T03:34:34.450795+00:00",
+ "updated": "2026-12-09T03:39:34.399463+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Ana Navarro warns Marco Rubio that Latino voters will 'strike back hard' if he runs in 2028",
+    "date": "2026-12-09T03:30:31+00:00"
+   },
+   {
     "title": "Mamdani skips mention of deadly Brooklyn subway attack on chef Jacky Liang at 'Tax the Rich' rally",
     "date": "2026-12-09T03:12:45+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Seahawks sign Pro Bowl running back Joe Mixon to practice squad as comeback commences: reports",
     "date": "2026-12-09T01:54:11+00:00"
-   },
-   {
-    "title": "FIRST ON FOX: House Freedom Caucus elects new chairman after midterm bloodbath",
-    "date": "2026-12-09T01:50:18+00:00"
    }
   ]
  }
