@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T16:09:51.084077+00:00",
+ "updated": "2026-12-09T16:14:50.950622+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Great holiday gifts, plus deals you should know about",
+    "date": "2026-12-09T16:10:37+00:00"
+   },
+   {
     "title": "BYU Cougars host No. 25 Utah State Aggies as Robert Wright III and Collin Chandler give BYU a scoring edge",
     "date": "2026-12-09T15:55:37+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fake Microsoft Store apps hide dangerous malware",
     "date": "2026-12-09T15:01:13+00:00"
-   },
-   {
-    "title": "Rubio faces questions amid 2028 Vance chatter as Iran war, shutdown loom over Trump agenda",
-    "date": "2026-12-09T14:50:04+00:00"
    }
   ]
  }
