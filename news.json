@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T08:44:42.517595+00:00",
+ "updated": "2026-12-09T08:49:42.268141+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Hackers can now strike in under three hours as AI speeds up attacks, FBI warns",
+    "date": "2026-12-09T08:47:51+00:00"
+   },
+   {
+    "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+    "date": "2026-12-09T08:47:35+00:00"
+   },
+   {
     "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
     "date": "2026-12-09T08:27:58+00:00"
    },
    {
     "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
     "date": "2026-12-09T06:24:15+00:00"
-   },
-   {
-    "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-    "date": "2026-12-09T06:03:11+00:00"
    },
    {
     "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
@@ -145,10 +149,6 @@
    {
     "title": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
     "date": "2026-12-09T02:25:49+00:00"
-   },
-   {
-    "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-    "date": "2026-12-09T02:19:47+00:00"
    }
   ],
   "fox": [
