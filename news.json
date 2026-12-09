@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:20:00.904595+00:00",
+ "updated": "2026-12-09T19:25:01.259495+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt",
-    "date": "2026-12-09T19:19:01+00:00"
+    "title": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
+    "date": "2026-12-09T19:24:43+00:00"
    },
    {
     "title": "Dow drops 400 points after Fed forecasts two more hikes next year: Live updates",
-    "date": "2026-12-09T19:17:17+00:00"
+    "date": "2026-12-09T19:23:24+00:00"
    },
    {
-    "title": "Fed approves rate hike, signals two more coming in 2027 despite Trump's protests: Live updates",
-    "date": "2026-12-09T19:17:01+00:00"
+    "title": "The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt",
+    "date": "2026-12-09T19:19:01+00:00"
    },
    {
     "title": "Costco has it mojo back. These two metrics will be key to the stock's next move",
@@ -153,6 +153,22 @@
   ],
   "fox": [
    {
+    "title": "The Fed just threw a wrench in Trump's promise to lower costs for Americans",
+    "date": "2026-12-09T19:22:07+00:00"
+   },
+   {
+    "title": "Russiagate target accuses Obama-era FBI of ‘jaw-dropping’ bid to derail Trump after new ‘honey pot’ doc dump",
+    "date": "2026-12-09T19:21:37+00:00"
+   },
+   {
+    "title": "Firefighters rescue nine bison from muddy swamp in Poland, get chased for their trouble",
+    "date": "2026-12-09T19:18:38+00:00"
+   },
+   {
+    "title": "Rubio, when asked if he will stay at State Department as 2028 presidential race looms, says 'I love this job'",
+    "date": "2026-12-09T19:18:25+00:00"
+   },
+   {
     "title": "TSA bans English Christmas crackers from checked and carry-on bags",
     "date": "2026-12-09T19:14:14+00:00"
    },
@@ -169,7 +185,7 @@
     "date": "2026-12-09T19:06:22+00:00"
    },
    {
-    "title": "Virginia man who stabbed someone in the heart in custody after escaping mental health facility",
+    "title": "Virginia man who stabbed someone in the heart in custody after allegedly escaping mental health facility",
     "date": "2026-12-09T19:04:58+00:00"
    },
    {
@@ -183,22 +199,6 @@
    {
     "title": "Pheasant hunter sent to the hospital after using shotgun to survive grizzly bear attack in Montana",
     "date": "2026-12-09T18:46:54+00:00"
-   },
-   {
-    "title": "What's wrong with Alabama football? It's complicated, says recruiting expert Josh Newberg",
-    "date": "2026-12-09T18:45:06+00:00"
-   },
-   {
-    "title": "GOP spending bill clears House as government barrels toward shutdown before Christmas",
-    "date": "2026-12-09T18:38:39+00:00"
-   },
-   {
-    "title": "Radioactive material in Iran poses troubling mystery as Trump seeks deal, UN nuclear chief warns",
-    "date": "2026-12-09T18:35:32+00:00"
-   },
-   {
-    "title": "Megaspeed claims Chinese national indicted by DOJ has never worked for the company",
-    "date": "2026-12-09T18:29:24+00:00"
    }
   ]
  }
