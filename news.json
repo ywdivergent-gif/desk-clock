@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T11:59:50.865947+00:00",
+ "updated": "2026-12-09T12:04:51.338660+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הגאון שיישב באופוזיציה",
+    "date": "2026-12-09T11:56:59+00:00"
+   },
    {
     "title": "נחשפים ההסכמים הקואליציוניים: תקציבי החרדים יוגדלו משמעותית, חוק גיוס לפני תקציב",
     "date": "2026-12-09T11:32:54+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "חיזבאללה הטיל מצור על ביירות: \"שלטון החסות מפוצץ את לבנון\"",
     "date": "2026-12-09T08:22:59+00:00"
-   },
-   {
-    "title": "תושב הצפון נרצח ביריות. החשד: הקורבן לא היה היעד",
-    "date": "2026-12-09T07:48:16+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
+    "date": "2026-12-09T12:00:02+00:00"
+   },
+   {
+    "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+    "date": "2026-12-09T12:00:02+00:00"
+   },
+   {
     "title": "Turbulence returns to French bond markets amid political uncertainty and crunch budget debate",
     "date": "2026-12-09T11:39:59+00:00"
    },
@@ -141,17 +149,29 @@
    {
     "title": "Citi sharply lowers target for this key AI-trade-driven index — and it still offers over 40% upside",
     "date": "2026-12-09T05:04:21+00:00"
-   },
-   {
-    "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
-    "date": "2026-12-09T04:59:38+00:00"
-   },
-   {
-    "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-    "date": "2026-12-09T03:58:35+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Man facing triple Alzheimer’s risk practices 5 key steps to protect brain",
+    "date": "2026-12-09T12:00:47+00:00"
+   },
+   {
+    "title": "Prince Harry called out for ‘inability to keep his mouth shut’ as he begs for royal reconciliation: experts",
+    "date": "2026-12-09T12:00:26+00:00"
+   },
+   {
+    "title": "When Hanukkah candles go out, the work of standing up to antisemitism goes on",
+    "date": "2026-12-09T12:00:21+00:00"
+   },
+   {
+    "title": "Judge let illegal alien accused of killing police chief walk without bail after loaded-revolver bust",
+    "date": "2026-12-09T12:00:07+00:00"
+   },
+   {
+    "title": "American-born Team China Olympian Eileen Gu speaks out after fatal Jacky Liang beating",
+    "date": "2026-12-09T11:58:43+00:00"
+   },
    {
     "title": "Girls are quitting sports over trans athletes, but Sarah Spain calls it a 'fabricated panic'",
     "date": "2026-12-09T11:53:42+00:00"
@@ -179,26 +199,6 @@
    {
     "title": "ICE video counters claim that agents assaulted immigration lawyer during client visit: 'Unrepentant liar'",
     "date": "2026-12-09T10:00:55+00:00"
-   },
-   {
-    "title": "I’m pro-life. I opened my home to eight foster children because they deserve love, too",
-    "date": "2026-12-09T10:00:33+00:00"
-   },
-   {
-    "title": "GOV BRAD LITTLE: Idaho fixed Food Stamps. Congress must make other states clean up, too",
-    "date": "2026-12-09T09:50:41+00:00"
-   },
-   {
-    "title": "China parked a weapon in orbit, and America's satellites are the target",
-    "date": "2026-12-09T09:50:15+00:00"
-   },
-   {
-    "title": "NATO chief downplays Trump's warning of troop withdrawals if government shuts down",
-    "date": "2026-12-09T09:09:50+00:00"
-   },
-   {
-    "title": "DC pipe bomb suspect fights to toss confession as prosecutors play FBI interview",
-    "date": "2026-12-09T08:11:51+00:00"
    }
   ]
  }
