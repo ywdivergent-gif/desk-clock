@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T02:19:34.673314+00:00",
+ "updated": "2026-12-09T02:24:35.161673+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+    "date": "2026-12-09T02:19:47+00:00"
+   },
+   {
     "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
     "date": "2026-12-09T01:48:55+00:00"
    },
@@ -127,10 +131,6 @@
     "date": "2026-12-08T23:58:53+00:00"
    },
    {
-    "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-    "date": "2026-12-08T23:41:07+00:00"
-   },
-   {
     "title": "Lululemon says it will exit footwear category, reports declining sales",
     "date": "2026-12-08T23:19:51+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Bessent warns Iranian govt is collapsing after US intensifies economic strangulation campaign",
+    "date": "2026-12-09T02:15:02+00:00"
+   },
+   {
+    "title": "Pro wrestling legends' daughter releases statement on tragic death of 3-year-old son",
+    "date": "2026-12-09T02:12:08+00:00"
+   },
    {
     "title": "US, Australia conduct secretive hypersonic missile tests as China expands military might",
     "date": "2026-12-09T02:04:52+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "SI Swimsuit model ignores question about Carlos Alcaraz dating rumors, chose to let her outfit do the talking",
     "date": "2026-12-09T00:24:56+00:00"
-   },
-   {
-    "title": "Draymond Green admits he 'was the immature one' as he and Jordan Poole reconcile after years of tension",
-    "date": "2026-12-09T00:23:27+00:00"
-   },
-   {
-    "title": "'Nauseous' airline captain apologizes to flight passengers stranded by major delay",
-    "date": "2026-12-09T00:20:10+00:00"
    }
   ]
  }
