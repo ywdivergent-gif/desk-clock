@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T12:24:50.945661+00:00",
+ "updated": "2026-12-09T12:29:50.976669+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+    "date": "2026-12-09T12:26:13+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves premarket: Lululemon, GameStop, Micron, Nvidia & more",
+    "date": "2026-12-09T12:24:49+00:00"
+   },
+   {
     "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
     "date": "2026-12-09T12:23:21+00:00"
    },
@@ -139,16 +147,8 @@
     "date": "2026-12-09T08:47:51+00:00"
    },
    {
-    "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-    "date": "2026-12-09T08:47:35+00:00"
-   },
-   {
     "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
     "date": "2026-12-09T06:24:15+00:00"
-   },
-   {
-    "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
-    "date": "2026-12-09T06:00:01+00:00"
    }
   ],
   "fox": [
