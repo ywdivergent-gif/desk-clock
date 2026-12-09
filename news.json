@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T10:09:42.646159+00:00",
+ "updated": "2026-12-09T10:14:42.434128+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"ב-7/10 לא היה כוח אש בדרום\": שבטה הופכת מבסיס הכשרה לחטיבה לוחמת",
+    "date": "2026-12-09T10:07:06+00:00"
+   },
    {
     "title": "התבקש להניח ראש בובה וסכין ליד בית בכיר ביטחוני, בידי איראני: \"רציתי לעקוץ אותו\"",
     "date": "2026-12-09T09:42:50+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "סליחה אבל יכולתם לנהוג אחרת",
     "date": "2026-12-09T03:45:00+00:00"
-   },
-   {
-    "title": "גדי, תהיה בן-גוריון",
-    "date": "2026-12-09T03:41:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Volkswagen offers ‘sprint’ bonus of around $54,000 to speed up voluntary job cuts",
+    "date": "2026-12-09T10:11:44+00:00"
+   },
+   {
     "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
     "date": "2026-12-09T08:49:21+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
     "date": "2026-12-09T03:01:08+00:00"
-   },
-   {
-    "title": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
-    "date": "2026-12-09T02:25:49+00:00"
    }
   ],
   "fox": [
