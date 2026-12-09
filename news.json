@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:04:42.497907+00:00",
+ "updated": "2026-12-09T10:09:42.646159+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,10 +103,6 @@
   ],
   "cnbc": [
    {
-    "title": "Treasury yields edge lower ahead of the Federal Reserve's interest rate decision",
-    "date": "2026-12-09T09:48:57+00:00"
-   },
-   {
     "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
     "date": "2026-12-09T08:49:21+00:00"
    },
@@ -117,10 +113,6 @@
    {
     "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
     "date": "2026-12-09T08:47:35+00:00"
-   },
-   {
-    "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
-    "date": "2026-12-09T08:27:58+00:00"
    },
    {
     "title": "Houthi strike on Riyadh tower injures 13 as U.S. doubles down on Iran oil sanctions",
@@ -149,9 +141,25 @@
    {
     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
     "date": "2026-12-09T03:22:14+00:00"
+   },
+   {
+    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+    "date": "2026-12-09T03:01:08+00:00"
+   },
+   {
+    "title": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
+    "date": "2026-12-09T02:25:49+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "ICE video counters claim that agents assaulted immigration lawyer during client visit: 'Unrepentant liar'",
+    "date": "2026-12-09T10:00:55+00:00"
+   },
+   {
+    "title": "I’m pro-life. I opened my home to eight foster children because they deserve love, too",
+    "date": "2026-12-09T10:00:33+00:00"
+   },
    {
     "title": "GOV BRAD LITTLE: Idaho fixed Food Stamps. Congress must make other states clean up, too",
     "date": "2026-12-09T09:50:41+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Mamdani skips mention of deadly Brooklyn subway attack on chef Jacky Liang at 'Tax the Rich' rally",
     "date": "2026-12-09T03:12:45+00:00"
-   },
-   {
-    "title": "Reparations advocate says Jeffries has 'responsibility' as he prepares to become first Black House speaker",
-    "date": "2026-12-09T02:56:02+00:00"
-   },
-   {
-    "title": "CIA reportedly sharing top-secret China intel with American AI giants in major policy shift",
-    "date": "2026-12-09T02:53:09+00:00"
    }
   ]
  }
