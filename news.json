@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T21:15:01.020124+00:00",
+ "updated": "2026-12-09T21:20:00.633034+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גורם בסביבת טראמפ: הנשיא ואיזנקוט ינסו להיפגש בהקדם",
+    "date": "2026-12-09T21:11:50+00:00"
+   },
    {
     "title": "איזנקוט נואם ראשון, נתניהו אחריו: שלב אחר שלב, כך ייראה דיון ההשבעה",
     "date": "2026-12-09T20:59:43+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אליסף פרץ לאיזנקוט: אצביע נגד הממשלה",
     "date": "2026-12-09T18:01:17+00:00"
-   },
-   {
-    "title": "הוכרע סופית: שרת החינוך - עדי אלטשולר; יורם כהן - שר במשרד רה\"מ",
-    "date": "2026-12-09T17:18:57+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
+    "date": "2026-12-09T21:17:47+00:00"
+   },
+   {
+    "title": "Broadcom's earnings are out — here are the results",
+    "date": "2026-12-09T21:17:05+00:00"
+   },
+   {
     "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
-    "date": "2026-12-09T21:13:48+00:00"
+    "date": "2026-12-09T21:15:17+00:00"
    },
    {
     "title": "How Lowe's plans to gain more market share in a slow housing market",
@@ -135,23 +143,19 @@
     "date": "2026-12-09T20:10:00+00:00"
    },
    {
-    "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
-    "date": "2026-12-09T20:08:08+00:00"
-   },
-   {
     "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
     "date": "2026-12-09T20:04:11+00:00"
    },
    {
     "title": "Nvidia prioritized growth over governance. Now it's paying the price",
     "date": "2026-12-09T19:51:39+00:00"
-   },
-   {
-    "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
-    "date": "2026-12-09T19:41:29+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Khanna teases Senate and presidential run, ‘open’ to amending presidential birth requirement",
+    "date": "2026-12-09T21:10:36+00:00"
+   },
    {
     "title": "Dean Cain fires back at Teri Hatcher after ‘Lois & Clark’ co-star labels his politics ‘cruelty’",
     "date": "2026-12-09T21:06:59+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Social media debates whether the NFL and college football should adopt a wild piece of rugby safety gear",
     "date": "2026-12-09T20:17:20+00:00"
-   },
-   {
-    "title": "Trump thanks White House Political Director Matt Brasseaux for 'outstanding service' amid wave of staff exits",
-    "date": "2026-12-09T20:04:47+00:00"
    }
   ]
  }
