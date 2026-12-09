@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T21:55:01.183088+00:00",
+ "updated": "2026-12-09T22:00:00.789494+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "יהדות התורה מתפרקת: ח\"כ אחד יצביע נגד הממשלה, אחר יכריע מחר",
+    "date": "2026-12-09T21:57:55+00:00"
+   },
    {
     "title": "גורם בסביבת טראמפ: הנשיא ואיזנקוט ינסו להיפגש בהקדם",
     "date": "2026-12-09T21:11:50+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "כ-57 שעות עבודה בחודש: נחשפו נתוני העסקתה של שרה נתניהו כפסיכולוגית",
     "date": "2026-12-09T18:12:53+00:00"
-   },
-   {
-    "title": "אליסף פרץ לאיזנקוט: אצביע נגד הממשלה",
-    "date": "2026-12-09T18:01:17+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Vance reveals possible 2028 decision timeline as speculation over presidential run intensifies",
+    "date": "2026-12-09T21:49:21+00:00"
+   },
+   {
+    "title": "Skip the standard tool set — 15 unique gifts for handy guys",
+    "date": "2026-12-09T21:48:55+00:00"
+   },
+   {
     "title": "FBI Director Kash Patel made unannounced visit to Russia: sources",
     "date": "2026-12-09T21:43:11+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Famous national park lakes to limit daily visitors as peak crowds top 1,000 an hour",
     "date": "2026-12-09T20:36:23+00:00"
-   },
-   {
-    "title": "Charley Hull drains a putt and then takes aim at 'half-naked' Sweeney critics & petty college football drama!",
-    "date": "2026-12-09T20:33:59+00:00"
-   },
-   {
-    "title": "Over 1 million Americans unknowingly carry a gene that raises cancer risk, experts warn",
-    "date": "2026-12-09T20:28:10+00:00"
    }
   ]
  }
