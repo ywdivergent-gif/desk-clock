@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T15:09:51.125751+00:00",
+ "updated": "2026-12-09T15:14:50.996705+00:00",
  "feeds": {
   "ynet": [
    {
@@ -19,7 +19,7 @@
     "date": "2026-12-09T14:40:52+00:00"
    },
    {
-    "title": "ההסכמים הקואליציוניים: זו חלוקת השלל לכל שותפה של ישר",
+    "title": "הממשלה תושבע מחר ב-15:30: זו חלוקת השלל לכל השותפות",
     "date": "2026-12-09T14:39:36+00:00"
    },
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
+    "date": "2026-12-09T15:11:34+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
     "date": "2026-12-09T15:06:43+00:00"
    },
    {
     "title": "November home sales plunge nearly 15%, even as prices finally fall",
     "date": "2026-12-09T15:02:52+00:00"
+   },
+   {
+    "title": "Nvidia and this beaten-down neocloud stock are buys, Canaccord says",
+    "date": "2026-12-09T15:01:04+00:00"
    },
    {
     "title": "Goldman predicts the S&P 500 could pop 1% if the Fed does this",
@@ -141,17 +149,21 @@
    {
     "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
     "date": "2026-12-09T14:14:55+00:00"
-   },
-   {
-    "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
-    "date": "2026-12-09T14:06:17+00:00"
-   },
-   {
-    "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
-    "date": "2026-12-09T13:53:08+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Mississippi's new Democratic senator-elect refuses to accuse Israel of committing genocide",
+    "date": "2026-12-09T15:09:00+00:00"
+   },
+   {
+    "title": "Presley Gerber boasted of 'last hurrah' in chilling video hours before suspected overdose death",
+    "date": "2026-12-09T15:08:10+00:00"
+   },
+   {
+    "title": "AOC rakes in $2M overnight in bid to claim Schumer’s coveted New York Senate seat",
+    "date": "2026-12-09T15:07:04+00:00"
+   },
    {
     "title": "Fake Microsoft Store apps hide dangerous malware",
     "date": "2026-12-09T15:01:13+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Cowgirl Sophie Cunningham slides down a railing with a beer & doesn't spill a drop, bitter Desmond & sad Jer",
     "date": "2026-12-09T13:57:38+00:00"
-   },
-   {
-    "title": "Taylor Swift is now ripping refs just like any other NFL fan, Travis Kelce says",
-    "date": "2026-12-09T13:38:05+00:00"
-   },
-   {
-    "title": "DOJ rescinds grand jury subpoenas to FBI employees related to Mar-a-Lago search",
-    "date": "2026-12-09T13:05:51+00:00"
-   },
-   {
-    "title": "Afghanistan says strikes hit Pakistani spy agency facility after deadly mine attack",
-    "date": "2026-12-09T13:04:36+00:00"
    }
   ]
  }
