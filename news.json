@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:05:00.985042+00:00",
+ "updated": "2026-12-09T21:10:00.833056+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Dow drops 250 points after Fed forecasts two more hikes next year: Live updates",
-    "date": "2026-12-09T20:53:33+00:00"
+    "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
+    "date": "2026-12-09T21:05:53+00:00"
    },
    {
     "title": "How Lowe's plans to gain more market share in a slow housing market",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Hillary Clinton urges both parties to be 'careful' in taking action on Iran conflict",
+    "date": "2026-12-09T21:00:56+00:00"
+   },
+   {
+    "title": "How the Vietnam War's aftermath turned Jon Voight from antiwar protester to conservative",
+    "date": "2026-12-09T21:00:01+00:00"
+   },
+   {
     "title": "US warns deadly Somalia clashes could embolden terrorists as NATO member denies F-16 strikes",
     "date": "2026-12-09T20:43:13+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Missouri AG places blame for nationwide food price hikes in new lawsuit",
     "date": "2026-12-09T20:04:43+00:00"
-   },
-   {
-    "title": "Trump prepares law-and-order pitch to FBI graduates as White House touts 125-year murder low",
-    "date": "2026-12-09T19:59:12+00:00"
-   },
-   {
-    "title": "Rubio says Zelenskyy ‘ungrateful’ over claims Trump doesn’t want Ukraine to win",
-    "date": "2026-12-09T19:35:03+00:00"
    }
   ]
  }
