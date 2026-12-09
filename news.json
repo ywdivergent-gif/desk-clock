@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T23:50:10.107649+00:00",
+ "updated": "2026-12-09T23:55:11.108703+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Baseball super-agent Scott Boras: It's good business when major market teams acquire star players",
-    "date": "2026-12-09T23:44:08+00:00"
+    "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+    "date": "2026-12-09T23:53:13+00:00"
    },
    {
-    "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
-    "date": "2026-12-09T23:40:32+00:00"
+    "title": "Baseball super-agent Scott Boras: It's good business when major market teams acquire star players",
+    "date": "2026-12-09T23:44:08+00:00"
    },
    {
     "title": "House advances bill to curb congressional stock trading, with few legislative days left",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Todd Blanche offers federal law enforcement surge for NYC subways as Mamdani rejects National Guard",
+    "date": "2026-12-09T23:44:08+00:00"
+   },
+   {
     "title": "It's a big problem that College Football Playoff selection committee keeps getting their picks wrong",
     "date": "2026-12-09T23:42:56+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Los Angeles top prosecutor taps prison and police abolitionist to lead public safety agenda",
     "date": "2026-12-09T22:30:41+00:00"
-   },
-   {
-    "title": "NFL suspends Tyreek Hill until 2027 season for violating personal conduct policy tied to domestic abuse",
-    "date": "2026-12-09T22:23:55+00:00"
    }
   ]
  }
