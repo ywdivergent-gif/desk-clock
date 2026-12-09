@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:09:53.261881+00:00",
+ "updated": "2026-12-09T13:15:36.157941+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Why this investment could be a 'safe harbor'",
+    "date": "2026-12-09T13:11:06+00:00"
+   },
+   {
     "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
-    "date": "2026-12-09T13:00:55+00:00"
+    "date": "2026-12-09T13:10:34+00:00"
+   },
+   {
+    "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+    "date": "2026-12-09T13:09:47+00:00"
    },
    {
     "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
@@ -141,14 +149,6 @@
    {
     "title": "Options traders see historic earnings move for this Nvidia-linked giant",
     "date": "2026-12-09T12:21:29+00:00"
-   },
-   {
-    "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
-    "date": "2026-12-09T12:00:02+00:00"
-   },
-   {
-    "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
-    "date": "2026-12-09T12:00:02+00:00"
    }
   ],
   "fox": [
