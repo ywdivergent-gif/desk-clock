@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T17:00:00.933293+00:00",
+ "updated": "2026-12-09T17:05:02.670616+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נכנעתם לחרדים האשכנזים בשביל להוריד את נתניהו",
+    "date": "2026-12-09T17:00:23+00:00"
+   },
    {
     "title": "עבאס ל-ynet: נצביע בעד ממשלת איזנקוט",
     "date": "2026-12-09T16:49:10+00:00"
@@ -35,7 +39,7 @@
     "date": "2026-12-09T14:56:13+00:00"
    },
    {
-    "title": "יתנגד לממשלה? פגישה מכרעת בין איזנקוט לאליסף פרץ | פרסום ראשון",
+    "title": "יתנגד לממשלה? פגישה מכרעת בין איזנקוט לאליסף פרץ",
     "date": "2026-12-09T14:51:16+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "יממה להשבעה: ציר נתניהו ביהדות התורה טרם החליט אם לתמוך בממשלת איזנקוט",
     "date": "2026-12-09T14:40:52+00:00"
-   },
-   {
-    "title": "הממשלה תושבע מחר ב-17:30: זו חלוקת השלל לכל השותפות",
-    "date": "2026-12-09T14:39:36+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-    "date": "2026-12-09T16:52:43+00:00"
+    "title": "Stocks making the biggest moves midday: Micron surges on buyback hopes",
+    "date": "2026-12-09T17:01:16+00:00"
    },
    {
-    "title": "Stocks making the biggest moves midday: Micron surges on buyback hopes",
-    "date": "2026-12-09T16:51:07+00:00"
+    "title": "What's behind Wednesday's chip rally — plus, a bad stock, good company debate",
+    "date": "2026-12-09T16:53:48+00:00"
+   },
+   {
+    "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
+    "date": "2026-12-09T16:52:43+00:00"
    },
    {
     "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
@@ -145,10 +149,6 @@
    {
     "title": "Goldman predicts the S&P 500 could pop 1% if the Fed does this",
     "date": "2026-12-09T14:53:17+00:00"
-   },
-   {
-    "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-    "date": "2026-12-09T14:36:38+00:00"
    }
   ],
   "fox": [
