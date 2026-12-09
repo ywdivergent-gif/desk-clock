@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-09T22:05:01.286205+00:00",
+ "updated": "2026-12-09T22:10:00.830533+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "יהדות התורה מתפרקת: ח\"כ אחד יצביע נגד הממשלה, אחר יכריע מחר",
+    "title": "יהדות התורה מתפרקת: ח\"כ אחד יצביע נגד הממשלה, אחר בסימן שאלה",
     "date": "2026-12-09T21:57:55+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia files delayed 10-Q report after missing last week’s deadline",
+    "date": "2026-12-09T22:07:57+00:00"
+   },
+   {
     "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
     "date": "2026-12-09T22:01:47+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
     "date": "2026-12-09T21:54:43+00:00"
-   },
-   {
-    "title": "Nvidia files delayed 10-Q report after missing last week’s deadline",
-    "date": "2026-12-09T21:51:33+00:00"
    },
    {
     "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Christian doctors sue Delaware over assisted suicide law they fear threatens their medical licenses",
+    "date": "2026-12-09T22:00:08+00:00"
+   },
    {
     "title": "Vance reveals possible 2028 decision timeline as speculation over presidential run intensifies",
     "date": "2026-12-09T21:49:21+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "US warns deadly Somalia clashes could embolden terrorists as NATO member denies F-16 strikes",
     "date": "2026-12-09T20:43:13+00:00"
-   },
-   {
-    "title": "Famous national park lakes to limit daily visitors as peak crowds top 1,000 an hour",
-    "date": "2026-12-09T20:36:23+00:00"
    }
   ]
  }
