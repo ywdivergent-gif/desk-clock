@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:19:34.391017+00:00",
+ "updated": "2026-12-09T00:24:34.791659+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+    "date": "2026-12-09T00:23:14+00:00"
+   },
+   {
     "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
     "date": "2026-12-09T00:10:51+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
     "date": "2026-12-08T22:56:25+00:00"
-   },
-   {
-    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
-    "date": "2026-12-08T22:38:45+00:00"
    },
    {
     "title": "Stocks are in a rocky patch as 2026 winds down. Revamp your bond holdings to boost returns",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "My secret to stress-free holiday baking is a KitchenAid mixer — now $170 off",
+    "date": "2026-12-09T00:17:35+00:00"
+   },
    {
     "title": "This year's Georgia Bulldogs team might be one of the best ever heading into the CFP | Ian Miller",
     "date": "2026-12-09T00:07:39+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Country star Ella Langley gives relationship update months after fueling romance rumors with Tucker Wetmore",
     "date": "2026-12-08T23:00:51+00:00"
-   },
-   {
-    "title": "Former USC president calls for rule enforcement to pull American higher education out of ‘sudden collapse’",
-    "date": "2026-12-08T23:00:20+00:00"
    }
   ]
  }
