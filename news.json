@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:29:34.414989+00:00",
+ "updated": "2026-12-09T01:34:34.559136+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Kentucky's Will Stein prevented the Michigan circus from starting, unlike Kalen DeBoer's Alabama fiasco",
+    "date": "2026-12-09T01:28:52+00:00"
+   },
+   {
     "title": "Ruby Franke's 2 youngest children testify at Utah parole hearing, ask she stay behind bars: 'Haunts me'",
     "date": "2026-12-09T01:08:28+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Packers waive Super Bowl champion Mekhi Becton despite ongoing offensive line injuries",
     "date": "2026-12-08T23:39:07+00:00"
-   },
-   {
-    "title": "US targets Iranian oil network tied to Zelenskyy foe who accused Kyiv of serving 'Uncle Sam'",
-    "date": "2026-12-08T23:38:07+00:00"
    }
   ]
  }
