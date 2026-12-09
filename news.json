@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T03:29:34.554234+00:00",
+ "updated": "2026-12-09T03:34:34.450795+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "יש בו משהו. משהו שלא פגשנו 20 שנה לפחות",
+    "date": "2026-12-09T03:28:00+00:00"
+   },
    {
     "title": "מה באמת קורה באיראן והאם טראמפ יסכים לתקיפה | עם רון בן ישי",
     "date": "2026-12-09T03:00:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שיאני הגשם מתחילת המערכת, בכמה עלה מפלס הכינרת - והתחזית",
     "date": "2026-12-08T21:00:14+00:00"
-   },
-   {
-    "title": "תקרית חמורה בקו הצהוב בעזה: מ\"פ בגבעתי דרך את נשקו בעימות עם חייליו",
-    "date": "2026-12-08T20:13:59+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+    "date": "2026-12-09T03:34:04+00:00"
+   },
+   {
+    "title": "Megaspeed executives reportedly linked to China spy agency as U.S. brings chip-diversion charges",
+    "date": "2026-12-09T03:29:16+00:00"
+   },
+   {
     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
     "date": "2026-12-09T03:22:14+00:00"
    },
    {
     "title": "China's inflation boost is losing steam as economists warn of return to producer deflation next year",
     "date": "2026-12-09T03:14:59+00:00"
-   },
-   {
-    "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
-    "date": "2026-12-09T03:07:14+00:00"
    },
    {
     "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
@@ -145,10 +149,6 @@
    {
     "title": "Lululemon says it will exit footwear category, reports declining sales",
     "date": "2026-12-08T23:19:51+00:00"
-   },
-   {
-    "title": "Congress scrambles to avoid government shutdown looming days away",
-    "date": "2026-12-08T23:16:52+00:00"
    }
   ],
   "fox": [
