@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:50:00.940570+00:00",
+ "updated": "2026-12-09T19:55:00.904016+00:00",
  "feeds": {
   "ynet": [
    {
@@ -19,7 +19,7 @@
     "date": "2026-12-09T18:50:15+00:00"
    },
    {
-    "title": "נתניהו בסרטון בהפגנה בירושלים: \"אני נשאר\". סמוטריץ': נפיל את ממשלת הבגידה | ישיר",
+    "title": "נתניהו בסרטון בהפגנה בירושלים: \"אני נשאר\". סמוטריץ': נפיל את ממשלת הבגידה",
     "date": "2026-12-09T18:34:26+00:00"
    },
    {
@@ -104,7 +104,15 @@
   "cnbc": [
    {
     "title": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
-    "date": "2026-12-09T19:47:24+00:00"
+    "date": "2026-12-09T19:54:00+00:00"
+   },
+   {
+    "title": "Nvidia prioritized growth over governance. Now it's paying the price",
+    "date": "2026-12-09T19:51:39+00:00"
+   },
+   {
+    "title": "Rubio warns Venezuela opposition against cancelling U.S. oil deals",
+    "date": "2026-12-09T19:45:38+00:00"
    },
    {
     "title": "Dow drops 300 points after Fed forecasts two more hikes next year: Live updates",
@@ -141,14 +149,6 @@
    {
     "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
     "date": "2026-12-09T19:04:42+00:00"
-   },
-   {
-    "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
-    "date": "2026-12-09T19:04:33+00:00"
-   },
-   {
-    "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
-    "date": "2026-12-09T18:46:56+00:00"
    }
   ],
   "fox": [
