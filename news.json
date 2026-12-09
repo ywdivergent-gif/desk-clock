@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T01:54:34.609677+00:00",
+ "updated": "2026-12-09T01:59:34.828338+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "על חודו של קול: סוכל ניסיון הדמוקרטים לבלום את הסכם הגרעין עם סעודיה",
+    "date": "2026-12-09T01:52:07+00:00"
+   },
    {
     "title": "המשא ומתן נכנס לתוך הלילה: מסתמן הסכם בין ישר ליהדות התורה",
     "date": "2026-12-08T22:07:15+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט נפגש עם מרים פרץ, כדי שתשפיע על בנה לתמוך בממשלה",
     "date": "2026-12-08T17:39:27+00:00"
-   },
-   {
-    "title": "איזנקוט: \"המטרה שלי היא לחזק את צה״ל, ואני הבן אדם האחרון שייתן יד להחלשתו\"",
-    "date": "2026-12-08T17:27:13+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Seahawks sign Pro Bowl running back Joe Mixon to practice squad as comeback commences: reports",
+    "date": "2026-12-09T01:54:11+00:00"
+   },
+   {
+    "title": "FIRST ON FOX: House Freedom Caucus elects new chairman after midterm bloodbath",
+    "date": "2026-12-09T01:50:18+00:00"
+   },
+   {
     "title": "Podcast fires co-host after controversial racial remarks on Jacky Liang’s killing",
     "date": "2026-12-09T01:44:56+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Colton Herta returns to IndyCar with in one-off entry with Team Penske for the 2027 Indianapolis 500",
     "date": "2026-12-09T00:04:28+00:00"
-   },
-   {
-    "title": "Democratic governor clashes with successor over plans to ditch Trump education tax credit",
-    "date": "2026-12-09T00:00:35+00:00"
-   },
-   {
-    "title": "US disrupts lethal narco-terror pipeline from China to violent Mexican cartels in historic meth chemical bust",
-    "date": "2026-12-08T23:39:39+00:00"
    }
   ]
  }
