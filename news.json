@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:39:51.198048+00:00",
+ "updated": "2026-12-09T13:44:50.870271+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+    "date": "2026-12-09T13:41:58+00:00"
+   },
+   {
     "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
-    "date": "2026-12-09T13:39:22+00:00"
+    "date": "2026-12-09T13:41:14+00:00"
    },
    {
     "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
@@ -125,10 +129,6 @@
    {
     "title": "Trump aide Natalie Harp emailed Fed board members to demand interest rate cuts",
     "date": "2026-12-09T13:10:34+00:00"
-   },
-   {
-    "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-    "date": "2026-12-09T13:00:01+00:00"
    },
    {
     "title": "Auto giant Stellantis shares hit lowest level since 2021 merger as investors question its comeback",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Taylor Swift is now ripping refs just like any other NFL fan, Travis Kelce says",
+    "date": "2026-12-09T13:38:05+00:00"
+   },
    {
     "title": "DOJ rescinds grand jury subpoenas to FBI employees related to Mar-a-Lago search",
     "date": "2026-12-09T13:05:51+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Man facing triple Alzheimer’s risk practices 6 key steps to protect brain",
     "date": "2026-12-09T12:00:47+00:00"
-   },
-   {
-    "title": "Prince Harry called out for ‘inability to keep his mouth shut’ as he begs for royal reconciliation: experts",
-    "date": "2026-12-09T12:00:26+00:00"
    }
   ]
  }
