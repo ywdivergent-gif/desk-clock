@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:20:00.708212+00:00",
+ "updated": "2026-12-09T17:25:00.932625+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Some students still can’t apply for college financial aid after a cybersecurity incident",
+    "date": "2026-12-09T17:24:15+00:00"
+   },
+   {
+    "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
+    "date": "2026-12-09T17:22:45+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
     "date": "2026-12-09T17:19:19+00:00"
    },
@@ -135,23 +143,19 @@
     "date": "2026-12-09T16:34:23+00:00"
    },
    {
-    "title": "Some students still can’t apply for college financial aid after a cybersecurity incident",
-    "date": "2026-12-09T16:11:40+00:00"
-   },
-   {
     "title": "Buy this 'early mover' in post-quantum security on increased cyberattacks, says Deutsche Bank",
     "date": "2026-12-09T16:02:33+00:00"
    },
    {
     "title": "November home sales plunge nearly 15%, even as prices finally fall",
     "date": "2026-12-09T15:58:44+00:00"
-   },
-   {
-    "title": "Options traders see historic earnings move for this Nvidia-linked giant",
-    "date": "2026-12-09T15:31:37+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Premier League stars reportedly booted from hotel after trying to check in with a dozen women",
+    "date": "2026-12-09T17:19:13+00:00"
+   },
    {
     "title": "ASRA NOMANI: Behind the $1.8B tax-exempt network powering Mamdani's 'Tax the Rich' campaign",
     "date": "2026-12-09T17:12:19+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Trevor Lawrence explains why he asks Jaguars social media team not to post his offensive linemen's gifts",
     "date": "2026-12-09T15:54:40+00:00"
-   },
-   {
-    "title": "SOUND OFF! What are your favorite holiday traditions and why?",
-    "date": "2026-12-09T15:49:30+00:00"
    }
   ]
  }
