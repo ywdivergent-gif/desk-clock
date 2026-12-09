@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T03:54:34.471004+00:00",
+ "updated": "2026-12-09T03:59:35.548811+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שיאני הגשם מתחילת המערכת, בכמה עלה מפלס הכינרת - והתחזית",
+    "date": "2026-12-09T03:55:57+00:00"
+   },
    {
     "title": "סליחה אבל יכולתם לנהוג אחרת",
     "date": "2026-12-09T03:45:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "היישוב הפך למוקד המבול - והצמחייה התעוררה: \"אירופה הקלאסית קטנה עלינו\"",
     "date": "2026-12-08T22:00:00+00:00"
-   },
-   {
-    "title": "מבחן בג\"ץ של חוק הפטור מגיוס: התנאים שיקבעו את גורל הממשלה המסתמנת",
-    "date": "2026-12-08T21:23:14+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
+    "date": "2026-12-09T03:58:35+00:00"
+   },
+   {
     "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
     "date": "2026-12-09T03:34:04+00:00"
    },
@@ -129,10 +133,6 @@
    {
     "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
     "date": "2026-12-09T02:19:47+00:00"
-   },
-   {
-    "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-    "date": "2026-12-09T00:45:54+00:00"
    },
    {
     "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
