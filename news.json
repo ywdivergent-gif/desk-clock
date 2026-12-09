@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T02:59:34.558235+00:00",
+ "updated": "2026-12-09T03:04:34.478533+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מה באמת קורה באיראן והאם טראמפ יסכים לתקיפה | עם רון בן ישי",
+    "date": "2026-12-09T03:00:00+00:00"
+   },
    {
     "title": "מצוקת הנוער בסיכון: \"כשלעו\"ס יש 100 תיקים, הוא לא יכול למנוע את ההתדרדרות\"",
     "date": "2026-12-09T02:52:24+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "תקרית חמורה בקו הצהוב בעזה: מ\"פ בגבעתי דרך את נשקו בעימות עם חייליו",
     "date": "2026-12-08T20:13:59+00:00"
-   },
-   {
-    "title": "פי 5 מהממשלה: האמון בצה\"ל בהחלטות המבצעיות - ושחיקת תפיסת הממלכתיות",
-    "date": "2026-12-08T19:46:05+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Trump aide Natalie Harp emailed Fed board members demand for interest-rate cuts",
-    "date": "2026-12-09T02:57:24+00:00"
+    "title": "Trump aide Natalie Harp emailed Fed board members to demand interest-rate cuts",
+    "date": "2026-12-09T03:01:08+00:00"
    },
    {
     "title": "China secretly tries seismologist ahead of Trump, Xi meeting: Reuters",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Reparations advocate says Jeffries has 'responsibility' as he prepares to become first Black House speaker",
+    "date": "2026-12-09T02:56:02+00:00"
+   },
+   {
     "title": "CIA reportedly sharing top-secret China intel with American AI giants in major policy shift",
     "date": "2026-12-09T02:53:09+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Podcast fires co-host after controversial racial remarks on Jacky Liang’s killing",
     "date": "2026-12-09T01:44:56+00:00"
-   },
-   {
-    "title": "Kentucky's Will Stein prevented the Michigan circus from starting, unlike Kalen DeBoer's Alabama fiasco",
-    "date": "2026-12-09T01:28:52+00:00"
    }
   ]
  }
