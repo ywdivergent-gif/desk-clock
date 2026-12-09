@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T11:54:51.454346+00:00",
+ "updated": "2026-12-09T11:59:50.865947+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Girls are quitting sports over trans athletes, but Sarah Spain calls it a 'fabricated panic'",
+    "date": "2026-12-09T11:53:42+00:00"
+   },
+   {
     "title": "EXCLUSIVE: Iran’s secret power brokers face ticking clock as uprising threat looms under Trump pressure",
     "date": "2026-12-09T11:00:52+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "DC pipe bomb suspect fights to toss confession as prosecutors play FBI interview",
     "date": "2026-12-09T08:11:51+00:00"
-   },
-   {
-    "title": "Nvidia top lawyer surprised CEO Jensen Huang brought personal phone to China",
-    "date": "2026-12-09T07:49:02+00:00"
    }
   ]
  }
