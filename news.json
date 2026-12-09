@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T17:40:01.078028+00:00",
+ "updated": "2026-12-09T17:45:01.556293+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
+    "date": "2026-12-09T17:40:53+00:00"
+   },
+   {
+    "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+    "date": "2026-12-09T17:39:22+00:00"
+   },
+   {
     "title": "Some students still can’t apply for college financial aid after a cybersecurity incident",
     "date": "2026-12-09T17:24:15+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
     "date": "2026-12-09T16:34:23+00:00"
-   },
-   {
-    "title": "Buy this 'early mover' in post-quantum security on increased cyberattacks, says Deutsche Bank",
-    "date": "2026-12-09T16:02:33+00:00"
-   },
-   {
-    "title": "November home sales plunge nearly 15%, even as prices finally fall",
-    "date": "2026-12-09T15:58:44+00:00"
    }
   ],
   "fox": [
