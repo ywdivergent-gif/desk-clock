@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:45:00.934233+00:00",
+ "updated": "2026-12-09T21:50:00.762209+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia files delayed 10-Q report after missing last week’s deadline",
+    "date": "2026-12-09T21:47:54+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
+    "date": "2026-12-09T21:46:26+00:00"
+   },
+   {
+    "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
+    "date": "2026-12-09T21:42:42+00:00"
+   },
+   {
     "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
     "date": "2026-12-09T21:40:03+00:00"
    },
@@ -113,10 +125,6 @@
    {
     "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
     "date": "2026-12-09T21:38:39+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
-    "date": "2026-12-09T21:38:18+00:00"
    },
    {
     "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
@@ -141,14 +149,6 @@
    {
     "title": "How Lowe's plans to gain more market share in a slow housing market",
     "date": "2026-12-09T20:48:20+00:00"
-   },
-   {
-    "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
-    "date": "2026-12-09T20:42:51+00:00"
-   },
-   {
-    "title": "Options Action live trading: Fed, Nvidia 10-Q, Broadcom earnings",
-    "date": "2026-12-09T20:29:48+00:00"
    }
   ],
   "fox": [
