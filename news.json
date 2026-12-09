@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-09T12:04:51.338660+00:00",
+ "updated": "2026-12-09T12:09:50.990378+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "השבת הסמכויות למנהל האזרחי ופירוק מנהלת ההתיישבות: Undo למהפכת סמוטריץ' ביו\"ש",
+    "date": "2026-12-09T12:05:32+00:00"
+   },
+   {
+    "title": "שוטר זוכה מתקיפת עיתונאי באמצעות אלה ושבירת ידו: \"פעל בהוראת מפקדיו\"",
+    "date": "2026-12-09T12:03:27+00:00"
+   },
    {
     "title": "הגאון שיישב באופוזיציה",
     "date": "2026-12-09T11:56:59+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "התבקש להניח ראש בובה וסכין ליד בית בכיר ביטחוני, בידי איראני: \"רציתי לעקוץ אותו\"",
     "date": "2026-12-09T09:42:50+00:00"
-   },
-   {
-    "title": "ההישג הגדול של לוין נמחק: הכנסת ביטלה סופית את החוק החשוב מהמהפכה המשפטית",
-    "date": "2026-12-09T09:00:38+00:00"
-   },
-   {
-    "title": "חיזבאללה הטיל מצור על ביירות: \"שלטון החסות מפוצץ את לבנון\"",
-    "date": "2026-12-09T08:22:59+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "NFL Hall of Famer Drew Brees seriously considered a comeback at age 47 and reveals the reason he shut it down",
+    "date": "2026-12-09T12:05:14+00:00"
+   },
+   {
     "title": "Man facing triple Alzheimer’s risk practices 5 key steps to protect brain",
     "date": "2026-12-09T12:00:47+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Jackson’s ‘absurd’ reading of voter list law draws fierce pushback from RNC lawyer",
     "date": "2026-12-09T11:00:12+00:00"
-   },
-   {
-    "title": "ICE video counters claim that agents assaulted immigration lawyer during client visit: 'Unrepentant liar'",
-    "date": "2026-12-09T10:00:55+00:00"
    }
   ]
  }
