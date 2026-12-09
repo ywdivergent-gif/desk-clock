@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:50:00.762209+00:00",
+ "updated": "2026-12-09T21:55:01.183088+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+    "date": "2026-12-09T21:54:43+00:00"
+   },
+   {
     "title": "Nvidia files delayed 10-Q report after missing last week’s deadline",
-    "date": "2026-12-09T21:47:54+00:00"
+    "date": "2026-12-09T21:51:33+00:00"
+   },
+   {
+    "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
+    "date": "2026-12-09T21:51:13+00:00"
    },
    {
     "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
@@ -131,10 +139,6 @@
     "date": "2026-12-09T21:33:11+00:00"
    },
    {
-    "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-    "date": "2026-12-09T21:32:30+00:00"
-   },
-   {
     "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
     "date": "2026-12-09T21:17:47+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
     "date": "2026-12-09T20:57:44+00:00"
-   },
-   {
-    "title": "How Lowe's plans to gain more market share in a slow housing market",
-    "date": "2026-12-09T20:48:20+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "FBI Director Kash Patel made unannounced visit to Russia: sources",
+    "date": "2026-12-09T21:43:11+00:00"
+   },
    {
     "title": "Rubio broadsides Democratic Party’s left flank as socialists gain power: 'Mask is off'",
     "date": "2026-12-09T21:36:13+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Over 1 million Americans unknowingly carry a gene that raises cancer risk, experts warn",
     "date": "2026-12-09T20:28:10+00:00"
-   },
-   {
-    "title": "Communists call for Mamdani to resign",
-    "date": "2026-12-09T20:28:03+00:00"
    }
   ]
  }
