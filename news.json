@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:20:00.633034+00:00",
+ "updated": "2026-12-09T21:25:01.583648+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Broadcom beats on earnings and revenue, issues strong guidance",
+    "date": "2026-12-09T21:24:20+00:00"
+   },
+   {
+    "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
+    "date": "2026-12-09T21:19:57+00:00"
+   },
+   {
     "title": "Canadian car trips to U.S. in 2026 remain far below pre-Trump period, Democrats say",
     "date": "2026-12-09T21:17:47+00:00"
    },
    {
-    "title": "Broadcom's earnings are out — here are the results",
-    "date": "2026-12-09T21:17:05+00:00"
-   },
-   {
-    "title": "S&P 500 ends flat Wednesday as Fed forecast for more rate hikes puts traders on edge: Live updates",
-    "date": "2026-12-09T21:15:17+00:00"
+    "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
+    "date": "2026-12-09T20:57:44+00:00"
    },
    {
     "title": "How Lowe's plans to gain more market share in a slow housing market",
@@ -145,15 +149,15 @@
    {
     "title": "OpenAI announces ChatGPT interventions to limit potentially harmful situations",
     "date": "2026-12-09T20:04:11+00:00"
-   },
-   {
-    "title": "Nvidia prioritized growth over governance. Now it's paying the price",
-    "date": "2026-12-09T19:51:39+00:00"
    }
   ],
   "fox": [
    {
-    "title": "Khanna teases Senate and presidential run, ‘open’ to amending presidential birth requirement",
+    "title": "Duh? Supreme Court offers support for Orthodox Jew's effort to pray at home with friends",
+    "date": "2026-12-09T21:15:26+00:00"
+   },
+   {
+    "title": "Khanna teases presidential run, ‘open’ to amending presidential birth requirement",
     "date": "2026-12-09T21:10:36+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "California fitness trainer, mother of 2 killed in murder-suicide at gated retirement community",
     "date": "2026-12-09T20:24:46+00:00"
-   },
-   {
-    "title": "Social media debates whether the NFL and college football should adopt a wild piece of rugby safety gear",
-    "date": "2026-12-09T20:17:20+00:00"
    }
   ]
  }
