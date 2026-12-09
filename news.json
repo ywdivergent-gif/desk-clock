@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:00:00.945072+00:00",
+ "updated": "2026-12-09T19:05:00.679409+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks seesaw ahead of Fed decision, chip stocks bounce: Live updates",
-    "date": "2026-12-09T18:55:12+00:00"
+    "title": "Fed approves rate hike, signals two more coming in 2027 despite Trump's protests: Live updates",
+    "date": "2026-12-09T19:04:10+00:00"
+   },
+   {
+    "title": "Dow drops 200 points after Fed forecasts two more hikes next year: Live updates",
+    "date": "2026-12-09T19:04:01+00:00"
+   },
+   {
+    "title": "Fed raises rates: What it means for your credit cards, mortgages, car loans and savings",
+    "date": "2026-12-09T19:01:25+00:00"
    },
    {
     "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
@@ -117,10 +125,6 @@
    {
     "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
     "date": "2026-12-09T18:43:35+00:00"
-   },
-   {
-    "title": "Fed rate decision live updates: Interest rates and 2027 outlook in focus",
-    "date": "2026-12-09T18:41:22+00:00"
    },
    {
     "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
@@ -145,13 +149,13 @@
    {
     "title": "Weekly mortgage demand stalls ahead of Fed interest rate decision",
     "date": "2026-12-09T17:40:53+00:00"
-   },
-   {
-    "title": "Southwest Airlines to build largest airport lounge in the U.S. in Denver",
-    "date": "2026-12-09T17:22:45+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Georgia House whip invites Dem who withheld campaign filings as 'strategy' to face farmers on their own turf",
+    "date": "2026-12-09T19:00:15+00:00"
+   },
    {
     "title": "Cuban opposition secretly prepares for regime’s fall as Rubio turns attention to Havana",
     "date": "2026-12-09T18:57:15+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Delaware site picked to host Biden presidential library asks not to be chosen",
     "date": "2026-12-09T17:56:34+00:00"
-   },
-   {
-    "title": "Obama warns Democrats not to overread midterm wins, says voters still not 'thrilled' with party",
-    "date": "2026-12-09T17:43:35+00:00"
    }
   ]
  }
