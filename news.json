@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:54:50.975868+00:00",
+ "updated": "2026-12-09T13:59:51.486666+00:00",
  "feeds": {
   "ynet": [
    {
@@ -111,6 +111,10 @@
     "date": "2026-12-09T13:49:41+00:00"
    },
    {
+    "title": "Stock futures slip as traders await Fed interest rate decision: Live updates",
+    "date": "2026-12-09T13:48:27+00:00"
+   },
+   {
     "title": "Here are Wednesday's biggest analyst calls: Nvidia, SpaceX, Oracle, Citigroup, GE Aerospace & more",
     "date": "2026-12-09T13:47:54+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Lululemon says it will exit footwear category, reports declining sales",
     "date": "2026-12-09T12:51:21+00:00"
-   },
-   {
-    "title": "Robinhood has plunged 40% in three months. Why Piper Sandler thinks the sell-off is overdone",
-    "date": "2026-12-09T12:48:12+00:00"
    }
   ],
   "fox": [
