@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:34:50.862793+00:00",
+ "updated": "2026-12-09T14:39:51.247585+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,24 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks slip as traders brace for a likely Fed hike: Live updates",
-    "date": "2026-12-09T14:34:13+00:00"
+    "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+    "date": "2026-12-09T14:36:38+00:00"
+   },
+   {
+    "title": "Baseball super-agent Scott Boras: the biggest teams deserve the best players",
+    "date": "2026-12-09T14:35:51+00:00"
+   },
+   {
+    "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+    "date": "2026-12-09T14:35:28+00:00"
    },
    {
     "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
     "date": "2026-12-09T14:31:10+00:00"
+   },
+   {
+    "title": "Google looks to close AI agent gap with Gemini ‘minis’ virtual co-workers",
+    "date": "2026-12-09T14:30:02+00:00"
    },
    {
     "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
@@ -121,10 +133,6 @@
    {
     "title": "Iran orders nationwide shutdown amid flu surge and fuel shortages",
     "date": "2026-12-09T14:06:17+00:00"
-   },
-   {
-    "title": "Baseball super-agent Scott Boras: the biggest teams deserve the best players",
-    "date": "2026-12-09T14:00:01+00:00"
    },
    {
     "title": "The AI industry’s era of ‘tremendous self-policing’ is over",
@@ -141,17 +149,17 @@
    {
     "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
     "date": "2026-12-09T13:26:27+00:00"
-   },
-   {
-    "title": "'Machine-speed’ defense: FBI warns hackers can strike in under three hours as AI speeds up attacks",
-    "date": "2026-12-09T13:25:39+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Lululemon, GameStop, Micron & more",
-    "date": "2026-12-09T13:21:02+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Ohio State's social media team fires a direct shot at Desmond Howard over petty Jeremiah Smith beef",
+    "date": "2026-12-09T14:36:36+00:00"
+   },
+   {
+    "title": "BetMGM Bonus Code FOXNEWS: Cover Your First NHL Bet up to $1500 This Evening",
+    "date": "2026-12-09T14:32:35+00:00"
+   },
    {
     "title": "Victor Wembanyama looks like a man amongst children in must-see sequence against Grizzlies",
     "date": "2026-12-09T14:26:06+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "‘Incredible demand’ fuels historic nonstop flights from US to booming Asian hub",
     "date": "2026-12-09T13:00:04+00:00"
-   },
-   {
-    "title": "Rest in peace Frank Miller, the comic book writer who single-handedly made Batman cool again",
-    "date": "2026-12-09T12:55:06+00:00"
-   },
-   {
-    "title": "Yes, ESPN's relationship with the CFP selection committee played a huge role this season | Ian Miller",
-    "date": "2026-12-09T12:49:07+00:00"
    }
   ]
  }
