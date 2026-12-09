@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T20:45:01.158958+00:00",
+ "updated": "2026-12-09T20:50:01.301048+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Dow drops 300 points after Fed forecasts two more hikes next year: Live updates",
-    "date": "2026-12-09T20:44:21+00:00"
+    "title": "Dow drops 250 points after Fed forecasts two more hikes next year: Live updates",
+    "date": "2026-12-09T20:44:58+00:00"
    },
    {
     "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "US warns deadly Somalia clashes could embolden terrorists as NATO member denies F-16 strikes",
+    "date": "2026-12-09T20:43:13+00:00"
+   },
+   {
     "title": "Famous national park lakes to limit daily visitors as peak crowds top 1,000 an hour",
     "date": "2026-12-09T20:36:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Rubio says Zelenskyy ‘ungrateful’ over claims Trump doesn’t want Ukraine to win",
     "date": "2026-12-09T19:35:03+00:00"
-   },
-   {
-    "title": "My college coach gave me a chance. The Protect College Sports Act gives others that shot",
-    "date": "2026-12-09T19:34:30+00:00"
    }
   ]
  }
