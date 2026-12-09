@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T22:50:10.368288+00:00",
+ "updated": "2026-12-09T22:55:10.006625+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Nvidia says SEC, DOJ, Commerce, multiple states investigating matters related to Megaspeed and others",
-    "date": "2026-12-09T22:47:47+00:00"
+    "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+    "date": "2026-12-09T22:54:22+00:00"
+   },
+   {
+    "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
+    "date": "2026-12-09T22:53:22+00:00"
    },
    {
     "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
@@ -143,15 +147,15 @@
     "date": "2026-12-09T22:00:43+00:00"
    },
    {
-    "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
-    "date": "2026-12-09T21:51:13+00:00"
-   },
-   {
     "title": "Stocks making the biggest moves Wednesday: Micron surges on buyback hopes",
     "date": "2026-12-09T21:46:26+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Trump admin launches probe into foreign-owned meatpacking 'cartel'",
+    "date": "2026-12-09T22:44:24+00:00"
+   },
    {
     "title": "Los Angeles top prosecutor taps prison and police abolitionist to lead public safety agenda",
     "date": "2026-12-09T22:30:41+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "FBI Director Kash Patel made unannounced visit to Russia",
     "date": "2026-12-09T21:43:11+00:00"
-   },
-   {
-    "title": "Rubio broadsides Democratic Party’s left flank as socialists gain power: 'Mask is off'",
-    "date": "2026-12-09T21:36:13+00:00"
    }
   ]
  }
