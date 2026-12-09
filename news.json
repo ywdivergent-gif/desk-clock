@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:34:34.404312+00:00",
+ "updated": "2026-12-09T00:39:34.444084+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "'Apologize, apologize' — A fiery Cramer on Jensen Huang's misstep with senators",
+    "date": "2026-12-09T00:38:38+00:00"
+   },
+   {
     "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
     "date": "2026-12-09T00:23:14+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
     "date": "2026-12-08T20:09:30+00:00"
-   },
-   {
-    "title": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
-    "date": "2026-12-08T20:00:01+00:00"
    }
   ],
   "fox": [
