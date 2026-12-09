@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:19:51.465303+00:00",
+ "updated": "2026-12-09T14:24:51.546981+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+    "date": "2026-12-09T14:24:02+00:00"
+   },
+   {
     "title": "Stock futures slip as traders brace for a likely Fed hike: Live updates",
     "date": "2026-12-09T14:17:40+00:00"
    },
@@ -129,10 +133,6 @@
    {
     "title": "Here are Wednesday's biggest analyst calls: Nvidia, SpaceX, Oracle, Citigroup, GE Aerospace & more",
     "date": "2026-12-09T13:47:54+00:00"
-   },
-   {
-    "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-    "date": "2026-12-09T13:41:58+00:00"
    },
    {
     "title": "Israel is one vote away from a post-Netanyahu era. Here's what could change",
