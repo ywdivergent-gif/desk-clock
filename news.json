@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-09T19:35:00.862092+00:00",
+ "updated": "2026-12-09T19:40:00.845493+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הבטחות מתנגשות - ואיראן: 10 נקודות שמסתתרות בהסכמים הקואליציוניים",
+    "date": "2026-12-09T19:38:08+00:00"
+   },
    {
     "title": "הקבינט המסתמן של איזנקוט: שילוב של ניסיון צבאי ומדיני - ו-3 נשים סביב השולחן",
     "date": "2026-12-09T19:31:51+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "היועמ\"שית נגד זיני: \"נעשה ניסיון להפוך את השירות הציבורי לנאמן לשלטון\"",
     "date": "2026-12-09T16:12:24+00:00"
-   },
-   {
-    "title": "החוק שבוטל: ההחמצה של לוין והמבחן של מחנה השינוי",
-    "date": "2026-12-09T16:05:28+00:00"
    }
   ],
   "ynetnews": [
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
+    "date": "2026-12-09T19:38:04+00:00"
+   },
+   {
+    "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+    "date": "2026-12-09T19:38:02+00:00"
+   },
+   {
     "title": "Dow drops 400 points after Fed forecasts two more hikes next year: Live updates",
     "date": "2026-12-09T19:33:23+00:00"
    },
    {
     "title": "Baseball super-agent Scott Boras: The biggest teams deserve the best players",
     "date": "2026-12-09T19:33:05+00:00"
-   },
-   {
-    "title": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
-    "date": "2026-12-09T19:31:35+00:00"
-   },
-   {
-    "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-    "date": "2026-12-09T19:30:39+00:00"
    },
    {
     "title": "Tax-loss selling is adding to the pain for these stocks. It could be a buying opportunity",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Rubio says Zelenskyy ‘ungrateful’ over claims Trump doesn’t want Ukraine to win",
+    "date": "2026-12-09T19:35:03+00:00"
+   },
+   {
+    "title": "My college coach gave me a chance. The Protect College Sports Act gives others that shot",
+    "date": "2026-12-09T19:34:30+00:00"
+   },
    {
     "title": "Jim Furyk receives Hall of Fame inductee news from his father during trick interview in emotional scene",
     "date": "2026-12-09T19:28:16+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Passing Protect College Sports Act comes down to a high-stakes showdown In the House, as the clock ticks",
     "date": "2026-12-09T19:06:22+00:00"
-   },
-   {
-    "title": "Virginia man who stabbed someone in the heart in custody after allegedly escaping mental health facility",
-    "date": "2026-12-09T19:04:58+00:00"
-   },
-   {
-    "title": "Georgia House whip invites Dem who withheld campaign filings as 'strategy' to face farmers on their own turf",
-    "date": "2026-12-09T19:00:15+00:00"
    }
   ]
  }
