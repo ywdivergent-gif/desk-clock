@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T19:25:01.259495+00:00",
+ "updated": "2026-12-09T19:30:00.795702+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
-    "date": "2026-12-09T19:24:43+00:00"
+    "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+    "date": "2026-12-09T19:29:48+00:00"
    },
    {
     "title": "Dow drops 400 points after Fed forecasts two more hikes next year: Live updates",
-    "date": "2026-12-09T19:23:24+00:00"
+    "date": "2026-12-09T19:29:26+00:00"
+   },
+   {
+    "title": "Fed hikes rates and signals two more coming in 2027. Watch Chairman Warsh live",
+    "date": "2026-12-09T19:29:15+00:00"
+   },
+   {
+    "title": "Tax-loss selling is adding to the pain for these stocks. It could be a buying opportunity",
+    "date": "2026-12-09T19:27:32+00:00"
    },
    {
     "title": "The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt",
@@ -141,17 +149,13 @@
    {
     "title": "Palo Alto CEO calls post-quantum cryptography shift a 'Y2K event' as AI strains cyber teams",
     "date": "2026-12-09T18:46:44+00:00"
-   },
-   {
-    "title": "Crypto stocks rally as Google report eases quantum computing fears, bitcoin reclaims $50,000",
-    "date": "2026-12-09T18:34:12+00:00"
-   },
-   {
-    "title": "Rivian releasing new hands-free, point-to-point driving system to better compete against Tesla",
-    "date": "2026-12-09T18:31:49+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "AI toys face Christmas crackdown after safety failures",
+    "date": "2026-12-09T19:24:34+00:00"
+   },
    {
     "title": "The Fed just threw a wrench in Trump's promise to lower costs for Americans",
     "date": "2026-12-09T19:22:07+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Cuban opposition secretly prepares for regime’s fall as Rubio turns attention to Havana",
     "date": "2026-12-09T18:57:15+00:00"
-   },
-   {
-    "title": "Pheasant hunter sent to the hospital after using shotgun to survive grizzly bear attack in Montana",
-    "date": "2026-12-09T18:46:54+00:00"
    }
   ]
  }
