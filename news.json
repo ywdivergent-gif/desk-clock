@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T19:00:45.056707+00:00",
+ "updated": "2026-12-10T19:05:44.853823+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "האב השכול הניף את תמונת בנו כשנתניהו דיבר על החטופים: \"760 ימי סבל הוא העביר אותנו\"",
+    "date": "2026-12-10T18:58:54+00:00"
+   },
    {
     "title": "אחרי שיושבע: איזנקוט יעבור להתגורר במלון בירושלים",
     "date": "2026-12-10T18:54:05+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "טרף, נלכד וברח שוב: מצוד ענק בהודו אחרי \"קומאר הטיגריס\", עם פילים ולוחמי קומנדו",
     "date": "2026-12-10T15:20:44+00:00"
-   },
-   {
-    "title": "טקס המשואות יוצא מידי רגב: זה השר שעשוי לקבל אותו",
-    "date": "2026-12-10T15:08:40+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Here's the inflation breakdown for November 2026 — in one chart",
+    "date": "2026-12-10T19:05:08+00:00"
+   },
+   {
+    "title": "Nvidia stock sinks below where it stood before Huang’s surprise comeback",
+    "date": "2026-12-10T19:00:41+00:00"
+   },
+   {
     "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
     "date": "2026-12-10T18:59:09+00:00"
    },
    {
     "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
     "date": "2026-12-10T18:57:19+00:00"
-   },
-   {
-    "title": "Nvidia stock sinks below where it stood before Huang’s surprise comeback",
-    "date": "2026-12-10T18:56:07+00:00"
    },
    {
     "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
@@ -145,10 +149,6 @@
    {
     "title": "Why Gen Z is choosing screen-free gifts this holiday season",
     "date": "2026-12-10T18:05:25+00:00"
-   },
-   {
-    "title": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
-    "date": "2026-12-10T17:43:33+00:00"
    }
   ],
   "fox": [
