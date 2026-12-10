@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:55:10.790563+00:00",
+ "updated": "2026-12-10T01:00:10.836246+00:00",
  "feeds": {
   "ynet": [
    {
@@ -13,6 +13,10 @@
    {
     "title": "יהדות התורה מתפרקת: ח\"כ אחד יצביע נגד הממשלה, אחר בסימן שאלה",
     "date": "2026-12-09T22:31:22+00:00"
+   },
+   {
+    "title": "\"גיליתי מהחדשות שהוא רצה לרצוח אותי\": האישה שבעלה התייעץ עם ה-AI מדברת",
+    "date": "2026-12-09T22:00:00+00:00"
    },
    {
     "title": "גורם בסביבת טראמפ: הנשיא ואיזנקוט ינסו להיפגש בהקדם",
@@ -45,10 +49,6 @@
    {
     "title": "נתניהו בסרטון בהפגנה בירושלים: \"אני נשאר\". סמוטריץ': נפיל את ממשלת הבגידה",
     "date": "2026-12-09T18:34:26+00:00"
-   },
-   {
-    "title": "כ-57 שעות עבודה בחודש: נחשפו נתוני העסקתה של שרה נתניהו כפסיכולוגית",
-    "date": "2026-12-09T18:12:53+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Violent crime and armed robberies don't stop tourists from flooding tropical hot spot",
+    "date": "2026-12-10T00:50:32+00:00"
+   },
+   {
     "title": "Illegal immigrant dubbed 'Sticky Bandit' charged in 22-jewelry robbery spree",
     "date": "2026-12-10T00:36:24+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Vince Neil’s private jet suffered ‘abnormal’ mechanical red flags months before fatal runway disaster",
     "date": "2026-12-09T23:21:56+00:00"
-   },
-   {
-    "title": "Colombian president survives suspected assassination attempt as drone strike kills one",
-    "date": "2026-12-09T23:21:04+00:00"
    }
   ]
  }
