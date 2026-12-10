@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T10:00:29.751766+00:00",
+ "updated": "2026-12-10T10:05:29.505211+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "השופטים בפרשת הבילד פורשים מהתיק - וזה ההסבר שלהם",
+    "date": "2026-12-10T09:57:49+00:00"
+   },
    {
     "title": "בנט יצביע נגד ממשלת איזנקוט: \"אפשר היה אחרת. זה לא השינוי שהבטחנו\"",
     "date": "2026-12-10T09:47:22+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "תכהן כסגנית של לפיד: התפקיד שקיבלה אשת המוסד ממפלגת ישר",
     "date": "2026-12-10T06:07:35+00:00"
-   },
-   {
-    "title": "החבר החדש שלי: הצ'אטבוט ואני",
-    "date": "2026-12-10T05:13:33+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,22 @@
   ],
   "fox": [
    {
+    "title": "HUGH HEWITT: JD Vance is fighting for young voters before AOC locks them down",
+    "date": "2026-12-10T10:00:50+00:00"
+   },
+   {
+    "title": "I escaped communism in East Germany. We can’t ignore the danger we face here in America",
+    "date": "2026-12-10T10:00:45+00:00"
+   },
+   {
+    "title": "Jacky Liang’s murder raises uncomfortable questions about public safety",
+    "date": "2026-12-10T10:00:40+00:00"
+   },
+   {
+    "title": "Rubio deputy teams up with Trump’s economic lieutenant in push to oust DEI from iconic American art museum",
+    "date": "2026-12-10T10:00:11+00:00"
+   },
+   {
     "title": "Missouri family turns 21-reindeer farm into booming Christmas rental business charging over $2,000 per event",
     "date": "2026-12-10T09:14:05+00:00"
    },
@@ -183,22 +199,6 @@
    {
     "title": "Trump honors heroic Israeli plumber who helped save 174 lives in touching Hanukkah celebration",
     "date": "2026-12-10T03:24:16+00:00"
-   },
-   {
-    "title": "Congressional Democrats approve term limits on committee leadership: 'Status quo is not working'",
-    "date": "2026-12-10T03:23:17+00:00"
-   },
-   {
-    "title": "Parents challenge Massachusetts school district over 'holiday-free' decoration rule in classrooms",
-    "date": "2026-12-10T02:54:44+00:00"
-   },
-   {
-    "title": "Deputies haul red-coated 'Bad Santa' from California chimney after pre-dawn burglary attempt goes sideways",
-    "date": "2026-12-10T02:48:47+00:00"
-   },
-   {
-    "title": "Josh Allen pushes back on criticism of Bills coach Joe Brady, shoulders blame: 'I haven't been myself'",
-    "date": "2026-12-10T02:42:50+00:00"
    }
   ]
  }
