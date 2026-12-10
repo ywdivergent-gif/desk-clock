@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:30:19.654397+00:00",
+ "updated": "2026-12-10T07:35:19.514785+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
+    "date": "2026-12-10T07:24:51+00:00"
+   },
+   {
     "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
     "date": "2026-12-10T07:18:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
     "date": "2026-12-10T03:25:23+00:00"
-   },
-   {
-    "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
-    "date": "2026-12-10T03:13:46+00:00"
    }
   ],
   "fox": [
