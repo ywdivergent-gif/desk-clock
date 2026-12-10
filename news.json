@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T15:20:29.859938+00:00",
+ "updated": "2026-12-10T15:25:29.743420+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "טרף, נלכד וברח שוב: מצוד ענק בהודו אחרי \"קומאר הטיגריס\", עם פילים ולוחמי קומנדו",
+    "date": "2026-12-10T15:20:44+00:00"
+   },
    {
     "title": "טקס המשואות יוצא מידי רגב: זה השר שעשוי לקבל אותו",
     "date": "2026-12-10T15:08:40+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ממשלה חדשה, משברים ישנים: המשימות הבוערות של השרים הנכנסים",
     "date": "2026-12-10T12:46:09+00:00"
-   },
-   {
-    "title": "מכתב נשיא האוניברסיטה העברית על מעצר הפעיל הפוליטי - והביקורת: \"יש ראיות?\"",
-    "date": "2026-12-10T12:43:27+00:00"
    }
   ],
   "ynetnews": [
@@ -115,6 +115,10 @@
     "date": "2026-12-10T15:14:18+00:00"
    },
    {
+    "title": "Mapping Nvidia's China problem: A visualization from the indictments",
+    "date": "2026-12-10T15:09:37+00:00"
+   },
+   {
     "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
     "date": "2026-12-10T15:06:50+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Why Gen Z is choosing screen-free gifts this holiday season",
     "date": "2026-12-10T14:31:54+00:00"
-   },
-   {
-    "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
-    "date": "2026-12-10T14:16:14+00:00"
    }
   ],
   "fox": [
