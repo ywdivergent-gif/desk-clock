@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T17:20:44.654265+00:00",
+ "updated": "2026-12-10T17:25:44.906504+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המסר של ישר לפרוש ושטארק: מי שלא יצביע בעד הממשלה - לא יהיה חלק ממנה",
+    "date": "2026-12-10T17:19:58+00:00"
+   },
    {
     "title": "נתניהו חרג מהנאום: \"אינני יודע כמה זמן בורא עולם ייתן לי על האדמה\"",
     "date": "2026-12-10T17:10:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "טראמפ: איזנקוט יהיה ראש ממשלה מצוין, יעשה עבודה נהדרת",
     "date": "2026-12-10T14:37:28+00:00"
-   },
-   {
-    "title": "ברקת לנתניהו: תתפטר ואז אפשר יהיה לעשות אחדות, קח אחריות",
-    "date": "2026-12-10T14:12:54+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
+    "date": "2026-12-10T17:25:08+00:00"
+   },
+   {
     "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
     "date": "2026-12-10T17:06:47+00:00"
    },
@@ -143,15 +147,19 @@
     "date": "2026-12-10T16:30:48+00:00"
    },
    {
-    "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
-    "date": "2026-12-10T16:30:19+00:00"
-   },
-   {
     "title": "Earn up to 100,000 points on holiday spending with these credit card welcome bonuses",
     "date": "2026-12-10T16:16:55+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Trump predicts AOC will ‘most likely’ become senator, says ‘I give her a lot of credit’",
+    "date": "2026-12-10T17:23:31+00:00"
+   },
+   {
+    "title": "NFL Hall of Famer Jared Allen takes his roping talents to the World Series in Las Vegas",
+    "date": "2026-12-10T17:19:20+00:00"
+   },
    {
     "title": "East Carolina fraternity suspended after hazing claim, 12 aggravated assault allegations",
     "date": "2026-12-10T17:04:58+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Alito warns deportation battles ‘could go on forever’ if challengers prevail",
     "date": "2026-12-10T16:22:39+00:00"
-   },
-   {
-    "title": "Huckabee presses Israel on settler violence but warns of distorted figures as Democrats ramp up scrutiny",
-    "date": "2026-12-10T16:20:41+00:00"
-   },
-   {
-    "title": "Former Pfizer headquarters evacuated for second time this year after basement fire",
-    "date": "2026-12-10T16:13:59+00:00"
    }
   ]
  }
