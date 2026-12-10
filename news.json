@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T03:55:10.209105+00:00",
+ "updated": "2026-12-10T04:00:10.787114+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"גיליתי מהחדשות שהוא רצה לרצוח אותי\": האישה שבעלה התייעץ עם ה-AI מדברת",
+    "date": "2026-12-10T03:53:09+00:00"
+   },
    {
     "title": "היום גשום וקר, מחר הפוגה - ובשבת חשש לשיטפונות בדרום | התחזית - והמכ\"ם",
     "date": "2026-12-10T03:49:49+00:00"
@@ -21,10 +25,6 @@
    {
     "title": "יהדות התורה מתפרקת: ח\"כ אחד יצביע נגד הממשלה, אחר בסימן שאלה",
     "date": "2026-12-09T22:31:22+00:00"
-   },
-   {
-    "title": "\"גיליתי מהחדשות שהוא רצה לרצוח אותי\": האישה שבעלה התייעץ עם ה-AI מדברת",
-    "date": "2026-12-09T22:00:00+00:00"
    },
    {
     "title": "גורם בסביבת טראמפ: הנשיא ואיזנקוט ינסו להיפגש בהקדם",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Browns QB Shedeur Sanders sets the record straight on approach to reunion game with ex-coach Kevin Stefanski",
+    "date": "2026-12-10T03:54:53+00:00"
+   },
+   {
     "title": "Jahmyr Gibbs' Week 14 status up in the air after head coach's comments: 'I don't know'",
     "date": "2026-12-10T03:42:42+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Former Obama aide admits country isn't ready for far-left president after AOC skips 2028 White House race",
     "date": "2026-12-10T02:08:39+00:00"
-   },
-   {
-    "title": "Rand Paul releases 1,000 pages of Fauci texts and feet picture after aide takes the Fifth on deleted emails",
-    "date": "2026-12-10T02:00:10+00:00"
    }
   ]
  }
