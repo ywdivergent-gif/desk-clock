@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:40:45.036968+00:00",
+ "updated": "2026-12-10T20:45:45.488434+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Defense act containing chip export controls fails to advance in House vote",
+    "date": "2026-12-10T20:42:26+00:00"
+   },
+   {
     "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
-    "date": "2026-12-10T20:39:41+00:00"
+    "date": "2026-12-10T20:42:05+00:00"
    },
    {
     "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
@@ -145,10 +149,6 @@
    {
     "title": "We're making two buys into Thursday's ugly tape — an AI name and a self-help story",
     "date": "2026-12-10T19:18:03+00:00"
-   },
-   {
-    "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-    "date": "2026-12-10T19:09:39+00:00"
    }
   ],
   "fox": [
