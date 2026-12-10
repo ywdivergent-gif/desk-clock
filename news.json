@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:50:53.524871+00:00",
+ "updated": "2026-12-10T23:55:53.507696+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Cramer's lightning round: Buy Nextpower",
+    "date": "2026-12-10T23:50:58+00:00"
+   },
+   {
     "title": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
     "date": "2026-12-10T23:43:37+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
     "date": "2026-12-10T20:59:16+00:00"
-   },
-   {
-    "title": "A rapid-fire update on all 32 stocks in our portfolio — including 8 to buy now",
-    "date": "2026-12-10T20:58:39+00:00"
    }
   ],
   "fox": [
