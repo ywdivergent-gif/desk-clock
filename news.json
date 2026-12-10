@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:10:30.789089+00:00",
+ "updated": "2026-12-10T14:15:29.837069+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-    "date": "2026-12-10T14:08:02+00:00"
+    "date": "2026-12-10T14:13:02+00:00"
    },
    {
     "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
@@ -139,19 +139,23 @@
     "date": "2026-12-10T12:55:37+00:00"
    },
    {
-    "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
-    "date": "2026-12-10T12:52:50+00:00"
-   },
-   {
     "title": "Harley-Davidson's electric motorcycle business LiveWire files for bankruptcy",
     "date": "2026-12-10T12:50:31+00:00"
    },
    {
     "title": "Bristol Myers strikes about $2 billion deal for Halia Therapeutics",
     "date": "2026-12-10T12:24:39+00:00"
+   },
+   {
+    "title": "'Assassin’s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+    "date": "2026-12-10T12:12:44+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "College basketball announcer randomly tells viewers he'd be easy to assassinate in wildly awkward moment",
+    "date": "2026-12-10T14:08:22+00:00"
+   },
    {
     "title": "High school football player scores touchdown, but what he did next on live TV has fans divided",
     "date": "2026-12-10T14:03:42+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Notre Dame's stained glass windows called 'disgraceful' by critics, 'beautiful' by fans",
     "date": "2026-12-10T13:27:49+00:00"
-   },
-   {
-    "title": "$1.15T Pentagon bill in jeopardy as House, Senate dig in",
-    "date": "2026-12-10T13:21:20+00:00"
    }
   ]
  }
