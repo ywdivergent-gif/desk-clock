@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:25:29.743420+00:00",
+ "updated": "2026-12-10T15:30:29.833397+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Dow drops 800 points as new inflation data pressures equities: Live updates",
-    "date": "2026-12-10T15:19:25+00:00"
+    "date": "2026-12-10T15:29:46+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Meloni heads to Trump’s home turf after months of bitter clashes between once-close allies",
+    "date": "2026-12-10T15:27:34+00:00"
+   },
+   {
     "title": "Baseball superagent Scott Boras says media rights are playing a big role in MLB's lockout",
     "date": "2026-12-10T15:13:40+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "High school football player scores touchdown, but what he did next on live TV has fans divided",
     "date": "2026-12-10T14:03:42+00:00"
-   },
-   {
-    "title": "SOUND OFF: Are you feeling the pinch at the grocery store?",
-    "date": "2026-12-10T14:01:55+00:00"
    }
   ]
  }
