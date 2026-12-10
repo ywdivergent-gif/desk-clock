@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:35:29.821592+00:00",
+ "updated": "2026-12-10T14:40:29.877154+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-    "date": "2026-12-10T14:34:22+00:00"
+    "title": "Bristol Myers strikes more than $1.8 billion Halia deal in blood disorder push",
+    "date": "2026-12-10T14:39:02+00:00"
    },
    {
     "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-    "date": "2026-12-10T14:16:48+00:00"
+    "date": "2026-12-10T14:38:40+00:00"
+   },
+   {
+    "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+    "date": "2026-12-10T14:34:22+00:00"
    },
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
@@ -145,13 +149,13 @@
    {
     "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
     "date": "2026-12-10T12:55:37+00:00"
-   },
-   {
-    "title": "Harley-Davidson's electric motorcycle business LiveWire files for bankruptcy",
-    "date": "2026-12-10T12:50:31+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Why your phone number is key to your financial security",
+    "date": "2026-12-10T14:35:16+00:00"
+   },
    {
     "title": "Paige Spiranac dumps out her final golf content of 2026 as she preps for holidays, Toe-vid & buy a court",
     "date": "2026-12-10T14:18:35+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Country music star Sturgill Simpson trading in his guitar for a script in new streaming series",
     "date": "2026-12-10T13:29:07+00:00"
-   },
-   {
-    "title": "Man stabbed in NYC subway weeks after Jacky Liang's attack",
-    "date": "2026-12-10T13:28:16+00:00"
    }
   ]
  }
