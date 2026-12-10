@@ -1,22 +1,30 @@
 {
- "updated": "2026-12-10T20:30:44.746388+00:00",
+ "updated": "2026-12-10T20:35:45.057676+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "58 בעד, 50 נגד: גדי איזנקוט הוא ראש הממשלה ה-15 של ישראל",
+    "date": "2026-12-10T20:34:42+00:00"
+   },
+   {
+    "title": "כיפה אדומה, כיפה חומה, כיפה שחורה",
+    "date": "2026-12-10T20:30:27+00:00"
+   },
+   {
+    "title": "צריך לתת לממשלה החדשה הזדמנות",
+    "date": "2026-12-10T20:29:57+00:00"
+   },
    {
     "title": "לא יהיה חשבון אישי תוך הכאה על חטא",
     "date": "2026-12-10T20:22:00+00:00"
    },
    {
-    "title": "כשתכאב להם הבטן הם יילכו לביבי",
+    "title": "כשתכאב להם הבטן, הם יילכו לביבי",
     "date": "2026-12-10T20:15:25+00:00"
    },
    {
     "title": "שרעבי הפתיע והצביע נגד הממשלה, גם אליסף פרץ: \"לא יכולתי להביט בעיני המשפחות השכולות\"",
     "date": "2026-12-10T20:14:11+00:00"
-   },
-   {
-    "title": "58 בעד, 50 נגד: גדי איזנקוט הוא ראש הממשלה ה-15 של ישראל",
-    "date": "2026-12-10T20:00:29+00:00"
    },
    {
     "title": "\"באתי לנשום\": החגיגות בתל אביב - עוד לפני ההשבעה",
@@ -41,14 +49,6 @@
    {
     "title": "ברקת לנתניהו: תתפטר ואז אפשר יהיה לעשות אחדות, קח אחריות",
     "date": "2026-12-10T17:43:14+00:00"
-   },
-   {
-    "title": "המסר של ישר לפרוש ושטארק: מי שלא יצביע בעד הממשלה - לא יהיה חלק ממנה",
-    "date": "2026-12-10T17:19:58+00:00"
-   },
-   {
-    "title": "נתניהו חרג מהנאום: \"אינני יודע כמה זמן בורא עולם ייתן לי על האדמה\"",
-    "date": "2026-12-10T17:10:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
+    "date": "2026-12-10T20:34:31+00:00"
+   },
+   {
     "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
     "date": "2026-12-10T20:22:29+00:00"
    },
@@ -123,6 +127,10 @@
     "date": "2026-12-10T19:51:51+00:00"
    },
    {
+    "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+    "date": "2026-12-10T19:47:19+00:00"
+   },
+   {
     "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
     "date": "2026-12-10T19:45:39+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Here's the inflation breakdown for November 2026 — in one chart",
     "date": "2026-12-10T19:05:08+00:00"
-   },
-   {
-    "title": "Hackers are getting bolder. I'm buying more of this cybersecurity stock",
-    "date": "2026-12-10T19:01:16+00:00"
-   },
-   {
-    "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
-    "date": "2026-12-10T18:59:09+00:00"
    }
   ],
   "fox": [
