@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:40:29.588545+00:00",
+ "updated": "2026-12-10T13:45:29.757724+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
-    "date": "2026-12-10T13:34:15+00:00"
+    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+    "date": "2026-12-10T13:42:08+00:00"
    },
    {
-    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-    "date": "2026-12-10T13:33:54+00:00"
+    "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
+    "date": "2026-12-10T13:34:15+00:00"
    },
    {
     "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Outgoing GOP senator calls his vote to convict Trump after House impeachment the 'best vote' of his life",
+    "date": "2026-12-10T13:41:35+00:00"
+   },
+   {
+    "title": "Hillary Clinton predicts AOC's Senate race will be 'more contested' despite rush of Dem support behind her",
+    "date": "2026-12-10T13:40:20+00:00"
+   },
+   {
+    "title": "AEW star MJF explains why Revolution pay-per-view in April is far from a 'spiteful' move",
+    "date": "2026-12-10T13:40:17+00:00"
+   },
+   {
     "title": "WWE star Tiffany Stratton's boyfriend shows off risqué tattoo",
     "date": "2026-12-10T13:35:26+00:00"
    },
@@ -161,7 +173,7 @@
     "date": "2026-12-10T13:29:07+00:00"
    },
    {
-    "title": "Man stabbed in NYC subway weeks after Jacky Liang's killing",
+    "title": "Man stabbed in NYC subway weeks after Jacky Liang's attack",
     "date": "2026-12-10T13:28:16+00:00"
    },
    {
@@ -187,18 +199,6 @@
    {
     "title": "Democrat who endorsed El-Sayed's opponent cheered at White House Hanukkah event",
     "date": "2026-12-10T12:49:19+00:00"
-   },
-   {
-    "title": "Vance warns about losing young Americans to socialism and more top headlines",
-    "date": "2026-12-10T12:36:21+00:00"
-   },
-   {
-    "title": "Boomer Esiason sees chance Troy Aikman and Joe Buck stick together in ESPN booth as likely split looms",
-    "date": "2026-12-10T12:17:14+00:00"
-   },
-   {
-    "title": "NFL legends Tiki and Ronde Barber honor military grandfather by giving vehicles to Army and Navy families",
-    "date": "2026-12-10T12:06:51+00:00"
    }
   ]
  }
