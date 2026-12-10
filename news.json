@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T16:10:44.619142+00:00",
+ "updated": "2026-12-10T16:15:44.539895+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "איזנקוט מבקש את אמון הכנסת: \"נחוצה הנהגה שתחתום את פרק 7 באוקטובר\"",
+    "title": "איזנקוט נחנק כשהזכיר את בנו: \"נחוצה הנהגה שתחתום את פרק 7 באוקטובר\"",
     "date": "2026-12-10T15:48:10+00:00"
    },
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Inside Wealth: Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
+    "date": "2026-12-10T16:11:31+00:00"
+   },
+   {
+    "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+    "date": "2026-12-10T16:11:12+00:00"
+   },
+   {
+    "title": "Mangione's state murder case may proceed despite federal plea, judge rules",
+    "date": "2026-12-10T16:08:44+00:00"
+   },
+   {
     "title": "Market volatility is surging, and rates are rising. This stock on Josh Brown's list benefits from both",
     "date": "2026-12-10T16:05:50+00:00"
    },
@@ -113,6 +125,10 @@
    {
     "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
     "date": "2026-12-10T15:52:37+00:00"
+   },
+   {
+    "title": "Affordability stress doesn’t stay at home. Employers need to do more about it, CFP's CEO says",
+    "date": "2026-12-10T15:46:35+00:00"
    },
    {
     "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
@@ -133,25 +149,13 @@
    {
     "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
     "date": "2026-12-10T15:14:18+00:00"
-   },
-   {
-    "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
-    "date": "2026-12-10T15:06:50+00:00"
-   },
-   {
-    "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated",
-    "date": "2026-12-10T15:05:59+00:00"
-   },
-   {
-    "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
-    "date": "2026-12-10T15:00:01+00:00"
-   },
-   {
-    "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
-    "date": "2026-12-10T14:47:26+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash for Vikings vs Patriots on Thursday Night Footb",
+    "date": "2026-12-10T16:13:26+00:00"
+   },
    {
     "title": "Bassmaster Kayak Series director weighs forward-facing sonar restrictions amid equipment 'arms race'",
     "date": "2026-12-10T16:00:20+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Patriots' playoff hopes hinge on a backup QB facing one of football's nastiest defenses",
     "date": "2026-12-10T15:05:58+00:00"
-   },
-   {
-    "title": "This $50 Quince cashmere sweater is the MVP of holiday gifting",
-    "date": "2026-12-10T15:04:30+00:00"
    }
   ]
  }
