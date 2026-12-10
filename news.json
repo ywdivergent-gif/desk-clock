@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:10:10.930991+00:00",
+ "updated": "2026-12-10T02:15:10.756779+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nasdaq futures tumble 1.7% after Fed's hawkish rate outlook: Live updates",
-    "date": "2026-12-10T02:08:04+00:00"
+    "date": "2026-12-10T02:12:00+00:00"
    },
    {
     "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud",
@@ -113,6 +113,10 @@
    {
     "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
     "date": "2026-12-10T00:25:35+00:00"
+   },
+   {
+    "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+    "date": "2026-12-10T00:23:10+00:00"
    },
    {
     "title": "Senate stumbles on funding proposal, as shutdown looms",
@@ -145,13 +149,13 @@
    {
     "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
     "date": "2026-12-09T23:12:12+00:00"
-   },
-   {
-    "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
-    "date": "2026-12-09T22:59:12+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Former Obama aide admits country isn't ready for far-left president after AOC skips 2028 White House race",
+    "date": "2026-12-10T02:08:39+00:00"
+   },
    {
     "title": "Rand Paul releases 1,000 pages of Fauci texts and feet pic after aide takes the Fifth on deleted emails",
     "date": "2026-12-10T02:00:10+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Jessica Biel makes blunt confession about early sex life with Justin Timberlake: 'I'm not kidding'",
     "date": "2026-12-10T00:00:30+00:00"
-   },
-   {
-    "title": "Mamdani Tax the Rich rallygoers speak out on Jacky Liang's fatal NYC subway beating",
-    "date": "2026-12-10T00:00:00+00:00"
    }
   ]
  }
