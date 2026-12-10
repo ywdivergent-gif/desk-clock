@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:40:19.565240+00:00",
+ "updated": "2026-12-10T05:45:19.749121+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+    "date": "2026-12-10T05:41:52+00:00"
+   },
+   {
     "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates",
     "date": "2026-12-10T05:36:12+00:00"
    },
@@ -141,10 +145,6 @@
    {
     "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud",
     "date": "2026-12-10T01:26:18+00:00"
-   },
-   {
-    "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-    "date": "2026-12-10T00:25:35+00:00"
    },
    {
     "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
