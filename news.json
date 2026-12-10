@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:50:44.924741+00:00",
+ "updated": "2026-12-10T16:55:44.481251+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Dow drops 1,100 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
-    "date": "2026-12-10T16:50:30+00:00"
+    "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+    "date": "2026-12-10T16:52:13+00:00"
+   },
+   {
+    "title": "Dow drops 1,200 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
+    "date": "2026-12-10T16:50:38+00:00"
+   },
+   {
+    "title": "Here's the inflation breakdown for November 2026 — in one chart",
+    "date": "2026-12-10T16:46:10+00:00"
    },
    {
     "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
@@ -141,17 +149,13 @@
    {
     "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
     "date": "2026-12-10T15:52:37+00:00"
-   },
-   {
-    "title": "Affordability stress doesn’t stay at home. Employers need to do more about it, CFP's CEO says",
-    "date": "2026-12-10T15:46:35+00:00"
-   },
-   {
-    "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-    "date": "2026-12-10T15:41:20+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Saints face backlash for working out quarterback years after child pornography charges were dropped",
+    "date": "2026-12-10T16:52:21+00:00"
+   },
    {
     "title": "Olympic champions Donna de Varona and Nancy Hogshead urge House to reject college sports bill",
     "date": "2026-12-10T16:48:37+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Reporter's Notebook: Congress' shutdown nightmare before Christmas now hinges on Senate vote",
     "date": "2026-12-10T15:44:31+00:00"
-   },
-   {
-    "title": "Major League Baseball, MLBPA scheduled to meet on Thursday with lockout now one week old",
-    "date": "2026-12-10T15:43:47+00:00"
    }
   ]
  }
