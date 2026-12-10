@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T14:40:29.877154+00:00",
+ "updated": "2026-12-10T14:45:29.854762+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "התיק נסגר, ונפתח מחדש: מאמן הרכיבה נאשם במעשה מגונה בנערה שהדריך",
+    "date": "2026-12-10T14:41:24+00:00"
+   },
+   {
+    "title": "טראמפ: איזנקוט יהיה ראש ממשלה מצוין, יעשה עבודה נהדרת",
+    "date": "2026-12-10T14:37:28+00:00"
+   },
    {
     "title": "ברקת לנתניהו: תתפטר ואז אפשר יהיה לעשות אחדות, קח אחריות",
     "date": "2026-12-10T14:12:54+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "כפתו, הכו ונטשו ביער: 6 בני משפחה נאשמים בחטיפת מטפלת סיעודית",
     "date": "2026-12-10T11:53:04+00:00"
-   },
-   {
-    "title": "כוחה של האלטרנטיבה הרעה",
-    "date": "2026-12-10T11:52:51+00:00"
-   },
-   {
-    "title": "\"פרויקט סודי\" ומדענים בכירים שנהרגו: פרטים חדשים על הפיצוץ במרכז הגרעין הרוסי",
-    "date": "2026-12-10T11:37:52+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "China is 'beginning to erode' a 'decisive advantage' of the US military, experts say",
+    "date": "2026-12-10T14:43:14+00:00"
+   },
+   {
+    "title": "Obama Foundation workers win union recognition after outcry over benefits, workloads",
+    "date": "2026-12-10T14:43:07+00:00"
+   },
+   {
     "title": "Why your phone number is key to your financial security",
     "date": "2026-12-10T14:35:16+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "AEW star MJF explains why Revolution pay-per-view in April is far from a 'spiteful' move",
     "date": "2026-12-10T13:40:17+00:00"
-   },
-   {
-    "title": "WWE star Tiffany Stratton's boyfriend shows off risqué tattoo",
-    "date": "2026-12-10T13:35:26+00:00"
-   },
-   {
-    "title": "Country music star Sturgill Simpson trading in his guitar for a script in new streaming series",
-    "date": "2026-12-10T13:29:07+00:00"
    }
   ]
  }
