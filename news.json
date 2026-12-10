@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:45:44.383048+00:00",
+ "updated": "2026-12-10T19:50:44.553757+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Dual U.S.-Ecuadorian citizen charged with training Chinese military pilots",
+    "date": "2026-12-10T19:48:24+00:00"
+   },
+   {
     "title": "AI robot brain can handle more than 40 household tasks",
     "date": "2026-12-10T19:15:13+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Carly Simon shares the early Parkinson’s symptom she first noticed",
     "date": "2026-12-10T18:27:27+00:00"
-   },
-   {
-    "title": "Trump Education Dept pulls federal backing from American Bar Association accreditor",
-    "date": "2026-12-10T18:26:16+00:00"
    }
   ]
  }
