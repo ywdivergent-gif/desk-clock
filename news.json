@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T06:30:19.674511+00:00",
+ "updated": "2026-12-10T06:35:19.868574+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נשלל החשד לחדירה בגבול סוריה, הוסרה הכוננות המוגברת ביישובים",
+    "date": "2026-12-10T06:29:19+00:00"
+   },
    {
     "title": "יישור קו עם וושינגטון: השינויים המדיניים שמתכננת ממשלת איזנקוט",
     "date": "2026-12-10T06:07:46+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"תחושת בגידה\", \"נאלץ להתפשר\": הסיקור בעולם לדיל של איזנקוט עם החרדים",
     "date": "2026-12-10T04:47:51+00:00"
-   },
-   {
-    "title": "\"גיליתי מהחדשות שהוא רצה לרצוח אותי\": האישה שבעלה התייעץ עם ה-AI מדברת",
-    "date": "2026-12-10T03:53:09+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump to be named honorary FBI special agent at Quantico graduation ceremony",
+    "date": "2026-12-10T06:31:41+00:00"
+   },
+   {
     "title": "Pritzker renews call for Pete Hegseth to resign amid plan to cut Ukraine aid during shutdown: 'Negligence'",
     "date": "2026-12-10T06:10:39+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Missing socialite’s  ‘very stressed' husband went to ER as lake town hunts for her, friends and neighbors say",
     "date": "2026-12-10T02:31:48+00:00"
-   },
-   {
-    "title": "Spain’s right-wing party vows to end new citizenship law after over 600,000 applications are approved",
-    "date": "2026-12-10T02:27:27+00:00"
    }
   ]
  }
