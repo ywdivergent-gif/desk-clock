@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:20:44.915658+00:00",
+ "updated": "2026-12-10T16:25:44.964889+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
+    "date": "2026-12-10T16:23:00+00:00"
+   },
+   {
     "title": "The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt",
     "date": "2026-12-10T16:16:49+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Mapping Nvidia's China problem: A visualization from the indictments",
     "date": "2026-12-10T15:37:31+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
-    "date": "2026-12-10T15:16:59+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Alito warns deportation battles ‘could go on forever’ if challengers prevail",
+    "date": "2026-12-10T16:22:39+00:00"
+   },
+   {
+    "title": "Huckabee presses Israel on settler violence but warns of distorted figures as Democrats ramp up scrutiny",
+    "date": "2026-12-10T16:20:41+00:00"
+   },
    {
     "title": "Former Pfizer headquarters evacuated for second time this year after basement fire",
     "date": "2026-12-10T16:13:59+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Michael Douglas admits Kirk Douglas 'was a terrible flirt' with wife Catherine Zeta-Jones",
     "date": "2026-12-10T15:30:09+00:00"
-   },
-   {
-    "title": "Meloni heads to Trump’s home turf after months of bitter clashes between once-close allies",
-    "date": "2026-12-10T15:27:34+00:00"
-   },
-   {
-    "title": "Baseball superagent Scott Boras says media rights are playing a big role in MLB's lockout",
-    "date": "2026-12-10T15:13:40+00:00"
    }
   ]
  }
