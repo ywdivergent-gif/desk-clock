@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T08:50:20.034868+00:00",
+ "updated": "2026-12-10T08:55:19.488636+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "California parents fight hospital over its push for brain death testing for 18-month-old son",
+    "date": "2026-12-10T08:51:58+00:00"
+   },
+   {
     "title": "Trump to be named honorary FBI special agent at Quantico graduation ceremony",
     "date": "2026-12-10T06:31:41+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Dem congressional hopeful backed land giveaway to nonprofit she helped oversee, records show",
     "date": "2026-12-10T02:41:04+00:00"
-   },
-   {
-    "title": "Missing socialite’s  ‘very stressed' husband went to ER as lake town hunts for her, friends and neighbors say",
-    "date": "2026-12-10T02:31:48+00:00"
    }
   ]
  }
