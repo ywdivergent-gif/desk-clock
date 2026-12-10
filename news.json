@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:00:31.793498+00:00",
+ "updated": "2026-12-10T14:05:29.735547+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-    "date": "2026-12-10T14:00:05+00:00"
+    "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+    "date": "2026-12-10T14:05:17+00:00"
    },
    {
-    "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-    "date": "2026-12-10T13:54:23+00:00"
+    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+    "date": "2026-12-10T14:00:05+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "SOUND OFF: Are you feeling the pinch at the grocery store?",
+    "date": "2026-12-10T14:01:55+00:00"
+   },
+   {
+    "title": "Jackie Kennedy didn’t mince words about Frank Sinatra in unearthed interview: Not 'a very savoury character’",
+    "date": "2026-12-10T14:00:50+00:00"
+   },
+   {
     "title": "Fox News ‘Antisemitism Exposed’ Newsletter: Jews fight for right to pray at home",
     "date": "2026-12-10T13:49:10+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Former college wrestler takes the stand and claims self-defense in fatal shooting of gymnast girlfriend",
     "date": "2026-12-10T13:00:18+00:00"
-   },
-   {
-    "title": "'Exceptionally rare' artifact found at Jerusalem complex where Jesus observed Hanukkah",
-    "date": "2026-12-10T13:00:17+00:00"
-   },
-   {
-    "title": "Ex-NFL star fires back at Giants linebacker as feud escalates: 'His play should do the talking'",
-    "date": "2026-12-10T12:57:42+00:00"
    }
   ]
  }
