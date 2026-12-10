@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:35:10.655462+00:00",
+ "updated": "2026-12-10T03:40:11.204027+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Trump honors heroic Israeli plumber who helped save 174 lives in touching Hanukkah celebration",
+    "date": "2026-12-10T03:24:16+00:00"
+   },
+   {
+    "title": "Congressional Democrats approve term limits on committee leadership: 'Status quo is not working'",
+    "date": "2026-12-10T03:23:17+00:00"
+   },
+   {
     "title": "Parents challenge Massachusetts school district over 'holiday-free' decoration rule in classrooms",
     "date": "2026-12-10T02:54:44+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Raptors’ Kawhi Leonard headed to G League as he works back from injury",
     "date": "2026-12-10T01:48:36+00:00"
-   },
-   {
-    "title": "Bucs QB Baker Mayfield shares emotional tribute after 15-year-old quarterback Tyler Harrison dies of cancer",
-    "date": "2026-12-10T01:21:40+00:00"
-   },
-   {
-    "title": "Closed-door hearing in Ilhan Omar case could decide what documents are revealed to public amid investigation",
-    "date": "2026-12-10T01:16:52+00:00"
    }
   ]
  }
