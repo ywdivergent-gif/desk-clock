@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:10:44.950799+00:00",
+ "updated": "2026-12-10T20:15:44.275412+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Earn up to 100,000 points on holiday spending with these 4 credit card welcome bonuses",
+    "date": "2026-12-10T20:12:21+00:00"
+   },
+   {
     "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
     "date": "2026-12-10T20:10:07+00:00"
    },
@@ -117,6 +121,10 @@
    {
     "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
     "date": "2026-12-10T19:35:59+00:00"
+   },
+   {
+    "title": "We're making two buys into Thursday's ugly tape — an AI name and a self-help story",
+    "date": "2026-12-10T19:18:03+00:00"
    },
    {
     "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
@@ -141,17 +149,17 @@
    {
     "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
     "date": "2026-12-10T18:22:39+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Caterpillar, Ciena, Strategy, Broadcom & more",
-    "date": "2026-12-10T18:18:02+00:00"
-   },
-   {
-    "title": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans",
-    "date": "2026-12-10T18:15:30+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Best Sportsbook Promos for Vikings-Patriots on Thursday Night Football: Claim $2000+ in Bonuses Ahead of Kicko",
+    "date": "2026-12-10T20:10:28+00:00"
+   },
+   {
+    "title": "Troy Aikman opens up about impending separation from ESPN: 'Excited about whatever the future might be'",
+    "date": "2026-12-10T20:09:53+00:00"
+   },
    {
     "title": "Stephen A Smith tries guilt-tripping Grizzlies fans into attending games by noting Black history in Memphis",
     "date": "2026-12-10T20:08:14+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Trump signs violent crime order, calls for federal task force in 25 cities",
     "date": "2026-12-10T19:03:37+00:00"
-   },
-   {
-    "title": "Fyre Festival comeback planned for next year in Fiji, decade after failed event led to fraud conviction",
-    "date": "2026-12-10T19:00:27+00:00"
-   },
-   {
-    "title": "Model in a Bears suite sparks Caleb Williams dating rumors, HOA president romance scam & pickleball divorce",
-    "date": "2026-12-10T18:55:40+00:00"
    }
   ]
  }
