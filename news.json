@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:30:10.249095+00:00",
+ "updated": "2026-12-10T02:35:10.949043+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Spain’s right-wing party vows to end new citizenship law, after over 600,000 applications approved",
+    "date": "2026-12-10T02:27:27+00:00"
+   },
+   {
     "title": "Jake Dickert informs Wake Forest players about Michigan talks, while DeBoer called his own speculation ‘noise’",
     "date": "2026-12-10T02:14:25+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Travis Kelce getting serious look as Troy Aikman's ESPN replacement if he retires from Chiefs: report",
     "date": "2026-12-10T00:24:29+00:00"
-   },
-   {
-    "title": "Aaron Rodgers' rumored ex 'Blu of Earth' tied the knot with his ex-girlfriend Danica Patrick in attendance",
-    "date": "2026-12-10T00:21:32+00:00"
    }
   ]
  }
