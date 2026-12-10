@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:40:44.353187+00:00",
+ "updated": "2026-12-10T15:45:44.732629+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,19 @@
   "cnbc": [
    {
     "title": "Dow drops 1,000 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
-    "date": "2026-12-10T15:39:22+00:00"
+    "date": "2026-12-10T15:42:41+00:00"
+   },
+   {
+    "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+    "date": "2026-12-10T15:41:20+00:00"
+   },
+   {
+    "title": "Our top and bottom stocks over what has been a stunningly wild month in the market",
+    "date": "2026-12-10T15:41:15+00:00"
+   },
+   {
+    "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+    "date": "2026-12-10T15:37:38+00:00"
    },
    {
     "title": "Mapping Nvidia's China problem: A visualization from the indictments",
@@ -137,21 +149,13 @@
    {
     "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
     "date": "2026-12-10T14:47:26+00:00"
-   },
-   {
-    "title": "Bristol Myers strikes more than $1.8 billion Halia deal in blood disorder push",
-    "date": "2026-12-10T14:39:02+00:00"
-   },
-   {
-    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-    "date": "2026-12-10T14:38:40+00:00"
-   },
-   {
-    "title": "Why Gen Z is choosing screen-free gifts this holiday season",
-    "date": "2026-12-10T14:31:54+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "6 fun holiday gifts that might finally get kids to put down their screens",
+    "date": "2026-12-10T15:39:49+00:00"
+   },
    {
     "title": "NBA reportedly close to approving long-awaited Las Vegas expansion plans amid gambling scandals",
     "date": "2026-12-10T15:34:01+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Obama Foundation workers win union recognition after outcry over benefits, workloads",
     "date": "2026-12-10T14:43:07+00:00"
-   },
-   {
-    "title": "Why your phone number is key to your financial security",
-    "date": "2026-12-10T14:35:16+00:00"
    }
   ]
  }
