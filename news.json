@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10T18:20:44.341508+00:00",
+ "updated": "2026-12-10T18:25:46.068128+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "איזנקוט מתכנן לכנס ישיבת ממשלה ראשונה, בבית הנשיא נערכים לתמונה",
+    "title": "אחרי ההשבעה: איזנקוט מתכנן לדבר עם טראמפ - ולכנס את השרים",
     "date": "2026-12-10T17:45:52+00:00"
    },
    {
@@ -103,12 +103,28 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+    "date": "2026-12-10T18:25:01+00:00"
+   },
+   {
+    "title": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
+    "date": "2026-12-10T18:22:55+00:00"
+   },
+   {
+    "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
+    "date": "2026-12-10T18:22:39+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Thursday: Caterpillar, Ciena, Strategy, Broadcom & more",
     "date": "2026-12-10T18:18:02+00:00"
    },
    {
     "title": "Dow drops 1,300 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
     "date": "2026-12-10T18:11:35+00:00"
+   },
+   {
+    "title": "My biggest investing mistake of 2026 — and what I learned from it",
+    "date": "2026-12-10T18:07:20+00:00"
    },
    {
     "title": "Why Gen Z is choosing screen-free gifts this holiday season",
@@ -127,31 +143,19 @@
     "date": "2026-12-10T17:31:32+00:00"
    },
    {
-    "title": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
-    "date": "2026-12-10T17:25:08+00:00"
-   },
-   {
     "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
     "date": "2026-12-10T17:06:47+00:00"
    },
    {
     "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
     "date": "2026-12-10T17:01:28+00:00"
-   },
-   {
-    "title": "Anthropic gets two more Wall Street endorsements: ‘Multi-year upside’",
-    "date": "2026-12-10T17:00:54+00:00"
-   },
-   {
-    "title": "Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
-    "date": "2026-12-10T16:59:42+00:00"
-   },
-   {
-    "title": "Congress tries to squeeze chip export controls through year-end logjam",
-    "date": "2026-12-10T16:53:07+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Pittsburgh dealership owner says ex-Steelers QB Aaron Rodgers ditched loaner at airport following team fallout",
+    "date": "2026-12-10T18:19:08+00:00"
+   },
    {
     "title": "Legendary Eagles coach dead at 83: 'One of the finest human beings'",
     "date": "2026-12-10T18:12:14+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "East Carolina fraternity suspended after hazing claim, 12 aggravated assault allegations",
     "date": "2026-12-10T17:04:58+00:00"
-   },
-   {
-    "title": "New York judge denies Luigi Mangione's double jeopardy motion, clearing way for state murder trial",
-    "date": "2026-12-10T17:01:17+00:00"
    }
   ]
  }
