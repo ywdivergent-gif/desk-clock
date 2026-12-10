@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:00:10.704874+00:00",
+ "updated": "2026-12-10T00:05:10.256341+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Senate Dems block government funding package just days before shutdown deadline",
+    "date": "2026-12-09T23:57:16+00:00"
+   },
+   {
     "title": "Todd Blanche offers federal law enforcement surge for NYC subways as Mamdani rejects National Guard",
     "date": "2026-12-09T23:44:08+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump administration launches probe into foreign-owned meatpacking 'cartel'",
     "date": "2026-12-09T22:44:24+00:00"
-   },
-   {
-    "title": "Los Angeles top prosecutor taps prison and police abolitionist to lead public safety agenda",
-    "date": "2026-12-09T22:30:41+00:00"
    }
   ]
  }
