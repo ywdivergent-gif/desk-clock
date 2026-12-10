@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:25:30.742802+00:00",
+ "updated": "2026-12-10T13:30:29.617033+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
+    "date": "2026-12-10T13:28:56+00:00"
+   },
+   {
+    "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
+    "date": "2026-12-10T13:26:08+00:00"
+   },
+   {
     "title": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
-    "date": "2026-12-10T13:24:31+00:00"
+    "date": "2026-12-10T13:25:18+00:00"
    },
    {
     "title": "Stocks making the biggest moves premarket: Broadcom, Adobe, Target & more",
@@ -131,10 +139,6 @@
     "date": "2026-12-10T12:50:31+00:00"
    },
    {
-    "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
-    "date": "2026-12-10T12:35:02+00:00"
-   },
-   {
     "title": "Bristol Myers strikes about $2 billion deal for Halia Therapeutics",
     "date": "2026-12-10T12:24:39+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "'Assassin’s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
     "date": "2026-12-10T12:12:44+00:00"
-   },
-   {
-    "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-    "date": "2026-12-10T12:02:22+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Notre Dame's stained glass windows called 'disgraceful' by critics, 'beautiful' by fans",
+    "date": "2026-12-10T13:27:49+00:00"
+   },
    {
     "title": "$1.15T Pentagon bill in jeopardy as House, Senate dig in",
     "date": "2026-12-10T13:21:20+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "'Chris Harrison's: The Vow' star Jace Cates says romance was 'God's plan' as he makes final choice",
     "date": "2026-12-10T12:00:20+00:00"
-   },
-   {
-    "title": "Chuck Schumer is retiring. Democrats are already auditioning for AOC",
-    "date": "2026-12-10T12:00:13+00:00"
    }
   ]
  }
