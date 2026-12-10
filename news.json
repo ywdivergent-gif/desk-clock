@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:25:44.906504+00:00",
+ "updated": "2026-12-10T17:30:44.645779+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Fox News AI Newsletter: Quantum threat rising",
+    "date": "2026-12-10T17:25:37+00:00"
+   },
+   {
     "title": "Trump predicts AOC will ‘most likely’ become senator, says ‘I give her a lot of credit’",
     "date": "2026-12-10T17:23:31+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Jason Kelce moved to tears in telling a Disney audience the story of Jesus Christ and Kelce family Christmases",
     "date": "2026-12-10T16:29:04+00:00"
-   },
-   {
-    "title": "Alito warns deportation battles ‘could go on forever’ if challengers prevail",
-    "date": "2026-12-10T16:22:39+00:00"
    }
   ]
  }
