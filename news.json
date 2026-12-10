@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T18:55:44.887710+00:00",
+ "updated": "2026-12-10T19:00:45.056707+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אחרי שיושבע: איזנקוט יעבור להתגורר במלון בירושלים",
+    "date": "2026-12-10T18:54:05+00:00"
+   },
    {
     "title": "נקבעה פגישת חפיפה בין איזנקוט לנתניהו, לא צפוי טקס חילופים",
     "date": "2026-12-10T18:25:39+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "טקס המשואות יוצא מידי רגב: זה השר שעשוי לקבל אותו",
     "date": "2026-12-10T15:08:40+00:00"
-   },
-   {
-    "title": "דירת הזוג נשרפה כליל: \"לקח 47 שנים לקנות אותה - עכשיו אין לנו כלום\"",
-    "date": "2026-12-10T15:04:43+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
-    "date": "2026-12-10T18:51:50+00:00"
+    "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
+    "date": "2026-12-10T18:59:09+00:00"
    },
    {
-    "title": "Nvidia CEO Jensen Huang apologizes for affair, security risks in latest congressional appearance",
-    "date": "2026-12-10T18:47:10+00:00"
+    "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
+    "date": "2026-12-10T18:57:19+00:00"
+   },
+   {
+    "title": "Nvidia stock sinks below where it stood before Huang’s surprise comeback",
+    "date": "2026-12-10T18:56:07+00:00"
+   },
+   {
+    "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+    "date": "2026-12-10T18:48:36+00:00"
    },
    {
     "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
@@ -141,17 +149,17 @@
    {
     "title": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
     "date": "2026-12-10T17:43:33+00:00"
-   },
-   {
-    "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
-    "date": "2026-12-10T17:39:54+00:00"
-   },
-   {
-    "title": "Nvidia’s China problem: A map through the indictments",
-    "date": "2026-12-10T17:31:32+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Model in a Bears suite sparks Caleb Williams dating rumors, HOA president romance scam & pickleball divorce",
+    "date": "2026-12-10T18:55:40+00:00"
+   },
+   {
+    "title": "Jake Dickert is swimming in dangerous Kiffin waters & has the internet ID'd Caleb Williams' model girlfriend?",
+    "date": "2026-12-10T18:54:46+00:00"
+   },
    {
     "title": "NY magazine's 'racial hierarchy' rhetoric draws backlash in wake of fatal NYC subway beating",
     "date": "2026-12-10T18:52:54+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Frantic search underway after tiger that killed two people escapes from zoo",
     "date": "2026-12-10T17:51:41+00:00"
-   },
-   {
-    "title": "Biden won more votes than any US president — but gets rejected by library picked to host his legacy",
-    "date": "2026-12-10T17:48:00+00:00"
-   },
-   {
-    "title": "Indiana is about to be even more frustrated that it has to hit the road and play a tough game in Provo",
-    "date": "2026-12-10T17:45:57+00:00"
    }
   ]
  }
