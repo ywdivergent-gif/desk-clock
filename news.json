@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:00:29.909756+00:00",
+ "updated": "2026-12-10T12:05:29.641847+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+    "date": "2026-12-10T12:02:22+00:00"
+   },
+   {
+    "title": "Target shares have been stellar this year. Goldman Sachs says it's time to sell",
+    "date": "2026-12-10T12:01:53+00:00"
+   },
+   {
+    "title": "Harley-Davidson's electric motorcycle business LiveWire files for bankruptcy",
+    "date": "2026-12-10T11:58:20+00:00"
+   },
+   {
     "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
     "date": "2026-12-10T11:48:45+00:00"
    },
@@ -137,21 +149,29 @@
    {
     "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
     "date": "2026-12-10T07:24:51+00:00"
-   },
-   {
-    "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
-    "date": "2026-12-10T07:18:01+00:00"
-   },
-   {
-    "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
-    "date": "2026-12-10T06:34:35+00:00"
-   },
-   {
-    "title": "TSMC’s November sales jump as AI chip demand stays strong",
-    "date": "2026-12-10T05:56:26+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Bill Gates pushes back on Musk's taxpayer money claims — but won't answer one question: 'Not today'",
+    "date": "2026-12-10T12:00:57+00:00"
+   },
+   {
+    "title": "MICHAEL RUIZ: As Bryan Kohberger seeks judge's removal, another court releases photos from Pennsylvania arrest",
+    "date": "2026-12-10T12:00:36+00:00"
+   },
+   {
+    "title": "'Chris Harrison's: The Vow' star Jace Cates says romance was 'God's plan' as he makes final choice",
+    "date": "2026-12-10T12:00:20+00:00"
+   },
+   {
+    "title": "Chuck Schumer is retiring. Democrats are already auditioning for AOC",
+    "date": "2026-12-10T12:00:13+00:00"
+   },
+   {
+    "title": "Disabling back pain suffered by one group more than others — and everyday mistakes worsen it",
+    "date": "2026-12-10T12:00:12+00:00"
+   },
    {
     "title": "ESPN writer claims Black NFL coaches face a double standard, but the research tells a different story",
     "date": "2026-12-10T11:56:40+00:00"
@@ -179,26 +199,6 @@
    {
     "title": "EXCLUSIVE: Russian documents reveal Moscow's push to deepen Iran ties after war began",
     "date": "2026-12-10T11:00:11+00:00"
-   },
-   {
-    "title": "HUGH HEWITT: JD Vance is fighting for young voters before AOC locks them down",
-    "date": "2026-12-10T10:00:50+00:00"
-   },
-   {
-    "title": "I escaped communism in East Germany. We can’t ignore the danger we face here in America",
-    "date": "2026-12-10T10:00:45+00:00"
-   },
-   {
-    "title": "Jacky Liang’s murder raises uncomfortable questions about public safety",
-    "date": "2026-12-10T10:00:40+00:00"
-   },
-   {
-    "title": "Rubio deputy teams up with Trump’s economic lieutenant in push to oust DEI from iconic American art museum",
-    "date": "2026-12-10T10:00:11+00:00"
-   },
-   {
-    "title": "Missouri family turns 21-reindeer farm into booming Christmas rental business charging over $2,000 per event",
-    "date": "2026-12-10T09:14:05+00:00"
    }
   ]
  }
