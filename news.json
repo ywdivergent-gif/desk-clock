@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:40:45.233956+00:00",
+ "updated": "2026-12-10T18:45:44.641878+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia CEO Jensen Huang apologizes for affair, security risks in latest congressional appearance",
+    "date": "2026-12-10T18:45:02+00:00"
+   },
+   {
     "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
-    "date": "2026-12-10T18:37:39+00:00"
+    "date": "2026-12-10T18:42:42+00:00"
    },
    {
     "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
     "date": "2026-12-10T18:25:01+00:00"
-   },
-   {
-    "title": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
-    "date": "2026-12-10T18:22:55+00:00"
    },
    {
     "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
@@ -121,6 +121,10 @@
    {
     "title": "Stocks making the biggest moves Thursday: Caterpillar, Ciena, Strategy, Broadcom & more",
     "date": "2026-12-10T18:18:02+00:00"
+   },
+   {
+    "title": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans",
+    "date": "2026-12-10T18:15:30+00:00"
    },
    {
     "title": "My biggest investing mistake of 2026 — and what I learned from it",
@@ -145,10 +149,6 @@
    {
     "title": "Nvidia’s China problem: A map through the indictments",
     "date": "2026-12-10T17:31:32+00:00"
-   },
-   {
-    "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-    "date": "2026-12-10T17:06:47+00:00"
    }
   ],
   "fox": [
