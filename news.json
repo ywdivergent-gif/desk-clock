@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:05:44.538073+00:00",
+ "updated": "2026-12-10T17:10:44.980797+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+    "date": "2026-12-10T17:06:47+00:00"
+   },
+   {
     "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
     "date": "2026-12-10T17:01:28+00:00"
    },
    {
+    "title": "Anthropic gets two more Wall Street endorsements: ‘Multi-year upside’",
+    "date": "2026-12-10T17:00:54+00:00"
+   },
+   {
     "title": "Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
     "date": "2026-12-10T16:59:42+00:00"
+   },
+   {
+    "title": "Congress tries to squeeze chip export controls through year-end logjam",
+    "date": "2026-12-10T16:53:07+00:00"
    },
    {
     "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
@@ -137,21 +149,13 @@
    {
     "title": "Earn up to 100,000 points on holiday spending with these credit card welcome bonuses",
     "date": "2026-12-10T16:16:55+00:00"
-   },
-   {
-    "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-    "date": "2026-12-10T16:11:12+00:00"
-   },
-   {
-    "title": "Mangione's state murder case may proceed despite federal plea, judge rules",
-    "date": "2026-12-10T16:08:44+00:00"
-   },
-   {
-    "title": "Market volatility is surging, and rates are rising. This stock on Josh Brown's list benefits from both",
-    "date": "2026-12-10T16:05:50+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "East Carolina fraternity suspended after hazing claim, 12 aggravated assault allegations",
+    "date": "2026-12-10T17:04:58+00:00"
+   },
    {
     "title": "New York judge denies Luigi Mangione's double jeopardy motion, clearing way for state murder trial",
     "date": "2026-12-10T17:01:17+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Former Pfizer headquarters evacuated for second time this year after basement fire",
     "date": "2026-12-10T16:13:59+00:00"
-   },
-   {
-    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash for Vikings vs Patriots on Thursday Night Footb",
-    "date": "2026-12-10T16:13:26+00:00"
    }
   ]
  }
