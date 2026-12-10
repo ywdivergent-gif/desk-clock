@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:50:10.339223+00:00",
+ "updated": "2026-12-10T01:55:10.994126+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Raptors’ Kawhi Leonard headed to G League as he works back from injury",
+    "date": "2026-12-10T01:48:36+00:00"
+   },
+   {
     "title": "Bucs QB Baker Mayfield shares emotional tribute after 15-year-old quarterback Tyler Harrison dies of cancer",
     "date": "2026-12-10T01:21:40+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Senate Dems block government funding package just days before shutdown deadline",
     "date": "2026-12-09T23:57:16+00:00"
-   },
-   {
-    "title": "Todd Blanche offers federal law enforcement surge for NYC subways as Mamdani rejects National Guard",
-    "date": "2026-12-09T23:44:08+00:00"
    }
   ]
  }
