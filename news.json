@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:45:44.732629+00:00",
+ "updated": "2026-12-10T15:50:44.239816+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Reporter's Notebook: Congress' shutdown nightmare before Christmas now hinges on Senate vote",
+    "date": "2026-12-10T15:44:31+00:00"
+   },
+   {
+    "title": "Major League Baseball, MLBPA scheduled to meet on Thursday with lockout now one week old",
+    "date": "2026-12-10T15:43:47+00:00"
+   },
+   {
     "title": "6 fun holiday gifts that might finally get kids to put down their screens",
     "date": "2026-12-10T15:39:49+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Grocery giant hit with GOP probe over 'slap in the face' slashing of US jobs amid foreign worker, H-1B push",
     "date": "2026-12-10T14:45:13+00:00"
-   },
-   {
-    "title": "China is 'beginning to erode' a 'decisive advantage' of the US military, experts say",
-    "date": "2026-12-10T14:43:14+00:00"
-   },
-   {
-    "title": "Obama Foundation workers win union recognition after outcry over benefits, workloads",
-    "date": "2026-12-10T14:43:07+00:00"
    }
   ]
  }
