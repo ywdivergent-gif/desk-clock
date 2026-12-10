@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T22:20:53.199331+00:00",
+ "updated": "2026-12-10T22:25:53.559597+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מקרון ור\"מ בריטניה לאיזנקוט: \"מצפים לשיפור ביחסים עם ישראל\" | התגובות בעולם",
+    "date": "2026-12-10T22:21:10+00:00"
+   },
    {
     "title": "ממשלת איזנקוט הושבעה ובתל אביב חגגו: \"באתי לנשום\"",
     "date": "2026-12-10T22:16:19+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שירת \"אין רוב יהודי\": רגע מביש ביום החג של הדמוקרטיה",
     "date": "2026-12-10T21:29:51+00:00"
-   },
-   {
-    "title": "שהחיינו להיות עדים לרוחות השנאה מתחלפות ברוחות של תקווה",
-    "date": "2026-12-10T21:18:31+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-    "date": "2026-12-10T22:00:39+00:00"
+    "date": "2026-12-10T22:21:10+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Caterpillar, Ciena, Strategy, Broadcom & more",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Wavytalk's holiday sale takes up to 34% off hair tools for bouncy blowouts, sleek styles and more",
+    "date": "2026-12-10T22:16:56+00:00"
+   },
+   {
+    "title": "Human vs ChatGPT NFL Week 14 betting picks: hot analyst bets the total on Thursday Night Football",
+    "date": "2026-12-10T22:15:08+00:00"
+   },
+   {
     "title": "Undercooked bear meat leaves California man fighting to breathe in ICU",
     "date": "2026-12-10T22:05:23+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Don McLean, ‘American Pie’ singer-songwriter, dead at 81",
     "date": "2026-12-10T21:23:01+00:00"
-   },
-   {
-    "title": "T-Mobile manager says company is forcing her to work Sundays after honoring her faith for 13 years",
-    "date": "2026-12-10T21:17:08+00:00"
-   },
-   {
-    "title": "One ranch dressing beats out Hidden Valley to win top spot in Consumer Reports ranking",
-    "date": "2026-12-10T21:11:09+00:00"
    }
   ]
  }
