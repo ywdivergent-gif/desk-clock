@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T17:00:44.777164+00:00",
+ "updated": "2026-12-10T17:05:44.538073+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"והבדילנו מן הטועים\": רבני ש\"ס הורו להתנגד לממשלת איזנקוט",
+    "date": "2026-12-10T17:01:15+00:00"
+   },
    {
     "title": "נראה לאחרונה במקדונלד'ס: חשש לגורלו של ישראלי שנעדר במדריד זה 11 ימים",
     "date": "2026-12-10T16:51:40+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נסגר התיק נגד מאמן הכושר מיבנה: \"לא ברור מי הדליף את הסרטונים\"",
     "date": "2026-12-10T13:56:36+00:00"
-   },
-   {
-    "title": "\"ממשלה לא לגיטימית\": החרמות נגד השרים המחליפים, והסירוב לטקסים",
-    "date": "2026-12-10T13:55:51+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-    "date": "2026-12-10T17:00:15+00:00"
+    "date": "2026-12-10T17:01:28+00:00"
    },
    {
     "title": "Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "New York judge denies Luigi Mangione's double jeopardy motion, clearing way for state murder trial",
+    "date": "2026-12-10T17:01:17+00:00"
+   },
+   {
     "title": "Karl-Anthony Towns and Jalen Brunson face Charlotte Hornets as Knicks try to snap losing streak",
     "date": "2026-12-10T16:58:39+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash for Vikings vs Patriots on Thursday Night Footb",
     "date": "2026-12-10T16:13:26+00:00"
-   },
-   {
-    "title": "Bassmaster Kayak Series director weighs forward-facing sonar restrictions amid equipment 'arms race'",
-    "date": "2026-12-10T16:00:20+00:00"
    }
   ]
  }
