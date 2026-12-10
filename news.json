@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:35:45.057676+00:00",
+ "updated": "2026-12-10T20:40:45.036968+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
+    "date": "2026-12-10T20:39:41+00:00"
+   },
+   {
+    "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+    "date": "2026-12-10T20:37:02+00:00"
+   },
+   {
     "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
     "date": "2026-12-10T20:34:31+00:00"
    },
@@ -117,10 +125,6 @@
    {
     "title": "Earn up to 100,000 points on holiday spending with these 4 credit card welcome bonuses",
     "date": "2026-12-10T20:12:21+00:00"
-   },
-   {
-    "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
-    "date": "2026-12-10T20:10:07+00:00"
    },
    {
     "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
@@ -145,10 +149,6 @@
    {
     "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
     "date": "2026-12-10T19:09:39+00:00"
-   },
-   {
-    "title": "Here's the inflation breakdown for November 2026 — in one chart",
-    "date": "2026-12-10T19:05:08+00:00"
    }
   ],
   "fox": [
