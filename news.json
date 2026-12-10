@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:10:10.808511+00:00",
+ "updated": "2026-12-10T00:15:09.961465+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
+    "date": "2026-12-10T00:10:37+00:00"
+   },
+   {
     "title": "Senate stumbles on funding proposal, as shutdown looms",
     "date": "2026-12-10T00:08:43+00:00"
    },
@@ -133,10 +137,6 @@
    {
     "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
     "date": "2026-12-09T22:53:22+00:00"
-   },
-   {
-    "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-    "date": "2026-12-09T22:35:23+00:00"
    },
    {
     "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
@@ -193,12 +193,12 @@
     "date": "2026-12-09T23:05:17+00:00"
    },
    {
-    "title": "Ex-NBA player Malik Beasley faces prison after guilty plea in betting scandal: 'What I was doing was wrong'",
-    "date": "2026-12-09T22:56:26+00:00"
+    "title": "Hillary Clinton says Trump deserves 'some credit' for securing border, but deported fewer than Clinton, Obama",
+    "date": "2026-12-09T23:00:52+00:00"
    },
    {
-    "title": "Stock trading ban for all three government branches clears House in final weeks of GOP majority",
-    "date": "2026-12-09T22:53:01+00:00"
+    "title": "Ex-NBA player Malik Beasley faces prison after guilty plea in betting scandal: 'What I was doing was wrong'",
+    "date": "2026-12-09T22:56:26+00:00"
    }
   ]
  }
