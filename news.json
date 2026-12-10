@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T22:00:53.313743+00:00",
+ "updated": "2026-12-10T22:05:53.595937+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אחרי חילופי הממשלה: השגריר בארה\"ב לייטר צפוי להתפטר",
+    "date": "2026-12-10T22:04:04+00:00"
+   },
    {
     "title": "מה יהיה פה. ומה לא / רענן שקד",
     "date": "2026-12-10T22:00:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "58 בעד, 50 נגד: ממשלת איזנקוט יוצאת לדרך",
     "date": "2026-12-10T21:07:07+00:00"
-   },
-   {
-    "title": "פרוש ושטארק הצביעו נגד הממשלה | עמדות האדמו\"רים שהשפיעו",
-    "date": "2026-12-10T20:55:41+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "More people want screen-free gifts this year — these 13 are worth unwrapping",
+    "date": "2026-12-10T21:55:50+00:00"
+   },
+   {
     "title": "Former UFC fighters, trainer accused of rigging bouts to benefit gamblers in indictment: report",
     "date": "2026-12-10T21:53:51+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Terrell Owens falsely claims Josh Allen gets a pass Black quarterbacks don't | Bobby Burack",
     "date": "2026-12-10T20:50:12+00:00"
-   },
-   {
-    "title": "NBA punishes league's top bad boy Isaiah Stewart for making referee Tony Brothers flinch",
-    "date": "2026-12-10T20:45:04+00:00"
    }
   ]
  }
