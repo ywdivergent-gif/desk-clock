@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T16:15:44.539895+00:00",
+ "updated": "2026-12-10T16:20:44.915658+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נאום ההשבעה המלא של איזנקוט: \"הנאמנות תהיה לממלכה, לא למלך\"",
+    "date": "2026-12-10T16:17:11+00:00"
+   },
    {
     "title": "איזנקוט נחנק כשהזכיר את בנו: \"נחוצה הנהגה שתחתום את פרק 7 באוקטובר\"",
     "date": "2026-12-10T15:48:10+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בנט יצביע נגד ממשלת איזנקוט: \"לא השינוי שהבטחנו\". חבר ישר איים לא להגיע והתרצה",
     "date": "2026-12-10T13:49:48+00:00"
-   },
-   {
-    "title": "השר אליהו, ההחלטה האחרונה והביקורת: \"מהלך פופוליסטי וחסר רגישות\"",
-    "date": "2026-12-10T13:18:28+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt",
+    "date": "2026-12-10T16:16:49+00:00"
+   },
+   {
     "title": "Inside Wealth: Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
     "date": "2026-12-10T16:11:31+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
     "date": "2026-12-10T15:16:59+00:00"
-   },
-   {
-    "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-    "date": "2026-12-10T15:14:18+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Former Pfizer headquarters evacuated for second time this year after basement fire",
+    "date": "2026-12-10T16:13:59+00:00"
+   },
    {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash for Vikings vs Patriots on Thursday Night Footb",
     "date": "2026-12-10T16:13:26+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Baseball superagent Scott Boras says media rights are playing a big role in MLB's lockout",
     "date": "2026-12-10T15:13:40+00:00"
-   },
-   {
-    "title": "Patriots' playoff hopes hinge on a backup QB facing one of football's nastiest defenses",
-    "date": "2026-12-10T15:05:58+00:00"
    }
   ]
  }
