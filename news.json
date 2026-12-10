@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:00:45.104245+00:00",
+ "updated": "2026-12-10T16:05:44.585063+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-    "date": "2026-12-10T15:52:37+00:00"
+    "title": "Dow drops 1,000 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
+    "date": "2026-12-10T16:04:27+00:00"
    },
    {
-    "title": "Dow drops 1,000 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
-    "date": "2026-12-10T15:42:41+00:00"
+    "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+    "date": "2026-12-10T15:52:37+00:00"
    },
    {
     "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Bassmaster Kayak Series director weighs forward-facing sonar restrictions amid equipment 'arms race'",
+    "date": "2026-12-10T16:00:20+00:00"
+   },
+   {
     "title": "Nicky Hilton Rothschild apologizes for 'insensitive' podcast story about nanny's lobster salad order",
     "date": "2026-12-10T15:51:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "This $50 Quince cashmere sweater is the MVP of holiday gifting",
     "date": "2026-12-10T15:04:30+00:00"
-   },
-   {
-    "title": "Lauren Boebert cleared by Ethics Committee over sexual misconduct allegations",
-    "date": "2026-12-10T14:54:36+00:00"
    }
   ]
  }
