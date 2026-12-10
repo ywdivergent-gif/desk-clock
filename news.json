@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:10:11.212848+00:00",
+ "updated": "2026-12-10T01:15:10.328492+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,11 +153,15 @@
   ],
   "fox": [
    {
+    "title": "Zelenskyy warns of threat to US soil as Russia eyes billions for 'high-speed' combat drones",
+    "date": "2026-12-10T01:04:22+00:00"
+   },
+   {
     "title": "Violent crime and armed robberies don't stop tourists from flooding tropical hot spot",
     "date": "2026-12-10T00:50:32+00:00"
    },
    {
-    "title": "Illegal immigrant dubbed 'Sticky Bandit' charged in 22-jewelry robbery spree",
+    "title": "Illegal immigrant dubbed 'Sticky Bandit' charged in 22-jewelry store robbery spree",
     "date": "2026-12-10T00:36:24+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Giants' Kayvon Thibodeaux fires profane response at Boomer Esiason, who called him 'horrendous'",
     "date": "2026-12-09T23:30:06+00:00"
-   },
-   {
-    "title": "Vince Neil’s private jet suffered ‘abnormal’ mechanical red flags months before fatal runway disaster",
-    "date": "2026-12-09T23:21:56+00:00"
    }
   ]
  }
