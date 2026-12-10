@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:45:29.854762+00:00",
+ "updated": "2026-12-10T14:50:29.907483+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+    "date": "2026-12-10T14:49:43+00:00"
+   },
+   {
+    "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
+    "date": "2026-12-10T14:47:26+00:00"
+   },
+   {
     "title": "Bristol Myers strikes more than $1.8 billion Halia deal in blood disorder push",
     "date": "2026-12-10T14:39:02+00:00"
    },
    {
     "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
     "date": "2026-12-10T14:38:40+00:00"
-   },
-   {
-    "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-    "date": "2026-12-10T14:34:22+00:00"
    },
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
@@ -145,13 +149,13 @@
    {
     "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
     "date": "2026-12-10T13:08:42+00:00"
-   },
-   {
-    "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
-    "date": "2026-12-10T12:55:37+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Grocery giant hit with GOP probe over 'slap in the face' slashing of US jobs amid foreign worker, H-1B push",
+    "date": "2026-12-10T14:45:13+00:00"
+   },
    {
     "title": "China is 'beginning to erode' a 'decisive advantage' of the US military, experts say",
     "date": "2026-12-10T14:43:14+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Hillary Clinton predicts AOC's Senate race will be 'more contested' despite rush of Dem support behind her",
     "date": "2026-12-10T13:40:20+00:00"
-   },
-   {
-    "title": "AEW star MJF explains why Revolution pay-per-view in April is far from a 'spiteful' move",
-    "date": "2026-12-10T13:40:17+00:00"
    }
   ]
  }
