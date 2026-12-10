@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:30:44.645779+00:00",
+ "updated": "2026-12-10T17:35:44.353127+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia’s China problem: A map through the indictments",
+    "date": "2026-12-10T17:31:32+00:00"
+   },
+   {
     "title": "Nvidia CEO Jensen Huang to make third congressional appearance in 10 days",
     "date": "2026-12-10T17:25:08+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
     "date": "2026-12-10T16:30:48+00:00"
-   },
-   {
-    "title": "Earn up to 100,000 points on holiday spending with these credit card welcome bonuses",
-    "date": "2026-12-10T16:16:55+00:00"
    }
   ],
   "fox": [
