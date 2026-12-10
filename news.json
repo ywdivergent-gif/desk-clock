@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T16:55:44.481251+00:00",
+ "updated": "2026-12-10T17:00:44.777164+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נראה לאחרונה במקדונלד'ס: חשש לגורלו של ישראלי שנעדר במדריד זה 11 ימים",
+    "date": "2026-12-10T16:51:40+00:00"
+   },
    {
     "title": "נאום ההשבעה המלא של איזנקוט: \"הנאמנות תהיה לממלכה, לא למלך\"",
     "date": "2026-12-10T16:17:11+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"ממשלה לא לגיטימית\": החרמות נגד השרים המחליפים, והסירוב לטקסים",
     "date": "2026-12-10T13:55:51+00:00"
-   },
-   {
-    "title": "בנט יצביע נגד ממשלת איזנקוט: \"לא השינוי שהבטחנו\". חבר ישר איים לא להגיע והתרצה",
-    "date": "2026-12-10T13:49:48+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+    "date": "2026-12-10T17:00:15+00:00"
+   },
+   {
+    "title": "Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
+    "date": "2026-12-10T16:59:42+00:00"
+   },
+   {
     "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
     "date": "2026-12-10T16:52:13+00:00"
    },
@@ -131,10 +139,6 @@
     "date": "2026-12-10T16:16:55+00:00"
    },
    {
-    "title": "Inside Wealth: Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
-    "date": "2026-12-10T16:11:31+00:00"
-   },
-   {
     "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
     "date": "2026-12-10T16:11:12+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Market volatility is surging, and rates are rising. This stock on Josh Brown's list benefits from both",
     "date": "2026-12-10T16:05:50+00:00"
-   },
-   {
-    "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-    "date": "2026-12-10T15:52:37+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Karl-Anthony Towns and Jalen Brunson face Charlotte Hornets as Knicks try to snap losing streak",
+    "date": "2026-12-10T16:58:39+00:00"
+   },
+   {
+    "title": "Painful ‘razor-blade’ sore throats mark virus variant sweeping across America",
+    "date": "2026-12-10T16:54:32+00:00"
+   },
    {
     "title": "Saints face backlash for working out quarterback years after child pornography charges were dropped",
     "date": "2026-12-10T16:52:21+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Bassmaster Kayak Series director weighs forward-facing sonar restrictions amid equipment 'arms race'",
     "date": "2026-12-10T16:00:20+00:00"
-   },
-   {
-    "title": "Nicky Hilton Rothschild apologizes for 'insensitive' podcast story about nanny's lobster salad order",
-    "date": "2026-12-10T15:51:23+00:00"
-   },
-   {
-    "title": "Reporter's Notebook: Congress' shutdown nightmare before Christmas now hinges on Senate vote",
-    "date": "2026-12-10T15:44:31+00:00"
    }
   ]
  }
