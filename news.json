@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:55:31.259983+00:00",
+ "updated": "2026-12-10T15:00:30.139349+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-    "date": "2026-12-10T14:49:43+00:00"
+    "date": "2026-12-10T14:56:24+00:00"
    },
    {
     "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Lauren Boebert cleared by Ethics Committee over sexual misconduct allegations",
+    "date": "2026-12-10T14:54:36+00:00"
+   },
+   {
     "title": "Grocery giant hit with GOP probe over 'slap in the face' slashing of US jobs amid foreign worker, H-1B push",
     "date": "2026-12-10T14:45:13+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Outgoing GOP senator calls his vote to convict Trump after House impeachment the 'best vote' of his life",
     "date": "2026-12-10T13:41:35+00:00"
-   },
-   {
-    "title": "Hillary Clinton predicts AOC's Senate race will be 'more contested' despite rush of Dem support behind her",
-    "date": "2026-12-10T13:40:20+00:00"
    }
   ]
  }
