@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T22:40:53.290855+00:00",
+ "updated": "2026-12-10T22:45:53.773438+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הושבעו כשרים - והתפטרו מהכנסת: אלו הח\"כים החדשים בעקבות החוק הנורבגי",
+    "date": "2026-12-10T22:37:33+00:00"
+   },
    {
     "title": "לראשונה - 10 שרות בבית הנשיא: ממשלת איזנקוט תרים כוסית ורה\"מ יגיע לכותל",
     "date": "2026-12-10T22:34:12+00:00"
@@ -41,10 +45,6 @@
    {
     "title": "יש החמרה ביחס לטרור הגבעות, אבל השינוי עוד לא הגיע ליו\"ש",
     "date": "2026-12-10T22:00:00+00:00"
-   },
-   {
-    "title": "הושבעו כשרים - והתפטרו מהכנסת: אלו הח\"כים החדשים בעקבות החוק הנורבגי",
-    "date": "2026-12-10T21:33:36+00:00"
    },
    {
     "title": "שירת \"אין רוב יהודי\": רגע מביש ביום החג של הדמוקרטיה",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Ella Langley stuns internet with leaf blower, Joe Rogan admires a bull elk & mountain lions are everywhere",
+    "date": "2026-12-10T22:35:55+00:00"
+   },
+   {
     "title": "Missing Arkansas socialite Linda Beall found dead after disappearance near lakefront home",
     "date": "2026-12-10T22:31:15+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ella Langley trades her 'wild girl' party era for reading the Bible and hitting the gym",
     "date": "2026-12-10T21:24:36+00:00"
-   },
-   {
-    "title": "TNF best bets and player props for Vikings-Patriots: Five plays for a cold night in New England",
-    "date": "2026-12-10T21:23:14+00:00"
    }
   ]
  }
