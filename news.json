@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:45:10.003479+00:00",
+ "updated": "2026-12-10T01:50:10.339223+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures tick higher after Fed rate forecast sends equities on roller-coaster ride: Live updates",
+    "date": "2026-12-10T01:38:25+00:00"
+   },
+   {
+    "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud",
+    "date": "2026-12-10T01:26:18+00:00"
+   },
+   {
     "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
     "date": "2026-12-10T00:25:35+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
     "date": "2026-12-09T22:59:12+00:00"
-   },
-   {
-    "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
-    "date": "2026-12-09T22:53:22+00:00"
-   },
-   {
-    "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
-    "date": "2026-12-09T22:31:06+00:00"
    }
   ],
   "fox": [
