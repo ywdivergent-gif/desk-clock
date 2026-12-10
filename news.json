@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:15:30.475281+00:00",
+ "updated": "2026-12-10T13:20:30.065344+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves premarket: Broadcom, Adobe, Target & more",
-    "date": "2026-12-10T13:11:31+00:00"
+    "date": "2026-12-10T13:18:44+00:00"
+   },
+   {
+    "title": "Here are Thursday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Target, Five Below, Pfizer & more",
+    "date": "2026-12-10T13:09:42+00:00"
    },
    {
     "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
@@ -145,10 +149,6 @@
    {
     "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
     "date": "2026-12-10T12:02:22+00:00"
-   },
-   {
-    "title": "Target shares have been stellar this year. Goldman Sachs says it's time to sell",
-    "date": "2026-12-10T12:01:53+00:00"
    }
   ],
   "fox": [
