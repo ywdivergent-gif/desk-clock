@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:15:09.961465+00:00",
+ "updated": "2026-12-10T00:20:11.349309+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
+    "date": "2026-12-10T00:19:35+00:00"
+   },
+   {
     "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
     "date": "2026-12-10T00:10:37+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Here are the five key takeaways from the Fed rate decision and Warsh's press conference",
     "date": "2026-12-09T22:10:57+00:00"
-   },
-   {
-    "title": "Principal outage: What to know as some customers can't access funds",
-    "date": "2026-12-09T22:06:30+00:00"
    }
   ],
   "fox": [
