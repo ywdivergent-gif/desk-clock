@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T20:55:44.752700+00:00",
+ "updated": "2026-12-10T21:00:45.091143+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "פרוש ושטארק הצביעו נגד הממשלה | עמדות האדמו\"רים שהשפיעו",
+    "date": "2026-12-10T20:55:41+00:00"
+   },
    {
     "title": "כך נראה שולחן הממשלה של איזנקוט",
     "date": "2026-12-10T20:49:02+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אחרי שיושבע: איזנקוט יעבור להתגורר במלון בירושלים",
     "date": "2026-12-10T18:54:05+00:00"
-   },
-   {
-    "title": "נקבעה פגישת חפיפה בין איזנקוט לנתניהו, לא צפוי טקס חילופים",
-    "date": "2026-12-10T18:25:39+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+    "date": "2026-12-10T20:59:16+00:00"
+   },
+   {
     "title": "Dow tumbles 1,500 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
     "date": "2026-12-10T20:54:20+00:00"
    },
    {
     "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
     "date": "2026-12-10T20:49:16+00:00"
+   },
+   {
+    "title": "Skydance strikes exclusive partnership with James Cameron’s Lightstorm",
+    "date": "2026-12-10T20:48:22+00:00"
    },
    {
     "title": "Defense act containing chip export controls fails to advance in House vote",
@@ -141,17 +149,13 @@
    {
     "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
     "date": "2026-12-10T19:51:51+00:00"
-   },
-   {
-    "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
-    "date": "2026-12-10T19:47:19+00:00"
-   },
-   {
-    "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
-    "date": "2026-12-10T19:45:39+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Terrell Owens falsely claims Josh Allen gets a pass Black quarterbacks don't | Bobby Burack",
+    "date": "2026-12-10T20:50:12+00:00"
+   },
    {
     "title": "NBA punishes league's top bad boy Isaiah Stewart for making referee Tony Brothers flinch",
     "date": "2026-12-10T20:45:04+00:00"
@@ -173,7 +177,7 @@
     "date": "2026-12-10T20:15:51+00:00"
    },
    {
-    "title": "Best Sportsbook Promos for Vikings-Patriots on Thursday Night Football: Claim $2000+ in Bonuses Ahead of Kicko",
+    "title": "Best Sportsbook Promos for Vikings-Patriots on Thursday Night Football: Claim $2000+ in Bonuses",
     "date": "2026-12-10T20:10:28+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "BetMGM Bonus Code FOXNEWS Covers Your First Vikings vs Patriots Bet up to $1500 Ahead of Thursday Night Footba",
     "date": "2026-12-10T19:55:33+00:00"
-   },
-   {
-    "title": "Dual US-Ecuadorian citizen charged with training Chinese military pilots",
-    "date": "2026-12-10T19:48:24+00:00"
    }
   ]
  }
