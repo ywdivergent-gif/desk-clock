@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T15:10:29.896397+00:00",
+ "updated": "2026-12-10T15:15:29.784787+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "טקס המשואות יוצא מידי רגב: זה השר שעשוי לקבל אותו",
+    "date": "2026-12-10T15:08:40+00:00"
+   },
    {
     "title": "דירת הזוג נשרפה כליל: \"לקח 47 שנים לקנות אותה - עכשיו אין לנו כלום\"",
     "date": "2026-12-10T15:04:43+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מכתב נשיא האוניברסיטה העברית על מעצר הפעיל הפוליטי - והביקורת: \"יש ראיות?\"",
     "date": "2026-12-10T12:43:27+00:00"
-   },
-   {
-    "title": "אחרי הפרידה מ\"כנף ציון\": לאן יוכל בנימין נתניהו לטוס בצל צו המעצר מהאג?",
-    "date": "2026-12-10T12:16:47+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,28 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+    "date": "2026-12-10T15:14:18+00:00"
+   },
+   {
+    "title": "Dow drops 800 points as new inflation data pressures equities: Live updates",
+    "date": "2026-12-10T15:06:51+00:00"
+   },
+   {
     "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
     "date": "2026-12-10T15:06:50+00:00"
    },
    {
-    "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-    "date": "2026-12-10T15:03:57+00:00"
+    "title": "10-year yield to 6%? Stubborn inflation keeps rate risk elevated",
+    "date": "2026-12-10T15:05:59+00:00"
+   },
+   {
+    "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
+    "date": "2026-12-10T15:00:01+00:00"
+   },
+   {
+    "title": "Investors are underestimating this discount retailer, Loop Capital says",
+    "date": "2026-12-10T14:56:05+00:00"
    },
    {
     "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
@@ -133,22 +149,6 @@
    {
     "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
     "date": "2026-12-10T13:34:15+00:00"
-   },
-   {
-    "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
-    "date": "2026-12-10T13:28:56+00:00"
-   },
-   {
-    "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
-    "date": "2026-12-10T13:26:08+00:00"
-   },
-   {
-    "title": "Five takeaways from Putin’s four-hour press conference. From Ukraine to Coca-Cola",
-    "date": "2026-12-10T13:25:18+00:00"
-   },
-   {
-    "title": "Here are Thursday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Target, Five Below, Pfizer & more",
-    "date": "2026-12-10T13:09:42+00:00"
    }
   ],
   "fox": [
