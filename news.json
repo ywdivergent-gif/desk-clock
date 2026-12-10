@@ -1,9 +1,17 @@
 {
- "updated": "2026-12-10T20:15:44.275412+00:00",
+ "updated": "2026-12-10T20:20:45.038958+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "איזנקוט נחנק כשהזכיר את בנו: \"נחוצה הנהגה שתחתום את פרק 7 באוקטובר\"",
+    "title": "זהירות עם האפנדיציט - שלא יתפוצץ לכם",
+    "date": "2026-12-10T20:15:25+00:00"
+   },
+   {
+    "title": "אליסף פרץ הצביע נגד הקמת ממשלת איזנקוט: \"צו מצפוני לא מאפשר לי לתמוך\"",
+    "date": "2026-12-10T20:14:11+00:00"
+   },
+   {
+    "title": "58 בעד, 50 נגד: גדי איזנקוט הוא ראש הממשלה ה-15 של ישראל",
     "date": "2026-12-10T20:00:29+00:00"
    },
    {
@@ -41,14 +49,6 @@
    {
     "title": "\"והבדילנו מן הטועים\": רבני ש\"ס הורו להתנגד לממשלת איזנקוט",
     "date": "2026-12-10T17:01:15+00:00"
-   },
-   {
-    "title": "נראה לאחרונה במקדונלד'ס: חשש לגורלו של ישראלי שנעדר במדריד זה 11 ימים",
-    "date": "2026-12-10T16:51:40+00:00"
-   },
-   {
-    "title": "נאום ההשבעה המלא של איזנקוט: \"הנאמנות תהיה לממלכה, לא למלך\"",
-    "date": "2026-12-10T16:17:11+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
+    "date": "2026-12-10T20:17:50+00:00"
+   },
+   {
     "title": "Earn up to 100,000 points on holiday spending with these 4 credit card welcome bonuses",
     "date": "2026-12-10T20:12:21+00:00"
    },
@@ -145,13 +149,25 @@
    {
     "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
     "date": "2026-12-10T18:25:01+00:00"
-   },
-   {
-    "title": "Affirm wins FDIC approval to establish its own bank as Fed raises interest rates",
-    "date": "2026-12-10T18:22:39+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Michigan hires Jake Dickert, leaving Wake Forest to decide whether to let him coach the CFP",
+    "date": "2026-12-10T20:17:59+00:00"
+   },
+   {
+    "title": "English Pro darts player tries chugging pint of gravy for bet for qualifying, instantly regrets it",
+    "date": "2026-12-10T20:17:32+00:00"
+   },
+   {
+    "title": "Protect College Sports Act dies in the House, leaving NCAA and conferences to face more NIL chaos and lawsuits",
+    "date": "2026-12-10T20:15:58+00:00"
+   },
+   {
+    "title": "Netanyahu era ends for now as Gadi Eisenkot becomes Israel’s new prime minister",
+    "date": "2026-12-10T20:15:51+00:00"
+   },
    {
     "title": "Best Sportsbook Promos for Vikings-Patriots on Thursday Night Football: Claim $2000+ in Bonuses Ahead of Kicko",
     "date": "2026-12-10T20:10:28+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "AI robot brain can handle more than 40 household tasks",
     "date": "2026-12-10T19:15:13+00:00"
-   },
-   {
-    "title": "Agitators crash Senate cafeteria with anti-Israel protest",
-    "date": "2026-12-10T19:10:42+00:00"
-   },
-   {
-    "title": "Senate Republicans turn on House GOP for handing Schumer leverage before power shift",
-    "date": "2026-12-10T19:08:10+00:00"
-   },
-   {
-    "title": "Kamala Harris backs AOC's Senate bid, vows 'to help her any way' she can",
-    "date": "2026-12-10T19:05:30+00:00"
-   },
-   {
-    "title": "Trump signs violent crime order, calls for federal task force in 25 cities",
-    "date": "2026-12-10T19:03:37+00:00"
    }
   ]
  }
