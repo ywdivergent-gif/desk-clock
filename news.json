@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T06:10:20.081183+00:00",
+ "updated": "2026-12-10T06:15:19.726650+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "יישור קו עם וושינגטון: השינויים המדיניים שמתכננת ממשלת איזנקוט",
+    "date": "2026-12-10T06:07:46+00:00"
+   },
+   {
+    "title": "תכהן כסגנית של לפיד: התפקיד שקיבלה אשת המוסד ממפלגת ישר",
+    "date": "2026-12-10T06:07:35+00:00"
+   },
    {
     "title": "החבר החדש שלי: הצ'אטבוט ואני",
     "date": "2026-12-10T05:13:33+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "\"גיליתי מהחדשות שהוא רצה לרצוח אותי\": האישה שבעלה התייעץ עם ה-AI מדברת",
     "date": "2026-12-10T03:53:09+00:00"
-   },
-   {
-    "title": "היום גשום וקר, מחר הפוגה - ובשבת חשש לשיטפונות בדרום | התחזית - והמכ\"ם",
-    "date": "2026-12-10T03:49:49+00:00"
-   },
-   {
-    "title": "ישראל צפתה נפילת משטר, מפקד סנטקום הזהיר מ\"איראן קיצונית יותר\": המייל הסודי נחשף",
-    "date": "2026-12-10T02:16:37+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Pritzker renews call for Pete Hegseth to resign amid plan to cut Ukraine aid during shutdown: 'Negligence'",
+    "date": "2026-12-10T06:10:39+00:00"
+   },
+   {
     "title": "Vance warns Republicans risk losing young Americans to socialism, details El-Sayed meeting",
     "date": "2026-12-10T04:35:28+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Spain’s right-wing party vows to end new citizenship law after over 600,000 applications are approved",
     "date": "2026-12-10T02:27:27+00:00"
-   },
-   {
-    "title": "Jake Dickert informs Wake Forest players about Michigan talks, while DeBoer called his own speculation ‘noise’",
-    "date": "2026-12-10T02:14:25+00:00"
    }
   ]
  }
