@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:05:29.641847+00:00",
+ "updated": "2026-12-10T12:10:29.779499+00:00",
  "feeds": {
   "ynet": [
    {
@@ -111,6 +111,10 @@
     "date": "2026-12-10T12:01:53+00:00"
    },
    {
+    "title": "I’m an overscheduled parent. Here's how I vibe coded the family app I never knew I needed",
+    "date": "2026-12-10T12:00:01+00:00"
+   },
+   {
     "title": "Harley-Davidson's electric motorcycle business LiveWire files for bankruptcy",
     "date": "2026-12-10T11:58:20+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
     "date": "2026-12-10T07:55:47+00:00"
-   },
-   {
-    "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-    "date": "2026-12-10T07:24:51+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "NFL legends Tiki and Ronde Barber honor military grandfather by giving vehicles to Army and Navy families",
+    "date": "2026-12-10T12:06:51+00:00"
+   },
    {
     "title": "Bill Gates pushes back on Musk's taxpayer money claims — but won't answer one question: 'Not today'",
     "date": "2026-12-10T12:00:57+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Popular ice cream brand ditches longtime recipe as nationwide dye crackdown hits",
     "date": "2026-12-10T11:00:35+00:00"
-   },
-   {
-    "title": "EXCLUSIVE: Russian documents reveal Moscow's push to deepen Iran ties after war began",
-    "date": "2026-12-10T11:00:11+00:00"
    }
   ]
  }
