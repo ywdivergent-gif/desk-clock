@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:35:44.517937+00:00",
+ "updated": "2026-12-10T18:40:45.233956+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
-    "date": "2026-12-10T18:34:53+00:00"
+    "date": "2026-12-10T18:37:39+00:00"
    },
    {
     "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "DAVID MARCUS: As clouds of antisemitism grow, Trump’s White House is a ray of Hanukkah hope",
+    "date": "2026-12-10T18:35:59+00:00"
+   },
+   {
     "title": "Carly Simon shares the early Parkinson’s symptom she first noticed",
     "date": "2026-12-10T18:27:27+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump DOJ finds Nashville illegally favored minority-owned businesses in city contracts",
     "date": "2026-12-10T17:36:00+00:00"
-   },
-   {
-    "title": "Fox News AI Newsletter: Quantum threat rising",
-    "date": "2026-12-10T17:25:37+00:00"
    }
   ]
  }
