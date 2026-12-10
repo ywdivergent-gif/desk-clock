@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:20:45.038958+00:00",
+ "updated": "2026-12-10T20:25:44.970156+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
+    "date": "2026-12-10T20:22:29+00:00"
+   },
+   {
     "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
     "date": "2026-12-10T20:17:50+00:00"
    },
@@ -143,12 +147,8 @@
     "date": "2026-12-10T19:01:16+00:00"
    },
    {
-    "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-    "date": "2026-12-10T18:48:36+00:00"
-   },
-   {
-    "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
-    "date": "2026-12-10T18:25:01+00:00"
+    "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
+    "date": "2026-12-10T18:59:09+00:00"
    }
   ],
   "fox": [
