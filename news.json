@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:25:10.566299+00:00",
+ "updated": "2026-12-10T03:30:10.491603+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates",
+    "date": "2026-12-10T03:29:47+00:00"
+   },
+   {
     "title": "U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says",
-    "date": "2026-12-10T03:23:50+00:00"
+    "date": "2026-12-10T03:25:23+00:00"
    },
    {
     "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
@@ -113,10 +117,6 @@
    {
     "title": "This hair loss stock is up 600% since its IPO. Here's why Cramer sees more upside",
     "date": "2026-12-10T02:49:19+00:00"
-   },
-   {
-    "title": "Nasdaq futures tumble 1.7%, reversing earlier gains, as traders assess Fed's hawkish rate outlook: Live updates",
-    "date": "2026-12-10T02:23:29+00:00"
    },
    {
     "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud",
