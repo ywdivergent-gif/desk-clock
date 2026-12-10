@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T19:05:44.853823+00:00",
+ "updated": "2026-12-10T19:10:44.644911+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"באתי לנשום\": החגיגות בתל אביב - עוד לפני ההשבעה",
+    "date": "2026-12-10T19:07:15+00:00"
+   },
    {
     "title": "האב השכול הניף את תמונת בנו כשנתניהו דיבר על החטופים: \"760 ימי סבל הוא העביר אותנו\"",
     "date": "2026-12-10T18:58:54+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט נחנק כשהזכיר את בנו: \"נחוצה הנהגה שתחתום את פרק 7 באוקטובר\"",
     "date": "2026-12-10T15:48:10+00:00"
-   },
-   {
-    "title": "טרף, נלכד וברח שוב: מצוד ענק בהודו אחרי \"קומאר הטיגריס\", עם פילים ולוחמי קומנדו",
-    "date": "2026-12-10T15:20:44+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,22 @@
   ],
   "fox": [
    {
+    "title": "Senate Republicans turn on House GOP for handing Schumer leverage before power shift",
+    "date": "2026-12-10T19:08:10+00:00"
+   },
+   {
+    "title": "Kamala Harris backs AOC's Senate bid, vows 'to help her any way' she can",
+    "date": "2026-12-10T19:05:30+00:00"
+   },
+   {
+    "title": "Trump signs violent crime order, calls for federal task force in 25 cities",
+    "date": "2026-12-10T19:03:37+00:00"
+   },
+   {
+    "title": "Fyre Festival comeback planned for next year in Fiji, decade after failed event led to fraud conviction",
+    "date": "2026-12-10T19:00:27+00:00"
+   },
+   {
     "title": "Model in a Bears suite sparks Caleb Williams dating rumors, HOA president romance scam & pickleball divorce",
     "date": "2026-12-10T18:55:40+00:00"
    },
@@ -183,22 +199,6 @@
    {
     "title": "Pittsburgh dealership owner says ex-Steelers QB Aaron Rodgers ditched loaner at airport following team fallout",
     "date": "2026-12-10T18:19:08+00:00"
-   },
-   {
-    "title": "Legendary Eagles coach dead at 83: 'One of the finest human beings'",
-    "date": "2026-12-10T18:12:14+00:00"
-   },
-   {
-    "title": "Trump says juvenile suspect in fatal NYC subway beating of ‘wonderful’ Jacky Liang is a ‘sick kid’",
-    "date": "2026-12-10T17:59:52+00:00"
-   },
-   {
-    "title": "From credit cards to subscriptions, people name the financial traps sucking young people dry",
-    "date": "2026-12-10T17:56:07+00:00"
-   },
-   {
-    "title": "Frantic search underway after tiger that killed two people escapes from zoo",
-    "date": "2026-12-10T17:51:41+00:00"
    }
   ]
  }
