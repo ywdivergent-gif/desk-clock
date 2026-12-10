@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:40:09.997014+00:00",
+ "updated": "2026-12-10T00:45:13.347335+00:00",
  "feeds": {
   "ynet": [
    {
@@ -127,6 +127,10 @@
     "date": "2026-12-09T23:24:09+00:00"
    },
    {
+    "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
+    "date": "2026-12-09T23:17:22+00:00"
+   },
+   {
     "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
     "date": "2026-12-09T23:12:12+00:00"
    },
@@ -139,10 +143,6 @@
     "date": "2026-12-09T22:53:22+00:00"
    },
    {
-    "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
-    "date": "2026-12-09T22:35:23+00:00"
-   },
-   {
     "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
     "date": "2026-12-09T22:31:06+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Illegal immigrant dubbed 'Sticky Bandit' charged in 22-jewelry robbery spree",
+    "date": "2026-12-10T00:36:24+00:00"
+   },
+   {
+    "title": "Two arrested after Popeyes drive-thru worker shot dead in dispute over dipping sauce, thrown food: police",
+    "date": "2026-12-10T00:30:59+00:00"
+   },
    {
     "title": "Travis Kelce getting serious look as Troy Aikman's ESPN replacement if he retires from Chiefs: report",
     "date": "2026-12-10T00:24:29+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Colombian president survives suspected assassination attempt as drone strike kills one",
     "date": "2026-12-09T23:21:04+00:00"
-   },
-   {
-    "title": "Lane Kiffin must nail coordinator hires, portal this offseason or risk the roof caving in on him at LSU",
-    "date": "2026-12-09T23:08:08+00:00"
-   },
-   {
-    "title": "Magnesium sleep craze faces new scrutiny as doctors weigh the evidence",
-    "date": "2026-12-09T23:05:17+00:00"
    }
   ]
  }
