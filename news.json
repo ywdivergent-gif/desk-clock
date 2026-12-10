@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:50:10.482702+00:00",
+ "updated": "2026-12-10T02:55:10.710525+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "This hair loss stock is up 600% since its IPO. Here's why Cramer sees more upside",
+    "date": "2026-12-10T02:49:19+00:00"
+   },
+   {
     "title": "Nasdaq futures tumble 1.7%, reversing earlier gains, as traders assess Fed's hawkish rate outlook: Live updates",
     "date": "2026-12-10T02:23:29+00:00"
    },
@@ -145,15 +149,23 @@
    {
     "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
     "date": "2026-12-09T23:17:22+00:00"
-   },
-   {
-    "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
-    "date": "2026-12-09T23:12:12+00:00"
    }
   ],
   "fox": [
    {
-    "title": "Missing socialite’s husband ‘very stressed,’ went to ER as lake town hunts for her, friends and neighbors say",
+    "title": "Deputies haul red-coated 'Bad Santa' from California chimney after pre-dawn burglary attempt goes sideways",
+    "date": "2026-12-10T02:48:47+00:00"
+   },
+   {
+    "title": "Josh Allen pushes back on criticism of Bills coach Joe Brady, shoulders blame: 'I haven't been myself'",
+    "date": "2026-12-10T02:42:50+00:00"
+   },
+   {
+    "title": "Dem congressional hopeful backed land giveaway to nonprofit she helped oversee, records show",
+    "date": "2026-12-10T02:41:04+00:00"
+   },
+   {
+    "title": "Missing socialite’s  ‘very stressed' husband went to ER as lake town hunts for her, friends and neighbors say",
     "date": "2026-12-10T02:31:48+00:00"
    },
    {
@@ -187,18 +199,6 @@
    {
     "title": "Zelenskyy warns of threat to US soil as Russia eyes billions for 'high-speed' combat drones",
     "date": "2026-12-10T01:04:22+00:00"
-   },
-   {
-    "title": "Violent crime and armed robberies don't stop tourists from flooding tropical hot spot",
-    "date": "2026-12-10T00:50:32+00:00"
-   },
-   {
-    "title": "Illegal immigrant dubbed 'Sticky Bandit' charged in alleged spree of 22 jewelry robberies",
-    "date": "2026-12-10T00:36:24+00:00"
-   },
-   {
-    "title": "Fight over dipping sauce at Popeye’s drive-thru ends with grandmother working the window shot dead: police",
-    "date": "2026-12-10T00:30:59+00:00"
    }
   ]
  }
