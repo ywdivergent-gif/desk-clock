@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T12:20:29.646164+00:00",
+ "updated": "2026-12-10T12:25:29.630450+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אחרי הפרידה מ\"כנף ציון\": לאן יוכל בנימין נתניהו לטוס בצל צו המעצר מהאג?",
+    "date": "2026-12-10T12:16:47+00:00"
+   },
+   {
+    "title": "\"בוגד, מכרת את המדינה. אתה תשלם\": האיומים שנשלחו לחברי גוש איזנקוט",
+    "date": "2026-12-10T12:16:34+00:00"
+   },
    {
     "title": "כפתו, הכו ונטשו ביער: 6 בני משפחה נאשמים בחטיפת מטפלת סיעודית",
     "date": "2026-12-10T11:53:04+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "מחוות טראמפ לשרברב הישראלי - והשאלה שלו בבית הלבן: \"מי מנצח? ביבי?\"",
     "date": "2026-12-10T08:30:39+00:00"
-   },
-   {
-    "title": "לפני 11,132 ימים הוא נכנס ללשכת רה\"מ. היום הוא ייצא ממנה שוב | שיאי כהונת נתניהו",
-    "date": "2026-12-10T08:11:55+00:00"
-   },
-   {
-    "title": "מלשכת רה\"מ, לספסלי האופוזיציה: המציאות החדשה-ישנה שמחכה לנתניהו",
-    "date": "2026-12-10T08:05:50+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Bristol Myers strikes about $2 billion deal for Halia Therapeutics",
+    "date": "2026-12-10T12:24:39+00:00"
+   },
+   {
+    "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+    "date": "2026-12-10T12:23:25+00:00"
+   },
+   {
     "title": "'Assassin’s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
     "date": "2026-12-10T12:12:44+00:00"
    },
@@ -127,16 +135,8 @@
     "date": "2026-12-10T11:58:20+00:00"
    },
    {
-    "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-    "date": "2026-12-10T11:48:45+00:00"
-   },
-   {
     "title": "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
     "date": "2026-12-10T11:15:20+00:00"
-   },
-   {
-    "title": "Bristol Myers strikes about $2 billion deal for Halia Therapeutics",
-    "date": "2026-12-10T11:12:38+00:00"
    },
    {
     "title": "Unemployment insurance websites down in several U.S. states after suspected cyberattack",
