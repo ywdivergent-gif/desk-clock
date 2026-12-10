@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:30:10.973533+00:00",
+ "updated": "2026-12-10T00:35:10.413261+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Travis Kelce getting serious look as Troy Aikman's ESPN replacement if he retires from Chiefs: report",
+    "date": "2026-12-10T00:24:29+00:00"
+   },
+   {
     "title": "Aaron Rodgers' rumored ex 'Blu of Earth tied the knot with his ex-girlfriend Danica Patrick in attendance",
     "date": "2026-12-10T00:21:32+00:00"
    },
@@ -161,7 +165,7 @@
     "date": "2026-12-10T00:00:30+00:00"
    },
    {
-    "title": "Mamdani 'Tax the Rich' rallygoers speak out on Jacky Liang's fatal NYC subway beating",
+    "title": "Mamdani Tax the Rich rallygoers speak out on Jacky Liang's fatal NYC subway beating",
     "date": "2026-12-10T00:00:00+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Magnesium sleep craze faces new scrutiny as doctors weigh the evidence",
     "date": "2026-12-09T23:05:17+00:00"
-   },
-   {
-    "title": "Hillary Clinton says Trump deserves 'some credit' for securing border, but deported fewer than Clinton, Obama",
-    "date": "2026-12-09T23:00:52+00:00"
    }
   ]
  }
