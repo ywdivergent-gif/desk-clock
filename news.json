@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:10:44.454079+00:00",
+ "updated": "2026-12-10T18:15:44.588698+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Dow drops 1,300 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
-    "date": "2026-12-10T18:10:12+00:00"
+    "title": "Stocks making the biggest moves midday: Caterpillar, Ciena, Strategy, Broadcom & more",
+    "date": "2026-12-10T18:13:13+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
-    "date": "2026-12-10T18:08:39+00:00"
+    "title": "Dow drops 1,300 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
+    "date": "2026-12-10T18:11:35+00:00"
    },
    {
     "title": "Why Gen Z is choosing screen-free gifts this holiday season",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Legendary Eagles coach dead at 83: 'One of the finest human beings'",
+    "date": "2026-12-10T18:12:14+00:00"
+   },
+   {
     "title": "Trump says juvenile suspect in fatal NYC subway beating of ‘wonderful’ Jacky Liang is a ‘sick kid’",
     "date": "2026-12-10T17:59:52+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "New York judge denies Luigi Mangione's double jeopardy motion, clearing way for state murder trial",
     "date": "2026-12-10T17:01:17+00:00"
-   },
-   {
-    "title": "Karl-Anthony Towns and Jalen Brunson face Charlotte Hornets as Knicks try to snap losing streak",
-    "date": "2026-12-10T16:58:39+00:00"
    }
   ]
  }
