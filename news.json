@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:30:44.831585+00:00",
+ "updated": "2026-12-10T19:35:45.104194+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
+    "date": "2026-12-10T19:34:57+00:00"
+   },
+   {
     "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
     "date": "2026-12-10T19:22:13+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
     "date": "2026-12-10T18:07:14+00:00"
-   },
-   {
-    "title": "Why Gen Z is choosing screen-free gifts this holiday season",
-    "date": "2026-12-10T18:05:25+00:00"
    }
   ],
   "fox": [
