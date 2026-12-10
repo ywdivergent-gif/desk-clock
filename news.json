@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T15:05:29.987408+00:00",
+ "updated": "2026-12-10T15:10:29.896397+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "דירת הזוג נשרפה כליל: \"לקח 47 שנים לקנות אותה - עכשיו אין לנו כלום\"",
+    "date": "2026-12-10T15:04:43+00:00"
+   },
    {
     "title": "מיירט שוגר לעבר מטרה חשודה בדרום סוריה",
     "date": "2026-12-10T15:00:09+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אחרי הפרידה מ\"כנף ציון\": לאן יוכל בנימין נתניהו לטוס בצל צו המעצר מהאג?",
     "date": "2026-12-10T12:16:47+00:00"
-   },
-   {
-    "title": "\"בוגד, מכרת את המדינה. אתה תשלם\": האיומים שנשלחו לחברי גוש איזנקוט",
-    "date": "2026-12-10T12:16:34+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
-    "date": "2026-12-10T15:03:57+00:00"
+    "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+    "date": "2026-12-10T15:06:50+00:00"
    },
    {
-    "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
-    "date": "2026-12-10T15:02:32+00:00"
+    "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+    "date": "2026-12-10T15:03:57+00:00"
    },
    {
     "title": "What bitcoin ETFs are signaling about crypto investor pain tolerance as prices plunge",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Patriots' playoff hopes hinge on a backup QB facing one of football's nastiest defenses",
+    "date": "2026-12-10T15:05:58+00:00"
+   },
+   {
+    "title": "This $50 Quince cashmere sweater is the MVP of holiday gifting",
+    "date": "2026-12-10T15:04:30+00:00"
+   },
+   {
     "title": "Lauren Boebert cleared by Ethics Committee over sexual misconduct allegations",
     "date": "2026-12-10T14:54:36+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Jackie Kennedy didn’t mince words about Frank Sinatra in unearthed interview: Not 'a very savoury character’",
     "date": "2026-12-10T14:00:50+00:00"
-   },
-   {
-    "title": "Fox News ‘Antisemitism Exposed’ Newsletter: Jews fight for right to pray at home",
-    "date": "2026-12-10T13:49:10+00:00"
-   },
-   {
-    "title": "Outgoing GOP senator calls his vote to convict Trump after House impeachment the 'best vote' of his life",
-    "date": "2026-12-10T13:41:35+00:00"
    }
   ]
  }
