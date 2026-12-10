@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:50:31.557356+00:00",
+ "updated": "2026-12-10T11:55:29.557023+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Big Ten Conference head wants CFP selection process torn down: 'Look at everything' | Ian Miller",
+    "date": "2026-12-10T11:51:37+00:00"
+   },
+   {
     "title": "Rand Paul, undecided on 2028 presidential bid, says 'early lead' for JD Vance 'melting away'",
     "date": "2026-12-10T11:14:09+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "California parents fight hospital over its push for brain death testing for 18-month-old son",
     "date": "2026-12-10T08:51:58+00:00"
-   },
-   {
-    "title": "Trump to be named honorary FBI special agent at Quantico graduation ceremony",
-    "date": "2026-12-10T06:31:41+00:00"
    }
   ]
  }
