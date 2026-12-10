@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T15:50:44.239816+00:00",
+ "updated": "2026-12-10T15:55:44.883615+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איזנקוט מבקש את אמון הכנסת: \"נחוצה הנהגה שתחתום את פרק 7 באוקטובר\"",
+    "date": "2026-12-10T15:48:10+00:00"
+   },
    {
     "title": "טרף, נלכד וברח שוב: מצוד ענק בהודו אחרי \"קומאר הטיגריס\", עם פילים ולוחמי קומנדו",
     "date": "2026-12-10T15:20:44+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "השר אליהו, ההחלטה האחרונה והביקורת: \"מהלך פופוליסטי וחסר רגישות\"",
     "date": "2026-12-10T13:18:28+00:00"
-   },
-   {
-    "title": "ממשלה חדשה, משברים ישנים: המשימות הבוערות של השרים הנכנסים",
-    "date": "2026-12-10T12:46:09+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
+    "date": "2026-12-10T15:52:37+00:00"
+   },
+   {
     "title": "Dow drops 1,000 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
     "date": "2026-12-10T15:42:41+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Our top and bottom stocks over what has been a stunningly wild month in the market",
     "date": "2026-12-10T15:41:15+00:00"
-   },
-   {
-    "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
-    "date": "2026-12-10T15:37:38+00:00"
    },
    {
     "title": "Mapping Nvidia's China problem: A visualization from the indictments",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Nicky Hilton Rothschild apologizes for 'insensitive' podcast story about nanny's lobster salad order",
+    "date": "2026-12-10T15:51:23+00:00"
+   },
    {
     "title": "Reporter's Notebook: Congress' shutdown nightmare before Christmas now hinges on Senate vote",
     "date": "2026-12-10T15:44:31+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Lauren Boebert cleared by Ethics Committee over sexual misconduct allegations",
     "date": "2026-12-10T14:54:36+00:00"
-   },
-   {
-    "title": "Grocery giant hit with GOP probe over 'slap in the face' slashing of US jobs amid foreign worker, H-1B push",
-    "date": "2026-12-10T14:45:13+00:00"
    }
   ]
  }
