@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T20:05:44.776143+00:00",
+ "updated": "2026-12-10T20:10:44.950799+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איזנקוט נחנק כשהזכיר את בנו: \"נחוצה הנהגה שתחתום את פרק 7 באוקטובר\"",
+    "date": "2026-12-10T20:00:29+00:00"
+   },
    {
     "title": "\"באתי לנשום\": החגיגות בתל אביב - עוד לפני ההשבעה",
     "date": "2026-12-10T19:07:15+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נאום ההשבעה המלא של איזנקוט: \"הנאמנות תהיה לממלכה, לא למלך\"",
     "date": "2026-12-10T16:17:11+00:00"
-   },
-   {
-    "title": "איזנקוט נחנק כשהזכיר את בנו: \"נחוצה הנהגה שתחתום את פרק 7 באוקטובר\"",
-    "date": "2026-12-10T15:48:10+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
-    "date": "2026-12-10T20:02:51+00:00"
+    "date": "2026-12-10T20:10:07+00:00"
    },
    {
     "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Stephen A Smith tries guilt-tripping Grizzlies fans into attending games by noting Black history in Memphis",
+    "date": "2026-12-10T20:08:14+00:00"
+   },
+   {
     "title": "ParlayPlay Promo Code FOXNEWS: $100 Deposit Match + Free Pick for the Vikings vs Patriots Thursday Night Footb",
     "date": "2026-12-10T20:01:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Model in a Bears suite sparks Caleb Williams dating rumors, HOA president romance scam & pickleball divorce",
     "date": "2026-12-10T18:55:40+00:00"
-   },
-   {
-    "title": "Jake Dickert is swimming in dangerous Kiffin waters & has the internet ID'd Caleb Williams' model girlfriend?",
-    "date": "2026-12-10T18:54:46+00:00"
    }
   ]
  }
