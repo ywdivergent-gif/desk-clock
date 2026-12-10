@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:00:46.099243+00:00",
+ "updated": "2026-12-10T18:05:45.112299+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
-    "date": "2026-12-10T17:59:13+00:00"
+    "title": "Why Gen Z is choosing screen-free gifts this holiday season",
+    "date": "2026-12-10T18:05:25+00:00"
    },
    {
     "title": "Dow drops 1,300 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
-    "date": "2026-12-10T17:51:03+00:00"
+    "date": "2026-12-10T18:03:44+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
+    "date": "2026-12-10T18:03:04+00:00"
    },
    {
     "title": "Sullivan: Four power-related stocks to play the next stage of the AI buildout",
@@ -145,13 +149,13 @@
    {
     "title": "Congress tries to squeeze chip export controls through year-end logjam",
     "date": "2026-12-10T16:53:07+00:00"
-   },
-   {
-    "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
-    "date": "2026-12-10T16:52:13+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Trump says juvenile suspect in fatal NYC subway beating of ‘wonderful’ Jacky Liang is a ‘sick kid’",
+    "date": "2026-12-10T17:59:52+00:00"
+   },
    {
     "title": "From credit cards to subscriptions, people name the financial traps sucking young people dry",
     "date": "2026-12-10T17:56:07+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Karl-Anthony Towns and Jalen Brunson face Charlotte Hornets as Knicks try to snap losing streak",
     "date": "2026-12-10T16:58:39+00:00"
-   },
-   {
-    "title": "Painful ‘razor-blade’ sore throats mark virus variant sweeping across America",
-    "date": "2026-12-10T16:54:32+00:00"
    }
   ]
  }
