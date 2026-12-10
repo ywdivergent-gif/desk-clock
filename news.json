@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:05:29.735547+00:00",
+ "updated": "2026-12-10T14:10:30.789089+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-    "date": "2026-12-10T14:05:17+00:00"
+    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
+    "date": "2026-12-10T14:08:02+00:00"
    },
    {
-    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-    "date": "2026-12-10T14:00:05+00:00"
+    "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+    "date": "2026-12-10T14:05:17+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "High school football player scores touchdown, but what he did next on live TV has fans divided",
+    "date": "2026-12-10T14:03:42+00:00"
+   },
+   {
     "title": "SOUND OFF: Are you feeling the pinch at the grocery store?",
     "date": "2026-12-10T14:01:55+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "$1.15T Pentagon bill in jeopardy as House, Senate dig in",
     "date": "2026-12-10T13:21:20+00:00"
-   },
-   {
-    "title": "Former college wrestler takes the stand and claims self-defense in fatal shooting of gymnast girlfriend",
-    "date": "2026-12-10T13:00:18+00:00"
    }
   ]
  }
