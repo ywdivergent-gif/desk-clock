@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T18:25:46.068128+00:00",
+ "updated": "2026-12-10T18:30:44.767499+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נקבעה פגישת חפיפה בין איזנקוט לנתניהו, לא צפוי טקס חילופים",
+    "date": "2026-12-10T18:25:39+00:00"
+   },
    {
     "title": "אחרי ההשבעה: איזנקוט מתכנן לדבר עם טראמפ - ולכנס את השרים",
     "date": "2026-12-10T17:45:52+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "דירת הזוג נשרפה כליל: \"לקח 47 שנים לקנות אותה - עכשיו אין לנו כלום\"",
     "date": "2026-12-10T15:04:43+00:00"
-   },
-   {
-    "title": "מיירט שוגר לעבר מטרה חשודה בדרום סוריה",
-    "date": "2026-12-10T15:00:09+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Carly Simon shares the early Parkinson’s symptom she first noticed",
+    "date": "2026-12-10T18:27:27+00:00"
+   },
+   {
+    "title": "Trump Education Dept pulls federal backing from American Bar Association accreditor",
+    "date": "2026-12-10T18:26:16+00:00"
+   },
+   {
+    "title": "Cruise ship passenger goes missing on Caribbean island port call",
+    "date": "2026-12-10T18:25:13+00:00"
+   },
+   {
     "title": "Pittsburgh dealership owner says ex-Steelers QB Aaron Rodgers ditched loaner at airport following team fallout",
     "date": "2026-12-10T18:19:08+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Fox News AI Newsletter: Quantum threat rising",
     "date": "2026-12-10T17:25:37+00:00"
-   },
-   {
-    "title": "Trump predicts AOC will ‘most likely’ become senator, says ‘I give her a lot of credit’",
-    "date": "2026-12-10T17:23:31+00:00"
-   },
-   {
-    "title": "NFL Hall of Famer Jared Allen takes his roping talents to the World Series in Las Vegas",
-    "date": "2026-12-10T17:19:20+00:00"
-   },
-   {
-    "title": "East Carolina fraternity suspended after hazing claim, 12 aggravated assault allegations",
-    "date": "2026-12-10T17:04:58+00:00"
    }
   ]
  }
