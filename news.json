@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:05:10.256341+00:00",
+ "updated": "2026-12-10T00:10:10.808511+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Senate stumbles on funding proposal, as shutdown looms",
+    "date": "2026-12-10T00:08:43+00:00"
+   },
+   {
     "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
     "date": "2026-12-09T23:53:13+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Principal outage: What to know as some customers can't access funds",
     "date": "2026-12-09T22:06:30+00:00"
-   },
-   {
-    "title": "House advances government shutdown patch, as Senate mulls dueling proposal",
-    "date": "2026-12-09T22:01:47+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Jessica Biel makes blunt confession about early sex life with Justin Timberlake: 'I'm not kidding'",
+    "date": "2026-12-10T00:00:30+00:00"
+   },
+   {
+    "title": "Mamdani 'Tax the Rich' rallygoers speak out on Jacky Liang's fatal NYC subway beating",
+    "date": "2026-12-10T00:00:00+00:00"
+   },
    {
     "title": "Senate Dems block government funding package just days before shutdown deadline",
     "date": "2026-12-09T23:57:16+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Stock trading ban for all three government branches clears House in final weeks of GOP majority",
     "date": "2026-12-09T22:53:01+00:00"
-   },
-   {
-    "title": "Lakers great explains why he doesn't think LeBron James should get a statue outside the team's arena",
-    "date": "2026-12-09T22:51:56+00:00"
-   },
-   {
-    "title": "Trump administration launches probe into foreign-owned meatpacking 'cartel'",
-    "date": "2026-12-09T22:44:24+00:00"
    }
   ]
  }
