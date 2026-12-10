@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:55:29.841712+00:00",
+ "updated": "2026-12-10T13:00:29.793137+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
+    "date": "2026-12-10T12:55:37+00:00"
+   },
+   {
     "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
     "date": "2026-12-10T12:52:50+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Five takeaways from Putin's year-end press conference, from the Ukraine war to Coca-Cola",
     "date": "2026-12-10T12:46:25+00:00"
-   },
-   {
-    "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
-    "date": "2026-12-10T12:39:53+00:00"
    },
    {
     "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Ex-NFL star fires back at Giants linebacker as feud escalates: 'His play should do the talking'",
+    "date": "2026-12-10T12:57:42+00:00"
+   },
    {
     "title": "Democrat who endorsed El-Sayed's opponent cheered at White House Hanukkah event",
     "date": "2026-12-10T12:49:19+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Big Ten Conference head wants CFP selection process torn down: 'Look at everything' | Ian Miller",
     "date": "2026-12-10T11:51:37+00:00"
-   },
-   {
-    "title": "Rand Paul, undecided on 2028 presidential bid, says 'early lead' for JD Vance 'melting away'",
-    "date": "2026-12-10T11:14:09+00:00"
    }
   ]
  }
