@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:15:45.011929+00:00",
+ "updated": "2026-12-10T19:20:44.261262+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
+    "date": "2026-12-10T19:20:25+00:00"
+   },
+   {
     "title": "Here's the inflation breakdown for November 2026 — in one chart",
     "date": "2026-12-10T19:05:08+00:00"
    },
@@ -111,20 +115,8 @@
     "date": "2026-12-10T19:01:16+00:00"
    },
    {
-    "title": "Nvidia stock sinks below where it stood before Huang’s surprise comeback",
-    "date": "2026-12-10T19:00:41+00:00"
-   },
-   {
     "title": "U.S. budget deficit jumped in November, now up 28% from a year ago on debt financing burden",
     "date": "2026-12-10T19:00:10+00:00"
-   },
-   {
-    "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
-    "date": "2026-12-10T18:59:09+00:00"
-   },
-   {
-    "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
-    "date": "2026-12-10T18:57:19+00:00"
    },
    {
     "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
@@ -149,9 +141,25 @@
    {
     "title": "My biggest investing mistake of 2026 — and what I learned from it",
     "date": "2026-12-10T18:07:20+00:00"
+   },
+   {
+    "title": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
+    "date": "2026-12-10T18:07:14+00:00"
+   },
+   {
+    "title": "Why Gen Z is choosing screen-free gifts this holiday season",
+    "date": "2026-12-10T18:05:25+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "AI robot brain can handle more than 40 household tasks",
+    "date": "2026-12-10T19:15:13+00:00"
+   },
+   {
+    "title": "Agitators crash Senate cafeteria with anti-Israel protest",
+    "date": "2026-12-10T19:10:42+00:00"
+   },
    {
     "title": "Senate Republicans turn on House GOP for handing Schumer leverage before power shift",
     "date": "2026-12-10T19:08:10+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Trump Education Dept pulls federal backing from American Bar Association accreditor",
     "date": "2026-12-10T18:26:16+00:00"
-   },
-   {
-    "title": "Cruise ship passenger goes missing on Caribbean island port call",
-    "date": "2026-12-10T18:25:13+00:00"
-   },
-   {
-    "title": "Pittsburgh dealership owner says ex-Steelers QB Aaron Rodgers ditched loaner at airport following team fallout",
-    "date": "2026-12-10T18:19:08+00:00"
    }
   ]
  }
