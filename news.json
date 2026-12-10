@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:50:29.614383+00:00",
+ "updated": "2026-12-10T12:55:29.841712+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Retail sales growth hits 18-month low, but holiday spending is on, CNBC/NRF monitor shows",
+    "date": "2026-12-10T12:52:50+00:00"
+   },
+   {
+    "title": "Harley-Davidson's electric motorcycle business LiveWire files for bankruptcy",
+    "date": "2026-12-10T12:50:31+00:00"
+   },
+   {
     "title": "Five takeaways from Putin's year-end press conference, from the Ukraine war to Coca-Cola",
     "date": "2026-12-10T12:46:25+00:00"
    },
@@ -113,10 +121,6 @@
    {
     "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
     "date": "2026-12-10T12:35:02+00:00"
-   },
-   {
-    "title": "Retail sales growth hits 18-month low, but shoppers are spending for the holidays, CNBC/NRF Retail Monitor shows",
-    "date": "2026-12-10T12:30:35+00:00"
    },
    {
     "title": "Stocks making the biggest moves premarket: Broadcom, Adobe, Target & more",
@@ -145,13 +149,13 @@
    {
     "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
     "date": "2026-12-10T12:00:01+00:00"
-   },
-   {
-    "title": "I’m an overscheduled parent. Here's how I vibe coded the family app I never knew I needed",
-    "date": "2026-12-10T12:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Democrat who endorsed El-Sayed's opponent cheered at White House Hanukkah event",
+    "date": "2026-12-10T12:49:19+00:00"
+   },
    {
     "title": "Vance warns about losing young Americans to socialism and more top headlines",
     "date": "2026-12-10T12:36:21+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Rand Paul, undecided on 2028 presidential bid, says 'early lead' for JD Vance 'melting away'",
     "date": "2026-12-10T11:14:09+00:00"
-   },
-   {
-    "title": "DEPROGRAMMED: The unlikely redemption of a feminist revolutionary",
-    "date": "2026-12-10T11:00:57+00:00"
    }
   ]
  }
