@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T13:50:29.779596+00:00",
+ "updated": "2026-12-10T13:55:29.535525+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בנט יצביע נגד ממשלת איזנקוט: \"לא השינוי שהבטחנו\". חבר ישר איים לא להגיע והתרצה",
+    "date": "2026-12-10T13:49:48+00:00"
+   },
    {
     "title": "השר אליהו, ההחלטה האחרונה והביקורת: \"מהלך פופוליסטי וחסר רגישות\"",
     "date": "2026-12-10T13:18:28+00:00"
@@ -29,10 +33,6 @@
    {
     "title": "כוחה של האלטרנטיבה הרעה",
     "date": "2026-12-10T11:52:51+00:00"
-   },
-   {
-    "title": "בנט יצביע נגד ממשלת איזנקוט: \"לא השינוי שהבטחנו\". חבר ישר מאיים: \"לא אגיע להצבעה\"",
-    "date": "2026-12-10T11:47:49+00:00"
    },
    {
     "title": "\"פרויקט סודי\" ומדענים בכירים שנהרגו: פרטים חדשים על הפיצוץ במרכז הגרעין הרוסי",
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
+    "date": "2026-12-10T13:54:23+00:00"
+   },
+   {
     "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
     "date": "2026-12-10T13:42:08+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Bristol Myers strikes about $2 billion deal for Halia Therapeutics",
     "date": "2026-12-10T12:24:39+00:00"
-   },
-   {
-    "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
-    "date": "2026-12-10T12:23:25+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Fox News ‘Antisemitism Exposed’ Newsletter: Jews fight for right to pray at home",
+    "date": "2026-12-10T13:49:10+00:00"
+   },
    {
     "title": "Outgoing GOP senator calls his vote to convict Trump after House impeachment the 'best vote' of his life",
     "date": "2026-12-10T13:41:35+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Ex-NFL star fires back at Giants linebacker as feud escalates: 'His play should do the talking'",
     "date": "2026-12-10T12:57:42+00:00"
-   },
-   {
-    "title": "Democrat who endorsed El-Sayed's opponent cheered at White House Hanukkah event",
-    "date": "2026-12-10T12:49:19+00:00"
    }
   ]
  }
