@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T11:55:29.557023+00:00",
+ "updated": "2026-12-10T12:00:29.909756+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "כפתו, הכו ונטשו ביער: 6 בני משפחה נאשמים בחטיפת מטפלת סיעודית",
+    "date": "2026-12-10T11:53:04+00:00"
+   },
+   {
+    "title": "כוחה של האלטרנטיבה הרעה",
+    "date": "2026-12-10T11:52:51+00:00"
+   },
    {
     "title": "בנט יצביע נגד ממשלת איזנקוט: \"לא השינוי שהבטחנו\". חבר ישר מאיים: \"לא אגיע להצבעה\"",
     "date": "2026-12-10T11:47:49+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "מלשכת רה\"מ, לספסלי האופוזיציה: המציאות החדשה-ישנה שמחכה לנתניהו",
     "date": "2026-12-10T08:05:50+00:00"
-   },
-   {
-    "title": "איזנקוט נואם ראשון, נתניהו אחריו: שלב אחר שלב, כך ייראה דיון ההשבעה",
-    "date": "2026-12-10T06:44:46+00:00"
-   },
-   {
-    "title": "נשלל החשד לחדירה בגבול סוריה, הוסרה הכוננות המוגברת ביישובים",
-    "date": "2026-12-10T06:29:19+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "ESPN writer claims Black NFL coaches face a double standard, but the research tells a different story",
+    "date": "2026-12-10T11:56:40+00:00"
+   },
+   {
     "title": "Big Ten Conference head wants CFP selection process torn down: 'Look at everything' | Ian Miller",
     "date": "2026-12-10T11:51:37+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Missouri family turns 21-reindeer farm into booming Christmas rental business charging over $2,000 per event",
     "date": "2026-12-10T09:14:05+00:00"
-   },
-   {
-    "title": "California parents fight hospital over its push for brain death testing for 18-month-old son",
-    "date": "2026-12-10T08:51:58+00:00"
    }
   ]
  }
