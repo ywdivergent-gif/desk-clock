@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T06:55:19.855853+00:00",
+ "updated": "2026-12-10T07:00:19.643841+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
+    "date": "2026-12-10T06:46:01+00:00"
+   },
+   {
     "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
     "date": "2026-12-10T06:34:35+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
     "date": "2026-12-10T03:13:46+00:00"
-   },
-   {
-    "title": "This hair loss stock is up 600% since its IPO. Here's why Cramer sees more upside",
-    "date": "2026-12-10T02:49:19+00:00"
    }
   ],
   "fox": [
