@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:00:10.117404+00:00",
+ "updated": "2026-12-10T03:05:10.140266+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Parents challenge Massachusetts school district over 'holiday-free' decoration rule in classrooms",
+    "date": "2026-12-10T02:54:44+00:00"
+   },
+   {
     "title": "Deputies haul red-coated 'Bad Santa' from California chimney after pre-dawn burglary attempt goes sideways",
     "date": "2026-12-10T02:48:47+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Closed-door hearing in Ilhan Omar case could decide what documents are revealed to public amid investigation",
     "date": "2026-12-10T01:16:52+00:00"
-   },
-   {
-    "title": "Zelenskyy warns of threat to US soil as Russia eyes billions for 'high-speed' combat drones",
-    "date": "2026-12-10T01:04:22+00:00"
    }
   ]
  }
