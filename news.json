@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:20:11.349309+00:00",
+ "updated": "2026-12-10T00:25:10.690169+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,10 +103,6 @@
   ],
   "cnbc": [
    {
-    "title": "AI chip export controls added to defense bill with days before possible shutdown; lawmakers whack Trump equity deals",
-    "date": "2026-12-10T00:19:35+00:00"
-   },
-   {
     "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
     "date": "2026-12-10T00:10:37+00:00"
    },
@@ -141,6 +137,10 @@
    {
     "title": "Fed raises rates, signals two more hikes coming in 2027 despite Trump’s protests",
     "date": "2026-12-09T22:53:22+00:00"
+   },
+   {
+    "title": "Rivian details new Anthropic Claude AI integration and Tesla-like driving technologies",
+    "date": "2026-12-09T22:35:23+00:00"
    },
    {
     "title": "DoubleLine’s Gundlach warns of ‘classic signs of credit deterioration’ as Fed points to more rate hikes ahead",
