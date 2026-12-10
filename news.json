@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-10T12:45:29.782431+00:00",
+ "updated": "2026-12-10T12:50:29.614383+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ממשלה חדשה, משברים ישנים: המשימות הבוערות של השרים הנכנסים",
+    "date": "2026-12-10T12:46:09+00:00"
+   },
+   {
+    "title": "מכתב נשיא האוניברסיטה העברית על מעצר הפעיל הפוליטי - והביקורת: \"יש ראיות?\"",
+    "date": "2026-12-10T12:43:27+00:00"
+   },
    {
     "title": "אחרי הפרידה מ\"כנף ציון\": לאן יוכל בנימין נתניהו לטוס בצל צו המעצר מהאג?",
     "date": "2026-12-10T12:16:47+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "\"מקווה לשוב לכאן\": בן גביר קיבל \"אקדח\" במתנה - ונפרד מהמשרד לביטחון לאומי",
     "date": "2026-12-10T09:24:50+00:00"
-   },
-   {
-    "title": "בבוקר ההשבעה: דגלי פלסטין ובובת מחבל חמאס הוצבו מחוץ לבית איזנקוט | תיעוד",
-    "date": "2026-12-10T08:43:56+00:00"
-   },
-   {
-    "title": "מחוות טראמפ לשרברב הישראלי - והשאלה שלו בבית הלבן: \"מי מנצח? ביבי?\"",
-    "date": "2026-12-10T08:30:39+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Five takeaways from Putin's year-end press conference, from the Ukraine war to Coca-Cola",
+    "date": "2026-12-10T12:46:25+00:00"
+   },
+   {
     "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
     "date": "2026-12-10T12:39:53+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "I’m an overscheduled parent. Here's how I vibe coded the family app I never knew I needed",
     "date": "2026-12-10T12:00:01+00:00"
-   },
-   {
-    "title": "Harley-Davidson's electric motorcycle business LiveWire files for bankruptcy",
-    "date": "2026-12-10T11:58:20+00:00"
    }
   ],
   "fox": [
