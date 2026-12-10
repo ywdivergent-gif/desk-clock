@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T09:15:19.646542+00:00",
+ "updated": "2026-12-10T09:20:19.933577+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Missouri family turns 21-reindeer farm into booming Christmas rental business charging over $2,000 per event",
+    "date": "2026-12-10T09:14:05+00:00"
+   },
+   {
     "title": "California parents fight hospital over its push for brain death testing for 18-month-old son",
     "date": "2026-12-10T08:51:58+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Josh Allen pushes back on criticism of Bills coach Joe Brady, shoulders blame: 'I haven't been myself'",
     "date": "2026-12-10T02:42:50+00:00"
-   },
-   {
-    "title": "Dem congressional hopeful backed land giveaway to nonprofit she helped oversee, records show",
-    "date": "2026-12-10T02:41:04+00:00"
    }
   ]
  }
