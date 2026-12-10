@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T04:40:19.771657+00:00",
+ "updated": "2026-12-10T04:45:20.064670+00:00",
  "feeds": {
   "ynet": [
    {
@@ -27,6 +27,10 @@
     "date": "2026-12-09T22:31:22+00:00"
    },
    {
+    "title": "ממשלה חדשה, משברים ישנים: המשימות הבוערות של השרים הנכנסים",
+    "date": "2026-12-09T22:00:00+00:00"
+   },
+   {
     "title": "גורם בסביבת טראמפ: הנשיא ואיזנקוט ינסו להיפגש בהקדם",
     "date": "2026-12-09T21:11:50+00:00"
    },
@@ -45,10 +49,6 @@
    {
     "title": "הבטחות מתנגשות - ואיראן: 10 נקודות שמסתתרות בהסכמים הקואליציוניים",
     "date": "2026-12-09T19:38:08+00:00"
-   },
-   {
-    "title": "הקבינט המסתמן של איזנקוט: שילוב של ניסיון צבאי ומדיני - ו-3 נשים סביב השולחן",
-    "date": "2026-12-09T19:31:51+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Princess Diana’s ‘revenge dress’ fetches $7.2 million, topping Marilyn Monroe's dress auction record",
+    "date": "2026-12-10T04:38:54+00:00"
+   },
+   {
     "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates",
     "date": "2026-12-10T03:29:47+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "House advances bill to curb congressional stock trading, with few legislative days left",
     "date": "2026-12-09T23:24:29+00:00"
-   },
-   {
-    "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
-    "date": "2026-12-09T23:24:09+00:00"
    }
   ],
   "fox": [
