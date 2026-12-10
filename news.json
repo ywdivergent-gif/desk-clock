@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T22:35:54.051260+00:00",
+ "updated": "2026-12-10T22:40:53.290855+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לראשונה - 10 שרות בבית הנשיא: ממשלת איזנקוט תרים כוסית ורה\"מ יגיע לכותל",
+    "date": "2026-12-10T22:34:12+00:00"
+   },
    {
     "title": "ממשלת איזנקוט הושבעה ובתל אביב חגגו: \"באתי לנשום\"",
     "date": "2026-12-10T22:29:46+00:00"
@@ -37,10 +41,6 @@
    {
     "title": "יש החמרה ביחס לטרור הגבעות, אבל השינוי עוד לא הגיע ליו\"ש",
     "date": "2026-12-10T22:00:00+00:00"
-   },
-   {
-    "title": "לראשונה - 10 שרות בבית הנשיא: ממשלת איזנקוט תרים כוסית ורה\"מ יגיע לכותל",
-    "date": "2026-12-10T21:47:24+00:00"
    },
    {
     "title": "הושבעו כשרים - והתפטרו מהכנסת: אלו הח\"כים החדשים בעקבות החוק הנורבגי",
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-    "date": "2026-12-10T22:21:10+00:00"
+    "date": "2026-12-10T22:35:48+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Caterpillar, Ciena, Strategy, Broadcom & more",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Missing Arkansas socialite Linda Beall found dead after disappearance near lakefront home",
+    "date": "2026-12-10T22:31:15+00:00"
+   },
+   {
     "title": "Wavytalk's holiday sale takes up to 34% off hair tools for bouncy blowouts, sleek styles and more",
     "date": "2026-12-10T22:16:56+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "TNF best bets and player props for Vikings-Patriots: Five plays for a cold night in New England",
     "date": "2026-12-10T21:23:14+00:00"
-   },
-   {
-    "title": "Don McLean, ‘American Pie’ singer-songwriter, dead at 81",
-    "date": "2026-12-10T21:23:01+00:00"
    }
   ]
  }
