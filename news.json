@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T16:25:44.964889+00:00",
+ "updated": "2026-12-10T16:30:44.210768+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
+    "date": "2026-12-10T16:30:19+00:00"
+   },
+   {
+    "title": "Dow drops 1,000 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
+    "date": "2026-12-10T16:28:43+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
     "date": "2026-12-10T16:23:00+00:00"
    },
    {
-    "title": "The Fed raised interest rates for the second time this year. Here's what it could mean for your credit card debt",
-    "date": "2026-12-10T16:16:49+00:00"
+    "title": "Earn up to 100,000 points on holiday spending with these credit card welcome bonuses",
+    "date": "2026-12-10T16:16:55+00:00"
    },
    {
     "title": "Inside Wealth: Wealthy New Yorkers could face a nearly 55% tax rate under Mamdani’s plan",
@@ -127,10 +135,6 @@
     "date": "2026-12-10T16:05:50+00:00"
    },
    {
-    "title": "Dow drops 1,000 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
-    "date": "2026-12-10T16:04:27+00:00"
-   },
-   {
     "title": "IBM sees $30 billion in annual quantum revenue potential within a decade",
     "date": "2026-12-10T15:52:37+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Our top and bottom stocks over what has been a stunningly wild month in the market",
     "date": "2026-12-10T15:41:15+00:00"
-   },
-   {
-    "title": "Mapping Nvidia's China problem: A visualization from the indictments",
-    "date": "2026-12-10T15:37:31+00:00"
    }
   ],
   "fox": [
