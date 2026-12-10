@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:40:29.592401+00:00",
+ "updated": "2026-12-10T12:45:29.782431+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
+    "date": "2026-12-10T12:39:53+00:00"
+   },
+   {
     "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
     "date": "2026-12-10T12:35:02+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Harley-Davidson's electric motorcycle business LiveWire files for bankruptcy",
     "date": "2026-12-10T11:58:20+00:00"
-   },
-   {
-    "title": "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
-    "date": "2026-12-10T11:15:20+00:00"
    }
   ],
   "fox": [
