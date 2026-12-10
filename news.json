@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T00:25:10.690169+00:00",
+ "updated": "2026-12-10T00:30:10.973533+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
-    "date": "2026-12-10T00:10:37+00:00"
+    "date": "2026-12-10T00:25:35+00:00"
    },
    {
     "title": "Senate stumbles on funding proposal, as shutdown looms",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Aaron Rodgers' rumored ex 'Blu of Earth tied the knot with his ex-girlfriend Danica Patrick in attendance",
+    "date": "2026-12-10T00:21:32+00:00"
+   },
+   {
     "title": "Jessica Biel makes blunt confession about early sex life with Justin Timberlake: 'I'm not kidding'",
     "date": "2026-12-10T00:00:30+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Hillary Clinton says Trump deserves 'some credit' for securing border, but deported fewer than Clinton, Obama",
     "date": "2026-12-09T23:00:52+00:00"
-   },
-   {
-    "title": "Ex-NBA player Malik Beasley faces prison after guilty plea in betting scandal: 'What I was doing was wrong'",
-    "date": "2026-12-09T22:56:26+00:00"
    }
   ]
  }
