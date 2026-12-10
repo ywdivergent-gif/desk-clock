@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T21:00:45.091143+00:00",
+ "updated": "2026-12-10T21:05:43.718341+00:00",
  "feeds": {
   "ynet": [
    {
@@ -15,7 +15,7 @@
     "date": "2026-12-10T20:46:41+00:00"
    },
    {
-    "title": "58 בעד, 50 נגד: גדי איזנקוט הוא ראש הממשלה ה-15 של ישראל",
+    "title": "58 בעד, 50 נגד: ממשלת איזנקוט יוצאת לדרך",
     "date": "2026-12-10T20:34:42+00:00"
    },
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-    "date": "2026-12-10T20:59:16+00:00"
+    "title": "Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low: Live updates",
+    "date": "2026-12-10T21:03:07+00:00"
    },
    {
-    "title": "Dow tumbles 1,500 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
-    "date": "2026-12-10T20:54:20+00:00"
+    "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+    "date": "2026-12-10T20:59:16+00:00"
    },
    {
     "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "EXCLUSIVE: Trump orders tougher vetting of US visa applicants, targeting extremism and fraud",
+    "date": "2026-12-10T21:00:14+00:00"
+   },
+   {
     "title": "Terrell Owens falsely claims Josh Allen gets a pass Black quarterbacks don't | Bobby Burack",
     "date": "2026-12-10T20:50:12+00:00"
    },
@@ -169,7 +173,7 @@
     "date": "2026-12-10T20:17:32+00:00"
    },
    {
-    "title": "Protect College Sports Act dies in the House, leaving NCAA and conferences to face more NIL chaos and lawsuits",
+    "title": "Protect College Sports Act falls apart in the House, leaving NCAA and conferences to face legal more",
     "date": "2026-12-10T20:15:58+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Harvard Catholic conversion classes more than triple as students search for lasting meaning on campus",
     "date": "2026-12-10T20:00:29+00:00"
-   },
-   {
-    "title": "BetMGM Bonus Code FOXNEWS Covers Your First Vikings vs Patriots Bet up to $1500 Ahead of Thursday Night Footba",
-    "date": "2026-12-10T19:55:33+00:00"
    }
   ]
  }
