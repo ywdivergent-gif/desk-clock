@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T07:00:19.643841+00:00",
+ "updated": "2026-12-10T07:05:19.668168+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates",
+    "date": "2026-12-10T07:00:11+00:00"
+   },
+   {
     "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
     "date": "2026-12-10T06:46:01+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Inside India newsletter: Modi is turning Trump’s trade war into trade deals for India",
     "date": "2026-12-10T05:41:52+00:00"
-   },
-   {
-    "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates",
-    "date": "2026-12-10T05:36:12+00:00"
    },
    {
     "title": "Gold is heading for its worst year since 2013 with market looking for a bottom",
