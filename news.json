@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T20:45:45.488434+00:00",
+ "updated": "2026-12-10T20:50:44.827455+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+    "date": "2026-12-10T20:49:16+00:00"
+   },
+   {
     "title": "Defense act containing chip export controls fails to advance in House vote",
     "date": "2026-12-10T20:42:26+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
     "date": "2026-12-10T19:35:59+00:00"
-   },
-   {
-    "title": "We're making two buys into Thursday's ugly tape — an AI name and a self-help story",
-    "date": "2026-12-10T19:18:03+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "NBA punishes league's top bad boy Isaiah Stewart for making referee Tony Brothers flinch",
+    "date": "2026-12-10T20:45:04+00:00"
+   },
    {
     "title": "Michigan hires Jake Dickert, leaving Wake Forest to decide whether to let him coach the CFP",
     "date": "2026-12-10T20:17:59+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Dual US-Ecuadorian citizen charged with training Chinese military pilots",
     "date": "2026-12-10T19:48:24+00:00"
-   },
-   {
-    "title": "AI robot brain can handle more than 40 household tasks",
-    "date": "2026-12-10T19:15:13+00:00"
    }
   ]
  }
