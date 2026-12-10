@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:05:53.304913+00:00",
+ "updated": "2026-12-10T23:10:53.323930+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
+    "date": "2026-12-10T23:09:59+00:00"
+   },
+   {
     "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
     "date": "2026-12-10T22:57:36+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low",
     "date": "2026-12-10T21:21:12+00:00"
-   },
-   {
-    "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-    "date": "2026-12-10T21:14:53+00:00"
    },
    {
     "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Give the whole family a gift they'll love — this Aura picture frame is 40% off",
+    "date": "2026-12-10T23:00:04+00:00"
+   },
+   {
+    "title": "Joy Behar claims the right wing of America 'usurped patriotism,' vows to buy a red, white and blue bra",
+    "date": "2026-12-10T23:00:01+00:00"
+   },
    {
     "title": "House passes fourth Iran war powers resolution in effort to limit Trump's authority",
     "date": "2026-12-10T22:53:40+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Michelle Obama suggests frustrated kids commit robberies because they feel 'none of this belongs to me'",
     "date": "2026-12-10T22:02:26+00:00"
-   },
-   {
-    "title": "More people want screen-free gifts this year — these 13 are worth unwrapping",
-    "date": "2026-12-10T21:55:50+00:00"
-   },
-   {
-    "title": "Former UFC fighters, trainer accused of rigging bouts to benefit gamblers in indictment: report",
-    "date": "2026-12-10T21:53:51+00:00"
    }
   ]
  }
