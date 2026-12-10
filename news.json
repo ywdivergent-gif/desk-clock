@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T02:20:10.528034+00:00",
+ "updated": "2026-12-10T02:25:10.580129+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Nasdaq futures tumble 1.7% after Fed's hawkish rate outlook: Live updates",
-    "date": "2026-12-10T02:15:12+00:00"
+    "title": "Nasdaq futures tumble 1.7%, reversing earlier gains, as traders assess Fed's hawkish rate outlook: Live updates",
+    "date": "2026-12-10T02:23:29+00:00"
    },
    {
     "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Jake Dickert informs Wake Forest players about Michigan talks, while DeBoer called his own speculation ‘noise’",
+    "date": "2026-12-10T02:14:25+00:00"
+   },
+   {
     "title": "Former Obama aide admits country isn't ready for far-left president after AOC skips 2028 White House race",
     "date": "2026-12-10T02:08:39+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Aaron Rodgers' rumored ex 'Blu of Earth' tied the knot with his ex-girlfriend Danica Patrick in attendance",
     "date": "2026-12-10T00:21:32+00:00"
-   },
-   {
-    "title": "Jessica Biel makes blunt confession about early sex life with Justin Timberlake: 'I'm not kidding'",
-    "date": "2026-12-10T00:00:30+00:00"
    }
   ]
  }
