@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:25:29.756983+00:00",
+ "updated": "2026-12-10T14:30:30.831388+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says Fed Chairman Warsh ‘doesn’t want to take on the board’",
+    "date": "2026-12-10T14:29:03+00:00"
+   },
+   {
     "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
     "date": "2026-12-10T14:16:48+00:00"
+   },
+   {
+    "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+    "date": "2026-12-10T14:16:14+00:00"
    },
    {
     "title": "Trump wants the world’s lowest interest rates. Here’s how Switzerland is staying at zero",
@@ -141,14 +149,6 @@
    {
     "title": "Harley-Davidson's electric motorcycle business LiveWire files for bankruptcy",
     "date": "2026-12-10T12:50:31+00:00"
-   },
-   {
-    "title": "Bristol Myers strikes about $2 billion deal for Halia Therapeutics",
-    "date": "2026-12-10T12:24:39+00:00"
-   },
-   {
-    "title": "'Assassin’s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
-    "date": "2026-12-10T12:12:44+00:00"
    }
   ],
   "fox": [
