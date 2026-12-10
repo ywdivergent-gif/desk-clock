@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:50:56.211963+00:00",
+ "updated": "2026-12-10T18:55:44.887710+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
-    "date": "2026-12-10T18:49:23+00:00"
+    "date": "2026-12-10T18:51:50+00:00"
    },
    {
     "title": "Nvidia CEO Jensen Huang apologizes for affair, security risks in latest congressional appearance",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "NY magazine's 'racial hierarchy' rhetoric draws backlash in wake of fatal NYC subway beating",
+    "date": "2026-12-10T18:52:54+00:00"
+   },
+   {
     "title": "DAVID MARCUS: As clouds of antisemitism grow, Trump’s White House is a ray of Hanukkah hope",
     "date": "2026-12-10T18:35:59+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Indiana is about to be even more frustrated that it has to hit the road and play a tough game in Provo",
     "date": "2026-12-10T17:45:57+00:00"
-   },
-   {
-    "title": "Trump DOJ finds Nashville illegally favored minority-owned businesses in city contracts",
-    "date": "2026-12-10T17:36:00+00:00"
    }
   ]
  }
