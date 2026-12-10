@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:10:29.779499+00:00",
+ "updated": "2026-12-10T12:15:29.724321+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "'Assassin’s Creed' maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
+    "date": "2026-12-10T12:12:44+00:00"
+   },
+   {
     "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
     "date": "2026-12-10T12:02:22+00:00"
    },
    {
     "title": "Target shares have been stellar this year. Goldman Sachs says it's time to sell",
     "date": "2026-12-10T12:01:53+00:00"
+   },
+   {
+    "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+    "date": "2026-12-10T12:00:01+00:00"
    },
    {
     "title": "I’m an overscheduled parent. Here's how I vibe coded the family app I never knew I needed",
@@ -131,10 +139,6 @@
     "date": "2026-12-10T11:12:38+00:00"
    },
    {
-    "title": "Assassin’s Creed maker Ubisoft jumps 17% as Tencent pledges to help refinance its debt",
-    "date": "2026-12-10T11:09:20+00:00"
-   },
-   {
     "title": "Unemployment insurance websites down in several U.S. states after suspected cyberattack",
     "date": "2026-12-10T10:15:21+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Rubio says Zelenskyy ‘ungrateful’ to Trump, offers grim view of talks to end Russia-Ukraine war",
     "date": "2026-12-10T09:16:23+00:00"
-   },
-   {
-    "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
-    "date": "2026-12-10T07:55:47+00:00"
    }
   ],
   "fox": [
