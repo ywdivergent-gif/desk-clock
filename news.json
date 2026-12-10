@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:35:53.641630+00:00",
+ "updated": "2026-12-10T23:40:53.291145+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "S&P 500 futures are flat after Thursday’s broad sell-off rocks major indexes: Live updates",
-    "date": "2026-12-10T23:15:43+00:00"
+    "date": "2026-12-10T23:37:19+00:00"
    },
    {
     "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Brittney Griner makes WNBA free agency pitch for former teammate Sophie Cunningham",
+    "date": "2026-12-10T23:31:30+00:00"
+   },
+   {
+    "title": "Pre-Hanukkah bomb threat drives NYC Jewish school to add K-9 patrols, facial recognition, parent says",
+    "date": "2026-12-10T23:30:35+00:00"
+   },
+   {
     "title": "US citizen killed in Florida crash after illegal immigrants flee ICE traffic stop: DHS",
     "date": "2026-12-10T23:23:06+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Missing Arkansas socialite Linda Beall found dead after disappearance near lakefront home",
     "date": "2026-12-10T22:31:15+00:00"
-   },
-   {
-    "title": "Wavytalk's holiday sale takes up to 34% off hair tools for bouncy blowouts, sleek styles and more",
-    "date": "2026-12-10T22:16:56+00:00"
-   },
-   {
-    "title": "Human vs ChatGPT NFL Week 14 betting picks: hot analyst bets the total on Thursday Night Football",
-    "date": "2026-12-10T22:15:08+00:00"
    }
   ]
  }
