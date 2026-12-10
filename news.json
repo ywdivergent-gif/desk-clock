@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-10T08:05:19.785636+00:00",
+ "updated": "2026-12-10T08:10:19.758511+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מלשכת רה\"מ, לספסלי האופוזיציה: המציאות החדשה-ישנה שמחכה לנתניהו",
+    "date": "2026-12-10T08:05:50+00:00"
+   },
    {
     "title": "איזנקוט נואם ראשון, נתניהו אחריו: שלב אחר שלב, כך ייראה דיון ההשבעה",
     "date": "2026-12-10T06:44:46+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "גדי איזנקוט מציג: מהפך",
     "date": "2026-12-10T04:56:07+00:00"
-   },
-   {
-    "title": "ממשלה חדשה, משברים ישנים: המשימות הבוערות של השרים הנכנסים",
-    "date": "2026-12-10T04:51:05+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates",
+    "date": "2026-12-10T08:09:42+00:00"
+   },
+   {
     "title": "Nipah virus kills five in India, puts nearly 700 in quarantine — what makes it so deadly?",
     "date": "2026-12-10T07:55:47+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips",
     "date": "2026-12-10T07:18:01+00:00"
-   },
-   {
-    "title": "Nasdaq futures tumble over 1% as traders assess Fed's hawkish rate outlook: Live updates",
-    "date": "2026-12-10T07:00:11+00:00"
    },
    {
     "title": "Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?",
