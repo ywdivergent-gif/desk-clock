@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T03:05:10.140266+00:00",
+ "updated": "2026-12-10T03:10:10.763889+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+    "date": "2026-12-10T03:04:40+00:00"
+   },
+   {
     "title": "This hair loss stock is up 600% since its IPO. Here's why Cramer sees more upside",
     "date": "2026-12-10T02:49:19+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
     "date": "2026-12-09T23:24:09+00:00"
-   },
-   {
-    "title": "Jim Cramer says the Fed’s rate hikes are worth the short-term pain. Here’s why",
-    "date": "2026-12-09T23:17:22+00:00"
    }
   ],
   "fox": [
