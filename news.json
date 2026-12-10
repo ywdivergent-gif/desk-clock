@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T01:25:10.829101+00:00",
+ "updated": "2026-12-10T01:30:11.048024+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Bucs QB Baker Mayfield shares emotional tribute after 15-year-old quarterback Tyler Harrison dies of cancer",
+    "date": "2026-12-10T01:21:40+00:00"
+   },
+   {
     "title": "Closed-door hearing in Ilhan Omar case could decide what documents are revealed to public amid investigation",
     "date": "2026-12-10T01:16:52+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Todd Blanche offers federal law enforcement surge for NYC subways as Mamdani rejects National Guard",
     "date": "2026-12-09T23:44:08+00:00"
-   },
-   {
-    "title": "It's a big problem that College Football Playoff selection committee keeps getting their picks wrong",
-    "date": "2026-12-09T23:42:56+00:00"
    }
   ]
  }
