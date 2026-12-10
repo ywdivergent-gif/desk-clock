@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T19:40:44.899546+00:00",
+ "updated": "2026-12-10T19:45:44.383048+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Amazon taps Eric Schmidt’s Relativity Space to launch next-gen internet satellites",
+    "date": "2026-12-10T19:45:39+00:00"
+   },
+   {
+    "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
+    "date": "2026-12-10T19:42:01+00:00"
+   },
+   {
     "title": "Unemployment cyberattacks disrupt state benefits websites. What jobless workers should know",
     "date": "2026-12-10T19:35:59+00:00"
    },
    {
-    "title": "Dow tumbles 1,400 points as AI sell-off picks up again with Nvidia nearing new 2026 low: Live updates",
-    "date": "2026-12-10T19:22:13+00:00"
+    "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
+    "date": "2026-12-10T19:09:39+00:00"
    },
    {
     "title": "Here's the inflation breakdown for November 2026 — in one chart",
@@ -141,14 +149,6 @@
    {
     "title": "Oracle shares could mount a comeback as Wall Street gets more comfortable with AI financing plans",
     "date": "2026-12-10T18:15:30+00:00"
-   },
-   {
-    "title": "My biggest investing mistake of 2026 — and what I learned from it",
-    "date": "2026-12-10T18:07:20+00:00"
-   },
-   {
-    "title": "Wall Street banks secure contentious capital win as Fed finalizes overhaul",
-    "date": "2026-12-10T18:07:14+00:00"
    }
   ],
   "fox": [
