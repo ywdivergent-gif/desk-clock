@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:55:19.761298+00:00",
+ "updated": "2026-12-10T06:00:20.112327+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "TSMC’s November sales jump as AI chip demand stays strong",
+    "date": "2026-12-10T05:56:26+00:00"
+   },
+   {
     "title": "Mamdani-backed Amazon delivery bill faces vote next week, targeting tech giant’s NYC network",
     "date": "2026-12-10T05:47:09+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump administration revokes American Bar Association's role accrediting law schools in escalating feud",
     "date": "2026-12-10T01:26:18+00:00"
-   },
-   {
-    "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
-    "date": "2026-12-10T00:23:10+00:00"
    }
   ],
   "fox": [
