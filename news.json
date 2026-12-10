@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T15:30:29.833397+00:00",
+ "updated": "2026-12-10T15:35:29.743238+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Dow drops 800 points as new inflation data pressures equities: Live updates",
-    "date": "2026-12-10T15:29:46+00:00"
+    "title": "Dow drops 1,000 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
+    "date": "2026-12-10T15:33:19+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Michael Douglas admits Kirk Douglas 'was a terrible flirt' with wife Catherine Zeta-Jones",
+    "date": "2026-12-10T15:30:09+00:00"
+   },
+   {
     "title": "Meloni heads to Trump’s home turf after months of bitter clashes between once-close allies",
     "date": "2026-12-10T15:27:34+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "College basketball announcer randomly tells viewers he'd be easy to assassinate in wildly awkward moment",
     "date": "2026-12-10T14:08:22+00:00"
-   },
-   {
-    "title": "High school football player scores touchdown, but what he did next on live TV has fans divided",
-    "date": "2026-12-10T14:03:42+00:00"
    }
   ]
  }
