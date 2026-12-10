@@ -1,9 +1,33 @@
 {
- "updated": "2026-12-10T21:55:53.517106+00:00",
+ "updated": "2026-12-10T22:00:53.313743+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "התמונה של הממשלה ה-38 והקולות מבית הנשיא: \"העם יבין שיש ממשלה חדשה\"",
+    "title": "מה יהיה פה. ומה לא / רענן שקד",
+    "date": "2026-12-10T22:00:00+00:00"
+   },
+   {
+    "title": "\"התחילו לפקפק בצווי 8 שקיבלתי\" | הם יצאו למלחמה, זה עלה להם במקום העבודה",
+    "date": "2026-12-10T22:00:00+00:00"
+   },
+   {
+    "title": "על הכתפיים שלו: להבריא את החברה הישראלית",
+    "date": "2026-12-10T22:00:00+00:00"
+   },
+   {
+    "title": "סמים, שוחד ופינוקים: מפקד יאח\"ס חושף את הקשרים בין אנשי שב\"ס לעולם התחתון",
+    "date": "2026-12-10T22:00:00+00:00"
+   },
+   {
+    "title": "בלי ימי חסד: בעולם הערבי כולם מחכים לגדי",
+    "date": "2026-12-10T22:00:00+00:00"
+   },
+   {
+    "title": "יש החמרה ביחס לטרור הגבעות, אבל השינוי עוד לא הגיע ליו\"ש",
+    "date": "2026-12-10T22:00:00+00:00"
+   },
+   {
+    "title": "צולמה התמונה המסורתית, ממשלת איזנקוט תרים כוסית ורה\"מ יגיע לכותל",
     "date": "2026-12-10T21:47:24+00:00"
    },
    {
@@ -25,30 +49,6 @@
    {
     "title": "פרוש ושטארק הצביעו נגד הממשלה | עמדות האדמו\"רים שהשפיעו",
     "date": "2026-12-10T20:55:41+00:00"
-   },
-   {
-    "title": "כך נראה שולחן הממשלה של איזנקוט",
-    "date": "2026-12-10T20:49:02+00:00"
-   },
-   {
-    "title": "מקרון ור\"מ בריטניה לאיזנקוט: \"מצפים לשיפור ביחסים עם ישראל\" | התגובות בעולם",
-    "date": "2026-12-10T20:46:41+00:00"
-   },
-   {
-    "title": "כיפה אדומה, כיפה חומה, כיפה שחורה",
-    "date": "2026-12-10T20:30:27+00:00"
-   },
-   {
-    "title": "צריך לתת לממשלה החדשה הזדמנות",
-    "date": "2026-12-10T20:29:57+00:00"
-   },
-   {
-    "title": "לא יהיה חשבון אישי תוך הכאה על חטא",
-    "date": "2026-12-10T20:22:00+00:00"
-   },
-   {
-    "title": "כשתכאב להם הבטן, הם יילכו לביבי",
-    "date": "2026-12-10T20:15:25+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+    "date": "2026-12-10T22:00:39+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Thursday: Caterpillar, Ciena, Strategy, Broadcom & more",
-    "date": "2026-12-10T21:54:31+00:00"
+    "date": "2026-12-10T21:59:11+00:00"
    },
    {
     "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
@@ -113,10 +117,6 @@
    {
     "title": "Dow drops 1,500 points for worst day since early November as Nvidia nears new 2026 low",
     "date": "2026-12-10T21:21:12+00:00"
-   },
-   {
-    "title": "Jensen Huang apologizes to Congress for affair, says Nvidia will overhaul chip sales",
-    "date": "2026-12-10T21:15:52+00:00"
    },
    {
     "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Former UFC fighters, trainer accused of rigging bouts to benefit gamblers in indictment: report",
+    "date": "2026-12-10T21:53:51+00:00"
+   },
    {
     "title": "Giants' drama comes at crucial point of season when team is fighting to keep top spot in division",
     "date": "2026-12-10T21:34:27+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "NBA punishes league's top bad boy Isaiah Stewart for making referee Tony Brothers flinch",
     "date": "2026-12-10T20:45:04+00:00"
-   },
-   {
-    "title": "Jake Dickert accepts Michigan job, will still coach Wake Forest in CFP after players weigh in",
-    "date": "2026-12-10T20:17:59+00:00"
    }
   ]
  }
