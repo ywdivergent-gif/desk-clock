@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:35:29.992606+00:00",
+ "updated": "2026-12-10T12:40:29.592401+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Scared of getting fired by AI? In Europe, it could soon be banned",
+    "date": "2026-12-10T12:35:02+00:00"
+   },
+   {
     "title": "Retail sales growth hits 18-month low, but shoppers are spending for the holidays, CNBC/NRF Retail Monitor shows",
     "date": "2026-12-10T12:30:35+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Putin pledges to beef up defense of Kaliningrad exclave in annual televised news conference",
     "date": "2026-12-10T11:15:20+00:00"
-   },
-   {
-    "title": "Unemployment insurance websites down in several U.S. states after suspected cyberattack",
-    "date": "2026-12-10T10:15:21+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Vance warns about losing young Americans to socialism and more top headlines",
+    "date": "2026-12-10T12:36:21+00:00"
+   },
    {
     "title": "Boomer Esiason sees chance Troy Aikman and Joe Buck stick together in ESPN booth as likely split looms",
     "date": "2026-12-10T12:17:14+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "DEPROGRAMMED: The unlikely redemption of a feminist revolutionary",
     "date": "2026-12-10T11:00:57+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Luigi Mangione lawyers explain his descent from patient to assassin, family pleads for mercy",
-    "date": "2026-12-10T11:00:51+00:00"
    }
   ]
  }
