@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T17:55:44.595222+00:00",
+ "updated": "2026-12-10T18:00:46.099243+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Thursday: Broadcom, Adobe, Target & more",
+    "date": "2026-12-10T17:59:13+00:00"
+   },
+   {
     "title": "Dow drops 1,300 points as sell-off intensifies on AI buildout and interest rate worries: Live updates",
     "date": "2026-12-10T17:51:03+00:00"
    },
@@ -145,19 +149,19 @@
    {
     "title": "Stellantis' Maserati turnaround plan includes Chinese tie-ups, new products and an island in Dubai",
     "date": "2026-12-10T16:52:13+00:00"
-   },
-   {
-    "title": "Here's the inflation breakdown for November 2026 — in one chart",
-    "date": "2026-12-10T16:46:10+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "From credit cards to subscriptions, people name the financial traps sucking young people dry",
+    "date": "2026-12-10T17:56:07+00:00"
+   },
    {
     "title": "Frantic search underway after tiger that killed two people escapes from zoo",
     "date": "2026-12-10T17:51:41+00:00"
    },
    {
-    "title": "Biden won more votes than any US president — gets rejected by library picked to host his legacy",
+    "title": "Biden won more votes than any US president — but gets rejected by library picked to host his legacy",
     "date": "2026-12-10T17:48:00+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Painful ‘razor-blade’ sore throats mark virus variant sweeping across America",
     "date": "2026-12-10T16:54:32+00:00"
-   },
-   {
-    "title": "Saints face backlash for working out quarterback years after child pornography charges were dropped",
-    "date": "2026-12-10T16:52:21+00:00"
    }
   ]
  }
