@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-11T12:56:11.485844+00:00",
+ "updated": "2026-12-11T13:01:11.702387+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עוזרו של בן גביר נעצר בחשד ששלף אקדח בעימות בכביש - ואיים לירות בנהג",
+    "date": "2026-12-11T12:52:37+00:00"
+   },
    {
     "title": "מנסור עבאס ל-ynet: \"אין לנו שום הסכם כתוב או בעל פה עם הקואליציה החדשה\"",
     "date": "2026-12-11T12:49:23+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "סוף למפעל הג'ובים של רגב: חילופי המשמרות הדרמטיים במשרד התחבורה",
     "date": "2026-12-11T09:27:27+00:00"
-   },
-   {
-    "title": "ישיבת הממשלה הראשונה, ובקשת איזנקוט שדחו השרים: \"צריך קודם לפזר את הילדים\"",
-    "date": "2026-12-11T09:16:40+00:00"
    }
   ],
   "ynetnews": [
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+    "date": "2026-12-11T12:59:53+00:00"
+   },
+   {
+    "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
+    "date": "2026-12-11T12:59:28+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves premarket: AppLovin, Stitch Fix, RH & more",
     "date": "2026-12-11T12:51:32+00:00"
    },
    {
-    "title": "Stock futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
-    "date": "2026-12-11T12:42:36+00:00"
-   },
-   {
     "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
     "date": "2026-12-11T12:42:27+00:00"
-   },
-   {
-    "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-    "date": "2026-12-11T12:35:55+00:00"
    },
    {
     "title": "Airbnb is having a strong 2026. Why JPMorgan sees more gains in the new year",
