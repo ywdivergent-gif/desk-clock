@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:11:12.029071+00:00",
+ "updated": "2026-12-11T14:16:11.398081+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,28 @@
   ],
   "cnbc": [
    {
+    "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+    "date": "2026-12-11T14:14:56+00:00"
+   },
+   {
+    "title": "Investor Stephanie Link sees opportunities in Broadcom and other stocks after Thursday's sell-off",
+    "date": "2026-12-11T14:09:32+00:00"
+   },
+   {
+    "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+    "date": "2026-12-11T14:04:45+00:00"
+   },
+   {
     "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
     "date": "2026-12-11T14:04:41+00:00"
    },
    {
     "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
     "date": "2026-12-11T14:03:09+00:00"
+   },
+   {
+    "title": "Jim Cramer's top 10 things to watch in the stock market Friday",
+    "date": "2026-12-11T14:01:50+00:00"
    },
    {
     "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
@@ -123,10 +139,6 @@
     "date": "2026-12-11T13:55:48+00:00"
    },
    {
-    "title": "We're trimming our position in a stock that is in the Federal Reserve's crosshairs",
-    "date": "2026-12-11T13:47:45+00:00"
-   },
-   {
     "title": "Here are Friday's biggest analyst calls: SpaceX, Tesla, Nvidia, Airbnb, IBM, Costco, Netflix, Uber & more",
     "date": "2026-12-11T13:35:44+00:00"
    },
@@ -137,18 +149,6 @@
    {
     "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
     "date": "2026-12-11T13:20:05+00:00"
-   },
-   {
-    "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
-    "date": "2026-12-11T12:42:27+00:00"
-   },
-   {
-    "title": "Airbnb is having a strong 2026. Why JPMorgan sees more gains in the new year",
-    "date": "2026-12-11T12:31:41+00:00"
-   },
-   {
-    "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
-    "date": "2026-12-11T12:03:29+00:00"
    }
   ],
   "fox": [
