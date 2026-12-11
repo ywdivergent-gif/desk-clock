@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:36:26.428077+00:00",
+ "updated": "2026-12-11T15:41:26.581598+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "4 common holiday food habits that could make your family and guests sick",
+    "date": "2026-12-11T15:33:59+00:00"
+   },
+   {
     "title": "Biden aide, agents panic after reporter does surprise Amtrak interview with him",
     "date": "2026-12-11T15:27:14+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fox News hosts face off in a Christmas holiday game show special for charity, seasonal bragging rights",
     "date": "2026-12-11T14:00:41+00:00"
-   },
-   {
-    "title": "Congress just cut red tape. Our crazy foreign aid system needs the same treatment",
-    "date": "2026-12-11T14:00:40+00:00"
    }
   ]
  }
