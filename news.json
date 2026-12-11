@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:16:12.267214+00:00",
+ "updated": "2026-12-11T13:21:11.815760+00:00",
  "feeds": {
   "ynet": [
    {
@@ -11,7 +11,7 @@
     "date": "2026-12-11T12:49:23+00:00"
    },
    {
-    "title": "נרצח ברכב, כשאשתו במושב לידו: גבר נורה למוות בנגב",
+    "title": "נרצח ברכב, כשאשתו במושב לידו: אב ל-12 נורה למוות בנגב",
     "date": "2026-12-11T12:24:07+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+    "date": "2026-12-11T13:20:05+00:00"
+   },
+   {
     "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
     "date": "2026-12-11T13:03:12+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
     "date": "2026-12-11T09:00:01+00:00"
-   },
-   {
-    "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-    "date": "2026-12-11T07:26:54+00:00"
    }
   ],
   "fox": [
