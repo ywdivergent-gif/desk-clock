@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-11T10:31:11.487475+00:00",
+ "updated": "2026-12-11T10:36:11.519413+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"הוא לא מגיע עם D9, כן עם טרקטור\": סדר היום השאפתני של שר המשפטים החדש",
+    "date": "2026-12-11T10:29:27+00:00"
+   },
    {
     "title": "הקרמלין: \"לא מתוכננת שיחה בין פוטין לאיזנקוט, הנשיא שלח איגרת\"",
     "date": "2026-12-11T10:12:07+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הערכה בליכוד: התוכנית של ברקת  נגד נתניהו רחבה יותר | זה הסיוע שיקבל מגוש השינוי",
     "date": "2026-12-11T08:05:16+00:00"
-   },
-   {
-    "title": "\"סוף שלטונו של 'המלך'\": כך סיקרו בעולם הערבי את השבעת איזנקוט לראש הממשלה",
-    "date": "2026-12-11T07:50:33+00:00"
    }
   ],
   "ynetnews": [
@@ -104,11 +104,11 @@
   "cnbc": [
    {
     "title": "Stock futures fall sharply as AI funding fears ripple through global markets: Live updates",
-    "date": "2026-12-11T10:27:22+00:00"
+    "date": "2026-12-11T10:33:03+00:00"
    },
    {
     "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
-    "date": "2026-12-11T09:32:44+00:00"
+    "date": "2026-12-11T10:32:28+00:00"
    },
    {
     "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
