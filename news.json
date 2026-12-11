@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:06:11.605565+00:00",
+ "updated": "2026-12-11T12:11:11.616328+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,6 +107,10 @@
     "date": "2026-12-11T12:05:24+00:00"
    },
    {
+    "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
+    "date": "2026-12-11T12:03:29+00:00"
+   },
+   {
     "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
     "date": "2026-12-11T12:00:01+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Quantumania: How quantum computers work and why they could threaten digital security",
     "date": "2026-12-11T06:02:14+00:00"
-   },
-   {
-    "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
-    "date": "2026-12-11T06:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Data shows the WNBA Finals drew just 8% of homes that watched only Caitlin Clark games in the regular season",
+    "date": "2026-12-11T12:07:41+00:00"
+   },
    {
     "title": "Buccaneers legend says Todd Bowles could be fired if team doesn't pull off improbable rally to make playoffs",
     "date": "2026-12-11T12:02:18+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "DC leaders urge incoming Dem governors to pull National Guard troops as White House touts 20,000 arrests",
     "date": "2026-12-11T10:00:54+00:00"
-   },
-   {
-    "title": "Now that they won midterms, Democrats are coming for your kids’ futures",
-    "date": "2026-12-11T10:00:47+00:00"
    }
   ]
  }
