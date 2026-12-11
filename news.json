@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:01:11.702387+00:00",
+ "updated": "2026-12-11T13:06:11.696614+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-    "date": "2026-12-11T12:59:53+00:00"
+    "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
+    "date": "2026-12-11T13:03:12+00:00"
    },
    {
-    "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
-    "date": "2026-12-11T12:59:28+00:00"
+    "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+    "date": "2026-12-11T12:59:53+00:00"
    },
    {
     "title": "Stocks making the biggest moves premarket: AppLovin, Stitch Fix, RH & more",
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Dean Cain claims ‘Lois & Clark’ co-star Teri Hatcher wanted to date him during hit show: ‘I wouldn’t do it’",
+    "date": "2026-12-11T13:00:33+00:00"
+   },
+   {
+    "title": "Mystery of thousands of bones buried in 1,700-year-old ditch cracked by researchers",
+    "date": "2026-12-11T13:00:08+00:00"
+   },
+   {
+    "title": "Ex-Navy star Landon Robinson explains what makes the Army-Navy rivalry 'so beautiful'",
+    "date": "2026-12-11T12:58:29+00:00"
+   },
+   {
     "title": "Major League Baseball, MLB Players Association meet for first time after lockout, and no progress | Ian Miller",
     "date": "2026-12-11T12:17:38+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Suspects disguised as Amazon drivers tie up teen in home invasion, sparking urgent holiday warning: police",
     "date": "2026-12-11T12:00:05+00:00"
-   },
-   {
-    "title": "Colorado judge halts another voter-approved measure that restricts girls’ sports to females",
-    "date": "2026-12-11T11:44:47+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Bryan Kohberger loses bid to remove judge from Idaho student murders case",
-    "date": "2026-12-11T11:00:51+00:00"
-   },
-   {
-    "title": "Fox News Digital's News Quiz: December 11, 2026",
-    "date": "2026-12-11T11:00:31+00:00"
    }
   ]
  }
