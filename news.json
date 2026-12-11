@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T03:31:02.367883+00:00",
+ "updated": "2026-12-11T03:36:02.483989+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
+    "date": "2026-12-11T03:23:06+00:00"
+   },
+   {
     "title": "A list of all the honorees in the 8th annual Fox Nation Patriot Awards",
     "date": "2026-12-11T03:06:50+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Flight passengers trap unruly flyer in plane bathroom for 3 hours before smoke seeps out",
     "date": "2026-12-11T00:42:40+00:00"
-   },
-   {
-    "title": "Ex-Giants player Jack Brewer demands crackdown after NYC subway killing: 'Stop funding this mess'",
-    "date": "2026-12-11T00:40:13+00:00"
    }
   ]
  }
