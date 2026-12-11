@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:56:02.132398+00:00",
+ "updated": "2026-12-11T06:01:01.972145+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Stock futures dip after Thursday’s broad sell-off rocks major indexes: Live updates",
-    "date": "2026-12-11T05:32:00+00:00"
+    "date": "2026-12-11T06:00:09+00:00"
+   },
+   {
+    "title": "Quantumania: How quantum computers work and why they could threaten digital security",
+    "date": "2026-12-11T05:57:18+00:00"
    },
    {
     "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
@@ -145,10 +149,6 @@
    {
     "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
     "date": "2026-12-10T23:09:59+00:00"
-   },
-   {
-    "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-    "date": "2026-12-10T22:53:34+00:00"
    }
   ],
   "fox": [
