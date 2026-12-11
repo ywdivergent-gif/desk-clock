@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:46:11.624881+00:00",
+ "updated": "2026-12-11T11:51:11.594059+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Colorado judge halts another voter-approved measure that restricts girls’ sports to females",
+    "date": "2026-12-11T11:44:47+00:00"
+   },
+   {
     "title": "MICHAEL RUIZ: Bryan Kohberger loses bid to remove judge from Idaho student murders case",
     "date": "2026-12-11T11:00:51+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump bestowed with honorary FBI special agent title at National Academy graduation",
     "date": "2026-12-11T07:16:43+00:00"
-   },
-   {
-    "title": "Vikings survive sloppy Thursday night game against New England Patriots with a one-point victory",
-    "date": "2026-12-11T05:04:09+00:00"
    }
   ]
  }
