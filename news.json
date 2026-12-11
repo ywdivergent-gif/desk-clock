@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:29:26.840119+00:00",
+ "updated": "2026-12-11T22:34:27.173387+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
+    "date": "2026-12-11T22:29:18+00:00"
+   },
+   {
     "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
     "date": "2026-12-11T22:25:40+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
     "date": "2026-12-11T19:52:02+00:00"
-   },
-   {
-    "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
-    "date": "2026-12-11T19:48:24+00:00"
    }
   ],
   "fox": [
