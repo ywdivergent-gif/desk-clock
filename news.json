@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:26:11.598127+00:00",
+ "updated": "2026-12-11T13:31:12.161003+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Jake Dickert betrayed Wake Forest for Michigan. He can watch the Rose Bowl from his couch",
+    "date": "2026-12-11T13:24:17+00:00"
+   },
+   {
     "title": "Dean Cain claims ‘Lois & Clark’ co-star Teri Hatcher wanted to date him during hit show: ‘I wouldn’t do it’",
     "date": "2026-12-11T13:00:33+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "EXCLUSIVE: Melania Trump offers rare glimpse into her world as humanitarian mission reaches new heights",
     "date": "2026-12-11T12:00:07+00:00"
-   },
-   {
-    "title": "Suspects disguised as Amazon drivers tie up teen in home invasion, sparking urgent holiday warning: police",
-    "date": "2026-12-11T12:00:05+00:00"
    }
   ]
  }
