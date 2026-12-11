@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:26:11.652680+00:00",
+ "updated": "2026-12-11T14:31:12.051465+00:00",
  "feeds": {
   "ynet": [
    {
@@ -15,7 +15,7 @@
     "date": "2026-12-11T12:52:37+00:00"
    },
    {
-    "title": "מנסור עבאס ל-ynet: \"אין לנו שום הסכם כתוב או בעל פה עם הקואליציה החדשה\"",
+    "title": "מנסור עבאס ל-ynet: \"יש לנו שאיפות קדימה, שומרים עליהן לאחרי שהממשלה תתייצב\"",
     "date": "2026-12-11T12:49:23+00:00"
    },
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq ticks higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
+    "date": "2026-12-11T14:30:57+00:00"
+   },
+   {
+    "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
+    "date": "2026-12-11T14:28:19+00:00"
+   },
+   {
     "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
     "date": "2026-12-11T14:19:49+00:00"
    },
@@ -117,10 +125,6 @@
    {
     "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
     "date": "2026-12-11T14:04:45+00:00"
-   },
-   {
-    "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
-    "date": "2026-12-11T14:03:09+00:00"
    },
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Friday",
@@ -145,10 +149,6 @@
    {
     "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
     "date": "2026-12-11T13:32:37+00:00"
-   },
-   {
-    "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-    "date": "2026-12-11T13:20:05+00:00"
    }
   ],
   "fox": [
