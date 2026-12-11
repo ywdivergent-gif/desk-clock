@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:25:53.221602+00:00",
+ "updated": "2026-12-11T01:30:53.436964+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+    "date": "2026-12-11T01:22:06+00:00"
+   },
+   {
     "title": "Stock futures dip after Thursday’s broad sell-off rocks major indexes: Live updates",
     "date": "2026-12-11T01:21:30+00:00"
    },
@@ -137,10 +141,6 @@
    {
     "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
     "date": "2026-12-10T22:53:34+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Caterpillar, Ciena, Strategy, Broadcom & more",
-    "date": "2026-12-10T21:59:11+00:00"
    },
    {
     "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
