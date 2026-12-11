@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:16:26.369399+00:00",
+ "updated": "2026-12-11T15:21:26.391500+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+    "date": "2026-12-11T15:18:52+00:00"
+   },
+   {
     "title": "The S&P 500 just had its worst day of 2026 by one measure. What it means for investors",
     "date": "2026-12-11T14:57:39+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
     "date": "2026-12-11T14:46:51+00:00"
-   },
-   {
-    "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
-    "date": "2026-12-11T14:46:00+00:00"
    },
    {
     "title": "Senate set to take up funding bill, hours before government shutdown deadline",
