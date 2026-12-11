@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:26:26.359803+00:00",
+ "updated": "2026-12-11T15:31:26.609242+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq wavers as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
+    "date": "2026-12-11T15:30:26+00:00"
+   },
+   {
     "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
     "date": "2026-12-11T15:18:52+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
     "date": "2026-12-11T14:56:54+00:00"
-   },
-   {
-    "title": "Nasdaq wavers as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
-    "date": "2026-12-11T14:56:46+00:00"
    },
    {
     "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Biden aide, agents panic after reporter does surprise Amtrak interview with him",
+    "date": "2026-12-11T15:27:14+00:00"
+   },
    {
     "title": "Squishy toys that are as fun to squeeze as they are to unwrap",
     "date": "2026-12-11T15:10:09+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Congress just cut red tape. Our crazy foreign aid system needs the same treatment",
     "date": "2026-12-11T14:00:40+00:00"
-   },
-   {
-    "title": "Dianna Russini tells Aaron Rodgers to 'go away' after her public return from embarrassing Vrabel controversy",
-    "date": "2026-12-11T13:57:09+00:00"
    }
   ]
  }
