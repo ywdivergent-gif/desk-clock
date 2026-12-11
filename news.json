@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:45:53.148230+00:00",
+ "updated": "2026-12-11T01:50:53.274871+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures dip after Thursday’s broad sell-off rocks major indexes: Live updates",
-    "date": "2026-12-11T01:43:29+00:00"
+    "date": "2026-12-11T01:47:43+00:00"
    },
    {
     "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "ICE nabs mother-daughter duo wanted on 100 warrants tied to alleged $100M fraud",
+    "date": "2026-12-11T01:45:23+00:00"
+   },
+   {
     "title": "Stephen A Smith says he 'can't wait' to leave New York City after Jacky Liang subway murder",
     "date": "2026-12-11T01:30:34+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Quentin Tarantino says it's hard to find 'real men' to cast in movies, unlike actors of previous generations",
     "date": "2026-12-10T23:58:21+00:00"
-   },
-   {
-    "title": "Brittney Griner makes WNBA free agency pitch for former teammate Sophie Cunningham",
-    "date": "2026-12-10T23:31:30+00:00"
    }
   ]
  }
