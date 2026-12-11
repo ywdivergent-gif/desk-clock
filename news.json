@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:16:11.398081+00:00",
+ "updated": "2026-12-11T14:21:12.049819+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+    "date": "2026-12-11T14:19:49+00:00"
+   },
+   {
     "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
     "date": "2026-12-11T14:14:56+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
     "date": "2026-12-11T14:04:45+00:00"
-   },
-   {
-    "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
-    "date": "2026-12-11T14:04:41+00:00"
    },
    {
     "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "African Christian leaders issue urgent appeal to Trump as persecution exposes deeper threats",
+    "date": "2026-12-11T14:17:27+00:00"
+   },
+   {
+    "title": "Florida puts 80-year-old child killer to death in nation's final execution of year",
+    "date": "2026-12-11T14:13:52+00:00"
+   },
    {
     "title": "Rob Gronkowski says Bill Belichick never showed 'any racial discrimination at all' amid UNC lawsuit",
     "date": "2026-12-11T14:06:13+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Jake Dickert betrayed Wake Forest for Michigan. He can watch the Rose Bowl from his couch",
     "date": "2026-12-11T13:24:17+00:00"
-   },
-   {
-    "title": "Dean Cain claims ‘Lois & Clark’ co-star Teri Hatcher wanted to date him during hit show: ‘I wouldn’t do it’",
-    "date": "2026-12-11T13:00:33+00:00"
-   },
-   {
-    "title": "Mystery of thousands of bones buried in 1,700-year-old ditch cracked by researchers",
-    "date": "2026-12-11T13:00:08+00:00"
    }
   ]
  }
