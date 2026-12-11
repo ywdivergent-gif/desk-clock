@@ -1,14 +1,14 @@
 {
- "updated": "2026-12-11T22:39:26.660244+00:00",
+ "updated": "2026-12-11T22:44:26.878134+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "\"שמח לשמוע שרה\"מ מרוקאי\": ברכת מלך מרוקו לאיזנקוט, וההתלהבות מה\"דיאלנא\" בקמפיין",
-    "date": "2026-12-11T22:21:39+00:00"
+    "title": "חיסולים בקייב, 20 הרוגים במתקפה על אוטובוס - ומבוכת פוטין: \"שכח את ההמנון\"",
+    "date": "2026-12-11T22:41:47+00:00"
    },
    {
-    "title": "חיסולים בקייב, 20 הרוגים במתקפה על אוטובוס - ומבוכת פוטין: \"שכח את ההמנון\"",
-    "date": "2026-12-11T22:03:39+00:00"
+    "title": "\"שמח לשמוע שרה\"מ מרוקאי\": ברכת מלך מרוקו לאיזנקוט, וההתלהבות מה\"דיאלנא\" בקמפיין",
+    "date": "2026-12-11T22:21:39+00:00"
    },
    {
     "title": "\"אנחת רווחה\" - אבל לא צ'ק פתוח: שטף הברכות לאיזנקוט, ותגובות ידידי נתניהו",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Obama called out by Chinese social media users for silence on Jacky Liang's death",
+    "date": "2026-12-11T22:39:05+00:00"
+   },
+   {
     "title": "President Donald Trump signs Muhammad Ali American Boxing Revival Act of 2026 into law",
     "date": "2026-12-11T22:20:03+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Zohran Mamdani swats down 2028 presidential chatter as allies reportedly push for 'legal options'",
     "date": "2026-12-11T20:39:47+00:00"
-   },
-   {
-    "title": "Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'",
-    "date": "2026-12-11T20:36:30+00:00"
    }
   ]
  }
