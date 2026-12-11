@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-11T03:41:02.054725+00:00",
+ "updated": "2026-12-11T03:46:02.249301+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גם בוחרים צריכים לעמוד בהבטחות",
+    "date": "2026-12-11T03:42:00+00:00"
+   },
    {
     "title": "הזעם של משרתי המילואים ושתיקת הרמטכ\"ל",
     "date": "2026-12-11T03:27:56+00:00"
@@ -44,10 +48,6 @@
    },
    {
     "title": "על הכתפיים שלו: להבריא את החברה הישראלית",
-    "date": "2026-12-10T22:00:00+00:00"
-   },
-   {
-    "title": "סמים, שוחד ופינוקים: מפקד יאח\"ס חושף את הקשרים בין אנשי שב\"ס לעולם התחתון",
     "date": "2026-12-10T22:00:00+00:00"
    }
   ],
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Victor Wembanyama shrugs off revenge talk as Spurs eye NBA Cup title a year after losing to Knicks",
+    "date": "2026-12-11T03:37:15+00:00"
+   },
+   {
     "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
     "date": "2026-12-11T03:23:06+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump administration asks Supreme Court to block 9th Circuit ruling restoring Venezuelan TPS",
     "date": "2026-12-11T00:46:06+00:00"
-   },
-   {
-    "title": "Flight passengers trap unruly flyer in plane bathroom for 3 hours before smoke seeps out",
-    "date": "2026-12-11T00:42:40+00:00"
    }
   ]
  }
