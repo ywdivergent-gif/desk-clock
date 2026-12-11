@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-11T12:16:11.534102+00:00",
+ "updated": "2026-12-11T12:21:11.480092+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "החלה פגישת החפיפה בין נתניהו לאיזנקוט",
+    "date": "2026-12-11T12:19:10+00:00"
+   },
    {
     "title": "טראמפ: סיום כהונת נתניהו? הגיע הזמן, איזנקוט יתנהל טוב יותר מול העולם",
     "date": "2026-12-11T11:36:23+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הפצצה המתקתקת שהשאיר יריב לוין בברכת בג\"ץ",
     "date": "2026-12-11T08:54:02+00:00"
-   },
-   {
-    "title": "מי רוכב על מי",
-    "date": "2026-12-11T08:50:30+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
+    "date": "2026-12-11T12:20:23+00:00"
+   },
+   {
     "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
     "date": "2026-12-11T12:05:24+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
     "date": "2026-12-11T11:34:34+00:00"
-   },
-   {
-    "title": "Stock futures little changed after AI funding fears ripple through global markets: Live updates",
-    "date": "2026-12-11T11:20:15+00:00"
    },
    {
     "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Major League Baseball, MLB Players Association meet for first time after lockout, and no progress | Ian Miller",
+    "date": "2026-12-11T12:17:38+00:00"
+   },
    {
     "title": "Heat lamps, an icy forecast and a CFP site visit put BYU’s field in the spotlight before Indiana game",
     "date": "2026-12-11T12:12:22+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Fox News Digital's News Quiz: December 11, 2026",
     "date": "2026-12-11T11:00:31+00:00"
-   },
-   {
-    "title": "Costco shoppers snatching up new bakery item as soon as it's put out for sale",
-    "date": "2026-12-11T11:00:26+00:00"
    }
   ]
  }
