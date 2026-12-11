@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:20:53.667342+00:00",
+ "updated": "2026-12-11T00:25:53.313544+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
+    "date": "2026-12-11T00:22:24+00:00"
+   },
+   {
     "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
     "date": "2026-12-11T00:16:09+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
     "date": "2026-12-10T23:43:37+00:00"
-   },
-   {
-    "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-    "date": "2026-12-10T23:14:15+00:00"
    },
    {
     "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Stephen A Smith responds to OutKick about his lagging ratings | Bobby Burack",
+    "date": "2026-12-11T00:15:56+00:00"
+   },
    {
     "title": "In another chaotic year, who were the most disappointing teams in college football this season?",
     "date": "2026-12-11T00:05:10+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "The best body lotions for dry winter skin, recommended by the pros",
     "date": "2026-12-10T22:49:31+00:00"
-   },
-   {
-    "title": "Sophie Cunningham shares her dad's reaction to the topless picture that was part of her Maxim cover shoot",
-    "date": "2026-12-10T22:46:23+00:00"
    }
   ]
  }
