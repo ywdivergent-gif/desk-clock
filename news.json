@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:46:26.295694+00:00",
+ "updated": "2026-12-11T14:51:26.547488+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq wavers as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
+    "date": "2026-12-11T14:51:00+00:00"
+   },
+   {
+    "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
+    "date": "2026-12-11T14:46:51+00:00"
+   },
+   {
     "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
     "date": "2026-12-11T14:46:00+00:00"
    },
    {
-    "title": "Nasdaq ticks higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
-    "date": "2026-12-11T14:41:17+00:00"
+    "title": "Companies including American Express, McCormick warn of ongoing Principal benefits disruptions",
+    "date": "2026-12-11T14:42:29+00:00"
    },
    {
     "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
@@ -121,10 +129,6 @@
    {
     "title": "Investor Stephanie Link sees opportunities in Broadcom and other stocks after Thursday's sell-off",
     "date": "2026-12-11T14:09:32+00:00"
-   },
-   {
-    "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
-    "date": "2026-12-11T14:04:45+00:00"
    },
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Friday",
@@ -145,10 +149,6 @@
    {
     "title": "Here are Friday's biggest analyst calls: SpaceX, Tesla, Nvidia, Airbnb, IBM, Costco, Netflix, Uber & more",
     "date": "2026-12-11T13:35:44+00:00"
-   },
-   {
-    "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
-    "date": "2026-12-11T13:32:37+00:00"
    }
   ],
   "fox": [
