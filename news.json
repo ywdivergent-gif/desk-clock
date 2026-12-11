@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:30:53.436964+00:00",
+ "updated": "2026-12-11T01:35:53.189285+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Dwyane Wade’s eldest son Zaire pleads not guilty to attempted murder, domestic violence and animal torture",
+    "date": "2026-12-11T01:26:23+00:00"
+   },
+   {
     "title": "Rep Haley Stevens declares, 'Long live capital markets,' calls El-Sayed book deal a 'slap in the face'",
     "date": "2026-12-11T00:59:15+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Pre-Hanukkah bomb threat drives NYC Jewish school to add K-9 patrols, facial recognition, parent says",
     "date": "2026-12-10T23:30:35+00:00"
-   },
-   {
-    "title": "US citizen killed in Florida crash after illegal immigrants flee ICE traffic stop: DHS",
-    "date": "2026-12-10T23:23:06+00:00"
    }
   ]
  }
