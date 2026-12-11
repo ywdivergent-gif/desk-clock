@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:41:02.174382+00:00",
+ "updated": "2026-12-11T04:46:02.240397+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+    "date": "2026-12-11T04:27:19+00:00"
+   },
+   {
+    "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+    "date": "2026-12-11T04:27:10+00:00"
+   },
+   {
     "title": "Stock futures dip after Thursday’s broad sell-off rocks major indexes: Live updates",
     "date": "2026-12-11T03:29:13+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
     "date": "2026-12-10T23:09:59+00:00"
-   },
-   {
-    "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-    "date": "2026-12-10T22:53:34+00:00"
-   },
-   {
-    "title": "Chip export control bills in peril as House fails to advance defense authorization measure",
-    "date": "2026-12-10T21:36:33+00:00"
    }
   ],
   "fox": [
