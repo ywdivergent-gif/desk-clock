@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:16:11.713467+00:00",
+ "updated": "2026-12-11T11:21:11.585096+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-    "date": "2026-12-11T10:58:42+00:00"
+    "title": "Stock futures little changed after AI funding fears ripple through global markets: Live updates",
+    "date": "2026-12-11T11:20:15+00:00"
    },
    {
-    "title": "Stock futures little changed after AI funding fears ripple through global markets: Live updates",
-    "date": "2026-12-11T10:48:10+00:00"
+    "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+    "date": "2026-12-11T11:16:20+00:00"
+   },
+   {
+    "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
+    "date": "2026-12-11T10:58:42+00:00"
    },
    {
     "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
@@ -145,10 +149,6 @@
    {
     "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
     "date": "2026-12-11T01:16:12+00:00"
-   },
-   {
-    "title": "Costco CEO says panic buying amid tech outages boosted sales, including of $1,300 massage chairs",
-    "date": "2026-12-11T00:56:16+00:00"
    }
   ],
   "fox": [
