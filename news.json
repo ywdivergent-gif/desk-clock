@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T07:11:02.150648+00:00",
+ "updated": "2026-12-11T07:16:01.955422+00:00",
  "feeds": {
   "ynet": [
    {
@@ -115,10 +115,6 @@
     "date": "2026-12-11T04:27:19+00:00"
    },
    {
-    "title": "Oil prices slide as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-    "date": "2026-12-11T04:27:10+00:00"
-   },
-   {
     "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
     "date": "2026-12-11T01:35:49+00:00"
    },
@@ -149,6 +145,10 @@
    {
     "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
     "date": "2026-12-10T23:09:59+00:00"
+   },
+   {
+    "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
+    "date": "2026-12-10T22:53:34+00:00"
    }
   ],
   "fox": [
