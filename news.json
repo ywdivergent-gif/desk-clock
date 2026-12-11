@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-11T14:01:11.862598+00:00",
+ "updated": "2026-12-11T14:06:11.572901+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שגריר ישראל בארה\"ב הגיש לאיזנקוט את התפטרותו: \"מאחל בהצלחה למחליף\"",
+    "date": "2026-12-11T13:59:06+00:00"
+   },
    {
     "title": "איזנקוט באזכרת בנו: \"לא אוותר על שירות משמעותי בתמורה לאתנן פוליטי, מתחייב להגדיל את צה\"ל\"",
     "date": "2026-12-11T13:29:18+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הקרמלין: \"לא מתוכננת שיחה בין פוטין לאיזנקוט, הנשיא שלח איגרת\"",
     "date": "2026-12-11T10:12:07+00:00"
-   },
-   {
-    "title": "מייגן והארי, סם אלטמן וביל גייטס: פרצת הענק שחשפה מידע מ-800 אלף דרכונים",
-    "date": "2026-12-11T09:40:56+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+    "date": "2026-12-11T14:04:41+00:00"
+   },
+   {
+    "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
+    "date": "2026-12-11T14:03:09+00:00"
+   },
+   {
+    "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
+    "date": "2026-12-11T14:01:23+00:00"
+   },
+   {
     "title": "Oil falls more than 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
     "date": "2026-12-11T13:57:11+00:00"
    },
@@ -113,14 +125,6 @@
    {
     "title": "We're trimming our position in a stock that is in the Federal Reserve's crosshairs",
     "date": "2026-12-11T13:47:45+00:00"
-   },
-   {
-    "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
-    "date": "2026-12-11T13:46:57+00:00"
-   },
-   {
-    "title": "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
-    "date": "2026-12-11T13:41:55+00:00"
    },
    {
     "title": "Here are Friday's biggest analyst calls: SpaceX, Tesla, Nvidia, Airbnb, IBM, Costco, Netflix, Uber & more",
@@ -145,13 +149,17 @@
    {
     "title": "Default risk: Private credit's $107 billion refinancing test looms as interest rates climb",
     "date": "2026-12-11T12:03:29+00:00"
-   },
-   {
-    "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
-    "date": "2026-12-11T12:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Fox News hosts face off in a Christmas holiday game show special for charity, seasonal bragging rights",
+    "date": "2026-12-11T14:00:41+00:00"
+   },
+   {
+    "title": "Congress just cut red tape. Our crazy foreign aid system needs the same treatment",
+    "date": "2026-12-11T14:00:40+00:00"
+   },
    {
     "title": "Dianna Russini tells Aaron Rodgers to 'go away' after her public return from embarrassing Vrabel controversy",
     "date": "2026-12-11T13:57:09+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Ex-Navy star Landon Robinson explains what makes the Army-Navy rivalry 'so beautiful'",
     "date": "2026-12-11T12:58:29+00:00"
-   },
-   {
-    "title": "Major League Baseball, MLB Players Association meet for first time after lockout, and no progress | Ian Miller",
-    "date": "2026-12-11T12:17:38+00:00"
-   },
-   {
-    "title": "Heat lamps, an icy forecast and a CFP site visit put BYU’s field in the spotlight before Indiana game",
-    "date": "2026-12-11T12:12:22+00:00"
    }
   ]
  }
