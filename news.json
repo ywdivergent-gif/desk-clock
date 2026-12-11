@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:01:11.430414+00:00",
+ "updated": "2026-12-11T12:06:11.605565+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+    "date": "2026-12-11T12:05:24+00:00"
+   },
+   {
+    "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
+    "date": "2026-12-11T12:00:01+00:00"
+   },
+   {
     "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
     "date": "2026-12-11T11:57:02+00:00"
    },
@@ -141,17 +149,29 @@
    {
     "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
     "date": "2026-12-11T06:00:01+00:00"
-   },
-   {
-    "title": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
-    "date": "2026-12-11T01:22:06+00:00"
-   },
-   {
-    "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
-    "date": "2026-12-11T01:16:12+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Buccaneers legend says Todd Bowles could be fired if team doesn't pull off improbable rally to make playoffs",
+    "date": "2026-12-11T12:02:18+00:00"
+   },
+   {
+    "title": "Incoming Florida first lady touts 'parental empowerment' as 'new normal' after DeSantis reforms",
+    "date": "2026-12-11T12:00:32+00:00"
+   },
+   {
+    "title": "Michigan grandmother speaks again using her own cloned voice in groundbreaking brain-implant trial",
+    "date": "2026-12-11T12:00:13+00:00"
+   },
+   {
+    "title": "EXCLUSIVE: Melania Trump offers rare glimpse into her world as humanitarian mission reaches new heights",
+    "date": "2026-12-11T12:00:07+00:00"
+   },
+   {
+    "title": "Suspects disguised as Amazon drivers tie up teen in home invasion, sparking urgent holiday warning: police",
+    "date": "2026-12-11T12:00:05+00:00"
+   },
    {
     "title": "Colorado judge halts another voter-approved measure that restricts girls’ sports to females",
     "date": "2026-12-11T11:44:47+00:00"
@@ -179,26 +199,6 @@
    {
     "title": "Now that they won midterms, Democrats are coming for your kids’ futures",
     "date": "2026-12-11T10:00:47+00:00"
-   },
-   {
-    "title": "Hospital bills are insane. My daughter learned to walk before the random bills stopped",
-    "date": "2026-12-11T10:00:43+00:00"
-   },
-   {
-    "title": "World powers remain divided over next UN secretary-general as Guterres' term nears its end",
-    "date": "2026-12-11T10:00:35+00:00"
-   },
-   {
-    "title": "Accidental IRS group text to wrong lawyer fuels debate over policy critics say unfairly crushed landowners",
-    "date": "2026-12-11T10:00:21+00:00"
-   },
-   {
-    "title": "California’s $25 billion housing gamble has echoes of the 2008 financial crisis",
-    "date": "2026-12-11T10:00:05+00:00"
-   },
-   {
-    "title": "Trump bestowed with honorary FBI special agent title at National Academy graduation",
-    "date": "2026-12-11T07:16:43+00:00"
    }
   ]
  }
