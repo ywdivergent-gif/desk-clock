@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:11:02.194919+00:00",
+ "updated": "2026-12-11T05:16:02.084320+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Vikings survive sloppy Thursday night game against New England Patriots with a one-point victory",
+    "date": "2026-12-11T05:04:09+00:00"
+   },
+   {
     "title": "Marco Rubio celebrates America’s love of an underdog in Patriot of the Year speech",
     "date": "2026-12-11T04:13:26+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Stephen A Smith says he 'can't wait' to leave New York City after Jacky Liang subway murder",
     "date": "2026-12-11T01:30:34+00:00"
-   },
-   {
-    "title": "Dwyane Wade’s eldest son Zaire pleads not guilty to attempted murder, domestic violence and animal torture",
-    "date": "2026-12-11T01:26:23+00:00"
    }
   ]
  }
