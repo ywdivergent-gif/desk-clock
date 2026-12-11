@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:51:11.788261+00:00",
+ "updated": "2026-12-11T13:56:12.171431+00:00",
  "feeds": {
   "ynet": [
    {
@@ -19,7 +19,7 @@
     "date": "2026-12-11T12:24:07+00:00"
    },
    {
-    "title": "אחרי יותר משעה וחצי: הסתיימה פגישת החפיפה בין נתניהו לאיזנקוט",
+    "title": "אחרי כשעתיים: הסתיימה פגישת החפיפה בין נתניהו לאיזנקוט",
     "date": "2026-12-11T12:19:10+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Friday: AppLovin, Stitch Fix, RH & more",
+    "date": "2026-12-11T13:55:48+00:00"
+   },
+   {
     "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
     "date": "2026-12-11T13:46:57+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
     "date": "2026-12-11T13:20:05+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves premarket: AppLovin, Stitch Fix, RH & more",
-    "date": "2026-12-11T12:51:32+00:00"
    },
    {
     "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Hacker dumps passport info of millions of people after exploiting six nations' immigration systems",
+    "date": "2026-12-11T13:52:51+00:00"
+   },
+   {
+    "title": "Reddit users share the most absurd and craziest things they witnessed in Las Vegas casinos",
+    "date": "2026-12-11T13:51:52+00:00"
+   },
    {
     "title": "Fetterman foe who says senator 'betrayed' Pennsylvanians declines to mount 2028 Senate bid",
     "date": "2026-12-11T13:43:33+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Buccaneers legend says Todd Bowles could be fired if team doesn't pull off improbable rally to make playoffs",
     "date": "2026-12-11T12:02:18+00:00"
-   },
-   {
-    "title": "Incoming Florida first lady touts 'parental empowerment' as 'new normal' after DeSantis reforms",
-    "date": "2026-12-11T12:00:32+00:00"
-   },
-   {
-    "title": "Michigan grandmother speaks again using her own cloned voice in groundbreaking brain-implant trial",
-    "date": "2026-12-11T12:00:13+00:00"
    }
   ]
  }
