@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:50:53.395146+00:00",
+ "updated": "2026-12-11T00:55:54.057830+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump administration asks Supreme Court to block 9th Circuit ruling restoring Venezuelan TPS",
+    "date": "2026-12-11T00:46:06+00:00"
+   },
+   {
     "title": "Flight passengers trap unruly flyer in plane bathroom for 3 hours before smoke seeps out",
     "date": "2026-12-11T00:42:40+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "College football analyst proposes major change to CFP selection committee makeup, and it's kind of brilliant",
     "date": "2026-12-10T23:13:49+00:00"
-   },
-   {
-    "title": "First Washington, now Colorado: Activists seek to overturn voter-approved law on girls' sports",
-    "date": "2026-12-10T23:10:01+00:00"
    }
   ]
  }
