@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-11T22:24:26.666770+00:00",
+ "updated": "2026-12-11T22:29:26.840119+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"שמח לשמוע שרה\"מ מרוקאי\": ברכת מלך מרוקו לאיזנקוט, וההתלהבות מה\"דיאלנא\" בקמפיין",
+    "date": "2026-12-11T22:21:39+00:00"
+   },
    {
     "title": "חיסולים בקייב, 20 הרוגים במתקפה על אוטובוס - ומבוכת פוטין: \"שכח את ההמנון\"",
     "date": "2026-12-11T22:03:39+00:00"
@@ -9,10 +13,6 @@
    {
     "title": "\"אנחת רווחה\" - אבל לא צ'ק פתוח: שטף הברכות לאיזנקוט, ותגובות ידידי נתניהו",
     "date": "2026-12-11T21:26:29+00:00"
-   },
-   {
-    "title": "\"שמח לשמוע שרה\"מ מרוקאי\": ברכת מלך מרוקו לאיזנקוט, וההתלהבות מה\"דיאלנא\" בקמפיין",
-    "date": "2026-12-11T21:14:59+00:00"
    },
    {
     "title": "\"אעשה רבין 2\": נעצרה בחשד שתכננה לדקור תומכי גוש איזנקוט - ושוחררה למעצר בית",
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-    "date": "2026-12-11T22:09:05+00:00"
+    "date": "2026-12-11T22:25:40+00:00"
    },
    {
     "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "President Donald Trump signs Muhammad Ali American Boxing Revival Act of 2026 into law",
+    "date": "2026-12-11T22:20:03+00:00"
+   },
+   {
     "title": "Trump to be in attendance for Army-Navy game for the third consecutive year",
     "date": "2026-12-11T21:55:30+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Russia strike unfolds amid Fox News interview after Kyiv car bomb: 'Explosions behind me'",
     "date": "2026-12-11T20:36:30+00:00"
-   },
-   {
-    "title": "Cowboys WAG Haley Cavinder jets off to Cabo for a bikini bye week & Jon Sumrall tried to warn Jake Dickert",
-    "date": "2026-12-11T20:30:08+00:00"
    }
   ]
  }
