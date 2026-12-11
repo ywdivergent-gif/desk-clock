@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:10:53.311390+00:00",
+ "updated": "2026-12-11T01:15:53.463727+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Costco keeps its comeback alive, and we’re raising our price target after a solid quarter",
+    "date": "2026-12-11T01:12:22+00:00"
+   },
+   {
     "title": "Stock market futures dip after Thursday’s broad sell-off rocks major indexes: Live updates",
     "date": "2026-12-11T01:10:13+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
     "date": "2026-12-10T21:12:47+00:00"
-   },
-   {
-    "title": "Michigan auto industry under pressure from China, Southern states",
-    "date": "2026-12-10T21:00:01+00:00"
    }
   ],
   "fox": [
