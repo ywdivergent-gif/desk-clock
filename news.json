@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-11T12:51:11.768887+00:00",
+ "updated": "2026-12-11T12:56:11.485844+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מנסור עבאס ל-ynet: \"אין לנו שום הסכם כתוב או בעל פה עם הקואליציה החדשה\"",
+    "date": "2026-12-11T12:49:23+00:00"
+   },
    {
     "title": "נרצח ברכב, כשאשתו במושב לידו: גבר נורה למוות בנגב",
     "date": "2026-12-11T12:24:07+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ישיבת הממשלה הראשונה, ובקשת איזנקוט שדחו השרים: \"צריך קודם לפזר את הילדים\"",
     "date": "2026-12-11T09:16:40+00:00"
-   },
-   {
-    "title": "הזכות לשקר בחסות הדמוקרטיה",
-    "date": "2026-12-11T08:59:34+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves premarket: AppLovin, Stitch Fix, RH & more",
-    "date": "2026-12-11T12:49:35+00:00"
+    "date": "2026-12-11T12:51:32+00:00"
    },
    {
     "title": "Stock futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
