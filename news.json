@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T01:00:53.440911+00:00",
+ "updated": "2026-12-11T01:05:53.665552+00:00",
  "feeds": {
   "ynet": [
    {
@@ -131,10 +131,6 @@
     "date": "2026-12-10T23:09:59+00:00"
    },
    {
-    "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-    "date": "2026-12-10T22:57:36+00:00"
-   },
-   {
     "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
     "date": "2026-12-10T22:53:34+00:00"
    },
@@ -149,9 +145,17 @@
    {
     "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
     "date": "2026-12-10T21:12:47+00:00"
+   },
+   {
+    "title": "Michigan auto industry under pressure from China, Southern states",
+    "date": "2026-12-10T21:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Rep. Haley Stevens declares 'long live capital markets,' calls El-Sayed book deal a 'slap in the face'",
+    "date": "2026-12-11T00:59:15+00:00"
+   },
    {
     "title": "Trump administration asks Supreme Court to block 9th Circuit ruling restoring Venezuelan TPS",
     "date": "2026-12-11T00:46:06+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "US citizen killed in Florida crash after illegal immigrants flee ICE traffic stop: DHS",
     "date": "2026-12-10T23:23:06+00:00"
-   },
-   {
-    "title": "College football analyst proposes major change to CFP selection committee makeup, and it's kind of brilliant",
-    "date": "2026-12-10T23:13:49+00:00"
    }
   ]
  }
