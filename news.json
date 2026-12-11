@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:01:04.400732+00:00",
+ "updated": "2026-12-11T04:06:02.280191+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Marco Rubio delivers powerful patriotic message while accepting Patriot Awards' top honor",
+    "date": "2026-12-11T03:58:51+00:00"
+   },
+   {
     "title": "Victor Wembanyama shrugs off revenge talk as Spurs eye NBA Cup title a year after losing to Knicks",
     "date": "2026-12-11T03:37:15+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Rep Haley Stevens declares, 'Long live capital markets,' calls El-Sayed book deal a 'slap in the face'",
     "date": "2026-12-11T00:59:15+00:00"
-   },
-   {
-    "title": "Trump administration asks Supreme Court to block 9th Circuit ruling restoring Venezuelan TPS",
-    "date": "2026-12-11T00:46:06+00:00"
    }
   ]
  }
