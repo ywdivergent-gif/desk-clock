@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T04:21:02.189464+00:00",
+ "updated": "2026-12-11T04:26:02.041282+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Marco Rubio celebrates America’s love of an underdog in Patriot of the Year speech",
+    "date": "2026-12-11T04:13:26+00:00"
+   },
+   {
     "title": "Marco Rubio delivers powerful patriotic message while accepting Patriot Awards' top honor",
     "date": "2026-12-11T03:58:51+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Dwyane Wade’s eldest son Zaire pleads not guilty to attempted murder, domestic violence and animal torture",
     "date": "2026-12-11T01:26:23+00:00"
-   },
-   {
-    "title": "Rep Haley Stevens declares, 'Long live capital markets,' calls El-Sayed book deal a 'slap in the face'",
-    "date": "2026-12-11T00:59:15+00:00"
    }
   ]
  }
