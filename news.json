@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:29:26.778310+00:00",
+ "updated": "2026-12-11T23:34:26.589878+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
+    "date": "2026-12-11T23:32:12+00:00"
+   },
+   {
     "title": "Sen. Scott relents on daylight saving push for now, paving way for government funding deal",
     "date": "2026-12-11T22:52:25+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "All-time high 200,000-point offer: Here are 5 ways to get $1,500+ in value from your Hilton credit card bonus and benefits",
     "date": "2026-12-11T20:06:33+00:00"
-   },
-   {
-    "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-    "date": "2026-12-11T19:52:02+00:00"
    }
   ],
   "fox": [
