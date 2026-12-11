@@ -87,6 +87,17 @@
   .status{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted)}
   #gear{background:none;border:0;color:var(--muted);font-size:18px;padding:4px 6px;cursor:pointer}
   #hint{color:var(--accent)}
+  #alarmInd{color:var(--muted);font-variant-numeric:tabular-nums}
+  #alarmOverlay{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    gap:2vh;background:#000;color:var(--fg);cursor:pointer;animation:alarmPulse 1s ease-in-out infinite alternate}
+  #alarmOverlay[hidden]{display:none}
+  #alarmOverlay .at{font-family:'Inter Tight',Inter,sans-serif;font-weight:200;font-size:min(20vw,40vh);line-height:1;
+    font-variant-numeric:tabular-nums;color:var(--accent)}
+  #alarmOverlay .stop{font-size:clamp(14px,2.2vw,20px);color:var(--muted)}
+  @keyframes alarmPulse{from{background:#000}to{background:#2a1a00}}
+  @media (prefers-reduced-motion:reduce){#alarmOverlay{animation:none}}
+  .panel .chk{display:flex;align-items:center;gap:10px;text-transform:none;letter-spacing:0;font-size:15px;color:var(--fg);margin:10px 0 0}
+  .panel .chk input{width:auto;width:20px;height:20px;margin:0}
 
   /* settings */
   #settings{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;
@@ -137,11 +148,14 @@
 
     <div class="status">
       <span id="updated">—</span>
+      <span id="alarmInd"></span>
       <span id="hint">Tap anywhere to keep the screen on</span>
       <button id="gear" aria-label="Settings">⚙︎</button>
     </div>
   </section>
 </div>
+
+<div id="alarmOverlay" hidden><div class="at" id="alarmAt">09:00</div><div class="stop">Tap to stop</div></div>
 
 <div id="settings">
   <div class="panel">
@@ -160,6 +174,12 @@
     <label for="locsel">Shabbat times location</label>
     <select id="locsel"></select>
     <p id="locnote">Shows sunset on Friday and when Shabbat ends for this place.</p>
+
+    <label for="alarmtime">Alarm</label>
+    <label class="chk"><input type="checkbox" id="alarmon"> Alarm on</label>
+    <input type="time" id="alarmtime" style="margin-top:10px">
+    <label class="chk"><input type="checkbox" id="alarmskip"> Skip on Shabbat and holidays</label>
+    <p>Rings for 10 seconds. The page must be open on screen, and you must have tapped it once.</p>
 
     <div class="row"><button id="cancel">Cancel</button><button id="save">Save</button></div>
   </div>
@@ -499,10 +519,85 @@
     h.style.color = ok ? 'var(--muted)' : 'var(--accent)';
   }
   document.addEventListener('click', e => {
+    if (!$('alarmOverlay').hidden){ e.stopPropagation(); stopAlarm(); return; }
     if (!tapped && !e.target.closest('#settings, #gear')) e.stopPropagation();  // first tap only turns keep-awake on
-    tapped = true; keepAwake();
+    tapped = true; keepAwake(); primeAlarm();
   }, true);
   setInterval(keepAwake, 20 * 1000);
+
+  // ---------- alarm ----------
+  const ALARM_SECONDS = 10;
+  cfg.alarm = store.get('dc_alarm', { on: true, time: '09:00', skip: false });
+  let alarmFired = store.get('dc_alarm_fired', ''), alarmTimer = null, alarmPrimed = false;
+
+  // Build a 10-second beeping sound once, as a WAV file in memory
+  function beepWav(){
+    const rate = 22050, n = rate * ALARM_SECONDS, buf = new ArrayBuffer(44 + n * 2), v = new DataView(buf);
+    const str = (o, t) => [...t].forEach((c, i) => v.setUint8(o + i, c.charCodeAt(0)));
+    str(0,'RIFF'); v.setUint32(4, 36 + n * 2, true); str(8,'WAVE'); str(12,'fmt ');
+    v.setUint32(16,16,true); v.setUint16(20,1,true); v.setUint16(22,1,true); v.setUint32(24,rate,true);
+    v.setUint32(28,rate*2,true); v.setUint16(32,2,true); v.setUint16(34,16,true); str(36,'data'); v.setUint32(40,n*2,true);
+    for (let i = 0; i < n; i++){
+      const t = i / rate, ph = t % 1;                       // pattern repeats every second
+      const on = ph < 0.18 || (ph > 0.28 && ph < 0.46);      // two short beeps
+      const edge = Math.min(1, ((ph < 0.23 ? ph : ph - 0.28) % 0.18) * 200, 1);
+      const sVal = on ? Math.sin(2 * Math.PI * 1046 * t) * 0.8 * edge : 0;
+      v.setInt16(44 + i * 2, sVal * 32767, true);
+    }
+    return URL.createObjectURL(new Blob([buf], { type:'audio/wav' }));
+  }
+  const alarmAudio = new Audio(beepWav());
+  alarmAudio.preload = 'auto'; alarmAudio.setAttribute('playsinline', '');
+  try{ if (navigator.audioSession) navigator.audioSession.type = 'playback'; }catch(e){}   // ring even with the silent switch on
+
+  // iPhone only lets a page make sound after a tap, so the first tap unlocks it
+  function primeAlarm(){
+    if (alarmPrimed) return;
+    alarmAudio.muted = true;
+    alarmAudio.play().then(() => { alarmAudio.pause(); alarmAudio.currentTime = 0; alarmAudio.muted = false; alarmPrimed = true; showAlarm(); })
+      .catch(() => { alarmAudio.muted = false; });
+  }
+
+  function inShabbat(){
+    if (!zm || !zm.items) return false;
+    const now = Date.now(), t = i => new Date(i.d).getTime();
+    const hav = zm.items.find(i => i.c === 'havdalah' && t(i) > now);
+    if (!hav) return false;
+    const c = zm.items.filter(i => i.c === 'candles' && t(i) < t(hav)).pop();
+    return !!c && now >= t(c);
+  }
+
+  function showAlarm(){
+    const a = cfg.alarm, el = $('alarmInd');
+    el.textContent = a.on ? `⏰ ${a.time}${tapped && !alarmPrimed ? ' (tap to arm)' : ''}` : '';
+  }
+
+  function ringAlarm(){
+    $('alarmAt').textContent = cfg.alarm.time;
+    $('alarmOverlay').hidden = false;
+    document.body.classList.remove('dim');
+    alarmAudio.currentTime = 0; alarmAudio.muted = false;
+    alarmAudio.play().catch(() => {});
+    clearTimeout(alarmTimer);
+    alarmTimer = setTimeout(stopAlarm, ALARM_SECONDS * 1000);
+  }
+  function stopAlarm(){
+    clearTimeout(alarmTimer);
+    alarmAudio.pause(); alarmAudio.currentTime = 0;
+    $('alarmOverlay').hidden = true;
+    applyDim();
+  }
+  function checkAlarm(){
+    const a = cfg.alarm;
+    if (!a.on || !a.time) return;
+    const n = new Date(), hm = `${pad(n.getHours())}:${pad(n.getMinutes())}`;
+    const key = n.toDateString() + ' ' + a.time;
+    if (hm !== a.time || alarmFired === key) return;
+    alarmFired = key; store.set('dc_alarm_fired', key);
+    if (a.skip && inShabbat()) return;
+    ringAlarm();
+  }
+  setInterval(checkAlarm, 1000);
 
   // ---------- settings ----------
   const srcSel = $('srcsel');
@@ -513,11 +608,14 @@
     $('key').value = cfg.key; $('tick').value = cfg.tickers.join(', '); srcSel.value = cfg.source;
     locSel.value = placeId(loc) || 'telaviv';
     $('locnote').textContent = 'Shows sunset on Friday and when Shabbat ends for this place.';
+    $('alarmon').checked = cfg.alarm.on; $('alarmtime').value = cfg.alarm.time; $('alarmskip').checked = cfg.alarm.skip;
     $('settings').classList.add('show');
   }
   $('gear').addEventListener('click', e => { e.stopPropagation(); openSettings(); });
   $('cancel').addEventListener('click', () => $('settings').classList.remove('show'));
   $('save').addEventListener('click', () => {
+    cfg.alarm = { on: $('alarmon').checked, time: $('alarmtime').value || cfg.alarm.time, skip: $('alarmskip').checked };
+    store.set('dc_alarm', cfg.alarm); showAlarm();
     cfg.key = $('key').value.trim();
     const t = $('tick').value.split(/[,\s]+/).map(s => s.trim().toUpperCase()).filter(Boolean).slice(0,8);
     if (t.length) cfg.tickers = t;
@@ -553,6 +651,7 @@
   // ---------- start ----------
   applyDim(); setInterval(applyDim, 60 * 1000);
   tick(); keepAwake(); loadQuotes(); loadNews(); renderShabbat(); loadZmanim();
+  showAlarm();
   setInterval(renderShabbat, 60 * 1000);
   setInterval(loadZmanim, 6 * 60 * 60 * 1000);
   setInterval(tick, 1000);
