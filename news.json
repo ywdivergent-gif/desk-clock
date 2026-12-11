@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:01:11.496160+00:00",
+ "updated": "2026-12-11T10:06:11.578857+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-11T09:40:56+00:00"
    },
    {
-    "title": "ממפעל ג'ובים לניהול מקצועי: חילופי המשמרות הדרמטיים במשרד התחבורה",
+    "title": "סוף למפעל הג'ובים של רגב: חילופי המשמרות הדרמטיים במשרד התחבורה",
     "date": "2026-12-11T09:27:27+00:00"
    },
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
-    "date": "2026-12-11T08:52:24+00:00"
+    "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
+    "date": "2026-12-11T09:00:01+00:00"
    },
    {
-    "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-    "date": "2026-12-11T07:26:54+00:00"
+    "title": "Stock futures fall as AI funding fears ripple through global markets: Live updates",
+    "date": "2026-12-11T08:56:51+00:00"
+   },
+   {
+    "title": "Oil prices fall 5% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
+    "date": "2026-12-11T08:52:24+00:00"
    },
    {
     "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
@@ -145,13 +149,33 @@
    {
     "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
     "date": "2026-12-11T00:16:09+00:00"
-   },
-   {
-    "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-    "date": "2026-12-10T23:09:59+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "DC leaders urge incoming Dem governors to pull National Guard troops as White House touts 20,000 arrests",
+    "date": "2026-12-11T10:00:54+00:00"
+   },
+   {
+    "title": "Now that they won midterms, Democrats are coming for your kids’ futures",
+    "date": "2026-12-11T10:00:47+00:00"
+   },
+   {
+    "title": "Hospital bills are insane. My daughter learned to walk before the random bills stopped",
+    "date": "2026-12-11T10:00:43+00:00"
+   },
+   {
+    "title": "World powers remain divided over next UN secretary-general as Guterres' term nears its end",
+    "date": "2026-12-11T10:00:35+00:00"
+   },
+   {
+    "title": "Accidental IRS group text to wrong lawyer fuels debate over policy critics say unfairly crushed landowners",
+    "date": "2026-12-11T10:00:21+00:00"
+   },
+   {
+    "title": "California’s $25 billion housing gamble has echoes of the 2008 financial crisis",
+    "date": "2026-12-11T10:00:05+00:00"
+   },
    {
     "title": "Trump bestowed with honorary FBI special agent title at National Academy graduation",
     "date": "2026-12-11T07:16:43+00:00"
@@ -175,30 +199,6 @@
    {
     "title": "Saudi crown prince pulls out of Trump's Miami G20 summit as Houthi terror attacks rock kingdom",
     "date": "2026-12-11T03:23:06+00:00"
-   },
-   {
-    "title": "A list of all the honorees in the 8th annual Fox Nation Patriot Awards",
-    "date": "2026-12-11T03:06:50+00:00"
-   },
-   {
-    "title": "NBA's gambling problem spirals as former player Ed Davis pleads guilty to rigging props",
-    "date": "2026-12-11T03:01:44+00:00"
-   },
-   {
-    "title": "Nick Shirley calls on Americans to embrace courage in Patriot Awards acceptance speech",
-    "date": "2026-12-11T02:39:42+00:00"
-   },
-   {
-    "title": "John Wayne’s son wants airport statue to spend a few years in Texas, then come home to Newport Beach",
-    "date": "2026-12-11T02:37:44+00:00"
-   },
-   {
-    "title": "Natural Ozempic alternative sparks weight loss without side effects, research finds",
-    "date": "2026-12-11T01:56:52+00:00"
-   },
-   {
-    "title": "ICE nabs mother-daughter duo wanted on 100 warrants tied to alleged $100M fraud",
-    "date": "2026-12-11T01:45:23+00:00"
    }
   ]
  }
