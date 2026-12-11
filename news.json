@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-11T07:46:02.118366+00:00",
+ "updated": "2026-12-11T07:51:02.082613+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"סוף שלטונו של 'המלך'\": כך סיקרו בעולם הערבי את השבעת איזנקוט לראש הממשלה",
+    "date": "2026-12-11T07:50:33+00:00"
+   },
    {
     "title": "אירופה נותנת צ'אנס לממשלת איזנקוט, הסנקציות על מתנחלים יישארו",
     "date": "2026-12-11T07:27:04+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ממשלת איזנקוט הושבעה ובתל אביב חגגו: \"באתי לנשום\"",
     "date": "2026-12-10T22:29:46+00:00"
-   },
-   {
-    "title": "טראמפ הזמין את איזנקוט לבית הלבן | אלו המדינות ששלחו ברכות",
-    "date": "2026-12-10T22:26:24+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
-    "date": "2026-12-11T07:26:54+00:00"
+    "title": "Stock futures dip after Thursday’s broad sell-off rocks major indexes: Live updates",
+    "date": "2026-12-11T07:48:40+00:00"
    },
    {
-    "title": "Stock futures dip after Thursday’s broad sell-off rocks major indexes: Live updates",
-    "date": "2026-12-11T07:09:53+00:00"
+    "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
+    "date": "2026-12-11T07:26:54+00:00"
    },
    {
     "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
