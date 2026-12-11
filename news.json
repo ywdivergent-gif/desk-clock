@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T00:15:53.205098+00:00",
+ "updated": "2026-12-11T00:20:53.667342+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+    "date": "2026-12-11T00:16:09+00:00"
+   },
+   {
     "title": "S&P 500 futures are flat after Thursday’s broad sell-off rocks major indexes: Live updates",
     "date": "2026-12-11T00:14:21+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Michigan auto industry under pressure from China, Southern states",
     "date": "2026-12-10T21:00:01+00:00"
-   },
-   {
-    "title": "Nasdaq, Cboe accelerate Wall Street’s push into tokenized securities",
-    "date": "2026-12-10T20:59:16+00:00"
    }
   ],
   "fox": [
