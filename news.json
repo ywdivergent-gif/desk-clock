@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:31:11.650685+00:00",
+ "updated": "2026-12-11T11:36:11.596943+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Stock futures little changed after AI funding fears ripple through global markets: Live updates",
-    "date": "2026-12-11T11:20:15+00:00"
+    "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+    "date": "2026-12-11T11:34:51+00:00"
    },
    {
     "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
-    "date": "2026-12-11T11:16:20+00:00"
+    "date": "2026-12-11T11:34:34+00:00"
+   },
+   {
+    "title": "Stock futures little changed after AI funding fears ripple through global markets: Live updates",
+    "date": "2026-12-11T11:20:15+00:00"
    },
    {
     "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
@@ -137,10 +141,6 @@
    {
     "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
     "date": "2026-12-11T06:00:01+00:00"
-   },
-   {
-    "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-    "date": "2026-12-11T01:35:49+00:00"
    },
    {
     "title": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
