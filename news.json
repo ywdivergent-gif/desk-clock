@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:46:11.929027+00:00",
+ "updated": "2026-12-11T13:51:11.788261+00:00",
  "feeds": {
   "ynet": [
    {
@@ -19,7 +19,7 @@
     "date": "2026-12-11T12:24:07+00:00"
    },
    {
-    "title": "החלה פגישת החפיפה בין נתניהו לאיזנקוט, רה\"מ לשעבר: \"נוביל אופוזיציה נחושה\"",
+    "title": "אחרי יותר משעה וחצי: הסתיימה פגישת החפיפה בין נתניהו לאיזנקוט",
     "date": "2026-12-11T12:19:10+00:00"
    },
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
-    "date": "2026-12-11T13:43:03+00:00"
+    "date": "2026-12-11T13:46:57+00:00"
    },
    {
     "title": "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Fetterman foe who says senator 'betrayed' Pennsylvanians declines to mount 2028 Senate bid",
+    "date": "2026-12-11T13:43:33+00:00"
+   },
+   {
     "title": "Jake Dickert betrayed Wake Forest for Michigan. He can watch the Rose Bowl from his couch",
     "date": "2026-12-11T13:24:17+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Michigan grandmother speaks again using her own cloned voice in groundbreaking brain-implant trial",
     "date": "2026-12-11T12:00:13+00:00"
-   },
-   {
-    "title": "EXCLUSIVE: Melania Trump offers rare glimpse into her world as humanitarian mission reaches new heights",
-    "date": "2026-12-11T12:00:07+00:00"
    }
   ]
  }
