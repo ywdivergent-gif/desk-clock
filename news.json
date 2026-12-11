@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T22:14:28.631423+00:00",
+ "updated": "2026-12-11T22:19:26.730626+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,6 +107,10 @@
     "date": "2026-12-11T22:09:05+00:00"
    },
    {
+    "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+    "date": "2026-12-11T21:43:24+00:00"
+   },
+   {
     "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
     "date": "2026-12-11T21:42:31+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
     "date": "2026-12-11T19:48:24+00:00"
-   },
-   {
-    "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
-    "date": "2026-12-11T19:25:30+00:00"
    }
   ],
   "fox": [
