@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-11T07:16:01.955422+00:00",
+ "updated": "2026-12-11T07:21:01.991885+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בלי חפיפה במשרד הביטחון: ליברמן נפגש עם הרמטכ\"ל",
+    "date": "2026-12-11T07:15:23+00:00"
+   },
    {
     "title": "בלי ימי חסד: הסוגיות הנפיצות שמחכות לממשלה החדשה - והמבחן הגדול הראשון",
     "date": "2026-12-11T04:24:25+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אחרי חילופי הממשלה: השגריר בארה\"ב לייטר צפוי להתפטר",
     "date": "2026-12-10T22:04:04+00:00"
-   },
-   {
-    "title": "מה יהיה פה. ומה לא / רענן שקד",
-    "date": "2026-12-10T22:00:00+00:00"
    }
   ],
   "ynetnews": [
@@ -107,6 +107,10 @@
     "date": "2026-12-11T07:09:53+00:00"
    },
    {
+    "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback",
+    "date": "2026-12-11T07:02:01+00:00"
+   },
+   {
     "title": "Quantumania: How quantum computers work and why they could threaten digital security",
     "date": "2026-12-11T06:02:14+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
     "date": "2026-12-10T23:09:59+00:00"
-   },
-   {
-    "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-    "date": "2026-12-10T22:53:34+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Trump bestowed with honorary FBI special agent title at National Academy graduation",
+    "date": "2026-12-11T07:16:43+00:00"
+   },
    {
     "title": "Vikings survive sloppy Thursday night game against New England Patriots with a one-point victory",
     "date": "2026-12-11T05:04:09+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "ICE nabs mother-daughter duo wanted on 100 warrants tied to alleged $100M fraud",
     "date": "2026-12-11T01:45:23+00:00"
-   },
-   {
-    "title": "Stephen A Smith says he 'can't wait' to leave New York City after Jacky Liang subway murder",
-    "date": "2026-12-11T01:30:34+00:00"
    }
   ]
  }
