@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:11:11.649631+00:00",
+ "updated": "2026-12-11T10:16:11.476433+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "IEA dims hopes for a 2027 oil supply rebound as tanker attacks threaten recovery",
+    "date": "2026-12-11T09:32:44+00:00"
+   },
+   {
     "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
     "date": "2026-12-11T09:00:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
     "date": "2026-12-11T00:22:24+00:00"
-   },
-   {
-    "title": "Cramer's lightning round: Buy Nextpower",
-    "date": "2026-12-10T23:50:58+00:00"
    }
   ],
   "fox": [
