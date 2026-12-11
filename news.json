@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:41:12.200860+00:00",
+ "updated": "2026-12-11T13:46:11.929027+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
+    "date": "2026-12-11T13:43:03+00:00"
+   },
+   {
+    "title": "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
+    "date": "2026-12-11T13:41:55+00:00"
+   },
+   {
+    "title": "Here are Friday's biggest analyst calls: SpaceX, Tesla, Nvidia, Airbnb, IBM, Costco, Netflix, Uber & more",
+    "date": "2026-12-11T13:35:44+00:00"
+   },
+   {
     "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
     "date": "2026-12-11T13:32:37+00:00"
    },
    {
-    "title": "Support for government stock-trading ban and corruption concerns grip post-election America, CNBC survey finds",
-    "date": "2026-12-11T13:29:35+00:00"
-   },
-   {
     "title": "U.S. House advances resolution to halt Iran war as government shutdown looms",
     "date": "2026-12-11T13:20:05+00:00"
-   },
-   {
-    "title": "Nasdaq futures tick higher as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
-    "date": "2026-12-11T13:03:12+00:00"
    },
    {
     "title": "Stocks making the biggest moves premarket: AppLovin, Stitch Fix, RH & more",
@@ -145,10 +149,6 @@
    {
     "title": "Oil prices fall 4% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation",
     "date": "2026-12-11T10:43:59+00:00"
-   },
-   {
-    "title": "Nissan to invest $1.4 billion in U.S. plants for new hybrid SUVs, trucks",
-    "date": "2026-12-11T09:00:01+00:00"
    }
   ],
   "fox": [
