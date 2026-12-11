@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-11T08:06:02.154872+00:00",
+ "updated": "2026-12-11T08:11:02.101085+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הערכה בליכוד: התוכנית של ברקת  נגד נתניהו רחבה יותר | זה הסיוע שיקבל מגוש השינוי",
+    "date": "2026-12-11T08:05:16+00:00"
+   },
    {
     "title": "\"סוף שלטונו של 'המלך'\": כך סיקרו בעולם הערבי את השבעת איזנקוט לראש הממשלה",
     "date": "2026-12-11T07:50:33+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הושבעו כשרים - והתפטרו מהכנסת: אלו הח\"כים החדשים בעקבות החוק הנורבגי",
     "date": "2026-12-10T22:37:33+00:00"
-   },
-   {
-    "title": "ממשלת איזנקוט הושבעה ובתל אביב חגגו: \"באתי לנשום\"",
-    "date": "2026-12-10T22:29:46+00:00"
    }
   ],
   "ynetnews": [
@@ -119,6 +119,10 @@
     "date": "2026-12-11T06:02:14+00:00"
    },
    {
+    "title": "Forward-deployed engineers: The six-figure AI job companies can’t fill",
+    "date": "2026-12-11T06:00:01+00:00"
+   },
+   {
     "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
     "date": "2026-12-11T01:35:49+00:00"
    },
@@ -141,10 +145,6 @@
    {
     "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
     "date": "2026-12-11T00:16:09+00:00"
-   },
-   {
-    "title": "Cramer's lightning round: Buy Nextpower",
-    "date": "2026-12-10T23:50:58+00:00"
    },
    {
     "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
