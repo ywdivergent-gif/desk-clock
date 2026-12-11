@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T14:51:26.547488+00:00",
+ "updated": "2026-12-11T14:56:26.335736+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+    "date": "2026-12-11T14:56:10+00:00"
+   },
+   {
     "title": "Nasdaq wavers as traders try to recover from massive sell-off spurred by AI funding fears: Live updates",
-    "date": "2026-12-11T14:51:00+00:00"
+    "date": "2026-12-11T14:56:09+00:00"
    },
    {
     "title": "Nvidia CEO 'Jensen Huang was focused on one thing: cash over country,' Rep. Gottheimer says",
@@ -115,8 +119,8 @@
     "date": "2026-12-11T14:46:00+00:00"
    },
    {
-    "title": "Companies including American Express, McCormick warn of ongoing Principal benefits disruptions",
-    "date": "2026-12-11T14:42:29+00:00"
+    "title": "Senate set to take up funding bill, hours before government shutdown deadline",
+    "date": "2026-12-11T14:32:17+00:00"
    },
    {
     "title": "Who is Gadi Eisenkot, Israel’s new prime minister?",
@@ -145,10 +149,6 @@
    {
     "title": "Stocks making the biggest moves Friday: AppLovin, Stitch Fix, RH & more",
     "date": "2026-12-11T13:55:48+00:00"
-   },
-   {
-    "title": "Here are Friday's biggest analyst calls: SpaceX, Tesla, Nvidia, Airbnb, IBM, Costco, Netflix, Uber & more",
-    "date": "2026-12-11T13:35:44+00:00"
    }
   ],
   "fox": [
@@ -189,7 +189,7 @@
     "date": "2026-12-11T13:54:44+00:00"
    },
    {
-    "title": "Hacker dumps passport info of millions of people after exploiting six nations' immigration systems",
+    "title": "Hacker dumps passport info of millions of people, including Bill Gates, Prince Harry, Angelina Jolie",
     "date": "2026-12-11T13:52:51+00:00"
    },
    {
