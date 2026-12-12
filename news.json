@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-12T14:04:46.974989+00:00",
+ "updated": "2026-12-12T14:09:46.916679+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "פריצת ענק, גם לרשות הגרעין הבריטי: דלף מידע של חצי מיליון נוסעי חברות לואו-קוסט",
+    "date": "2026-12-12T14:01:36+00:00"
+   },
    {
     "title": "הפלסטינים האשימו שחוסל כדורסלן נבחרת, צה\"ל ענה: הוא מפקד בג'יהאד | אלו המחוסלים",
     "date": "2026-12-12T13:53:49+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בגיל 117: הלכה לעולמה האישה שהחזיקה בתואר האדם המבוגר ביותר בעולם",
     "date": "2026-12-12T11:29:32+00:00"
-   },
-   {
-    "title": "המסר מא-סיסי - וברכת מלך מרוקו לאיזנקוט: \"שמח לשמוע שרה\"מ מרוקאי\"",
-    "date": "2026-12-12T11:03:49+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Joy Behar goes to bat for Vance as ‘The View’ co-hosts debate whether VP is ‘likable’",
+    "date": "2026-12-12T14:01:49+00:00"
+   },
+   {
     "title": "Chad Gable personifies what the WWE intercontinental title is about as second reign starts at Wrestlepalooza",
     "date": "2026-12-12T13:56:55+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Wacky waving inflatable tube guy and other fun, quirky stocking stuffers",
     "date": "2026-12-12T12:54:28+00:00"
-   },
-   {
-    "title": "Giants great Tiki Barber calls out controversial pass interference penalty in team's loss to 49ers",
-    "date": "2026-12-12T12:52:58+00:00"
    }
   ]
  }
