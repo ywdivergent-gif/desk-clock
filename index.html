@@ -87,7 +87,23 @@
   .status{display:flex;justify-content:space-between;align-items:center;font-size:11px;color:var(--muted)}
   #gear{background:none;border:0;color:var(--muted);font-size:18px;padding:4px 6px;cursor:pointer}
   #hint{color:var(--accent)}
-  #alarmInd{color:var(--muted);font-variant-numeric:tabular-nums}
+  #alarmInd{font:inherit;font-size:12px;font-variant-numeric:tabular-nums;color:var(--muted);background:none;
+    border:1px solid var(--faint);border-radius:999px;padding:5px 11px;cursor:pointer;white-space:nowrap}
+  #alarmInd.on{color:var(--fg);border-color:var(--accent)}
+  #alarmPanel{position:fixed;inset:0;background:rgba(0,0,0,.88);display:none;align-items:center;justify-content:center;padding:16px;z-index:10}
+  #alarmPanel.show{display:flex}
+  #alarmPanel .panel{width:min(380px,100%)}
+  .swrow{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:17px;font-weight:500}
+  .sw{position:relative;width:58px;height:34px;flex:none}
+  .sw input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+  .sw i{position:absolute;inset:0;border-radius:999px;background:#39393d;transition:background .2s;pointer-events:none}
+  .sw i::after{content:"";position:absolute;top:3px;left:3px;width:28px;height:28px;border-radius:50%;background:#fff;transition:transform .2s}
+  .sw input:checked + i{background:var(--up)}
+  .sw input:checked + i::after{transform:translateX(24px)}
+  .sw input:focus-visible + i{outline:2px solid var(--accent);outline-offset:2px}
+  #alarmtime{font-size:28px;text-align:center;font-variant-numeric:tabular-nums}
+  #alarmtime:disabled{opacity:.4}
+  #alarmDone{width:100%;margin-top:18px;font-size:16px;padding:11px;border-radius:10px;border:0;font-weight:600;font-family:inherit;background:var(--fg);color:#000}
   #alarmOverlay{position:fixed;inset:0;z-index:20;display:flex;flex-direction:column;align-items:center;justify-content:center;
     gap:2vh;background:#000;color:var(--fg);cursor:pointer;animation:alarmPulse 1s ease-in-out infinite alternate}
   #alarmOverlay[hidden]{display:none}
@@ -148,7 +164,7 @@
 
     <div class="status">
       <span id="updated">—</span>
-      <span id="alarmInd"></span>
+      <button id="alarmInd" type="button" aria-label="Alarm settings"></button>
       <span id="hint">Tap anywhere to keep the screen on</span>
       <button id="gear" aria-label="Settings">⚙︎</button>
     </div>
@@ -156,6 +172,17 @@
 </div>
 
 <div id="alarmOverlay" hidden><div class="at" id="alarmAt">09:00</div><div class="stop">Tap to stop</div></div>
+
+<div id="alarmPanel">
+  <div class="panel">
+    <div class="swrow"><span>Alarm</span><label class="sw"><input type="checkbox" id="alarmon" aria-label="Alarm on"><i></i></label></div>
+    <label for="alarmtime">Time</label>
+    <input type="time" id="alarmtime">
+    <label class="chk"><input type="checkbox" id="alarmskip"> Skip on Shabbat and holidays</label>
+    <p>Rings for 10 seconds. Desk Clock must be open on screen.</p>
+    <button id="alarmDone" type="button">Done</button>
+  </div>
+</div>
 
 <div id="settings">
   <div class="panel">
@@ -174,12 +201,6 @@
     <label for="locsel">Shabbat times location</label>
     <select id="locsel"></select>
     <p id="locnote">Shows sunset on Friday and when Shabbat ends for this place.</p>
-
-    <label for="alarmtime">Alarm</label>
-    <label class="chk"><input type="checkbox" id="alarmon"> Alarm on</label>
-    <input type="time" id="alarmtime" style="margin-top:10px">
-    <label class="chk"><input type="checkbox" id="alarmskip"> Skip on Shabbat and holidays</label>
-    <p>Rings for 10 seconds. The page must be open on screen, and you must have tapped it once.</p>
 
     <div class="row"><button id="cancel">Cancel</button><button id="save">Save</button></div>
   </div>
@@ -520,7 +541,7 @@
   }
   document.addEventListener('click', e => {
     if (!$('alarmOverlay').hidden){ e.stopPropagation(); stopAlarm(); return; }
-    if (!tapped && !e.target.closest('#settings, #gear')) e.stopPropagation();  // first tap only turns keep-awake on
+    if (!tapped && !e.target.closest('#settings, #gear, #alarmInd, #alarmPanel')) e.stopPropagation();  // first tap only turns keep-awake on
     tapped = true; keepAwake(); primeAlarm();
   }, true);
   setInterval(keepAwake, 20 * 1000);
@@ -569,8 +590,25 @@
 
   function showAlarm(){
     const a = cfg.alarm, el = $('alarmInd');
-    el.textContent = a.on ? `⏰ ${a.time}${tapped && !alarmPrimed ? ' (tap to arm)' : ''}` : '';
+    el.textContent = a.on ? `⏰ ${a.time}` : '⏰ Off';
+    el.classList.toggle('on', !!a.on);
   }
+
+  // Alarm panel: opens from the ⏰ button; every change saves right away
+  function saveAlarm(){
+    cfg.alarm = { on: $('alarmon').checked, time: $('alarmtime').value || cfg.alarm.time, skip: $('alarmskip').checked };
+    store.set('dc_alarm', cfg.alarm);
+    $('alarmtime').disabled = !cfg.alarm.on;
+    showAlarm();
+  }
+  $('alarmInd').addEventListener('click', () => {
+    $('alarmon').checked = cfg.alarm.on; $('alarmtime').value = cfg.alarm.time; $('alarmskip').checked = cfg.alarm.skip;
+    $('alarmtime').disabled = !cfg.alarm.on;
+    $('alarmPanel').classList.add('show');
+  });
+  ['alarmon','alarmtime','alarmskip'].forEach(id => $(id).addEventListener('change', saveAlarm));
+  $('alarmDone').addEventListener('click', () => { saveAlarm(); $('alarmPanel').classList.remove('show'); });
+  $('alarmPanel').addEventListener('click', e => { if (e.target === $('alarmPanel')){ saveAlarm(); $('alarmPanel').classList.remove('show'); } });
 
   function ringAlarm(){
     $('alarmAt').textContent = cfg.alarm.time;
@@ -608,14 +646,11 @@
     $('key').value = cfg.key; $('tick').value = cfg.tickers.join(', '); srcSel.value = cfg.source;
     locSel.value = placeId(loc) || 'telaviv';
     $('locnote').textContent = 'Shows sunset on Friday and when Shabbat ends for this place.';
-    $('alarmon').checked = cfg.alarm.on; $('alarmtime').value = cfg.alarm.time; $('alarmskip').checked = cfg.alarm.skip;
     $('settings').classList.add('show');
   }
   $('gear').addEventListener('click', e => { e.stopPropagation(); openSettings(); });
   $('cancel').addEventListener('click', () => $('settings').classList.remove('show'));
   $('save').addEventListener('click', () => {
-    cfg.alarm = { on: $('alarmon').checked, time: $('alarmtime').value || cfg.alarm.time, skip: $('alarmskip').checked };
-    store.set('dc_alarm', cfg.alarm); showAlarm();
     cfg.key = $('key').value.trim();
     const t = $('tick').value.split(/[,\s]+/).map(s => s.trim().toUpperCase()).filter(Boolean).slice(0,8);
     if (t.length) cfg.tickers = t;
