@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:24:26.641767+00:00",
+ "updated": "2026-12-12T01:29:26.762800+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Lakers fan has wild meltdown after Utah's Keyonte George sinks buzzer beater to complete comeback",
+    "date": "2026-12-12T01:20:10+00:00"
+   },
+   {
     "title": "NBA hopes $1 million trading card prize can revive once-great All-Star Slam Dunk Contest",
     "date": "2026-12-12T01:00:41+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Incoming GOP congressman berates reporter with profane rant in audio released by New York newspaper",
     "date": "2026-12-11T23:00:10+00:00"
-   },
-   {
-    "title": "Rob Gronkowski shocks Menasha High School with $1M stadium upgrade as Wisconsin town rallies after tornado",
-    "date": "2026-12-11T22:51:30+00:00"
    }
   ]
  }
