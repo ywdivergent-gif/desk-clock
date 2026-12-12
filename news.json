@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:35:03.667292+00:00",
+ "updated": "2026-12-12T23:40:04.016932+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports",
+    "date": "2026-12-12T23:34:52+00:00"
+   },
+   {
     "title": "Trump signs funding bill to avoid government shutdown",
     "date": "2026-12-12T22:01:53+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
     "date": "2026-12-12T14:30:01+00:00"
-   },
-   {
-    "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
-    "date": "2026-12-12T14:07:16+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Missing Texas mom may have been pushed off bridge after crash and eaten by alligators, prosecutor says",
+    "date": "2026-12-12T23:25:06+00:00"
+   },
    {
     "title": "Elizabeth Hurley stuns in new bikini photos on Instagram from her recent 'little beach escape'",
     "date": "2026-12-12T23:18:53+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Killed NYC chef's family believes 'the system has failed them,' says 18-month max sentence is 'hard to accept'",
     "date": "2026-12-12T20:39:59+00:00"
-   },
-   {
-    "title": "Ryan Lee, top golf prospect who verbally committed to Oklahoma State, dead at 17",
-    "date": "2026-12-12T20:12:57+00:00"
    }
   ]
  }
