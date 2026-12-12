@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:59:26.782216+00:00",
+ "updated": "2026-12-12T02:04:26.705380+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,7 +153,11 @@
   ],
   "fox": [
    {
-    "title": "Carville and Al Hunt applaud AOC not running for president, 'She would have caused problems'",
+    "title": "Gamers can't stop showing up, gawking at 'real life' locations from 'Grand Theft Auto VI'",
+    "date": "2026-12-12T01:52:11+00:00"
+   },
+   {
+    "title": "Carville and Al Hunt applaud AOC not running for president: 'She would have caused problems'",
     "date": "2026-12-12T01:35:25+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "New dad, new deal: Lions star Sam LaPorta reportedly lands $76M extension shortly after birth of baby girl",
     "date": "2026-12-11T23:50:21+00:00"
-   },
-   {
-    "title": "Former tennis star Patrick McEnroe pushes American roster protections as college sports bill stalls in House",
-    "date": "2026-12-11T23:30:19+00:00"
    }
   ]
  }
