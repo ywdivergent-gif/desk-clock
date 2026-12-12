@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-12T16:34:55.680044+00:00",
+ "updated": "2026-12-12T16:39:55.845702+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"קדושת השבת נרמסה\": המתקפות של האופוזיציה על לפיד - והתגובה ביהדות התורה",
+    "date": "2026-12-12T16:31:40+00:00"
+   },
    {
     "title": "מחאת הסנאטורית קטועת הרגליים - וההכרעה שנדחתה: טראמפ לא יוגבל מול איראן",
     "date": "2026-12-12T16:20:15+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "כך נראה החורבן בסרביה מהאוויר: \"ההדף ניפץ הכול, כמו פצצה על הדלת\"",
     "date": "2026-12-12T12:59:49+00:00"
-   },
-   {
-    "title": "לוחם גולני שחשוד בהסתה נגד איזנקוט שוחרר ממעצר לקו בלבנון: \"אין מסוכנות\"",
-    "date": "2026-12-12T12:41:43+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks up to $1000 in FanCash for the UFC 335 Card, Oliveira vs Lopes",
+    "date": "2026-12-12T16:23:52+00:00"
+   },
+   {
     "title": "Federal prosecutors compare Mangione's murder to terrorism, call him 'profoundly dangerous'",
     "date": "2026-12-12T16:20:37+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Jacky Liang Day: Asian Hollywood actors condemn subway attackers who killed Chinese chef",
     "date": "2026-12-12T15:00:23+00:00"
-   },
-   {
-    "title": "Biden was ‘proud’ of his clemency record — now inmates he freed are accused of returning to their old crimes",
-    "date": "2026-12-12T15:00:15+00:00"
    }
   ]
  }
