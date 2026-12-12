@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T03:54:35.466938+00:00",
+ "updated": "2026-12-12T03:59:35.505038+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Anthony Joshua upsets Tyson Fury, dominates to win the WBA 'super' heavyweight world title",
+    "date": "2026-12-12T03:46:36+00:00"
+   },
+   {
     "title": "World-famous ‘blue zone’ may be vanishing, and researchers blame 3 changes",
     "date": "2026-12-12T02:51:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Top NYC chefs rally to raise money for family of Jie Cai 'Jacky' Liang, Chinese chef fatally beaten in subway",
     "date": "2026-12-12T00:55:25+00:00"
-   },
-   {
-    "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
-    "date": "2026-12-12T00:53:12+00:00"
    }
   ]
  }
