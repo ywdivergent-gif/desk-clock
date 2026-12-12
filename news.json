@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:44:26.754112+00:00",
+ "updated": "2026-12-12T02:49:26.899966+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Georgia legend Buck Belue quits Heisman voting, blasts 'rigged' process after Gunner Stockton omission",
+    "date": "2026-12-12T02:40:46+00:00"
+   },
+   {
     "title": "Letitia James passes on 2028 Senate run, avoiding primary clash with AOC",
     "date": "2026-12-12T02:24:55+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Family of slain subway victim Jacky Liang arrives in NYC after Trump approves visas, Mamdani says",
     "date": "2026-12-12T00:10:13+00:00"
-   },
-   {
-    "title": "Trump plays Santa, gives federal workers an early Christmas present with executive order",
-    "date": "2026-12-12T00:00:30+00:00"
    }
   ]
  }
