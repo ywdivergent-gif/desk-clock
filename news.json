@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-12T20:29:55.485391+00:00",
+ "updated": "2026-12-12T20:34:55.684819+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אלפי מפגיני ימין חוסמים את איילון לשני הכיוונים: בן גביר הצטרף, קריאות \"מוות לערבים\"",
+    "date": "2026-12-12T20:32:57+00:00"
+   },
    {
     "title": "תיעוד יוצא דופן: בן גביר נרטב כולו ממכת\"זית",
     "date": "2026-12-12T20:19:22+00:00"
@@ -13,10 +17,6 @@
    {
     "title": "עמית ימנה את חבריה: הממשלה תאשר את ההצעה להקמת ועדת חקירה ממלכתית ל-7/10",
     "date": "2026-12-12T19:15:12+00:00"
-   },
-   {
-    "title": "אלפי מפגיני ימין חוסמים את איילון לשני הכיוונים: בן גביר הצטרף, קריאות \"מוות לערבים\"",
-    "date": "2026-12-12T18:22:50+00:00"
    },
    {
     "title": "השב\"כ ימליץ: להחזיר את האבטחה על ילדיו של נתניהו ליחידת מגן",
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+    "date": "2026-12-12T20:28:14+00:00"
+   },
+   {
     "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
     "date": "2026-12-12T19:16:55+00:00"
    },
@@ -141,10 +145,6 @@
    {
     "title": "The sell-off in these stocks may have gone too far after market’s steep pullback",
     "date": "2026-12-12T13:35:11+00:00"
-   },
-   {
-    "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
-    "date": "2026-12-12T13:01:01+00:00"
    },
    {
     "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
