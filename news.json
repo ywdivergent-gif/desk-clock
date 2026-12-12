@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-12T20:19:55.630735+00:00",
+ "updated": "2026-12-12T20:24:55.814059+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "תיעוד יוצא דופן: בן גביר נרטב כולו ממכת\"זית",
+    "date": "2026-12-12T20:19:22+00:00"
+   },
    {
     "title": "אלפים בכיכר החטופים, עינב צנגאוקר: \"איזנקוט, אל תירא\"",
     "date": "2026-12-12T19:58:36+00:00"
@@ -11,7 +15,7 @@
     "date": "2026-12-12T19:15:12+00:00"
    },
    {
-    "title": "אלף מפגיני ימין חוסמים את איילון לשני הכיוונים: בן גביר הצטרף אליהם, קריאות \"מוות לערבים\"",
+    "title": "אלף מפגיני ימין חוסמים את איילון: בן גביר עלה לכביש והתעמת עם מכת\"זית, קריאות \"מוות לערבים\"",
     "date": "2026-12-12T18:22:50+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "ייפגש עם טראמפ: ארדואן מתעלם מאיזנקוט - וממשיך לגנות",
     "date": "2026-12-12T15:35:00+00:00"
-   },
-   {
-    "title": "8 מחבלים מחמאס חוסלו בעזה, הרוגים ויותר מ-1,600 פצועים בפיצוץ בסרביה | כותרות השבת",
-    "date": "2026-12-12T14:55:39+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Ryan Lee, top golf prospect who verbally committed to Oklahoma State, dead at 17",
+    "date": "2026-12-12T20:12:57+00:00"
+   },
+   {
+    "title": "Robert Pattinson laments the death of classic masculinity and 'virile heroism' in modern Hollywood",
+    "date": "2026-12-12T20:12:55+00:00"
+   },
+   {
     "title": "Dean McDermott admits addiction made Tori Spelling and their kids ‘afraid’ of him",
     "date": "2026-12-12T20:00:26+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "What scammers can learn about retirees in minutes",
     "date": "2026-12-12T17:47:00+00:00"
-   },
-   {
-    "title": "Dominican Republic baseball club owner who advised President Luis Abinader pleads guilty in drug case",
-    "date": "2026-12-12T17:42:39+00:00"
-   },
-   {
-    "title": "Rosie O'Donnell ditches Ireland, moves back to US permanently nearly two years after fleeing Trump",
-    "date": "2026-12-12T17:40:26+00:00"
    }
   ]
  }
