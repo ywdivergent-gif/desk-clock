@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:59:26.763864+00:00",
+ "updated": "2026-12-12T01:04:26.840003+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Top NYC chefs rally to raise money for family of Jie Cai “Jacky\" Liang, Chinese chef fatally beaten in subway",
+    "date": "2026-12-12T00:55:25+00:00"
+   },
+   {
     "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
     "date": "2026-12-12T00:53:12+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Iran assassination threats over Soleimani killing could land Bolton in high-security prison",
     "date": "2026-12-11T22:44:58+00:00"
-   },
-   {
-    "title": "Obama called out by Chinese social media users for silence on Jacky Liang's death",
-    "date": "2026-12-11T22:39:05+00:00"
    }
   ]
  }
