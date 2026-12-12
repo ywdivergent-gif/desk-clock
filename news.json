@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:49:46.964857+00:00",
+ "updated": "2026-12-12T11:54:46.990932+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,6 +107,10 @@
     "date": "2026-12-12T11:17:34+00:00"
    },
    {
+    "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
+    "date": "2026-12-12T11:05:01+00:00"
+   },
+   {
     "title": "Around 700 injured, others killed in Serbian defense facility blast",
     "date": "2026-12-12T10:08:16+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Principal outage: What to know as millions of customers can’t access 401(k)s",
     "date": "2026-12-11T21:42:31+00:00"
-   },
-   {
-    "title": "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
-    "date": "2026-12-11T21:41:41+00:00"
    }
   ],
   "fox": [
