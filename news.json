@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-12T14:24:47.464693+00:00",
+ "updated": "2026-12-12T14:29:47.102477+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הניצחון על איראן יהיה לנתק את זרועות התמנון",
+    "date": "2026-12-12T14:26:44+00:00"
+   },
    {
     "title": "פריצת ענק, גם לרשות הגרעין הבריטי: דלף מידע של חצי מיליון נוסעי חברות לואו-קוסט",
     "date": "2026-12-12T14:01:36+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נתוני האלימות המלאים נחשפים: הערים הכי מסוכנות בארץ - ואלו שהכי בטוחות",
     "date": "2026-12-12T12:14:19+00:00"
-   },
-   {
-    "title": "בגיל 117: הלכה לעולמה האישה שהחזיקה בתואר האדם המבוגר ביותר בעולם",
-    "date": "2026-12-12T11:29:32+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Jeffries calls to 'protect women's sports' in NCAA bill, despite past votes against trans athlete restriction",
+    "date": "2026-12-12T14:15:58+00:00"
+   },
+   {
     "title": "Joy Behar goes to bat for Vance as ‘The View’ co-hosts debate whether VP is ‘likable’",
     "date": "2026-12-12T14:01:49+00:00"
    },
@@ -189,16 +193,12 @@
     "date": "2026-12-12T13:00:48+00:00"
    },
    {
-    "title": "Broadcast networks can't resist censoring how Biden’s USAID targeted Americans",
-    "date": "2026-12-12T13:00:19+00:00"
-   },
-   {
     "title": "Florida police officer accused of misusing Flock cameras hundreds of times to track women he dated",
     "date": "2026-12-12T13:00:19+00:00"
    },
    {
-    "title": "Wacky waving inflatable tube guy and other fun, quirky stocking stuffers",
-    "date": "2026-12-12T12:54:28+00:00"
+    "title": "Broadcast networks can't resist censoring how Biden’s USAID targeted Americans",
+    "date": "2026-12-12T13:00:19+00:00"
    }
   ]
  }
