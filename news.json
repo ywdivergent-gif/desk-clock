@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T22:20:03.650818+00:00",
+ "updated": "2026-12-12T22:25:04.029250+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "EXCLUSIVE: Christian school worker loses job over Bible verse, says she forgives officials who fired her",
+    "date": "2026-12-12T22:12:57+00:00"
+   },
+   {
+    "title": "Brian Kelly returns to college football, gets hired by Western Michigan a year after being fired by LSU",
+    "date": "2026-12-12T22:12:54+00:00"
+   },
+   {
     "title": "Eileen Gu accuses influencer of bullying, harassment after backlash for delayed Jacky Liang response",
     "date": "2026-12-12T21:55:32+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Drinking for two specific reasons carries major addiction risks across adulthood",
     "date": "2026-12-12T19:43:00+00:00"
-   },
-   {
-    "title": "Venezuelan opposition leader backs Trump admin's 2027 'transition to democracy' timeline",
-    "date": "2026-12-12T19:30:48+00:00"
-   },
-   {
-    "title": "Army cadets display hysterical 'communism' sign ahead of game against Navy on College GameDay",
-    "date": "2026-12-12T19:29:02+00:00"
    }
   ]
  }
