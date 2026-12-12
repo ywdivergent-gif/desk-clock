@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T11:34:46.955169+00:00",
+ "updated": "2026-12-12T11:39:47.011984+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Chicago moves to cancel President Andrew Jackson, rename park for civil rights leader",
+    "date": "2026-12-12T11:31:43+00:00"
+   },
+   {
+    "title": "Stephen Miller’s lifelong conservative fight and rise to White House chief of staff: ‘unwaveringly loyal’",
+    "date": "2026-12-12T11:30:17+00:00"
+   },
+   {
     "title": "EXCLUSIVE: Former Balkan leader delivers grim Ukraine war prediction as Trump pushes for peace",
     "date": "2026-12-12T11:00:48+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "NFL MVP candidate Jahmyr Gibbs returns to practice: 'I want to play'",
     "date": "2026-12-12T04:12:46+00:00"
-   },
-   {
-    "title": "Anthony Joshua upsets Tyson Fury, dominates to win the WBA 'super' heavyweight world title",
-    "date": "2026-12-12T03:46:36+00:00"
-   },
-   {
-    "title": "World-famous ‘blue zone’ may be vanishing, and researchers blame 3 changes",
-    "date": "2026-12-12T02:51:23+00:00"
    }
   ]
  }
