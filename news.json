@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:44:26.818377+00:00",
+ "updated": "2026-12-12T00:49:26.842340+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+    "date": "2026-12-12T00:45:12+00:00"
+   },
+   {
     "title": "Netflix outbids Amazon, Fox-Univision for U.S. rights to 2030 and 2034 World Cups",
     "date": "2026-12-11T23:39:15+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Trump’s role in Huang return draws increased scrutiny as Nvidia crisis deepens",
     "date": "2026-12-11T22:29:18+00:00"
-   },
-   {
-    "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
-    "date": "2026-12-11T22:25:40+00:00"
    },
    {
     "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
