@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:44:46.969742+00:00",
+ "updated": "2026-12-12T14:49:46.945423+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Built from Scratch: How apartment-baked brownies grew into a nationwide business",
+    "date": "2026-12-12T14:35:30+00:00"
+   },
+   {
     "title": "Jeffries calls to 'protect women's sports' in NCAA bill, despite past votes against trans athlete restriction",
     "date": "2026-12-12T14:15:58+00:00"
    },
@@ -194,10 +198,6 @@
    },
    {
     "title": "Broadcast networks can't resist censoring how Biden’s USAID targeted Americans",
-    "date": "2026-12-12T13:00:19+00:00"
-   },
-   {
-    "title": "Florida police officer accused of misusing Flock cameras hundreds of times to track women he dated",
     "date": "2026-12-12T13:00:19+00:00"
    }
   ]
