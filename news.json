@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-12T18:19:56.079300+00:00",
+ "updated": "2026-12-12T18:24:55.779695+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אלף מוחים בקפלן נגד ממשלת איזנקוט: \"משרתים של טיבי\" | ישיר",
+    "date": "2026-12-12T18:22:50+00:00"
+   },
    {
     "title": "אלפים בכיכר החטופים: \"שחר של יום חדש\". אלף בקפלן: \"משרתים של טיבי\" | חי מהעצרות",
     "date": "2026-12-12T17:46:02+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "היא צעקה \"אל תרצחו\" - והם ירו בבעלה: חשוד מרכזי נעצר ביום שאחרי, לצד עוד 23",
     "date": "2026-12-12T14:47:29+00:00"
-   },
-   {
-    "title": "הסעיף השקט של איזנקוט שישנה את מעמדנו בעולם הנוצרי",
-    "date": "2026-12-12T14:34:56+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+    "date": "2026-12-12T18:20:23+00:00"
+   },
+   {
     "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
     "date": "2026-12-12T17:06:47+00:00"
    },
@@ -111,12 +115,12 @@
     "date": "2026-12-12T16:28:45+00:00"
    },
    {
-    "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-    "date": "2026-12-12T15:33:14+00:00"
+    "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+    "date": "2026-12-12T16:00:01+00:00"
    },
    {
-    "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
-    "date": "2026-12-12T14:30:01+00:00"
+    "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
+    "date": "2026-12-12T15:33:14+00:00"
    },
    {
     "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
@@ -145,10 +149,6 @@
    {
     "title": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
     "date": "2026-12-12T13:00:01+00:00"
-   },
-   {
-    "title": "China summons GM, other U.S. automakers over connected-vehicle security bill",
-    "date": "2026-12-12T12:46:42+00:00"
    }
   ],
   "fox": [
