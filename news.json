@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-12T23:30:04.397495+00:00",
+ "updated": "2026-12-12T23:35:03.667292+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "צחי ברוורמן הראשון ברשימה: המינויים הפוליטיים שלפיד בוחן את הדחתם",
+    "date": "2026-12-12T23:31:35+00:00"
+   },
    {
     "title": "כאוס בת\"א: איילון חסום 4 שעות, פחים הוצתו, קריאות \"מוות לערבים\" נשמעו, 5 שוטרים נפצעו",
     "date": "2026-12-12T23:03:07+00:00"
@@ -33,10 +37,6 @@
    {
     "title": "איזנקוט לא ממהר לטוס לארה\"ב: 3 הצירים בשיחות עם האמריקנים",
     "date": "2026-12-12T21:54:07+00:00"
-   },
-   {
-    "title": "צחי ברוורמן הראשון ברשימה: המינויים הפוליטיים שלפיד בוחן את הדחתם",
-    "date": "2026-12-12T20:54:49+00:00"
    },
    {
     "title": "בן גביר נרטב כולו ממכת\"זית: התיעוד, ותגובת המשטרה לטענות על אכיפה בררנית",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Elizabeth Hurley stuns in new bikini photos on Instagram from her recent 'little beach escape'",
+    "date": "2026-12-12T23:18:53+00:00"
+   },
+   {
     "title": "'If you can play, they will find you': Veteran recruiting analyst talks changes, similarities in industry",
     "date": "2026-12-12T23:10:11+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ryan Lee, top golf prospect who verbally committed to Oklahoma State, dead at 17",
     "date": "2026-12-12T20:12:57+00:00"
-   },
-   {
-    "title": "Robert Pattinson laments the death of classic masculinity and 'virile heroism' in modern Hollywood",
-    "date": "2026-12-12T20:12:55+00:00"
    }
   ]
  }
