@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:49:34.600838+00:00",
+ "updated": "2026-12-12T06:54:34.578888+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Bodycam video shows Boston police mocking Ben Franklin impersonator during arrest: 'Got any colonial weapons?'",
+    "date": "2026-12-12T06:38:46+00:00"
+   },
+   {
     "title": "NFL MVP candidate Jahmyr Gibbs returns to practice: 'I want to play'",
     "date": "2026-12-12T04:12:46+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Lakers fan has wild meltdown after Utah's Keyonte George sinks buzzer beater to complete comeback",
     "date": "2026-12-12T01:20:10+00:00"
-   },
-   {
-    "title": "NBA hopes $1 million trading card prize can revive once-great All-Star Slam Dunk Contest",
-    "date": "2026-12-12T01:00:41+00:00"
    }
   ]
  }
