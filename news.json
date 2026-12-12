@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T15:04:47.141026+00:00",
+ "updated": "2026-12-12T15:09:56.927332+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
+    "date": "2026-12-12T14:30:01+00:00"
+   },
+   {
     "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
     "date": "2026-12-12T14:07:16+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
     "date": "2026-12-12T12:00:01+00:00"
-   },
-   {
-    "title": "A pro-business mayor is shaking up France’s presidential race",
-    "date": "2026-12-12T11:17:34+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Massive factory blasts kill at least 11, injure more than 1,600 as officials refuse to rule out 'sabotage'",
+    "date": "2026-12-12T14:52:57+00:00"
+   },
    {
     "title": "Christina Aguilera crushes a Costco hot dog like us normal people on a Friday night, Army-Navy & a girl dunks",
     "date": "2026-12-12T14:47:11+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Jessica Biel admits Justin Timberlake's tours leave her 'pissed off,' worried about their kids",
     "date": "2026-12-12T13:00:59+00:00"
-   },
-   {
-    "title": "What Warren Buffett’s decades-long ‘throuple’ reveals about modern marriage",
-    "date": "2026-12-12T13:00:48+00:00"
    }
   ]
  }
