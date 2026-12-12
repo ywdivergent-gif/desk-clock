@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T17:04:55.514357+00:00",
+ "updated": "2026-12-12T17:09:56.873614+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
+    "date": "2026-12-12T17:06:47+00:00"
+   },
+   {
     "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
     "date": "2026-12-12T16:28:45+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "China summons GM, other U.S. automakers over connected-vehicle security bill",
     "date": "2026-12-12T12:46:42+00:00"
-   },
-   {
-    "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-    "date": "2026-12-12T12:06:27+00:00"
    }
   ],
   "fox": [
