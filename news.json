@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-12T09:09:34.647026+00:00",
+ "updated": "2026-12-12T09:14:34.540050+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הפלסטינים האשימו בחיסול כדורסלן הנבחרת לשעבר - וצה\"ל ענה: הוא מפקד בג'יהאד",
+    "date": "2026-12-12T09:10:49+00:00"
+   },
    {
     "title": "מכוח פוליטי - להישגים: ממשלה חדשה, אתגר חדש עבור המפלגות הערביות",
     "date": "2026-12-12T07:22:17+00:00"
@@ -17,10 +21,6 @@
    {
     "title": "טראמפ מתעקש: \"הסכם הגרעין האזרחי עם סעודיה מותנה בהצטרפות להסכמי אברהם\"",
     "date": "2026-12-12T06:28:34+00:00"
-   },
-   {
-    "title": "הפלסטינים: כדורסלן הנבחרת לשעבר נהרג בתקיפה ישראלית בעזה",
-    "date": "2026-12-12T06:11:35+00:00"
    },
    {
     "title": "טפטוף וגשם מקומי, ומחר בלילה: סופות רעמים ושלג בחרמון | התחזית המלאה",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Parents' attorneys warn Washington gender-transition law blocks legal challenges until it's 'too late'",
+    "date": "2026-12-12T09:00:52+00:00"
+   },
+   {
     "title": "Bodycam video shows Boston police mocking Ben Franklin impersonator during arrest: 'Got any colonial weapons?'",
     "date": "2026-12-12T06:38:46+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Carville and Al Hunt applaud AOC not running for president: 'She would have caused problems'",
     "date": "2026-12-12T01:35:25+00:00"
-   },
-   {
-    "title": "Lakers fan has wild meltdown after Utah's Keyonte George sinks buzzer beater to complete comeback",
-    "date": "2026-12-12T01:20:10+00:00"
    }
   ]
  }
