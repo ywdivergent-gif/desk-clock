@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:15:03.808173+00:00",
+ "updated": "2026-12-12T21:20:03.924818+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Charlie Sheen and Denise Richards recall armed agents searching their plane for drugs with guns drawn",
+    "date": "2026-12-12T21:05:14+00:00"
+   },
+   {
     "title": "Trump cheered at Army-Navy game ahead of coin toss",
     "date": "2026-12-12T20:45:13+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "DAVID MARCUS: Blue Virginia’s new gun restrictions have West Virginia seeing red.",
     "date": "2026-12-12T18:24:06+00:00"
-   },
-   {
-    "title": "El-Sayed warns Democrats not to 'stand in the way' of healthcare deal bearing Trump's name",
-    "date": "2026-12-12T18:23:27+00:00"
    }
   ]
  }
