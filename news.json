@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:14:26.592399+00:00",
+ "updated": "2026-12-12T00:19:26.726350+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Family of slain subway victim Jacky Liang arrives in NYC after Trump approves visas, Mamdani says",
+    "date": "2026-12-12T00:10:13+00:00"
+   },
+   {
     "title": "Trump plays Santa, gives federal workers an early Christmas present with executive order",
     "date": "2026-12-12T00:00:30+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump to be in attendance for Army-Navy game for the third consecutive year",
     "date": "2026-12-11T21:55:30+00:00"
-   },
-   {
-    "title": "Obama takes aim at America’s past, argues national unity was never what it seemed",
-    "date": "2026-12-11T21:52:06+00:00"
    }
   ]
  }
