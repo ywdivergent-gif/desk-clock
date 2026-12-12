@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-12T12:44:46.978058+00:00",
+ "updated": "2026-12-12T12:49:46.974492+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לוחם גולני שחשוד בהסתה נגד איזנקוט שוחרר ממעצר לקו בלבנון: \"אין מסוכנות\"",
+    "date": "2026-12-12T12:41:43+00:00"
+   },
    {
     "title": "לא הכל פוליטי",
     "date": "2026-12-12T12:27:35+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הפלסטינים האשימו בחיסול כדורסלן הנבחרת לשעבר - וצה\"ל ענה: הוא מפקד בג'יהאד",
     "date": "2026-12-12T09:10:49+00:00"
-   },
-   {
-    "title": "מכוח פוליטי - להישגים: ממשלה חדשה, אתגר חדש עבור המפלגות הערביות",
-    "date": "2026-12-12T07:22:17+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Muhammad Ali’s grandson makes political splash with Trump-signed law contribution, taking stand against Iran",
+    "date": "2026-12-12T12:36:08+00:00"
+   },
+   {
     "title": "Why the over could be the play for the Army-Navy game despite 23 of 26 recent unders",
     "date": "2026-12-12T12:30:44+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "EXCLUSIVE: Former Balkan leader delivers grim Ukraine war prediction as Trump pushes for peace",
     "date": "2026-12-12T11:00:48+00:00"
-   },
-   {
-    "title": "GLP-1 dining trend is 'quicker path' to processed food, restaurant owner warns",
-    "date": "2026-12-12T11:00:19+00:00"
    }
   ]
  }
