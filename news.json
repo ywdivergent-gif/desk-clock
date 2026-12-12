@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T23:50:03.804374+00:00",
+ "updated": "2026-12-12T23:55:04.796486+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
+    "date": "2026-12-12T23:47:36+00:00"
+   },
+   {
     "title": "Jennifer Lopez and her kids 'were sobbing' together after their emotions ‘exploded’ during Ben Affleck split",
     "date": "2026-12-12T23:31:06+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Charlie Sheen and Denise Richards recall armed agents searching their plane for drugs with guns drawn",
     "date": "2026-12-12T21:05:14+00:00"
-   },
-   {
-    "title": "Trump cheered at Army-Navy game ahead of coin toss",
-    "date": "2026-12-12T20:45:13+00:00"
    }
   ]
  }
