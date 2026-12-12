@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:04:26.840003+00:00",
+ "updated": "2026-12-12T01:09:26.807028+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "NBA hopes $1 million trading card prize can revive once-great All-Star Slam Dunk Contest",
+    "date": "2026-12-12T01:00:41+00:00"
+   },
+   {
     "title": "Top NYC chefs rally to raise money for family of Jie Cai “Jacky\" Liang, Chinese chef fatally beaten in subway",
     "date": "2026-12-12T00:55:25+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Rob Gronkowski shocks Menasha High School with $1M stadium upgrade as Wisconsin town rallies after tornado",
     "date": "2026-12-11T22:51:30+00:00"
-   },
-   {
-    "title": "Iran assassination threats over Soleimani killing could land Bolton in high-security prison",
-    "date": "2026-12-11T22:44:58+00:00"
    }
   ]
  }
