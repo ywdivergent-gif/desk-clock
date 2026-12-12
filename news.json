@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T21:45:04.273119+00:00",
+ "updated": "2026-12-12T21:50:03.993054+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Soaring airline bag fees fuel booming $250M travel trend that skips check-in lines",
+    "date": "2026-12-12T21:35:26+00:00"
+   },
+   {
     "title": "Charlie Sheen and Denise Richards recall armed agents searching their plane for drugs with guns drawn",
     "date": "2026-12-12T21:05:14+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Man allegedly confessed to Navy vet’s killing and walked free – until old recording caught up with him",
     "date": "2026-12-12T19:00:23+00:00"
-   },
-   {
-    "title": "DAVID MARCUS: Blue Virginia’s new gun restrictions have West Virginia seeing red.",
-    "date": "2026-12-12T18:24:06+00:00"
    }
   ]
  }
