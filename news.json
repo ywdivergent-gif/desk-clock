@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T00:54:26.718804+00:00",
+ "updated": "2026-12-12T00:59:26.763864+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
+    "date": "2026-12-12T00:53:12+00:00"
+   },
+   {
     "title": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'",
     "date": "2026-12-12T00:23:59+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Obama called out by Chinese social media users for silence on Jacky Liang's death",
     "date": "2026-12-11T22:39:05+00:00"
-   },
-   {
-    "title": "President Donald Trump signs Muhammad Ali American Boxing Revival Act of 2026 into law",
-    "date": "2026-12-11T22:20:03+00:00"
    }
   ]
  }
