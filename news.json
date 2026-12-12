@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T06:44:34.557705+00:00",
+ "updated": "2026-12-12T06:49:34.600838+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
+    "date": "2026-12-12T06:00:01+00:00"
+   },
+   {
+    "title": "A pro-business mayor is shaking up France’s presidential race",
+    "date": "2026-12-12T06:00:01+00:00"
+   },
+   {
     "title": "Senate passes funding bill, averting government shutdown with hours to spare",
     "date": "2026-12-12T02:05:02+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
     "date": "2026-12-11T20:26:08+00:00"
-   },
-   {
-    "title": "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
-    "date": "2026-12-11T20:23:20+00:00"
-   },
-   {
-    "title": "All-time high 200,000-point offer: Here are 5 ways to get $1,500+ in value from your Hilton credit card bonus and benefits",
-    "date": "2026-12-11T20:06:33+00:00"
    }
   ],
   "fox": [
