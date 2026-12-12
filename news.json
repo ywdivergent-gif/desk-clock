@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-12T12:59:46.924549+00:00",
+ "updated": "2026-12-12T13:04:46.983765+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "כך נראה החורבן בסרביה מהאוויר: \"ההדף ניפץ הכול, היה ענן עצום\"",
+    "date": "2026-12-12T12:59:49+00:00"
+   },
    {
     "title": "לוחם גולני שחשוד בהסתה נגד איזנקוט שוחרר ממעצר לקו בלבנון: \"אין מסוכנות\"",
     "date": "2026-12-12T12:41:43+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "פריצת ענק: דלף מידע של יותר מחצי מיליון נוסעי חברות הלואו-קוסט",
     "date": "2026-12-12T09:48:45+00:00"
-   },
-   {
-    "title": "הפלסטינים האשימו בחיסול כדורסלן הנבחרת לשעבר - וצה\"ל ענה: הוא מפקד בג'יהאד",
-    "date": "2026-12-12T09:10:49+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Trump's approval rating on inflation just hit a new all-time low, CNBC survey shows",
+    "date": "2026-12-12T13:01:01+00:00"
+   },
+   {
+    "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+    "date": "2026-12-12T13:00:01+00:00"
+   },
+   {
+    "title": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
+    "date": "2026-12-12T13:00:01+00:00"
+   },
+   {
     "title": "China summons GM, other U.S. automakers over connected-vehicle security bill",
     "date": "2026-12-12T12:46:42+00:00"
    },
@@ -137,18 +149,6 @@
    {
     "title": "Data breaches hit European budget airlines including Ryanair and Wizz Air",
     "date": "2026-12-12T09:02:13+00:00"
-   },
-   {
-    "title": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act",
-    "date": "2026-12-12T08:13:03+00:00"
-   },
-   {
-    "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
-    "date": "2026-12-12T06:00:01+00:00"
-   },
-   {
-    "title": "Senate passes funding bill, averting government shutdown with hours to spare",
-    "date": "2026-12-12T02:05:02+00:00"
    }
   ],
   "fox": [
