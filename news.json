@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T02:54:26.577021+00:00",
+ "updated": "2026-12-12T02:59:26.840692+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "World-famous ‘blue zone’ may be vanishing, and researchers blame 3 changes",
+    "date": "2026-12-12T02:51:23+00:00"
+   },
+   {
+    "title": "A high school prank: 'That's the plan,' McClintock says as Congress rams through spending bill",
+    "date": "2026-12-12T02:49:28+00:00"
+   },
+   {
     "title": "Georgia legend Buck Belue quits Heisman voting, blasts 'rigged' process after Gunner Stockton omission",
     "date": "2026-12-12T02:40:46+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Trump offers Iran $300M medical lifeline amid wartime shortages, looming shutdown: report",
     "date": "2026-12-12T00:53:12+00:00"
-   },
-   {
-    "title": "Zelenskyy invites Trump to war-torn Ukraine during phone call: 'See and hear for himself'",
-    "date": "2026-12-12T00:23:59+00:00"
-   },
-   {
-    "title": "Family of slain subway victim Jacky Liang arrives in NYC after Trump approves visas, Mamdani says",
-    "date": "2026-12-12T00:10:13+00:00"
    }
   ]
  }
