@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T09:04:34.764781+00:00",
+ "updated": "2026-12-12T09:09:34.647026+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Data breaches hit European budget airlines including Ryanair and Wizz Air",
+    "date": "2026-12-12T09:02:13+00:00"
+   },
+   {
     "title": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act",
     "date": "2026-12-12T08:13:03+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
     "date": "2026-12-11T21:20:43+00:00"
-   },
-   {
-    "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
-    "date": "2026-12-11T20:26:08+00:00"
    }
   ],
   "fox": [
