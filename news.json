@@ -1,13 +1,29 @@
 {
- "updated": "2026-12-12T22:00:03.548024+00:00",
+ "updated": "2026-12-12T22:05:03.933407+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "יש לנו עשר שרות: היינו כחולמות",
+    "date": "2026-12-12T22:04:00+00:00"
+   },
+   {
+    "title": "גרמניה בירכה את ממשלת איזנקוט - ודרשה \"לשפר את המצב בעזה וביו\"ש\"",
+    "date": "2026-12-12T22:03:31+00:00"
+   },
+   {
+    "title": "לנקות את הידיים",
+    "date": "2026-12-12T22:03:00+00:00"
+   },
+   {
+    "title": "איזנקוט לא ממהר לטוס לארה\"ב: 3 הצירים בשיחות עם האמריקנים",
+    "date": "2026-12-12T21:54:07+00:00"
+   },
    {
     "title": "צחי ברוורמן הראשון ברשימה: המינויים הפוליטיים שלפיד בוחן את הדחתם",
     "date": "2026-12-12T20:54:49+00:00"
    },
    {
-    "title": "אלפים על איילון: בן גביר התעמת עם מכת\"זית, קריאות \"מוות לערבים\", רימוני הלם הושלכו",
+    "title": "כאוס באיילון החסום: מדורות בכביש, קריאות \"מוות לערבים\", שמשת רכב נופצה, שוטרים נפגעו",
     "date": "2026-12-12T20:32:57+00:00"
    },
    {
@@ -33,22 +49,6 @@
    {
     "title": "איזנקוט הכריע: שגריר ישראל החדש בארה\"ב - רון פרושאור",
     "date": "2026-12-12T17:09:39+00:00"
-   },
-   {
-    "title": "דרך חדשה",
-    "date": "2026-12-12T16:50:52+00:00"
-   },
-   {
-    "title": "\"קדושת השבת נרמסה\": המתקפות של האופוזיציה על לפיד - והתגובה ביהדות התורה",
-    "date": "2026-12-12T16:31:40+00:00"
-   },
-   {
-    "title": "מחאת הסנאטורית קטועת הרגליים - וההכרעה שנדחתה: טראמפ לא יוגבל מול איראן",
-    "date": "2026-12-12T16:20:15+00:00"
-   },
-   {
-    "title": "הגשם חוזר - ועוד מערכת בדרך: התחזית המלאה, ואיפה ירד יותר מפי 3 מהממוצע",
-    "date": "2026-12-12T16:10:52+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump signs funding bill to avoid government shutdown",
+    "date": "2026-12-12T22:01:53+00:00"
+   },
+   {
     "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
     "date": "2026-12-12T20:42:19+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
     "date": "2026-12-12T14:07:16+00:00"
-   },
-   {
-    "title": "The sell-off in these stocks may have gone too far after market’s steep pullback",
-    "date": "2026-12-12T13:35:11+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Eileen Gu accuses influencer of bullying, harassment after backlash for delayed Jacky Liang response",
+    "date": "2026-12-12T21:55:32+00:00"
+   },
+   {
+    "title": "‘White Lotus’ star Alexandra Daddario rejects grueling Hollywood workouts at 40 for routines that ‘feel good’",
+    "date": "2026-12-12T21:54:01+00:00"
+   },
    {
     "title": "Soaring airline bag fees fuel booming $250M travel trend that skips check-in lines",
     "date": "2026-12-12T21:35:26+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Army cadets display hysterical 'communism' sign ahead of game against Navy on College GameDay",
     "date": "2026-12-12T19:29:02+00:00"
-   },
-   {
-    "title": "Etiquette expert calls out Nicky Hilton for judging her nanny’s lobster salad order",
-    "date": "2026-12-12T19:00:26+00:00"
-   },
-   {
-    "title": "Man allegedly confessed to Navy vet’s killing and walked free – until old recording caught up with him",
-    "date": "2026-12-12T19:00:23+00:00"
    }
   ]
  }
