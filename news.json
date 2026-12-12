@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-12T16:49:55.539460+00:00",
+ "updated": "2026-12-12T16:54:56.369519+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "דרך חדשה",
+    "date": "2026-12-12T16:50:52+00:00"
+   },
    {
     "title": "\"כן לשינוי\" בכיכר החטופים, הפגנה נגד הממשלה בקפלן: המחאות הנגדיות בת\"א",
     "date": "2026-12-12T16:44:09+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הפלסטינים האשימו שחוסל כדורסלן נבחרת, צה\"ל ענה: הוא מפקד בג'יהאד | אלו המחוסלים",
     "date": "2026-12-12T13:53:49+00:00"
-   },
-   {
-    "title": "\"התחילו לפקפק בצווי 8 שקיבלתי\" | הם יצאו למלחמה, זה עלה להם במקום העבודה",
-    "date": "2026-12-12T13:46:46+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "BetMGM Bonus Code FOXNEWS Covers Your First Army-Navy Bet up to $1500",
+    "date": "2026-12-12T16:39:47+00:00"
+   },
+   {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim up to $1000 in FanCash Ahead of Army vs Navy",
     "date": "2026-12-12T16:31:35+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Cruise passengers erupt when entitled vacationer hoards prime poolside deck space",
     "date": "2026-12-12T15:04:53+00:00"
-   },
-   {
-    "title": "Inside Israel’s diplomatic reset: Eisenkot government looks to rebuild US ties, reshape Middle East alliances",
-    "date": "2026-12-12T15:00:33+00:00"
    }
   ]
  }
