@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T01:49:26.856082+00:00",
+ "updated": "2026-12-12T01:54:26.711480+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Carville and Al Hunt applaud AOC not running for president, 'She would have caused problems'",
+    "date": "2026-12-12T01:35:25+00:00"
+   },
+   {
     "title": "Lakers fan has wild meltdown after Utah's Keyonte George sinks buzzer beater to complete comeback",
     "date": "2026-12-12T01:20:10+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Former tennis star Patrick McEnroe pushes American roster protections as college sports bill stalls in House",
     "date": "2026-12-11T23:30:19+00:00"
-   },
-   {
-    "title": "Incoming GOP congressman berates reporter with profane rant in audio released by New York newspaper",
-    "date": "2026-12-11T23:00:10+00:00"
    }
   ]
  }
