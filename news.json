@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T14:19:46.996301+00:00",
+ "updated": "2026-12-12T14:24:47.464693+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Buffett's death may leave Berkshire Hathaway more vulnerable to activists, WSJ reports",
+    "date": "2026-12-12T14:07:16+00:00"
+   },
+   {
     "title": "The sell-off in these stocks may have gone too far after market’s steep pullback",
     "date": "2026-12-12T13:35:11+00:00"
    },
@@ -135,20 +139,16 @@
     "date": "2026-12-12T12:00:01+00:00"
    },
    {
-    "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+    "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
     "date": "2026-12-12T12:00:01+00:00"
    },
    {
-    "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+    "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
     "date": "2026-12-12T12:00:01+00:00"
    },
    {
     "title": "A pro-business mayor is shaking up France’s presidential race",
     "date": "2026-12-12T11:17:34+00:00"
-   },
-   {
-    "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-    "date": "2026-12-12T11:05:01+00:00"
    }
   ],
   "fox": [
