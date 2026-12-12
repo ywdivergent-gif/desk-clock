@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-12T13:54:46.925920+00:00",
+ "updated": "2026-12-12T13:59:47.267674+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הפלסטינים האשימו שחוסל כדורסלן נבחרת, צה\"ל ענה: הוא מפקד בג'יהאד | אלו המחוסלים",
+    "date": "2026-12-12T13:53:49+00:00"
+   },
    {
     "title": "\"התחילו לפקפק בצווי 8 שקיבלתי\" | הם יצאו למלחמה, זה עלה להם במקום העבודה",
     "date": "2026-12-12T13:46:46+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "המסר מא-סיסי - וברכת מלך מרוקו לאיזנקוט: \"שמח לשמוע שרה\"מ מרוקאי\"",
     "date": "2026-12-12T11:03:49+00:00"
-   },
-   {
-    "title": "\"ממלכתיות\" ו-\"7/10\" מול \"שקר\" ו\"אל תוותרו\": נאומי איזנקוט ונתניהו, ראש בראש",
-    "date": "2026-12-12T10:13:04+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "MLB great Bartolo Colón teases comeback if the league's lockout comes to an end immediately",
+    "date": "2026-12-12T13:46:37+00:00"
+   },
+   {
+    "title": "AOC pushes back on Trump’s National Guard approach in wake of deadly NYC subway attack: ‘Challenging dynamic’",
+    "date": "2026-12-12T13:44:13+00:00"
+   },
+   {
     "title": "Kevin Owens' WWE world title drought lingers on after tough loss to Sami Zayn at Wrestlepalooza",
     "date": "2026-12-12T13:40:09+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "How AI could affect your holiday return refunds",
     "date": "2026-12-12T12:39:16+00:00"
-   },
-   {
-    "title": "Muhammad Ali’s grandson makes political splash with Trump-signed law contribution, taking stand against Iran",
-    "date": "2026-12-12T12:36:08+00:00"
-   },
-   {
-    "title": "Why the over could be the play for the Army-Navy game despite 23 of 26 recent unders",
-    "date": "2026-12-12T12:30:44+00:00"
    }
   ]
  }
