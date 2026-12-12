@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-12T20:55:05.117923+00:00",
+ "updated": "2026-12-12T21:00:03.660075+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "צחי ברוורמן הראשון ברשימה: המינויים הפוליטיים שלפיד בוחן את הדחתם",
+    "date": "2026-12-12T20:54:49+00:00"
+   },
    {
     "title": "אלפים על איילון: בן גביר התעמת עם מכת\"זית, קריאות \"מוות לערבים\", הושלכו רימוני הלם",
     "date": "2026-12-12T20:32:57+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הגשם חוזר - ועוד מערכת בדרך: התחזית המלאה, ואיפה ירד יותר מפי 3 מהממוצע",
     "date": "2026-12-12T16:10:52+00:00"
-   },
-   {
-    "title": "ייפגש עם טראמפ: ארדואן מתעלם מאיזנקוט - וממשיך לגנות",
-    "date": "2026-12-12T15:35:00+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump cheered at Army-Navy game ahead of coin toss",
+    "date": "2026-12-12T20:45:13+00:00"
+   },
+   {
     "title": "Killed NYC chef's family believes 'the system has failed them,' says 18-month max sentence is 'hard to accept'",
     "date": "2026-12-12T20:39:59+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "El-Sayed warns Democrats not to 'stand in the way' of healthcare deal bearing Trump's name",
     "date": "2026-12-12T18:23:27+00:00"
-   },
-   {
-    "title": "Taylor Swift pregnancy rumors heat up as her past warning against ‘invasive’ speculation resurfaces",
-    "date": "2026-12-12T18:00:36+00:00"
    }
   ]
  }
