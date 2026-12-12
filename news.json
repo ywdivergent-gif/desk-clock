@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T19:49:55.624119+00:00",
+ "updated": "2026-12-12T19:54:55.456095+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Drinking for two specific reasons carries major addiction risks across adulthood",
+    "date": "2026-12-12T19:43:00+00:00"
+   },
+   {
     "title": "Venezuelan opposition leader backs Trump admin's 2027 'transition to democracy' timeline",
     "date": "2026-12-12T19:30:48+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "JONATHAN TURLEY: Demcrats' agenda shifts from affordability to accountability",
     "date": "2026-12-12T17:38:37+00:00"
-   },
-   {
-    "title": "Fox News True Crime Newsletter: Socialite killed, Mangione murder case, Kohberger takes aim at judge",
-    "date": "2026-12-12T17:26:23+00:00"
    }
   ]
  }
