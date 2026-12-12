@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-12T13:44:46.952917+00:00",
+ "updated": "2026-12-12T13:49:46.996312+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"התחילו לפקפק בצווי 8 שקיבלתי\" | הם יצאו למלחמה, זה עלה להם במקום העבודה",
+    "date": "2026-12-12T13:46:46+00:00"
+   },
    {
     "title": "כך נראה החורבן בסרביה מהאוויר: \"ההדף ניפץ הכול, כמו פצצה על הדלת\"",
     "date": "2026-12-12T12:59:49+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"ממלכתיות\" ו-\"7/10\" מול \"שקר\" ו\"אל תוותרו\": נאומי איזנקוט ונתניהו, ראש בראש",
     "date": "2026-12-12T10:13:04+00:00"
-   },
-   {
-    "title": "פריצת ענק: דלף מידע של יותר מחצי מיליון נוסעי חברות הלואו-קוסט",
-    "date": "2026-12-12T09:48:45+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Kevin Owens' WWE world title drought lingers on after tough loss to Sami Zayn at Wrestlepalooza",
+    "date": "2026-12-12T13:40:09+00:00"
+   },
+   {
     "title": "Jake Dickert's attorney runs to ESPN to fire shots at Wake Forest as a stinky divorce turns rotten",
     "date": "2026-12-12T13:20:32+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Why the over could be the play for the Army-Navy game despite 23 of 26 recent unders",
     "date": "2026-12-12T12:30:44+00:00"
-   },
-   {
-    "title": "Rob Gronkowski: Bill Belichick coaching the Cowboys would be 'absolutely electric'",
-    "date": "2026-12-12T12:18:57+00:00"
    }
   ]
  }
