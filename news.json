@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T08:09:34.701349+00:00",
+ "updated": "2026-12-12T08:14:34.775723+00:00",
  "feeds": {
   "ynet": [
    {
@@ -11,7 +11,7 @@
     "date": "2026-12-12T07:18:11+00:00"
    },
    {
-    "title": "פיצוץ אדיר החריד את בירת סרביה: מאות נפצעו, רעידת אדמה קלה הורגשה",
+    "title": "פיצוץ אדיר החריד את בירת סרביה: דיווח על הרוגים, כ-700 נפצעו",
     "date": "2026-12-12T06:41:10+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. calls Mexico's manufacturing practices unreasonable and actionable under trade act",
+    "date": "2026-12-12T08:13:03+00:00"
+   },
+   {
     "title": "Europe is betting on homegrown energy startups to power its AI ambitions",
     "date": "2026-12-12T06:00:01+00:00"
    },
@@ -141,10 +145,6 @@
    {
     "title": "Nasdaq jumps 1% Friday as tech stocks rally, but index notches losing week",
     "date": "2026-12-11T21:20:43+00:00"
-   },
-   {
-    "title": "Government stock-trading ban tops voters’ priorities as corruption concerns grip U.S.: CNBC survey",
-    "date": "2026-12-11T20:37:45+00:00"
    },
    {
     "title": "More inflation data, AI earnings next week as hopes of a year-end rally dim",
