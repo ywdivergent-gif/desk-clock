@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-13T12:10:22.182877+00:00",
+ "updated": "2026-12-13T12:15:22.368400+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "חמש המשימות המרכזיות שמחכות לשרת החינוך",
+    "date": "2026-12-13T12:10:37+00:00"
+   },
    {
     "title": "יאיר גולן נכנס למשרד לביטחון פנים | ישיר",
     "date": "2026-12-13T12:02:16+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "קרעי: \"תגני על חופש ביטוי גם כשלא נוח\". רייטן: קרבה לשלטון לא תפטור מהכללים",
     "date": "2026-12-13T09:05:11+00:00"
-   },
-   {
-    "title": "שלושה שרים התפטרו מהכנסת: אלה הח\"כים החדשים בעקבות החוק הנורבגי",
-    "date": "2026-12-13T08:59:18+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,22 @@
   ],
   "fox": [
    {
+    "title": "Minnesota city faces legal fight after rejecting private Nativity display in public park",
+    "date": "2026-12-13T12:00:50+00:00"
+   },
+   {
+    "title": "Chiefs defense looks to stifle struggling Bengals offense in rainy Week 14 AFC showdown",
+    "date": "2026-12-13T12:00:45+00:00"
+   },
+   {
+    "title": "Florida HOA president stole $170K from residents and lost it in dating app scam, authorities say",
+    "date": "2026-12-13T12:00:19+00:00"
+   },
+   {
+    "title": "Mamdani’s history of mourning inmates looms over his apology for delayed response to subway horror",
+    "date": "2026-12-13T12:00:15+00:00"
+   },
+   {
     "title": "The guardian angel of my cross-country bike trip wore a police uniform",
     "date": "2026-12-13T11:50:50+00:00"
    },
@@ -183,22 +199,6 @@
    {
     "title": "Alabama woman accused of dumping dead newborn baby in box at cemetery",
     "date": "2026-12-13T10:11:36+00:00"
-   },
-   {
-    "title": "American Culture Quiz: Test yourself on sober sips and holiday hustles",
-    "date": "2026-12-13T10:00:58+00:00"
-   },
-   {
-    "title": "White farmers score under-the-radar discrimination win that could open doors for generations: 'Final straw'",
-    "date": "2026-12-13T10:00:23+00:00"
-   },
-   {
-    "title": "Voting rights groups allege hidden motive in GOP bid to end noncitizen voting: ‘State-made artificial barrier’",
-    "date": "2026-12-13T09:00:43+00:00"
-   },
-   {
-    "title": "Diego Lopes defeats Charles Oliveira with brutal first-round knockout in UFC 335 main event",
-    "date": "2026-12-13T05:35:03+00:00"
    }
   ]
  }
