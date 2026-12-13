@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:05:22.082083+00:00",
+ "updated": "2026-12-13T11:10:22.147834+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,10 +103,6 @@
   ],
   "cnbc": [
    {
-    "title": "Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal",
-    "date": "2026-12-13T09:51:57+00:00"
-   },
-   {
     "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
     "date": "2026-12-13T07:50:02+00:00"
    },
@@ -149,6 +145,10 @@
    {
     "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
     "date": "2026-12-12T16:28:45+00:00"
+   },
+   {
+    "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
+    "date": "2026-12-12T16:00:01+00:00"
    }
   ],
   "fox": [
