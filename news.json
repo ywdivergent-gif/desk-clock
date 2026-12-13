@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:30:13.441909+00:00",
+ "updated": "2026-12-13T06:35:13.505257+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+    "date": "2026-12-13T06:00:01+00:00"
+   },
+   {
+    "title": "Auto industry slump gives booming defense sector a hiring boost",
+    "date": "2026-12-13T06:00:01+00:00"
+   },
+   {
     "title": "PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports",
     "date": "2026-12-12T23:34:52+00:00"
    },
@@ -131,10 +139,6 @@
     "date": "2026-12-12T18:00:01+00:00"
    },
    {
-    "title": "Data breaches hit European budget airlines including Ryanair and Jet2",
-    "date": "2026-12-12T17:06:47+00:00"
-   },
-   {
     "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
     "date": "2026-12-12T16:28:45+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
     "date": "2026-12-12T15:33:14+00:00"
-   },
-   {
-    "title": "New Medicaid work rules arrive in 2027. Here's who is affected and who may be exempt",
-    "date": "2026-12-12T14:30:01+00:00"
    }
   ],
   "fox": [
