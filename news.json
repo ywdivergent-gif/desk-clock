@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:55:22.444399+00:00",
+ "updated": "2026-12-13T13:00:22.511893+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "A second-grader’s manger of straw taught me the true joy of Advent",
+    "date": "2026-12-13T12:50:51+00:00"
+   },
+   {
     "title": "Trump and Xi Jingping to meet again after Nvidia scandal exposes tensions",
     "date": "2026-12-13T12:29:36+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Judge blocks Trump admin from closing historic DC public golf park amid legal fight over renovation projects",
     "date": "2026-12-13T10:49:33+00:00"
-   },
-   {
-    "title": "American woman, 116, becomes world's oldest living person, credits God for longevity",
-    "date": "2026-12-13T10:30:16+00:00"
    }
   ]
  }
