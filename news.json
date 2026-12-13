@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T05:45:13.335728+00:00",
+ "updated": "2026-12-13T05:50:13.410605+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Diego Lopes defeats Charles Oliveira with brutal first-round knockout in UFC 335 main event",
+    "date": "2026-12-13T05:35:03+00:00"
+   },
+   {
     "title": "South Carolina's tallest player Alicia Tournebize dunks in rare women's college basketball feat",
     "date": "2026-12-13T04:30:38+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "'Avengers: Doomsday' hero somehow finds a reason to dislike Raiders QB Fernando Mendoza",
     "date": "2026-12-13T01:45:11+00:00"
-   },
-   {
-    "title": "The Killers guitarist’s wife jumps from window with baby to escape armed robbers at $17M California home",
-    "date": "2026-12-13T01:13:49+00:00"
    }
   ]
  }
