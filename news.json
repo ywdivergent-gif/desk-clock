@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:10:22.599755+00:00",
+ "updated": "2026-12-13T09:15:22.031593+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Voting rights groups allege hidden motive in GOP bid to end noncitizen voting: ‘State-made artificial barrier’",
+    "date": "2026-12-13T09:00:43+00:00"
+   },
+   {
     "title": "Diego Lopes defeats Charles Oliveira with brutal first-round knockout in UFC 335 main event",
     "date": "2026-12-13T05:35:03+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Dude performs 'It's Raining Men' at halftime of high school hoops game in ruthless fantasy football punishment",
     "date": "2026-12-13T02:10:08+00:00"
-   },
-   {
-    "title": "'Avengers: Doomsday' hero somehow finds a reason to dislike Raiders QB Fernando Mendoza",
-    "date": "2026-12-13T01:45:11+00:00"
    }
   ]
  }
