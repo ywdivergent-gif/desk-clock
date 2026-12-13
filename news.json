@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:10:41.150664+00:00",
+ "updated": "2026-12-13T21:15:40.955489+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
+    "date": "2026-12-13T21:13:06+00:00"
+   },
+   {
     "title": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
     "date": "2026-12-13T17:42:59+00:00"
    },
@@ -131,10 +135,6 @@
     "date": "2026-12-13T14:50:37+00:00"
    },
    {
-    "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
-    "date": "2026-12-13T13:40:54+00:00"
-   },
-   {
     "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
     "date": "2026-12-13T13:37:55+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "College football might be trying to stop the biggest programs from stealing the best players",
+    "date": "2026-12-13T21:05:15+00:00"
+   },
    {
     "title": "Lindsey Vonn undergoes surgery to remove cancer from eyelid, voices readiness to put 2026 behind her",
     "date": "2026-12-13T20:55:58+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "DHS official says US was ‘naive’ on legal immigration as Trump tightens visa vetting process",
     "date": "2026-12-13T19:13:08+00:00"
-   },
-   {
-    "title": "JK Rowling announces she will skip HBO's 'Harry Potter' premiere as boycott calls mount",
-    "date": "2026-12-13T19:00:43+00:00"
    }
   ]
  }
