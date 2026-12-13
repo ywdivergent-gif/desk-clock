@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:05:41.110181+00:00",
+ "updated": "2026-12-13T23:10:40.917425+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures rise following a losing week for traders: Live updates",
-    "date": "2026-12-13T23:02:25+00:00"
+    "date": "2026-12-13T23:06:48+00:00"
    },
    {
     "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "The Bucs and Ravens just played the most entertaining NFL game that almost no one watched",
+    "date": "2026-12-13T22:59:18+00:00"
+   },
+   {
     "title": "Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight",
     "date": "2026-12-13T22:51:25+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NYC Mayor Zohran Mamdani calls out Republican Party's 'silence' after Milwaukee mosque shooting",
     "date": "2026-12-13T21:10:27+00:00"
-   },
-   {
-    "title": "College football might be trying to stop the biggest programs from stealing the best players",
-    "date": "2026-12-13T21:05:15+00:00"
    }
   ]
  }
