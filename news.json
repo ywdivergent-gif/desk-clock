@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:10:22.038316+00:00",
+ "updated": "2026-12-13T10:15:22.184834+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "American Culture Quiz: Test yourself on sober sips and holiday hustles",
+    "date": "2026-12-13T10:00:58+00:00"
+   },
+   {
+    "title": "White farmers score under-the-radar discrimination win that could open doors for generations: 'Final straw'",
+    "date": "2026-12-13T10:00:23+00:00"
+   },
+   {
     "title": "Voting rights groups allege hidden motive in GOP bid to end noncitizen voting: ‘State-made artificial barrier’",
     "date": "2026-12-13T09:00:43+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Mark Consuelos can't stop laughing after accidental sexual innuendo on 'Live with Kelly and Mark'",
     "date": "2026-12-13T02:55:17+00:00"
-   },
-   {
-    "title": "Jayson Tatum rejects NBA Cup banner, says Celtics rafters are for NBA titles",
-    "date": "2026-12-13T02:47:51+00:00"
-   },
-   {
-    "title": "Dude performs 'It's Raining Men' at halftime of high school hoops game in ruthless fantasy football punishment",
-    "date": "2026-12-13T02:10:08+00:00"
    }
   ]
  }
