@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-13T15:00:31.558592+00:00",
+ "updated": "2026-12-13T15:05:31.650769+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מרשימת בנט לקואליציה: הנורבגי העתידי מהצפון מבטיח לתמוך בממשלת איזנקוט",
+    "date": "2026-12-13T14:56:34+00:00"
+   },
    {
     "title": "גבר התמוטט ומת בנגב, החשד: שאף גז שדלף ממחמם מים במקלחת",
     "date": "2026-12-13T14:50:12+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט והמזכיר הצבאי ייפגשו לשיחה על עתידו",
     "date": "2026-12-13T11:18:13+00:00"
-   },
-   {
-    "title": "הכחשת ישר הרתיעה אדמו\"רים: מאחורי ההתנגדות של פרוש ושטארק לממשלה",
-    "date": "2026-12-13T10:49:03+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Chiefs vs Bengals picks and props: Cincinnati moneyline and three props for Sunday",
+    "date": "2026-12-13T14:59:06+00:00"
+   },
+   {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash for 49ers vs Rams, Seahawks vs Giants",
     "date": "2026-12-13T14:53:07+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NFL Week 14 best bets: Five plays for Sunday's early slate",
     "date": "2026-12-13T13:47:43+00:00"
-   },
-   {
-    "title": "Bill Belichick is open to an NFL return and three NFL teams may show interest if their coaching jobs open up",
-    "date": "2026-12-13T13:38:14+00:00"
    }
   ]
  }
