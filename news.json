@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-13T20:05:40.883549+00:00",
+ "updated": "2026-12-13T20:10:40.913604+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שנים עד למסקנות: כך ייחקר מחדל 7/10 בוועדה הגדולה בתולדות המדינה",
+    "date": "2026-12-13T20:03:30+00:00"
+   },
    {
     "title": "\"150 מפרי סדר יידו אבנים לעבר הכוחות\": 9 נעצרו בפינוי 3 מאחזים לא חוקיים ביו\"ש",
     "date": "2026-12-13T19:59:19+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "המותקפים שחזרו: \"צעקו 'מוות לערבים'\" וזרקו ברזלים\" | בלי גינוי - זו תגובת נתניהו",
     "date": "2026-12-13T16:52:26+00:00"
-   },
-   {
-    "title": "החשד החדש  נגד ראש ארגון הפשע שהוסגר - והעימות עם עד המדינה",
-    "date": "2026-12-13T16:50:30+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "‘Homestead’ star Charles Esten’s blunt advice for lasting marriage after 35 years",
+    "date": "2026-12-13T20:00:40+00:00"
+   },
+   {
     "title": "Bucs' social media team freaks out players with one simple question: 'This is a f—ing set up'",
     "date": "2026-12-13T19:43:33+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Nearly 121.5M Americans brace for travel rush as average ticket surges to $1,000",
     "date": "2026-12-13T18:31:10+00:00"
-   },
-   {
-    "title": "YouTube, LiveScope and no bills: Bassmaster tournament director explains the rise of young fishing stars",
-    "date": "2026-12-13T18:25:15+00:00"
    }
   ]
  }
