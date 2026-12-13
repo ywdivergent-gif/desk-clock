@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T19:20:31.950926+00:00",
+ "updated": "2026-12-13T19:25:31.428394+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "DHS official says US was ‘naive’ on legal immigration as Trump tightens visa vetting process",
+    "date": "2026-12-13T19:13:08+00:00"
+   },
+   {
     "title": "JK Rowling announces she will skip HBO's 'Harry Potter' premiere as boycott calls mount",
     "date": "2026-12-13T19:00:43+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ex-NFL star shares brutal way he discovered former girlfriend was seeing someone else",
     "date": "2026-12-13T17:56:26+00:00"
-   },
-   {
-    "title": "Mamdani’s $150M response to chef’s killing mocked as tone-deaf",
-    "date": "2026-12-13T17:54:15+00:00"
    }
   ]
  }
