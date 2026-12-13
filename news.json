@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:05:04.164773+00:00",
+ "updated": "2026-12-13T01:10:03.896577+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Ohio State superstar wide receiver Jeremiah Smith wins the 2026 Heisman Trophy",
+    "date": "2026-12-13T01:02:06+00:00"
+   },
+   {
     "title": "Army defeats Navy 27-24 in thriller featuring Trump, Air Force One flyover and record field goal",
     "date": "2026-12-12T23:55:07+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "‘White Lotus’ star Alexandra Daddario rejects grueling Hollywood workouts at 40 for routines that ‘feel good’",
     "date": "2026-12-12T21:54:01+00:00"
-   },
-   {
-    "title": "Soaring airline bag fees fuel booming $250M travel trend that skips check-in lines",
-    "date": "2026-12-12T21:35:26+00:00"
    }
   ]
  }
