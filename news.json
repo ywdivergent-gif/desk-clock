@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-13T19:25:31.428394+00:00",
+ "updated": "2026-12-13T19:30:32.540206+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הערכה: הכטב\"ם שיורט בשבוע שעבר בגזרת סוריה - שוגר מאיראן",
+    "date": "2026-12-13T19:20:31+00:00"
+   },
    {
     "title": "מנהיג הבדלנים הקטלונים שב לספרד - 9 שנים אחרי המרד הכושל: \"לא מוותרים על העצמאות\"",
     "date": "2026-12-13T19:09:34+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שליח טראמפ מקווה לשינוי תחת איזנקוט: \"הזדמנות לפיוס עם טורקיה וסוריה\"",
     "date": "2026-12-13T16:39:57+00:00"
-   },
-   {
-    "title": "בלי מכרז, בלי בדיקת ניגודי עניינים: דוח הביקורת שמסבך את לשכת עורכי הדין",
-    "date": "2026-12-13T16:14:53+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Talor Gooch files $25 million claim against LIV Golf after finishing third on all-time earnings list",
+    "date": "2026-12-13T19:17:03+00:00"
+   },
+   {
+    "title": "Trump hits back at Chicago’s bid to strip Andrew Jackson’s name from historic park",
+    "date": "2026-12-13T19:16:57+00:00"
+   },
+   {
     "title": "DHS official says US was ‘naive’ on legal immigration as Trump tightens visa vetting process",
     "date": "2026-12-13T19:13:08+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "You might not see a worse college basketball loss all season than Missouri’s against Nebraska",
     "date": "2026-12-13T18:03:11+00:00"
-   },
-   {
-    "title": "John Tesh admits 'biggest mistake' after cancer diagnosis nearly ended marriage",
-    "date": "2026-12-13T18:00:00+00:00"
-   },
-   {
-    "title": "Ex-NFL star shares brutal way he discovered former girlfriend was seeing someone else",
-    "date": "2026-12-13T17:56:26+00:00"
    }
   ]
  }
