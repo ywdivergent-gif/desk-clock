@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:45:31.522089+00:00",
+ "updated": "2026-12-13T15:50:31.561092+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
+    "date": "2026-12-13T15:46:31+00:00"
+   },
+   {
     "title": "4 big things we're watching in the stock market this week",
     "date": "2026-12-13T15:40:54+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13",
     "date": "2026-12-13T12:38:21+00:00"
-   },
-   {
-    "title": "Republicans win 2 Louisiana runoffs, the last House contests of the midterms",
-    "date": "2026-12-13T11:30:42+00:00"
    }
   ],
   "fox": [
