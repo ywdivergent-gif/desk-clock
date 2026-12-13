@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-13T17:05:31.538625+00:00",
+ "updated": "2026-12-13T17:10:32.720732+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איתן נעדר במדריד כבר 3 שבועות: \"ביטלו את האשראי כדי שיתקשר - זה לא עזר\"",
+    "date": "2026-12-13T17:04:02+00:00"
+   },
    {
     "title": "לראשונה בממשלת איזנקוט נעצר עריק חרדי, גולדקנופף תקף: \"זו חרפה\"",
     "date": "2026-12-13T17:00:40+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מרידור החליף את ברקת: \"לא דיברנו פוליטיקה, היום זה לא טריוויאלי\"",
     "date": "2026-12-13T15:04:53+00:00"
-   },
-   {
-    "title": "מרשימת בנט לקואליציה: הנורבגי העתידי מהצפון מבטיח לתמוך בממשלת איזנקוט",
-    "date": "2026-12-13T14:56:34+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Pirro calls to scrap age cutoffs for violent youth offenders after NYC chef subway killing",
+    "date": "2026-12-13T16:57:54+00:00"
+   },
+   {
     "title": "Charley Hull thanks her haters while sharing that she received death threats over scratch-off prank on caddie",
     "date": "2026-12-13T16:47:52+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Marilyn Monroe coroner feared he was ‘pawn in a cover-up’ after star’s organ samples were destroyed: book",
     "date": "2026-12-13T16:00:29+00:00"
-   },
-   {
-    "title": "Ex-NFL star puts Bills' Josh Allen on notice after struggling vs Patriots: 'He needs to calm it down'",
-    "date": "2026-12-13T15:58:03+00:00"
    }
   ]
  }
