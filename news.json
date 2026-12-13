@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:40:22.095953+00:00",
+ "updated": "2026-12-13T13:45:22.225482+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
+    "date": "2026-12-13T13:40:54+00:00"
+   },
+   {
+    "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+    "date": "2026-12-13T13:37:55+00:00"
+   },
+   {
     "title": "A surprising boost: How receivables factoring helped turn Celestica’s cash flow positive",
     "date": "2026-12-13T13:33:42+00:00"
    },
@@ -141,17 +149,17 @@
    {
     "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
     "date": "2026-12-13T07:50:02+00:00"
-   },
-   {
-    "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
-    "date": "2026-12-13T06:00:01+00:00"
-   },
-   {
-    "title": "Auto industry slump gives booming defense sector a hiring boost",
-    "date": "2026-12-13T06:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Bill Belichick is open to an NFL return and three NFL teams may show interest if their coaching jobs open up",
+    "date": "2026-12-13T13:38:14+00:00"
+   },
+   {
+    "title": "Open-cockpit biplane flips during emergency landing on Flagler Beach; father, son walk away unhurt",
+    "date": "2026-12-13T13:37:28+00:00"
+   },
    {
     "title": "Wake Forest star quarterback Gio Lopez looks ahead to CFP after coach bolts for Michigan: 'It’s about us'",
     "date": "2026-12-13T13:27:56+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Chiefs defense looks to stifle struggling Bengals offense in rainy Week 14 AFC showdown",
     "date": "2026-12-13T12:00:45+00:00"
-   },
-   {
-    "title": "Florida HOA president stole $170K from residents and lost it in dating app scam, authorities say",
-    "date": "2026-12-13T12:00:19+00:00"
-   },
-   {
-    "title": "Mamdani’s history of mourning inmates looms over his apology for delayed response to subway horror",
-    "date": "2026-12-13T12:00:15+00:00"
    }
   ]
  }
