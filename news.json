@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T18:25:31.749712+00:00",
+ "updated": "2026-12-13T18:30:31.934299+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "YouTube, LiveScope and no bills: Bassmaster tournament director explains the rise of young fishing stars",
+    "date": "2026-12-13T18:25:15+00:00"
+   },
+   {
     "title": "ICE posts Christmas-themed message for how illegal immigrants can get on the ‘Nice List’",
     "date": "2026-12-13T18:03:37+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Hidden malware found on more than 220,000 Android devices",
     "date": "2026-12-13T16:45:15+00:00"
-   },
-   {
-    "title": "Revenge is on the minds of the Rams and desperation give them a chance to steal this game",
-    "date": "2026-12-13T16:43:40+00:00"
    }
   ]
  }
