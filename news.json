@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:05:03.939128+00:00",
+ "updated": "2026-12-13T00:10:03.873811+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Army defeats Navy 27-24 in thriller featuring Trump, Air Force One flyover and record field goal",
+    "date": "2026-12-12T23:55:07+00:00"
+   },
+   {
     "title": "Netanyahu vows political comeback as supporters rally against Israel's new government: 'We will return'",
     "date": "2026-12-12T23:47:36+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Soaring airline bag fees fuel booming $250M travel trend that skips check-in lines",
     "date": "2026-12-12T21:35:26+00:00"
-   },
-   {
-    "title": "Charlie Sheen and Denise Richards recall armed agents searching their plane for drugs with guns drawn",
-    "date": "2026-12-12T21:05:14+00:00"
    }
   ]
  }
