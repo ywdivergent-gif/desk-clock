@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:50:03.870548+00:00",
+ "updated": "2026-12-13T01:55:04.882238+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "'Avengers: Doomsday' hero somehow finds a reason to dislike Raiders QB Fernando Mendoza",
+    "date": "2026-12-13T01:45:11+00:00"
+   },
+   {
     "title": "LAPD investigating after break-in at The Killers guitarist Dave Keuning's $17M Brentwood home",
     "date": "2026-12-13T01:13:49+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Brian Kelly returns to college football, gets hired by Western Michigan a year after being fired by LSU",
     "date": "2026-12-12T22:12:54+00:00"
-   },
-   {
-    "title": "Eileen Gu accuses influencer of bullying, harassment after backlash for delayed Jacky Liang response",
-    "date": "2026-12-12T21:55:32+00:00"
    }
   ]
  }
