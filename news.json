@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:25:41.066082+00:00",
+ "updated": "2026-12-13T23:30:41.109103+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Texas teen and sister found shot and buried under concrete in Mexico after vanishing on ATV ride: officials",
+    "date": "2026-12-13T23:17:31+00:00"
+   },
+   {
     "title": "The Bucs and Ravens just played the most entertaining NFL game that almost no one watched",
     "date": "2026-12-13T22:59:18+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
     "date": "2026-12-13T21:15:05+00:00"
-   },
-   {
-    "title": "NYC Mayor Zohran Mamdani calls out Republican Party's 'silence' after Milwaukee mosque shooting",
-    "date": "2026-12-13T21:10:27+00:00"
    }
   ]
  }
