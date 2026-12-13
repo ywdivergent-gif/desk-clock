@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:40:31.639339+00:00",
+ "updated": "2026-12-13T14:45:32.046237+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Ex-Wake Forest wide receiver rips Jake Dickert for bolting to Michigan before CFP game: 'No guts'",
+    "date": "2026-12-13T14:34:08+00:00"
+   },
+   {
     "title": "AI photo matching reunites lost cat after 8 days",
     "date": "2026-12-13T14:24:41+00:00"
    },
@@ -185,7 +189,7 @@
     "date": "2026-12-13T13:38:14+00:00"
    },
    {
-    "title": "Open-cockpit biplane flips during emergency landing on Flagler Beach; father, son walk away unhurt",
+    "title": "Open-cockpit biplane flips during emergency landing on Florida beach; father, son walk away unhurt",
     "date": "2026-12-13T13:37:28+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Lee Majors dead at 87",
     "date": "2026-12-13T13:09:07+00:00"
-   },
-   {
-    "title": "Two landscapers vanish from Oregon rental home, leaving phones, dog behind before woman's body washes ashore",
-    "date": "2026-12-13T13:00:59+00:00"
    }
   ]
  }
