@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-13T04:40:15.235950+00:00",
+ "updated": "2026-12-13T04:45:13.281625+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "יש החמרה ביחס לטרור הגבעות, אבל השינוי עוד לא הגיע ליו\"ש",
+    "date": "2026-12-13T04:38:51+00:00"
+   },
    {
     "title": "72 שעות של לחימה, חילוץ תחת אש ואובדן חבר: הקרב בלבנון שלוחמי גדוד 77 לא ישכחו",
     "date": "2026-12-13T04:25:42+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "עם 609 בלונים: הבית המעופף מ\"למעלה\" הפך למציאות | צפו",
     "date": "2026-12-12T22:55:11+00:00"
-   },
-   {
-    "title": "צו פיוס יהודי-ערבי",
-    "date": "2026-12-12T22:06:00+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "South Carolina's tallest player Alicia Tournebize dunks in rare women's college basketball feat",
+    "date": "2026-12-13T04:30:38+00:00"
+   },
+   {
     "title": "GOP scores Trump country victory in remaining midterm race to pad new House minority posture",
     "date": "2026-12-13T03:47:35+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "The Killers guitarist’s wife jumps from window with baby to escape armed robbers at $17M California home",
     "date": "2026-12-13T01:13:49+00:00"
-   },
-   {
-    "title": "Ohio State superstar wide receiver Jeremiah Smith wins the 2026 Heisman Trophy",
-    "date": "2026-12-13T01:02:06+00:00"
    }
   ]
  }
