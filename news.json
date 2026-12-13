@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-13T17:55:31.455905+00:00",
+ "updated": "2026-12-13T18:00:31.866592+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "זו טיוטת ההצעה להקמת ועדת חקירה ממלכתית לטבח 7/10 | פרסום ראשון",
+    "date": "2026-12-13T17:55:31+00:00"
+   },
    {
     "title": "היערכות לשבוע הבא: איזנקוט צפוי לטוס לפגישה עם טראמפ במאר א-לאגו",
     "date": "2026-12-13T17:35:21+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "התנגשות חזיתית בין תפיסות עולם: הדילמה שמחכה ללפיד - והשיחות עם בכירי מדינות ערב",
     "date": "2026-12-13T15:16:08+00:00"
-   },
-   {
-    "title": "מירי רגב לא תגיע לטקס חילופי השרות במשרד התחבורה, התירוץ: \"עוברת דירה\"",
-    "date": "2026-12-13T15:14:40+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Mamdani’s $150M response to chef’s killing mocked as tone-deaf",
+    "date": "2026-12-13T17:54:15+00:00"
+   },
+   {
+    "title": "Big birthday weekend for Danielle Collins as she announces return to tennis following return to bikinis",
+    "date": "2026-12-13T17:50:47+00:00"
+   },
+   {
     "title": "Giants vs Seahawks picks and props: Three plays for Sunday afternoon in Seattle",
     "date": "2026-12-13T17:31:31+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Betr Promo Code FOXNEWS Provides $200 Bonus and 4x Free Picks for Packers vs Bills on Sunday Night Football",
     "date": "2026-12-13T16:10:57+00:00"
-   },
-   {
-    "title": "Smoking pot for sleep could trigger hidden nighttime effect, study warns",
-    "date": "2026-12-13T16:09:06+00:00"
-   },
-   {
-    "title": "BetMGM Bonus Code FOXNEWS Covers Your First Bet on Packers vs Bills up to $1500",
-    "date": "2026-12-13T16:05:39+00:00"
    }
   ]
  }
