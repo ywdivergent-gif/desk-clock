@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-13T21:15:40.955489+00:00",
+ "updated": "2026-12-13T21:20:41.019152+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נערים הכו למוות את השף הסיני, המחאות בארה\"ב מתרחבות: \"פצצת זמן מתקתקת\"",
+    "date": "2026-12-13T21:17:45+00:00"
+   },
    {
     "title": "ההצהרה המפתיעה של המועמדת היהודייה לראשות האו\"ם - והמועמדת שסוגרת עליה",
     "date": "2026-12-13T21:06:28+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "זו טיוטת ההצעה להקמת ועדת חקירה ממלכתית לטבח 7/10 | פרסום ראשון",
     "date": "2026-12-13T17:55:31+00:00"
-   },
-   {
-    "title": "עם כנף ציון: איזנקוט יטוס בשבוע הבא לפגישה עם טראמפ בפלורידה",
-    "date": "2026-12-13T17:35:21+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Maryland women go from losing by 42 to making NCAA history on the same court in less than 48 hours",
+    "date": "2026-12-13T21:15:46+00:00"
+   },
+   {
+    "title": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
+    "date": "2026-12-13T21:15:05+00:00"
+   },
+   {
+    "title": "NYC Mayor Zohran Mamdani calls out Republican Party's 'silence' after Milwaukee mosque shooting",
+    "date": "2026-12-13T21:10:27+00:00"
+   },
+   {
     "title": "College football might be trying to stop the biggest programs from stealing the best players",
     "date": "2026-12-13T21:05:15+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Lakers big man asked to impregnate stranger's sister while walking around Beverly Hills",
     "date": "2026-12-13T19:31:37+00:00"
-   },
-   {
-    "title": "Talor Gooch files $25 million claim against LIV Golf after finishing third on all-time earnings list",
-    "date": "2026-12-13T19:17:03+00:00"
-   },
-   {
-    "title": "Trump hits back at Chicago’s bid to strip Andrew Jackson’s name from historic park",
-    "date": "2026-12-13T19:16:57+00:00"
-   },
-   {
-    "title": "DHS official says US was ‘naive’ on legal immigration as Trump tightens visa vetting process",
-    "date": "2026-12-13T19:13:08+00:00"
    }
   ]
  }
