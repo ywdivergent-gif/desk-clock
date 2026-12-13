@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-13T17:35:31.796624+00:00",
+ "updated": "2026-12-13T17:40:31.855559+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מסתמן: איזנקוט ייפגש בשבוע הבא עם טראמפ",
+    "date": "2026-12-13T17:35:21+00:00"
+   },
    {
     "title": "איתן נעדר במדריד כבר 3 שבועות: \"ביטלו את האשראי כדי שיתקשר - זה לא עזר\"",
     "date": "2026-12-13T17:04:02+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מירי רגב לא תגיע לטקס חילופי השרות במשרד התחבורה, התירוץ: \"עוברת דירה\"",
     "date": "2026-12-13T15:14:40+00:00"
-   },
-   {
-    "title": "מרידור החליף את ברקת: \"לא דיברנו פוליטיקה, היום זה לא טריוויאלי\"",
-    "date": "2026-12-13T15:04:53+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+    "date": "2026-12-13T17:39:45+00:00"
+   },
+   {
+    "title": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
+    "date": "2026-12-13T17:35:20+00:00"
+   },
+   {
     "title": "The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse",
     "date": "2026-12-13T16:05:01+00:00"
    },
    {
     "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
     "date": "2026-12-13T15:46:31+00:00"
-   },
-   {
-    "title": "4 big things we're watching in the stock market this week",
-    "date": "2026-12-13T15:40:54+00:00"
    },
    {
     "title": "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
@@ -139,10 +143,6 @@
     "date": "2026-12-13T13:32:24+00:00"
    },
    {
-    "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
-    "date": "2026-12-13T13:00:01+00:00"
-   },
-   {
     "title": "AI is changing how shoppers find gifts this holiday season",
     "date": "2026-12-13T13:00:01+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Trump working with Xi Jinping to help family of Jacky Liang visit US for funeral",
+    "date": "2026-12-13T17:30:47+00:00"
+   },
    {
     "title": "Pirro calls to scrap age cutoffs for violent youth offenders after NYC chef subway killing",
     "date": "2026-12-13T16:57:54+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim up to $1000 in FanCash When Betting on Bengals vs Chiefs",
     "date": "2026-12-13T16:01:00+00:00"
-   },
-   {
-    "title": "Marilyn Monroe coroner feared he was ‘pawn in a cover-up’ after star’s organ samples were destroyed: book",
-    "date": "2026-12-13T16:00:29+00:00"
    }
   ]
  }
