@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-13T16:40:31.628308+00:00",
+ "updated": "2026-12-13T16:45:31.795084+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "פוטין בזום, זלנסקי בחוץ - ומחבטי גולף במתנה: \"מופע\" ה-G20 של טראמפ",
+    "date": "2026-12-13T16:41:15+00:00"
+   },
+   {
+    "title": "שליח טראמפ מקווה לשינוי תחת איזנקוט: \"הזדמנות לפיוס עם טורקיה וסוריה\"",
+    "date": "2026-12-13T16:39:57+00:00"
+   },
    {
     "title": "בלי מכרז, בלי בדיקת ניגודי עניינים: דוח הביקורת שמסבך את יו\"ר לשכת עורכי הדין",
     "date": "2026-12-13T16:14:53+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "איזנקוט הודיע רשמית: המזכ\"צ גיא מרקיזנו הודח - והוחלף בתא\"ל אמיר פרחי",
     "date": "2026-12-13T12:49:12+00:00"
-   },
-   {
-    "title": "4 שנים אחר חשיפת ynet: הגינקולוג הבכיר שניצל את תפקידו כדי לאנוס - נכנס לכלא",
-    "date": "2026-12-13T12:30:06+00:00"
-   },
-   {
-    "title": "איזנקוט הדיח את המזכ\"צ - ומדלג על קצינים מנוסים כדי למנות את ראש לשכתו לשעבר",
-    "date": "2026-12-13T12:21:23+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Kendal Grey captures women's title in TLC match, adds her name to list of impressive NXT stars",
+    "date": "2026-12-13T16:37:46+00:00"
+   },
+   {
     "title": "Chiefs star testifies at bankruptcy hearing he is so broke he's using his Super Bowl ring to pay his lawyer",
     "date": "2026-12-13T16:18:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Honeymoon couple's nightmare sparks urgent warning for Americans planning bucket-list trips",
     "date": "2026-12-13T15:40:24+00:00"
-   },
-   {
-    "title": "‘Tough and adversarial’: Rubio’s deputy brings courtroom grit to global free speech fight",
-    "date": "2026-12-13T15:00:22+00:00"
    }
   ]
  }
