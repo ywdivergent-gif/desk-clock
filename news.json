@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-13T21:55:41.653314+00:00",
+ "updated": "2026-12-13T22:00:40.811410+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "השליט נעלם, המשטר שותק: מסתורין סביב מצבו של הנשיא שהכריז על ביטול הבחירות",
+    "date": "2026-12-13T21:57:33+00:00"
+   },
    {
     "title": "נערים הכו למוות את השף הסיני, המחאות בארה\"ב מתרחבות: \"פצצת זמן מתקתקת\"",
     "date": "2026-12-13T21:17:45+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "דחיית בקשת יגאל עמיר לחופשה ראשונה - והאיום על איזנקוט שצוטט בהכרעה",
     "date": "2026-12-13T18:58:29+00:00"
-   },
-   {
-    "title": "זו טיוטת ההצעה להקמת ועדת חקירה ממלכתית לטבח 7/10 | פרסום ראשון",
-    "date": "2026-12-13T17:55:31+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Childhood sleep setup cuts prices for adults-only cruises, boutique hotels",
+    "date": "2026-12-13T21:49:42+00:00"
+   },
+   {
     "title": "Travis Kelce scores crucial touchdown on Taylor Swift's birthday while pregnancy rumors persist",
     "date": "2026-12-13T21:28:16+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump to host Israel's new leader for pivotal talks in Florida after Netanyahu era",
     "date": "2026-12-13T20:13:21+00:00"
-   },
-   {
-    "title": "‘Homestead’ star Charles Esten’s blunt advice for lasting marriage after 35 years",
-    "date": "2026-12-13T20:00:40+00:00"
    }
   ]
  }
