@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T09:50:22.242163+00:00",
+ "updated": "2026-12-13T09:55:22.199912+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal",
+    "date": "2026-12-13T09:51:57+00:00"
+   },
+   {
     "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
     "date": "2026-12-13T07:50:02+00:00"
    },
@@ -113,6 +117,10 @@
    {
     "title": "Auto industry slump gives booming defense sector a hiring boost",
     "date": "2026-12-13T06:00:01+00:00"
+   },
+   {
+    "title": "Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration",
+    "date": "2026-12-12T23:51:51+00:00"
    },
    {
     "title": "PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports",
@@ -131,10 +139,6 @@
     "date": "2026-12-12T20:28:14+00:00"
    },
    {
-    "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
-    "date": "2026-12-12T19:16:55+00:00"
-   },
-   {
     "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
     "date": "2026-12-12T18:20:23+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
     "date": "2026-12-12T16:28:45+00:00"
-   },
-   {
-    "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
-    "date": "2026-12-12T16:00:01+00:00"
    }
   ],
   "fox": [
