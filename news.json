@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T02:15:03.699446+00:00",
+ "updated": "2026-12-13T02:20:03.925369+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Dude performs 'It's Raining Men' at halftime of high school hoops game in ruthless fantasy football punishment",
+    "date": "2026-12-13T02:10:08+00:00"
+   },
+   {
     "title": "'Avengers: Doomsday' hero somehow finds a reason to dislike Raiders QB Fernando Mendoza",
     "date": "2026-12-13T01:45:11+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "EXCLUSIVE: Christian school worker loses job over Bible verse, says she forgives officials who fired her",
     "date": "2026-12-12T22:12:57+00:00"
-   },
-   {
-    "title": "Brian Kelly returns to college football, gets hired by Western Michigan a year after being fired by LSU",
-    "date": "2026-12-12T22:12:54+00:00"
    }
   ]
  }
