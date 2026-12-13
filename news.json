@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-13T19:10:32.561863+00:00",
+ "updated": "2026-12-13T19:15:31.649848+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מנהיג הבדלנים הקטלונים שב לספרד - 9 שנים אחרי המרד הכושל: \"לא מוותרים על העצמאות\"",
+    "date": "2026-12-13T19:09:34+00:00"
+   },
    {
     "title": "דחיית בקשת יגאל עמיר לחופשה ראשונה - והאיום על איזנקוט שצוטט בהכרעה",
     "date": "2026-12-13T18:58:29+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בלי מכרז, בלי בדיקת ניגודי עניינים: דוח הביקורת שמסבך את לשכת עורכי הדין",
     "date": "2026-12-13T16:14:53+00:00"
-   },
-   {
-    "title": "מייסד רשת בתי ספר לשינוי חברתי: הבחירה של עדי אלטשולר למנכ\"ל משרד החינוך",
-    "date": "2026-12-13T15:45:40+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "JK Rowling announces she will skip HBO's 'Harry Potter' premiere as boycott calls mount",
+    "date": "2026-12-13T19:00:43+00:00"
+   },
+   {
     "title": "Bills-Packers predictions and props: Why James Cook is the key to Sunday night",
     "date": "2026-12-13T18:50:03+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Mamdani’s $150M response to chef’s killing mocked as tone-deaf",
     "date": "2026-12-13T17:54:15+00:00"
-   },
-   {
-    "title": "Big birthday weekend for Danielle Collins as she announces return to tennis following return to bikinis",
-    "date": "2026-12-13T17:50:47+00:00"
    }
   ]
  }
