@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T14:25:31.516030+00:00",
+ "updated": "2026-12-13T14:30:31.690347+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "AI photo matching reunites lost cat after 8 days",
+    "date": "2026-12-13T14:24:41+00:00"
+   },
+   {
     "title": "CHIME IN! Do you still have Christmas gifts to buy, or are you already done?",
     "date": "2026-12-13T14:10:45+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Two landscapers vanish from Oregon rental home, leaving phones, dog behind before woman's body washes ashore",
     "date": "2026-12-13T13:00:59+00:00"
-   },
-   {
-    "title": "Lech Walesa reflects on Poland's triumph over communism and warns a new generation against its return",
-    "date": "2026-12-13T13:00:55+00:00"
    }
   ]
  }
