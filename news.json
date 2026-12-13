@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:10:22.171239+00:00",
+ "updated": "2026-12-13T13:15:22.083207+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Lee Majors dead at 87",
+    "date": "2026-12-13T13:09:07+00:00"
+   },
+   {
     "title": "Two landscapers vanish from Oregon rental home, leaving phones, dog behind before woman's body washes ashore",
     "date": "2026-12-13T13:00:59+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "The guardian angel of my cross-country bike trip wore a police uniform",
     "date": "2026-12-13T11:50:50+00:00"
-   },
-   {
-    "title": "Dietitians say store-bought sourdough can’t match the homemade loaf",
-    "date": "2026-12-13T11:00:59+00:00"
    }
   ]
  }
