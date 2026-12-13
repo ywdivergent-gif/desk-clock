@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T12:35:22.220846+00:00",
+ "updated": "2026-12-13T12:40:22.094703+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13",
+    "date": "2026-12-13T12:38:21+00:00"
+   },
+   {
     "title": "Republicans win 2 Louisiana runoffs, the last House contests of the midterms",
     "date": "2026-12-13T11:30:42+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
     "date": "2026-12-12T18:20:23+00:00"
-   },
-   {
-    "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
-    "date": "2026-12-12T18:00:01+00:00"
    }
   ],
   "fox": [
