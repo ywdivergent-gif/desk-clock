@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T22:35:41.479146+00:00",
+ "updated": "2026-12-13T22:40:40.877950+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "5 cheap habits to ward off blood sugar spikes",
+    "date": "2026-12-13T22:23:12+00:00"
+   },
+   {
     "title": "Nancy Pelosi says 'of course' she kept torn pieces of Trump's 2020 State of the Union speech",
     "date": "2026-12-13T22:09:48+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "DEA warns ‘pink cocaine’ can hide fentanyl as clubgoers gear up for New Year’s Eve celebrations",
     "date": "2026-12-13T20:27:55+00:00"
-   },
-   {
-    "title": "Bears' Caleb Williams motors out of would-be sack to somehow find wide receiver Luther Burden III for TD",
-    "date": "2026-12-13T20:22:57+00:00"
    }
   ]
  }
