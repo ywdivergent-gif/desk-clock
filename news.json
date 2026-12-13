@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T11:30:22.036096+00:00",
+ "updated": "2026-12-13T11:35:22.213047+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Republicans win 2 Louisiana runoffs, the last House contests of the midterms",
+    "date": "2026-12-13T11:30:42+00:00"
+   },
+   {
     "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
     "date": "2026-12-13T08:50:28+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "'Not crawl under your desk' situation, but Janus Henderson Investors delivers bull market warning as growth scare concerns climb",
     "date": "2026-12-12T18:00:01+00:00"
-   },
-   {
-    "title": "From sports combos to election contracts, here’s where Kalshi’s big block trades happen",
-    "date": "2026-12-12T16:28:45+00:00"
    }
   ],
   "fox": [
