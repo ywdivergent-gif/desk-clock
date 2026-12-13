@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:50:22.130037+00:00",
+ "updated": "2026-12-13T13:55:22.231202+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "NFL Week 14 best bets: Five plays for Sunday's early slate",
+    "date": "2026-12-13T13:47:43+00:00"
+   },
+   {
     "title": "Bill Belichick is open to an NFL return and three NFL teams may show interest if their coaching jobs open up",
     "date": "2026-12-13T13:38:14+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Minnesota city faces legal fight after rejecting private Nativity display in public park",
     "date": "2026-12-13T12:00:50+00:00"
-   },
-   {
-    "title": "Chiefs defense looks to stifle struggling Bengals offense in rainy Week 14 AFC showdown",
-    "date": "2026-12-13T12:00:45+00:00"
    }
   ]
  }
