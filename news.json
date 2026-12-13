@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T01:20:04.095522+00:00",
+ "updated": "2026-12-13T01:25:03.812335+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "LAPD investigating after break-in at The Killers guitarist Dave Keuning's $17M Brentwood home",
+    "date": "2026-12-13T01:13:49+00:00"
+   },
+   {
     "title": "Ohio State superstar wide receiver Jeremiah Smith wins the 2026 Heisman Trophy",
     "date": "2026-12-13T01:02:06+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Eileen Gu accuses influencer of bullying, harassment after backlash for delayed Jacky Liang response",
     "date": "2026-12-12T21:55:32+00:00"
-   },
-   {
-    "title": "‘White Lotus’ star Alexandra Daddario rejects grueling Hollywood workouts at 40 for routines that ‘feel good’",
-    "date": "2026-12-12T21:54:01+00:00"
    }
   ]
  }
