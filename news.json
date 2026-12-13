@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T13:30:22.208231+00:00",
+ "updated": "2026-12-13T13:35:22.286558+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,32 @@
   ],
   "cnbc": [
    {
+    "title": "A surprising boost: How receivables factoring helped turn Celestica’s cash flow positive",
+    "date": "2026-12-13T13:33:42+00:00"
+   },
+   {
+    "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
+    "date": "2026-12-13T13:00:01+00:00"
+   },
+   {
+    "title": "AI is changing how shoppers find gifts this holiday season",
+    "date": "2026-12-13T13:00:01+00:00"
+   },
+   {
+    "title": "Using AI can change the way you think, says neuroscientist: ‘You should be in control of what your brain is doing’",
+    "date": "2026-12-13T13:00:01+00:00"
+   },
+   {
     "title": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13",
     "date": "2026-12-13T12:38:21+00:00"
    },
    {
     "title": "Republicans win 2 Louisiana runoffs, the last House contests of the midterms",
     "date": "2026-12-13T11:30:42+00:00"
+   },
+   {
+    "title": "Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal",
+    "date": "2026-12-13T09:51:57+00:00"
    },
    {
     "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
@@ -129,26 +149,6 @@
    {
     "title": "Vance tells Fortune 100 CEOs that Trump 'won the argument' on immigration",
     "date": "2026-12-12T23:51:51+00:00"
-   },
-   {
-    "title": "PepsiCo board to consider candidates to replace CEO Laguarta, WSJ reports",
-    "date": "2026-12-12T23:34:52+00:00"
-   },
-   {
-    "title": "Trump signs funding bill to avoid government shutdown",
-    "date": "2026-12-12T22:01:53+00:00"
-   },
-   {
-    "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
-    "date": "2026-12-12T20:42:19+00:00"
-   },
-   {
-    "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
-    "date": "2026-12-12T20:28:14+00:00"
-   },
-   {
-    "title": "Principal customer: I haven’t been able to see my 401(k) for days. How the late Norm Macdonald is helping me make sense of it all",
-    "date": "2026-12-12T18:20:23+00:00"
    }
   ],
   "fox": [
