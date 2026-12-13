@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-13T14:55:31.782212+00:00",
+ "updated": "2026-12-13T15:00:31.558592+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גבר התמוטט ומת בנגב, החשד: שאף גז שדלף ממחמם מים במקלחת",
+    "date": "2026-12-13T14:50:12+00:00"
+   },
    {
     "title": "המסר של הרב לנדו לח\"כים, מול המתקפות: \"לא לפחד מביקורת מימין\" | תיעוד",
     "date": "2026-12-13T14:29:26+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הכחשת ישר הרתיעה אדמו\"רים: מאחורי ההתנגדות של פרוש ושטארק לממשלה",
     "date": "2026-12-13T10:49:03+00:00"
-   },
-   {
-    "title": "לנקות את הידיים",
-    "date": "2026-12-13T10:46:16+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
+    "date": "2026-12-13T15:00:07+00:00"
+   },
+   {
     "title": "Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz",
     "date": "2026-12-13T13:40:54+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
     "date": "2026-12-13T08:50:28+00:00"
-   },
-   {
-    "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
-    "date": "2026-12-13T07:50:02+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash for 49ers vs Rams, Seahawks vs Giants",
+    "date": "2026-12-13T14:53:07+00:00"
+   },
    {
     "title": "Livvy Dunne had Paul Skenes making TikToks before 'Baywatch' premiere, Tiffani Thiessen's cup of cheer & meat",
     "date": "2026-12-13T14:47:57+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Bill Belichick is open to an NFL return and three NFL teams may show interest if their coaching jobs open up",
     "date": "2026-12-13T13:38:14+00:00"
-   },
-   {
-    "title": "Open-cockpit biplane flips during scary landing on Florida beach; father, son walk away unhurt",
-    "date": "2026-12-13T13:37:28+00:00"
    }
   ]
  }
