@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-13T02:55:13.433748+00:00",
+ "updated": "2026-12-13T03:00:13.784189+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גישת איזנקוט למשרד החינוך",
+    "date": "2026-12-13T02:58:00+00:00"
+   },
    {
     "title": "אריה מכלוף דרעי - \"מצטרף אני\"",
     "date": "2026-12-13T02:34:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "72 שעות של לחימה, חילוץ תחת אש ואובדן חבר: הקרב בלבנון שלוחמי גדוד 77 לא ישכחו",
     "date": "2026-12-12T22:00:00+00:00"
-   },
-   {
-    "title": "איזנקוט לא ממהר לטוס לארה\"ב: 3 הצירים בשיחות עם האמריקנים",
-    "date": "2026-12-12T21:54:07+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Jayson Tatum rejects NBA Cup banner, says Celtics rafters are for NBA titles",
+    "date": "2026-12-13T02:47:51+00:00"
+   },
+   {
     "title": "Dude performs 'It's Raining Men' at halftime of high school hoops game in ruthless fantasy football punishment",
     "date": "2026-12-13T02:10:08+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Luka Doncic plays Santa Claus by dishing out an absurd number of high-end coffee machines",
     "date": "2026-12-12T22:40:29+00:00"
-   },
-   {
-    "title": "EXCLUSIVE: Christian school worker loses job over Bible verse, says she forgives officials who fired her",
-    "date": "2026-12-12T22:12:57+00:00"
    }
   ]
  }
