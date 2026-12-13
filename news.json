@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T15:40:31.574236+00:00",
+ "updated": "2026-12-13T15:45:31.522089+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "4 big things we're watching in the stock market this week",
+    "date": "2026-12-13T15:40:54+00:00"
+   },
+   {
     "title": "Principal customer: I haven’t been able to see my 401(k) for days. How a classic SNL skit is helping me make sense of it all",
     "date": "2026-12-13T15:00:07+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Republicans win 2 Louisiana runoffs, the last House contests of the midterms",
     "date": "2026-12-13T11:30:42+00:00"
-   },
-   {
-    "title": "Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal",
-    "date": "2026-12-13T09:51:57+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Honeymoon couple's nightmare sparks urgent warning for Americans planning bucket-list trips",
+    "date": "2026-12-13T15:40:24+00:00"
+   },
    {
     "title": "‘Tough and adversarial’: Rubio’s deputy brings courtroom grit to global free speech fight",
     "date": "2026-12-13T15:00:22+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Trump’s Florida schedule packs in CEOs, foreign leaders and policy meetings",
     "date": "2026-12-13T13:52:50+00:00"
-   },
-   {
-    "title": "Why AOC is beating the GOP with young voters and how we fight back",
-    "date": "2026-12-13T13:50:33+00:00"
    }
   ]
  }
