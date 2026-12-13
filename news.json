@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-13T14:15:31.520973+00:00",
+ "updated": "2026-12-13T14:20:31.791544+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אזרחית ישראלית נעצרה ברוסיה: \"חושדים שהעבירה כסף לגורמי צבא באוקראינה\"",
+    "date": "2026-12-13T14:13:31+00:00"
+   },
    {
     "title": "איזנקוט הודיע רשמית: המזכ\"צ גיא מרקיזנו הודח - והוחלף בתא\"ל אמיר פרחי",
     "date": "2026-12-13T12:49:12+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט עדכן לקראת החלטה, עמית שוקל: 2 שופטי עליון בדימוס בוועדת החקירה הממלכתית",
     "date": "2026-12-13T10:38:33+00:00"
-   },
-   {
-    "title": "לפיד הכריז על החזרת שגרירים, גם למדינה העוינת: \"מדיניות החרמות הסתיימה\"",
-    "date": "2026-12-13T10:36:36+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "CHIME IN! Do you still have Christmas gifts to buy, or are you already done?",
+    "date": "2026-12-13T14:10:45+00:00"
+   },
+   {
     "title": "‘Baywatch’ star Erika Eleniak embraces 15-year celibacy streak while cashing in on OnlyFans",
     "date": "2026-12-13T14:00:34+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Lech Walesa reflects on Poland's triumph over communism and warns a new generation against its return",
     "date": "2026-12-13T13:00:55+00:00"
-   },
-   {
-    "title": "Doctor shares 9 overlooked aging mistakes that go far beyond diet and exercise",
-    "date": "2026-12-13T13:00:29+00:00"
    }
   ]
  }
