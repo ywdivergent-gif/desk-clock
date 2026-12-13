@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T07:50:13.421661+00:00",
+ "updated": "2026-12-13T07:55:13.399951+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
+    "date": "2026-12-13T07:50:02+00:00"
+   },
+   {
     "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
     "date": "2026-12-13T06:00:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "'Not a glass-half-empty market': Pimco sees fixed income ETFs as key tool for fighting volatility",
     "date": "2026-12-12T16:00:01+00:00"
-   },
-   {
-    "title": "AI financing fears and a hawkish Fed hammer stocks. Here's what we're buying and selling",
-    "date": "2026-12-12T15:33:14+00:00"
    }
   ],
   "fox": [
