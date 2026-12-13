@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-13T03:05:13.389502+00:00",
+ "updated": "2026-12-13T03:10:13.602786+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "החגיגות נגמרו, העבודה מתחילה: האתגרים של ממשלת איזנקוט | עם יובל קרני",
+    "date": "2026-12-13T03:00:00+00:00"
+   },
    {
     "title": "גישת איזנקוט למשרד החינוך",
     "date": "2026-12-13T02:58:00+00:00"
@@ -44,10 +48,6 @@
    },
    {
     "title": "לשקם את שירותי הרווחה, להציל את הביטוח הלאומי: האתגרים של נעמה לזימי",
-    "date": "2026-12-12T22:00:00+00:00"
-   },
-   {
-    "title": "72 שעות של לחימה, חילוץ תחת אש ואובדן חבר: הקרב בלבנון שלוחמי גדוד 77 לא ישכחו",
     "date": "2026-12-12T22:00:00+00:00"
    }
   ],
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Firefighters injured after fire trucks collide in New York City crash caught on camera",
+    "date": "2026-12-13T02:58:18+00:00"
+   },
+   {
+    "title": "Mark Consuelos can't stop laughing after accidental sexual innuendo on 'Live with Kelly and Mark'",
+    "date": "2026-12-13T02:55:17+00:00"
+   },
+   {
     "title": "Jayson Tatum rejects NBA Cup banner, says Celtics rafters are for NBA titles",
     "date": "2026-12-13T02:47:51+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Elizabeth Hurley stuns in new bikini photos on Instagram from her recent 'little beach escape'",
     "date": "2026-12-12T23:18:53+00:00"
-   },
-   {
-    "title": "'If you can play, they will find you': Veteran recruiting analyst talks changes, similarities in industry",
-    "date": "2026-12-12T23:10:11+00:00"
-   },
-   {
-    "title": "Luka Doncic plays Santa Claus by dishing out an absurd number of high-end coffee machines",
-    "date": "2026-12-12T22:40:29+00:00"
    }
   ]
  }
