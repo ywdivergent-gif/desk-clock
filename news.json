@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:50:49.819942+00:00",
+ "updated": "2026-12-14T06:55:49.865838+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures rise following a losing week for traders: Live updates",
+    "date": "2026-12-14T06:51:51+00:00"
+   },
+   {
     "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
     "date": "2026-12-14T06:49:05+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
     "date": "2026-12-14T06:27:40+00:00"
-   },
-   {
-    "title": "Stock futures rise following a losing week for traders: Live updates",
-    "date": "2026-12-14T05:27:23+00:00"
    },
    {
     "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
