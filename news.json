@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:41:08.551448+00:00",
+ "updated": "2026-12-14T16:46:09.076933+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Jim Cramer says these are two stocks to buy for your kids",
-    "date": "2026-12-14T16:32:53+00:00"
+    "title": "Nasdaq climbs as tech stocks rebound from last week’s rout, led by Anthropic: Live updates",
+    "date": "2026-12-14T16:43:36+00:00"
    },
    {
-    "title": "Nasdaq climbs nearly 1% as tech stocks rebound from last week’s rout, led by Anthropic: Live updates",
-    "date": "2026-12-14T16:09:53+00:00"
+    "title": "Jim Cramer says these are two stocks to buy for your kids",
+    "date": "2026-12-14T16:32:53+00:00"
    },
    {
     "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Apple removes 19 fake apps targeting Facebook accounts",
+    "date": "2026-12-14T16:35:23+00:00"
+   },
+   {
     "title": "Newly elected official stabbed 30 times in home days after clashing at town board meeting: daughter",
     "date": "2026-12-14T16:32:18+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NASCAR's decline should be a cautionary tale for college football & there's a new race WAG in the Cup garage!",
     "date": "2026-12-14T14:43:15+00:00"
-   },
-   {
-    "title": "When the grid goes down: How solar generators help households produce their own power",
-    "date": "2026-12-14T14:37:00+00:00"
    }
   ]
  }
