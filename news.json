@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:26:23.003274+00:00",
+ "updated": "2026-12-14T19:31:20.488746+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Boeing to cut more than 800 workers in Washington state",
-    "date": "2026-12-14T19:25:52+00:00"
+    "title": "Principal Financial says customers can log in and view their accounts after outage",
+    "date": "2026-12-14T19:30:46+00:00"
    },
    {
-    "title": "Principal Financial says customers can log in and view their accounts after outage",
-    "date": "2026-12-14T19:25:12+00:00"
+    "title": "Stocks making the biggest moves Monday: RH, Stellantis, Skydance, Oracle, Chipotle & more",
+    "date": "2026-12-14T19:27:13+00:00"
+   },
+   {
+    "title": "Boeing to cut more than 800 workers in Washington state",
+    "date": "2026-12-14T19:25:52+00:00"
    },
    {
     "title": "Goldman on how to play defense in this tough market  — without paying up for it",
@@ -121,10 +125,6 @@
    {
     "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
     "date": "2026-12-14T18:46:10+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Monday: RH, Stellantis, Skydance, Oracle, Chipotle & more",
-    "date": "2026-12-14T18:25:32+00:00"
    },
    {
     "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Unvaccinated teen dies from rare measles complications, marking state’s first death in decades",
+    "date": "2026-12-14T19:20:31+00:00"
+   },
+   {
+    "title": "Tennessee fan helps turn Iowa–Vols social media war into $21,000 for kids hospital ahead of CFP showdown",
+    "date": "2026-12-14T19:18:19+00:00"
+   },
    {
     "title": "Oklahoma police department folds after officer faces charges for tasing woman, 70, unconscious",
     "date": "2026-12-14T19:13:09+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Dan Dakich rightfully crushes Nick Saban for blaming college football's issues on the academic calendar",
     "date": "2026-12-14T18:11:52+00:00"
-   },
-   {
-    "title": "Is an Asian inflection point finally here after Jacky Liang's killing?",
-    "date": "2026-12-14T18:08:34+00:00"
-   },
-   {
-    "title": "Leavitt says Talarico is 'not a Christian at heart' after Christmas speech comparing ICE to King Herod",
-    "date": "2026-12-14T17:43:50+00:00"
    }
   ]
  }
