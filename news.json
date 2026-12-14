@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:26:08.953906+00:00",
+ "updated": "2026-12-14T17:31:08.881689+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq wavers as Wall Street tries to recover from last week’s rout: Live updates",
+    "date": "2026-12-14T17:30:40+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
+    "date": "2026-12-14T17:26:42+00:00"
+   },
+   {
     "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
     "date": "2026-12-14T17:23:06+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
-    "date": "2026-12-14T17:19:57+00:00"
-   },
-   {
     "title": "Top tech analyst Mahaney gives his favorite picks for 2027",
     "date": "2026-12-14T17:15:56+00:00"
-   },
-   {
-    "title": "Nasdaq wavers as Wall Street tries to recover from last week’s rout: Live updates",
-    "date": "2026-12-14T17:11:11+00:00"
    },
    {
     "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
