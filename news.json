@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-14T16:16:08.835756+00:00",
+ "updated": "2026-12-14T16:21:08.675840+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לתשואות הח\"כים: אלישע מדן נשא נאום בכורה בכנסת, גם איזנקוט הגיע | צפו",
+    "date": "2026-12-14T16:18:40+00:00"
+   },
+   {
+    "title": "הירושה הדיפלומטית כוללת שורת משברים מול המערב. מה סיכוי ל\"ריסטארט\"?",
+    "date": "2026-12-14T16:15:29+00:00"
+   },
    {
     "title": "הנתון הקשה: פחות דוחות בשנה שבה מספר ההרוגים בדרכים זינק לשיא של שני עשורים",
     "date": "2026-12-14T15:57:12+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "שרים ביקשו בישיבת הממשלה: לבטל את השם \"מלחמת התקומה\"",
     "date": "2026-12-14T12:39:09+00:00"
-   },
-   {
-    "title": "\"לא להתעסק עם משפחת תראבין\": תרגיל העוקץ שהפיל את האחים ממתקן השטיפה",
-    "date": "2026-12-14T12:11:48+00:00"
-   },
-   {
-    "title": "מה השיג ביטול החלטת האו\"ם \"הציונות היא גזענות\"",
-    "date": "2026-12-14T11:59:08+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Golfer who was drowning in debt chasing pro golf dream earns PGA Tour card in surreal scene at Q-School",
+    "date": "2026-12-14T16:14:12+00:00"
+   },
+   {
     "title": "Florida turns into a fortress as Trump welcomes world leaders amid heightened security",
     "date": "2026-12-14T16:01:38+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "ASRA NOMANI: Anatomy of an anti-Israel 'student protest' where radical grownups pulled the strings",
     "date": "2026-12-14T14:18:58+00:00"
-   },
-   {
-    "title": "Former ESPN star Kiana Tom weighs comeback 25 years after network gutlessly pulled the plug on 'Flex Appeal'",
-    "date": "2026-12-14T14:04:20+00:00"
    }
   ]
  }
