@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:40:50.334566+00:00",
+ "updated": "2026-12-14T01:45:49.168445+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures rise following a losing week for traders: Live updates",
-    "date": "2026-12-14T01:32:51+00:00"
+    "date": "2026-12-14T01:42:08+00:00"
    },
    {
     "title": "Serbia tightens security as death toll from blasts rises to 14",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Jaxon Smith-Njigba puts NFL single-season receiving record in view after monster day against Giants",
+    "date": "2026-12-14T01:32:56+00:00"
+   },
+   {
     "title": "Sophie Cunningham shows off her football kicking skills and fans want her in Pat McAfee's Kicking Contest",
     "date": "2026-12-14T01:20:38+00:00"
    },
@@ -181,7 +185,7 @@
     "date": "2026-12-13T22:51:25+00:00"
    },
    {
-    "title": "Active shooter reported at College Mall near Indiana University's Bloomington campus",
+    "title": "Man, 19, killed in mall shooting that triggered Indiana University emergency alert",
     "date": "2026-12-13T22:43:47+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Bucks coach honors late Brandon Clarke by wearing his throwback Grizzlies jersey in emotional Memphis return",
     "date": "2026-12-13T22:06:31+00:00"
-   },
-   {
-    "title": "Childhood sleep setup cuts prices for adults-only cruises, boutique hotels",
-    "date": "2026-12-13T21:49:42+00:00"
    }
   ]
  }
