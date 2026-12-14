@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T00:40:41.072517+00:00",
+ "updated": "2026-12-14T00:45:40.925681+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מסבב נוסף מול איראן עד רעידת אדמה: השינויים בפיקוד העורף שיצילו חיים",
+    "date": "2026-12-14T00:36:26+00:00"
+   },
    {
     "title": "אישה נספתה בשריפה בבניין מגורים בפתח תקווה, שני ילדים חולצו",
     "date": "2026-12-13T22:42:29+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מנהיג הבדלנים הקטלונים שב לספרד - 9 שנים אחרי המרד הכושל: \"לא מוותרים על העצמאות\"",
     "date": "2026-12-13T19:09:34+00:00"
-   },
-   {
-    "title": "דחיית בקשת יגאל עמיר לחופשה ראשונה - והאיום על איזנקוט שצוטט בהכרעה",
-    "date": "2026-12-13T18:58:29+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Mikie Sherrill warns she'll be 'furious' if 2028 Democratic presidential lineup is 'all straight White men'",
+    "date": "2026-12-14T00:37:18+00:00"
+   },
+   {
     "title": "Texas teen and sister found shot and buried under concrete in Mexico after vanishing on ATV ride: officials",
     "date": "2026-12-13T23:17:31+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Maryland women go from losing by 42 to making NCAA history on the same court in less than 48 hours",
     "date": "2026-12-13T21:15:46+00:00"
-   },
-   {
-    "title": "Putin warns Europe, touts ‘Satan 2’ nuclear missile on 'combat duty' as leaders arrive for G20",
-    "date": "2026-12-13T21:15:05+00:00"
    }
   ]
  }
