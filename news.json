@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:16:08.693128+00:00",
+ "updated": "2026-12-14T18:21:08.565675+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
+    "date": "2026-12-14T18:18:13+00:00"
+   },
+   {
     "title": "Stocks’ comeback attempt fails as S&P 500 retreats with tech and banks lower: Live updates",
     "date": "2026-12-14T17:58:27+00:00"
    },
@@ -131,10 +135,6 @@
     "date": "2026-12-14T17:00:01+00:00"
    },
    {
-    "title": "Jim Cramer says these are two stocks to buy for your kids",
-    "date": "2026-12-14T16:57:26+00:00"
-   },
-   {
     "title": "Two exchanges on Josh Brown’s list are mounting comebacks. Where they are going as volatility picks up",
     "date": "2026-12-14T16:40:09+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Dan Dakich rightfully crushes Nick Saban for blaming college football's issues on the academic calendar",
+    "date": "2026-12-14T18:11:52+00:00"
+   },
    {
     "title": "Is an Asian inflection point finally here after Jacky Liang's killing?",
     "date": "2026-12-14T18:08:34+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "College wrestler charged with assaulting Turning Point USA leader, leaving her with broken teeth",
     "date": "2026-12-14T16:46:06+00:00"
-   },
-   {
-    "title": "WWE star Charlotte Flair treating the John Cena Classic 'like it's WrestleMania'",
-    "date": "2026-12-14T16:42:13+00:00"
    }
   ]
  }
