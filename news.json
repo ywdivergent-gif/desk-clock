@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T11:25:59.806530+00:00",
+ "updated": "2026-12-14T11:30:59.777559+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אף ילד לא יהיה יתום סוג ב'",
+    "date": "2026-12-14T11:20:35+00:00"
+   },
    {
     "title": "\"שוב מבדילים בין חטוף לחטוף\": הביקורת של משפחת גולדין נגד ועדת החקירה",
     "date": "2026-12-14T11:10:41+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "גבר מבת ים נעצר, החשד: חשף את איבר מינו בפני נערות בצפון ת\"א",
     "date": "2026-12-14T08:53:50+00:00"
-   },
-   {
-    "title": "שלוש חברות כנסת ויתרו - והממשלה אישרה מינוי של 7 סגני שרים | זו העלות",
-    "date": "2026-12-14T08:35:21+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "It's starting to look like President Donald Trump can identify NFL quarterback talent that others miss",
+    "date": "2026-12-14T11:24:59+00:00"
+   },
+   {
     "title": "California law gives 80-year-old convicted teen killer chance at parole in just 7 years",
     "date": "2026-12-14T11:00:44+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Robert Pattinson says fiancée Suki Waterhouse told him 'be a man' before landing James Bond role",
     "date": "2026-12-14T04:41:16+00:00"
-   },
-   {
-    "title": "Georgia mayor escorted from meeting after refusing to give up gavel as council adopts ouster charges",
-    "date": "2026-12-14T03:28:15+00:00"
    }
   ]
  }
