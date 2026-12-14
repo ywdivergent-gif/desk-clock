@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:26:09.049837+00:00",
+ "updated": "2026-12-14T16:31:08.615978+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-14T16:18:40+00:00"
    },
    {
-    "title": "הירושה הדיפלומטית כוללת שורת משברים מול המערב. מה סיכוי ל\"ריסטארט\"?",
+    "title": "הירושה הדיפלומטית כוללת שורת משברים מול המערב. מה הסיכוי ל\"ריסטארט\"?",
     "date": "2026-12-14T16:15:29+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Steelers vs Jaguars on 'Monday Night Football' puts Pittsburgh's poor road record to the test",
+    "date": "2026-12-14T16:25:03+00:00"
+   },
+   {
     "title": "NFL rules analyst calls officials 'unprofessional' for wardrobe choice in chilly temps at Lambeau Field",
     "date": "2026-12-14T16:16:25+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Spurs' Victor Wembanyama starts easy layup from inside 3-point line in latest 'Alien' maneuver",
     "date": "2026-12-14T14:34:53+00:00"
-   },
-   {
-    "title": "Apple's newest AirPods drop to $89 in rare Christmas sale",
-    "date": "2026-12-14T14:23:00+00:00"
    }
   ]
  }
