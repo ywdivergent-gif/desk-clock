@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:01:09.053444+00:00",
+ "updated": "2026-12-14T14:06:08.924151+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
+    "date": "2026-12-14T14:00:44+00:00"
+   },
+   {
     "title": "Stock futures rise following a losing week for traders: Live updates",
     "date": "2026-12-14T13:51:31+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
     "date": "2026-12-14T12:13:32+00:00"
-   },
-   {
-    "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
-    "date": "2026-12-14T11:57:02+00:00"
    }
   ],
   "fox": [
