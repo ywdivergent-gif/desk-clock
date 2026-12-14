@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:55:59.786971+00:00",
+ "updated": "2026-12-14T10:00:59.604832+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures rise following a losing week for traders: Live updates",
+    "date": "2026-12-14T09:57:08+00:00"
+   },
+   {
     "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
     "date": "2026-12-14T09:53:41+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
     "date": "2026-12-14T08:57:27+00:00"
-   },
-   {
-    "title": "Stock futures rise following a losing week for traders: Live updates",
-    "date": "2026-12-14T08:20:19+00:00"
    },
    {
     "title": "Microsoft president warns lack of public trust could hold back AI innovation",
