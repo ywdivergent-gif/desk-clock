@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:35:59.751251+00:00",
+ "updated": "2026-12-14T12:40:59.777420+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures rise following a losing week for traders: Live updates",
+    "date": "2026-12-14T12:40:38+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves premarket: Anthropic, Costco, Principal Financial & more",
-    "date": "2026-12-14T12:25:03+00:00"
+    "date": "2026-12-14T12:38:55+00:00"
    },
    {
     "title": "Bristol Myers, J&J drug fails to prevent repeat strokes in late-stage trial",
@@ -117,10 +121,6 @@
    {
     "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
     "date": "2026-12-14T11:57:02+00:00"
-   },
-   {
-    "title": "Stock futures rise following a losing week for traders: Live updates",
-    "date": "2026-12-14T11:39:54+00:00"
    },
    {
     "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Bills' Josh Allen fakes the Lambeau Leap, taunts Packers fans after scoring clutch touchdown",
+    "date": "2026-12-14T12:36:55+00:00"
+   },
    {
     "title": "Trump weighs in as world leader vows to confront Putin at G20 summit and more top headlines",
     "date": "2026-12-14T12:16:29+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "California law gives 80-year-old convicted teen killer chance at parole in just 7 years",
     "date": "2026-12-14T11:00:44+00:00"
-   },
-   {
-    "title": "Traveler urges ban on smelly plane food after he's 'infuriated' by boiled eggs incident",
-    "date": "2026-12-14T11:00:14+00:00"
    }
   ]
  }
