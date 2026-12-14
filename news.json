@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T19:41:20.269782+00:00",
+ "updated": "2026-12-14T19:46:20.259685+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מול מנהיגי העולם, פוטין טען על מסך: \"זו לא פלישה\" | הפסגה במועדון הגולף של טראמפ",
+    "date": "2026-12-14T19:43:38+00:00"
+   },
    {
     "title": "הרמטכ\"ל: \"אנחנו מחוץ לאירוע. צה\"ל לא מעורב במשחק פוליטי\"",
     "date": "2026-12-14T18:39:49+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הירושה הדיפלומטית כוללת שורת משברים מול המערב. מה הסיכוי ל\"ריסטארט\"?",
     "date": "2026-12-14T16:15:29+00:00"
-   },
-   {
-    "title": "הנתון הקשה: פחות דוחות בשנה שבה מספר ההרוגים בדרכים זינק לשיא של שני עשורים",
-    "date": "2026-12-14T15:57:12+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+    "date": "2026-12-14T19:43:41+00:00"
+   },
+   {
     "title": "Principal Financial says customers can log in and view their accounts after outage",
-    "date": "2026-12-14T19:41:10+00:00"
+    "date": "2026-12-14T19:43:40+00:00"
+   },
+   {
+    "title": "Invest in gold?: The price outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
+    "date": "2026-12-14T19:43:22+00:00"
+   },
+   {
+    "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+    "date": "2026-12-14T19:41:38+00:00"
    },
    {
     "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
     "date": "2026-12-14T19:40:23+00:00"
-   },
-   {
-    "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-    "date": "2026-12-14T19:35:19+00:00"
    },
    {
     "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
@@ -141,14 +149,6 @@
    {
     "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
     "date": "2026-12-14T18:46:10+00:00"
-   },
-   {
-    "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-    "date": "2026-12-14T17:51:44+00:00"
-   },
-   {
-    "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-    "date": "2026-12-14T17:48:53+00:00"
    }
   ],
   "fox": [
