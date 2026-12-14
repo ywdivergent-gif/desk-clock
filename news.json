@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:26:08.654566+00:00",
+ "updated": "2026-12-14T15:31:08.887641+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,15 @@
   "cnbc": [
    {
     "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
-    "date": "2026-12-14T15:13:18+00:00"
+    "date": "2026-12-14T15:30:36+00:00"
+   },
+   {
+    "title": "Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds",
+    "date": "2026-12-14T15:27:46+00:00"
+   },
+   {
+    "title": "Oura CEO Tom Hale on $625M Counsel Health deal, IPO plans",
+    "date": "2026-12-14T15:26:37+00:00"
    },
    {
     "title": "Nasdaq climbs nearly 1% as tech stocks rebound from last week’s rout, led by Anthropic: Live updates",
@@ -141,17 +149,13 @@
    {
     "title": "Bristol Myers' next blockbuster hopes dented by stroke drug trial failure",
     "date": "2026-12-14T14:23:20+00:00"
-   },
-   {
-    "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-    "date": "2026-12-14T14:21:00+00:00"
-   },
-   {
-    "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
-    "date": "2026-12-14T14:15:49+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "From crowbars to golf carts, Reddit reveals its go-to hardware store zombie survival picks",
+    "date": "2026-12-14T15:24:59+00:00"
+   },
    {
     "title": "Ray’s Bladder Cancer Journey",
     "date": "2026-12-14T14:47:53+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "In 1776, American riflemen saw New York burn and began their long journey to freedom",
     "date": "2026-12-14T14:00:42+00:00"
-   },
-   {
-    "title": "Country music star Avery Anna opens up about the role of Christian faith in her life and music",
-    "date": "2026-12-14T13:42:03+00:00"
    }
   ]
  }
