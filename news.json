@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T09:50:59.648796+00:00",
+ "updated": "2026-12-14T09:55:59.786971+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+    "date": "2026-12-14T09:53:41+00:00"
+   },
+   {
     "title": "US Treasurys edge higher as investors weigh further rates hikes",
     "date": "2026-12-14T09:27:04+00:00"
    },
    {
     "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
     "date": "2026-12-14T09:17:30+00:00"
-   },
-   {
-    "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-    "date": "2026-12-14T09:17:13+00:00"
    },
    {
     "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
