@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-14T14:36:08.902671+00:00",
+ "updated": "2026-12-14T14:41:08.607731+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אייל אשל עלה לקבר בתו רוני עם נוסח ועדת החקירה ל-7/10: \"הבטחתי לך בהלוויה\"",
+    "date": "2026-12-14T14:34:43+00:00"
+   },
+   {
+    "title": "נאשם שחנק את אשתו עד אובדן הכרה והכניס למזוודה: \"חייב להעלים אותה\"",
+    "date": "2026-12-14T14:33:18+00:00"
+   },
    {
     "title": "ניהל כנופיית שודדים ממעצר - בהשראת המנגה: עונש מוות ל\"בוס\" שהטיל אימה על יפן",
     "date": "2026-12-14T13:28:24+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "הציפיות של טראמפ והמבחן של איזנקוט",
     "date": "2026-12-14T11:34:01+00:00"
-   },
-   {
-    "title": "אף ילד לא יהיה יתום סוג ב'",
-    "date": "2026-12-14T11:20:35+00:00"
-   },
-   {
-    "title": "\"שוב מבדילים בין חטוף לחטוף\": הביקורת של משפחת גולדין נגד ועדת החקירה",
-    "date": "2026-12-14T11:10:41+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+    "date": "2026-12-14T14:40:55+00:00"
+   },
+   {
     "title": "Stocks rise following a losing week for traders: Live updates",
     "date": "2026-12-14T14:35:15+00:00"
    },
@@ -139,10 +143,6 @@
     "date": "2026-12-14T13:49:49+00:00"
    },
    {
-    "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
-    "date": "2026-12-14T13:43:44+00:00"
-   },
-   {
     "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
     "date": "2026-12-14T13:14:07+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Spurs' Victor Wembanyama starts easy layup from inside 3-point line in latest 'Alien' maneuver",
+    "date": "2026-12-14T14:34:53+00:00"
+   },
    {
     "title": "Apple's newest AirPods drop to $89 in rare Christmas sale",
     "date": "2026-12-14T14:23:00+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Taye Diggs says church ‘rules and regulations’ pushed him away before he reconnected with faith",
     "date": "2026-12-14T13:00:43+00:00"
-   },
-   {
-    "title": "Bills' Josh Allen fakes the Lambeau Leap, taunts Packers fans after scoring clutch touchdown",
-    "date": "2026-12-14T12:36:55+00:00"
    }
   ]
  }
