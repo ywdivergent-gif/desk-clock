@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:01:20.356198+00:00",
+ "updated": "2026-12-14T19:06:20.213262+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Reporter’s Notebook: Congress faces year-end scramble after averting government shutdown",
+    "date": "2026-12-14T18:59:04+00:00"
+   },
+   {
+    "title": "Christian social worker speaks out on death threats, job struggles after UK court win",
+    "date": "2026-12-14T18:55:59+00:00"
+   },
+   {
     "title": "Louvre is moving 'Mona Lisa' to secure area following devastating $102M jewel heist",
     "date": "2026-12-14T18:44:43+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Trump’s Mar-a-Lago power dinner draws tech’s biggest names, but one titan is notably absent",
     "date": "2026-12-14T17:34:03+00:00"
-   },
-   {
-    "title": "NFL review of league-wide communication outage looks to one company while coaches jokingly blame Iran or China",
-    "date": "2026-12-14T17:31:32+00:00"
-   },
-   {
-    "title": "FIRST ON FOX: Melania Trump unveils global nuclear education initiative with goal of reaching 1M students",
-    "date": "2026-12-14T17:30:07+00:00"
    }
   ]
  }
