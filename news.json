@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:56:08.976060+00:00",
+ "updated": "2026-12-14T16:01:08.697452+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,6 +107,10 @@
     "date": "2026-12-14T15:55:30+00:00"
    },
    {
+    "title": "Surging demand for office space gives new life to the Chrysler Building",
+    "date": "2026-12-14T15:54:20+00:00"
+   },
+   {
     "title": "Invest in gold?: The pricing outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
     "date": "2026-12-14T15:45:32+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
     "date": "2026-12-14T14:32:45+00:00"
-   },
-   {
-    "title": "Bristol Myers' next blockbuster hopes dented by stroke drug trial failure",
-    "date": "2026-12-14T14:23:20+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "NYC teen enters plea on murder charge for deadly subway beating of Chinese chef Jacky Liang",
+    "date": "2026-12-14T15:51:05+00:00"
+   },
    {
     "title": "From crowbars to golf carts, Reddit reveals its go-to hardware store zombie survival picks",
     "date": "2026-12-14T15:24:59+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "EXCLUSIVE: California doctor who fled to Spain with secret passport extradited to US, DOJ says",
     "date": "2026-12-14T14:00:54+00:00"
-   },
-   {
-    "title": "In 1776, American riflemen saw New York burn and began their long journey to freedom",
-    "date": "2026-12-14T14:00:42+00:00"
    }
   ]
  }
