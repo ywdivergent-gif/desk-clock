@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:00:59.772930+00:00",
+ "updated": "2026-12-14T11:05:59.821999+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "California law gives 80-year-old convicted teen killer chance at parole in just 7 years",
+    "date": "2026-12-14T11:00:44+00:00"
+   },
+   {
+    "title": "Traveler urges ban on smelly plane food after he's 'infuriated' by boiled eggs incident",
+    "date": "2026-12-14T11:00:14+00:00"
+   },
+   {
     "title": "Trump brings world leaders onto his home turf with trade fights and old feuds far from settled",
     "date": "2026-12-14T11:00:03+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Georgia mayor escorted from meeting after refusing to give up gavel as council adopts ouster charges",
     "date": "2026-12-14T03:28:15+00:00"
-   },
-   {
-    "title": "Rams' Kyren Williams explains will always preach wearing Q-Collar to teammates: 'You have to protect yourself'",
-    "date": "2026-12-14T03:23:21+00:00"
-   },
-   {
-    "title": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
-    "date": "2026-12-14T03:09:24+00:00"
    }
   ]
  }
