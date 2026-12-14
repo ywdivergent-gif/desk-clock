@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T13:26:09.038586+00:00",
+ "updated": "2026-12-14T13:31:08.678529+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נתניהו על ועדת החקירה הממלכתית: \"זו ועדת טיוח שתוצאותיה ידועות מראש\"",
+    "date": "2026-12-14T13:25:53+00:00"
+   },
    {
     "title": "מיליוני צפיות, רבבות לייקים, יותר מ-100 מדינות: הנאום הוויראלי של לפיד",
     "date": "2026-12-14T12:59:22+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "גם ב-2025: מאזן ההגירה הבינלאומי של ישראל היה שלילי | כל הנתונים",
     "date": "2026-12-14T11:05:41+00:00"
-   },
-   {
-    "title": "אחרי שנדחק מחוץ לכנסת: זה הג'וב החדש של אלקין",
-    "date": "2026-12-14T10:58:49+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Here are Monday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Meta, Amazon, Apple, Abbott Labs & more",
+    "date": "2026-12-14T13:28:05+00:00"
+   },
+   {
     "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
     "date": "2026-12-14T13:14:07+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
     "date": "2026-12-14T10:45:51+00:00"
-   },
-   {
-    "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-    "date": "2026-12-14T10:08:57+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "LIVE CHAT: G20 summit in Florida as Trump hosts world leaders",
+    "date": "2026-12-14T13:28:07+00:00"
+   },
    {
     "title": "Bears' Caleb Williams expresses some disappointment in highlight-reel touchdown vs Dolphins",
     "date": "2026-12-14T13:10:44+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Lincoln Riley on USC missing out on CFP: 'We took this personally,' says it 'will not be forgotten'",
     "date": "2026-12-14T11:50:35+00:00"
-   },
-   {
-    "title": "Female athletes' attorneys rip Seattle judge who blocked girls' sports measure in new emergency request",
-    "date": "2026-12-14T11:47:36+00:00"
    }
   ]
  }
