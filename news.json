@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T02:00:49.285998+00:00",
+ "updated": "2026-12-14T02:05:49.452354+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Two wackiest NFL plays of the season may have happened on Sunday but only one led to a victory",
+    "date": "2026-12-14T01:51:50+00:00"
+   },
+   {
     "title": "Jaxon Smith-Njigba puts NFL single-season receiving record in view after monster day against Giants",
     "date": "2026-12-14T01:32:56+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Nancy Pelosi says 'of course' she kept torn pieces of Trump's 2020 State of the Union speech",
     "date": "2026-12-13T22:09:48+00:00"
-   },
-   {
-    "title": "Bucks coach honors late Brandon Clarke by wearing his throwback Grizzlies jersey in emotional Memphis return",
-    "date": "2026-12-13T22:06:31+00:00"
    }
   ]
  }
