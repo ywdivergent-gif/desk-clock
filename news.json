@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T11:45:59.692843+00:00",
+ "updated": "2026-12-14T11:50:59.766237+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Female athletes' attorneys rip Seattle judge who blocked girls' sports measure in new emergency request",
+    "date": "2026-12-14T11:47:36+00:00"
+   },
+   {
     "title": "NFL Week 14 Sunday takeaways: It’s time for the Eagles to fire Nick Sirianni, and the Jets are still the Jets",
     "date": "2026-12-14T11:38:28+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Runaway kangaroo leads Texas deputies on late-night chase hopping through suburban neighborhood",
     "date": "2026-12-14T06:01:20+00:00"
-   },
-   {
-    "title": "Josh Allen leads Bills past Packers in fourth-quarter thriller after erasing a 17-point hole at Lambeau",
-    "date": "2026-12-14T05:06:26+00:00"
    }
   ]
  }
