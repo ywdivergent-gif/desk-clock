@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:21:08.690004+00:00",
+ "updated": "2026-12-14T17:26:08.953906+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-14T17:08:58+00:00"
    },
    {
-    "title": "נתניהו שוקל: האופוזיציה תחרים את ועדת החקירה הממלכתית ל-7/10",
+    "title": "נתניהו שוקל: בניגוד לחוק, האופוזיציה תחרים את ועדת החקירה הממלכתית",
     "date": "2026-12-14T17:02:32+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+    "date": "2026-12-14T17:23:06+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
     "date": "2026-12-14T17:19:57+00:00"
    },
@@ -141,10 +145,6 @@
    {
     "title": "Invest in gold?: The pricing outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
     "date": "2026-12-14T15:45:32+00:00"
-   },
-   {
-    "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
-    "date": "2026-12-14T15:30:36+00:00"
    },
    {
     "title": "Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds",
