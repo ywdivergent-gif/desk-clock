@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:36:09.096238+00:00",
+ "updated": "2026-12-14T16:41:08.551448+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Jim Cramer says these are two stocks to buy for your kids",
+    "date": "2026-12-14T16:32:53+00:00"
+   },
+   {
     "title": "Nasdaq climbs nearly 1% as tech stocks rebound from last week’s rout, led by Anthropic: Live updates",
     "date": "2026-12-14T16:09:53+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
     "date": "2026-12-14T14:40:55+00:00"
-   },
-   {
-    "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
-    "date": "2026-12-14T14:35:08+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Newly elected official stabbed 30 times in home days after clashing at town board meeting: daughter",
+    "date": "2026-12-14T16:32:18+00:00"
+   },
+   {
+    "title": "Detroit locals want El-Sayed to finish Senate term as donors and strategists reportedly eye a White House bid",
+    "date": "2026-12-14T16:30:40+00:00"
+   },
    {
     "title": "Steelers vs Jaguars on 'Monday Night Football' puts Pittsburgh's poor road record to the test",
     "date": "2026-12-14T16:25:03+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "When the grid goes down: How solar generators help households produce their own power",
     "date": "2026-12-14T14:37:00+00:00"
-   },
-   {
-    "title": "Forget the lead weights: Fishing tournament cheaters are getting a little more creative",
-    "date": "2026-12-14T14:36:50+00:00"
-   },
-   {
-    "title": "Spurs' Victor Wembanyama starts easy layup from inside 3-point line in latest 'Alien' maneuver",
-    "date": "2026-12-14T14:34:53+00:00"
    }
   ]
  }
