@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T10:00:59.604832+00:00",
+ "updated": "2026-12-14T10:05:59.748925+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"אפשר להתחיל לנשום\": בעוטף מברכים על הקמת ועדת החקירה - באופוזיציה תוקפים | התגובות",
+    "date": "2026-12-14T09:56:58+00:00"
+   },
    {
     "title": "1,164 ימים אחרי הטבח: השרים אישרו פה אחד הקמת ועדת חקירה ממלכתית ל-7/10",
     "date": "2026-12-14T09:22:32+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מי ישלח את זר הפרחים של איזנקוט?",
     "date": "2026-12-14T06:01:53+00:00"
-   },
-   {
-    "title": "זה שיכול  למנוע את הקריסה",
-    "date": "2026-12-14T05:28:06+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,26 @@
   ],
   "fox": [
    {
+    "title": "Trump brings world leaders onto his home turf with trade fights and old feuds far from settled",
+    "date": "2026-12-14T11:00:03+00:00"
+   },
+   {
+    "title": "I helped shut down USAID. Its audits were so shockingly bad, we need Congress to act",
+    "date": "2026-12-14T10:00:56+00:00"
+   },
+   {
+    "title": "It’s time to end America’s obsession with the traditional four-year college degree",
+    "date": "2026-12-14T10:00:22+00:00"
+   },
+   {
+    "title": "Watchdog report blows lid off H-1B visa system 'spin' exposing what critics have long warned: 'Kabuki theatre'",
+    "date": "2026-12-14T10:00:18+00:00"
+   },
+   {
+    "title": "Melania Trump’s wonderful Christmas theme reminded me what my mother taught me",
+    "date": "2026-12-14T10:00:03+00:00"
+   },
+   {
     "title": "Runaway kangaroo leads Texas deputies on late-night chase hopping through suburban neighborhood",
     "date": "2026-12-14T06:01:20+00:00"
    },
@@ -179,26 +199,6 @@
    {
     "title": "Tim Walz to join Harvard’s Institute of Politics as spring resident fellow alongside wife",
     "date": "2026-12-14T02:57:32+00:00"
-   },
-   {
-    "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
-    "date": "2026-12-14T02:56:14+00:00"
-   },
-   {
-    "title": "Lori Loughlin says a 'good doctor' helps maintain her youthful appearance: 'Just want to be transparent'",
-    "date": "2026-12-14T02:49:10+00:00"
-   },
-   {
-    "title": "Mom who lost son to AI sextortion calls out Congress as child safety bill stalls",
-    "date": "2026-12-14T02:18:10+00:00"
-   },
-   {
-    "title": "Two wackiest NFL plays of the season may have happened on Sunday but only one led to a victory",
-    "date": "2026-12-14T01:51:50+00:00"
-   },
-   {
-    "title": "Jaxon Smith-Njigba puts NFL single-season receiving record in view after monster day against Giants",
-    "date": "2026-12-14T01:32:56+00:00"
    }
   ]
  }
