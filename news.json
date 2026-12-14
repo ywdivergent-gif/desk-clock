@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:45:49.657876+00:00",
+ "updated": "2026-12-14T03:50:49.149833+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "‘Ominous’ stock market signal has BTIG warning of more downside",
+    "date": "2026-12-14T03:45:47+00:00"
+   },
+   {
     "title": "Microsoft president warns lack of public trust could hold back AI innovation",
     "date": "2026-12-14T03:39:23+00:00"
    },
@@ -133,10 +137,6 @@
    {
     "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
     "date": "2026-12-13T22:47:31+00:00"
-   },
-   {
-    "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
-    "date": "2026-12-13T22:27:24+00:00"
    },
    {
     "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
