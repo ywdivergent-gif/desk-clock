@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:26:08.982399+00:00",
+ "updated": "2026-12-14T14:31:08.736240+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks rise following a losing week for traders: Live updates",
+    "date": "2026-12-14T14:30:37+00:00"
+   },
+   {
     "title": "Bristol Myers' next blockbuster hopes dented by stroke drug trial failure",
     "date": "2026-12-14T14:23:20+00:00"
    },
@@ -123,10 +127,6 @@
     "date": "2026-12-14T14:15:01+00:00"
    },
    {
-    "title": "Stock futures rise following a losing week for traders: Live updates",
-    "date": "2026-12-14T14:14:35+00:00"
-   },
-   {
     "title": "Should you add gold to your portfolio in 2027?",
     "date": "2026-12-14T14:01:20+00:00"
    },
@@ -143,12 +143,12 @@
     "date": "2026-12-14T13:43:44+00:00"
    },
    {
-    "title": "We're at a 'critical juncture' for both the S&P 500 and Nasdaq-100, says Fairlead's Katie Stockton",
-    "date": "2026-12-14T13:18:35+00:00"
-   },
-   {
     "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
     "date": "2026-12-14T13:14:07+00:00"
+   },
+   {
+    "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+    "date": "2026-12-14T13:08:19+00:00"
    }
   ],
   "fox": [
