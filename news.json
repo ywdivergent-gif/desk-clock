@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:21:08.651770+00:00",
+ "updated": "2026-12-14T14:26:08.982399+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-    "date": "2026-12-14T14:21:00+00:00"
+    "title": "Bristol Myers' next blockbuster hopes dented by stroke drug trial failure",
+    "date": "2026-12-14T14:23:20+00:00"
    },
    {
     "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
-    "date": "2026-12-14T14:17:22+00:00"
+    "date": "2026-12-14T14:22:32+00:00"
+   },
+   {
+    "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+    "date": "2026-12-14T14:21:00+00:00"
    },
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
@@ -139,19 +143,23 @@
     "date": "2026-12-14T13:43:44+00:00"
    },
    {
+    "title": "We're at a 'critical juncture' for both the S&P 500 and Nasdaq-100, says Fairlead's Katie Stockton",
+    "date": "2026-12-14T13:18:35+00:00"
+   },
+   {
     "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
     "date": "2026-12-14T13:14:07+00:00"
-   },
-   {
-    "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-    "date": "2026-12-14T13:08:19+00:00"
-   },
-   {
-    "title": "Bristol Myers, J&J drug fails to prevent repeat strokes in late-stage trial",
-    "date": "2026-12-14T12:19:28+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Apple's newest AirPods drop to $89 in rare Christmas sale",
+    "date": "2026-12-14T14:23:00+00:00"
+   },
+   {
+    "title": "ASRA NOMANI: Anatomy of an anti-Israel 'student protest' where radical grownups pulled the strings",
+    "date": "2026-12-14T14:18:58+00:00"
+   },
    {
     "title": "Former ESPN star Kiana Tom weighs comeback 25 years after network gutlessly pulled the plug on 'Flex Appeal'",
     "date": "2026-12-14T14:04:20+00:00"
@@ -163,6 +171,10 @@
    {
     "title": "EXCLUSIVE: California doctor who fled to Spain with secret passport extradited to US, DOJ says",
     "date": "2026-12-14T14:00:54+00:00"
+   },
+   {
+    "title": "In 1776, American riflemen saw New York burn and began their long journey to freedom",
+    "date": "2026-12-14T14:00:42+00:00"
    },
    {
     "title": "Country music star Avery Anna opens up about the role of Christian faith in her life and music",
@@ -187,18 +199,6 @@
    {
     "title": "Bills' Josh Allen fakes the Lambeau Leap, taunts Packers fans after scoring clutch touchdown",
     "date": "2026-12-14T12:36:55+00:00"
-   },
-   {
-    "title": "Trump weighs in as world leader vows to confront Putin at G20 summit and more top headlines",
-    "date": "2026-12-14T12:16:29+00:00"
-   },
-   {
-    "title": "Ivanka Trump ‘not considering’ UN ambassador role, despite POTUS floating her as possibility",
-    "date": "2026-12-14T12:15:31+00:00"
-   },
-   {
-    "title": "EXCLUSIVE: Trump delivers 19 straight months of zero border releases as encounters hit historic low",
-    "date": "2026-12-14T12:02:52+00:00"
    }
   ]
  }
