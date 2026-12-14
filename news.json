@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:16:08.966576+00:00",
+ "updated": "2026-12-14T14:21:08.651770+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,28 @@
   ],
   "cnbc": [
    {
+    "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
+    "date": "2026-12-14T14:21:00+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
+    "date": "2026-12-14T14:17:22+00:00"
+   },
+   {
+    "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
+    "date": "2026-12-14T14:15:49+00:00"
+   },
+   {
+    "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+    "date": "2026-12-14T14:15:01+00:00"
+   },
+   {
     "title": "Stock futures rise following a losing week for traders: Live updates",
     "date": "2026-12-14T14:14:35+00:00"
    },
    {
-    "title": "St. Louis Fed President Musalem sees 'a few more' rate hikes to control inflation",
-    "date": "2026-12-14T14:00:44+00:00"
+    "title": "Should you add gold to your portfolio in 2027?",
+    "date": "2026-12-14T14:01:20+00:00"
    },
    {
     "title": "Here are Monday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Meta, Amazon, Apple, Abbott Labs & more",
@@ -123,20 +139,8 @@
     "date": "2026-12-14T13:43:44+00:00"
    },
    {
-    "title": "We're selling more shares of a big 2026 winner to protect profits",
-    "date": "2026-12-14T13:41:04+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
-    "date": "2026-12-14T13:36:32+00:00"
-   },
-   {
     "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
     "date": "2026-12-14T13:14:07+00:00"
-   },
-   {
-    "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-    "date": "2026-12-14T13:10:49+00:00"
    },
    {
     "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
@@ -145,10 +149,6 @@
    {
     "title": "Bristol Myers, J&J drug fails to prevent repeat strokes in late-stage trial",
     "date": "2026-12-14T12:19:28+00:00"
-   },
-   {
-    "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
-    "date": "2026-12-14T12:13:32+00:00"
    }
   ],
   "fox": [
