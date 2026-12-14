@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T15:11:08.760501+00:00",
+ "updated": "2026-12-14T15:16:08.736897+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שרת האוצר התפטרה מהכנסת: ולדימיר בליאק ישוב למשכן",
+    "date": "2026-12-14T15:09:00+00:00"
+   },
    {
     "title": "הערעור נדחה: הנאשמות מפרשת רצח בניהו רזי ישוחררו למעצר בית",
     "date": "2026-12-14T14:51:19+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הרוג בכל 34 דקות: המדינה שהפכה לזירת הסכסוך הקטלנית בעולם אחרי אוקראינה",
     "date": "2026-12-14T11:47:52+00:00"
-   },
-   {
-    "title": "נוסח ההחלטה שונה ברגע האחרון, המנדט צומצם: אלה הסוגיות שוועדת החקירה תבדוק",
-    "date": "2026-12-14T11:43:30+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
+    "date": "2026-12-14T15:13:18+00:00"
+   },
+   {
     "title": "Nasdaq climbs nearly 1% as tech stocks rebound from last week’s rout, led by Anthropic: Live updates",
     "date": "2026-12-14T15:08:38+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
     "date": "2026-12-14T14:15:49+00:00"
-   },
-   {
-    "title": "Apple has more room to run as resilient iPhone demand overcomes sluggish smartphone market",
-    "date": "2026-12-14T13:49:49+00:00"
    }
   ],
   "fox": [
