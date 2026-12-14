@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-14T18:21:08.565675+00:00",
+ "updated": "2026-12-14T18:26:08.905692+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בג\"ץ קצב לממשלה 45 ימים להכריע בהטבות המס לצפון: \"חוסנם נחוץ\"",
+    "date": "2026-12-14T18:23:49+00:00"
+   },
+   {
+    "title": "זינוק ברצח נשים, ובעזיבת שוטרים: הנתונים שפורסמו רק אחרי עזיבת בן גביר",
+    "date": "2026-12-14T18:21:28+00:00"
+   },
    {
     "title": "המחדל בצפון נשאר מחוץ לוועדת החקירה: \"רק במזל נמנע 7 באוקטובר על סטרואידים\"",
     "date": "2026-12-14T18:08:23+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "שרת האוצר התפטרה מהכנסת: ולדימיר בליאק ישוב למשכן",
     "date": "2026-12-14T15:09:00+00:00"
-   },
-   {
-    "title": "הערעור נדחה: הנאשמות מפרשת רצח בניהו רזי ישוחררו למעצר בית",
-    "date": "2026-12-14T14:51:19+00:00"
-   },
-   {
-    "title": "איל אשל עלה לקבר בתו רוני עם נוסח ועדת החקירה ל-7/10: \"הבטחתי לך בהלוויה\"",
-    "date": "2026-12-14T14:34:43+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
-    "date": "2026-12-14T18:18:13+00:00"
+    "title": "Stocks making the biggest moves Monday: RH, Stellantis, Skydance, Oracle, Chipotle & more",
+    "date": "2026-12-14T18:25:32+00:00"
    },
    {
     "title": "Stocks’ comeback attempt fails as S&P 500 retreats with tech and banks lower: Live updates",
-    "date": "2026-12-14T17:58:27+00:00"
+    "date": "2026-12-14T18:23:55+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Monday: RH, Stellantis, Skydance, Oracle, Chipotle & more",
-    "date": "2026-12-14T17:57:38+00:00"
+    "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
+    "date": "2026-12-14T18:18:13+00:00"
    },
    {
     "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "DeSantis gives clear answer on possible 2030 campaign",
+    "date": "2026-12-14T18:19:33+00:00"
+   },
    {
     "title": "Dan Dakich rightfully crushes Nick Saban for blaming college football's issues on the academic calendar",
     "date": "2026-12-14T18:11:52+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Dems' grudge against Haley Stevens follows her into her own backyard and sparks city council action",
     "date": "2026-12-14T16:52:13+00:00"
-   },
-   {
-    "title": "College wrestler charged with assaulting Turning Point USA leader, leaving her with broken teeth",
-    "date": "2026-12-14T16:46:06+00:00"
    }
   ]
  }
