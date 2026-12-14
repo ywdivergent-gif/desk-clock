@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:21:19.187566+00:00",
+ "updated": "2026-12-14T21:26:20.250716+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,24 +103,28 @@
   ],
   "cnbc": [
    {
-    "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-    "date": "2026-12-14T21:18:33+00:00"
+    "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+    "date": "2026-12-14T21:25:35+00:00"
    },
    {
-    "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-    "date": "2026-12-14T21:18:10+00:00"
+    "title": "Judge dismisses criminal leak case against James Comey",
+    "date": "2026-12-14T21:23:00+00:00"
+   },
+   {
+    "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+    "date": "2026-12-14T21:18:33+00:00"
    },
    {
     "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
     "date": "2026-12-14T21:13:44+00:00"
    },
    {
-    "title": "Judge dismisses criminal leak case against James Comey",
-    "date": "2026-12-14T21:11:35+00:00"
+    "title": "Should you skip your employer's 401(k)? Here's what financial planners say",
+    "date": "2026-12-14T21:13:38+00:00"
    },
    {
-    "title": "Credit Karma Tax review 2026: Plans, pricing, early refunds and more",
-    "date": "2026-12-14T20:51:47+00:00"
+    "title": "CNBC Points Pro: Which Bilt housing rewards option is best for me?",
+    "date": "2026-12-14T21:00:32+00:00"
    },
    {
     "title": "Use the market’s fourth-quarter slide to make these smart tax moves",
@@ -145,13 +149,17 @@
    {
     "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
     "date": "2026-12-14T19:46:06+00:00"
-   },
-   {
-    "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-    "date": "2026-12-14T19:41:38+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Americans warned of sexual assaults, armed robbery at popular Caribbean hot spot",
+    "date": "2026-12-14T21:21:21+00:00"
+   },
+   {
+    "title": "NFL suspends Lions safety Chuck Clark without pay after he threw punches, was ejected and went on wild tirade",
+    "date": "2026-12-14T21:18:29+00:00"
+   },
    {
     "title": "Andy Reid, as he approaches 70, is becoming a problem for the Kansas City Chiefs | BOBBY BURACK",
     "date": "2026-12-14T21:15:42+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Former DHS chief urges feds to ‘follow the money’ as China-linked crime rings may be cashing in on US hemp",
     "date": "2026-12-14T19:55:14+00:00"
-   },
-   {
-    "title": "Craig Carton torches NBA's Trail Blazers for promoting youth transition group",
-    "date": "2026-12-14T19:48:46+00:00"
-   },
-   {
-    "title": "Trump announces 'traditional Christmas' ceasefire in Russia-Ukraine war",
-    "date": "2026-12-14T19:40:03+00:00"
    }
   ]
  }
