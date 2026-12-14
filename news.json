@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T21:16:19.488501+00:00",
+ "updated": "2026-12-14T21:21:19.187566+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שריפה פרצה במגדל רב קומות בירושלים, חשש לעשרות לכודים",
+    "date": "2026-12-14T21:16:42+00:00"
+   },
    {
     "title": "\"בלי שינוי, זה יימשך עשורים\": מאחורי הקלעים של צמצום מנדט ועדת החקירה",
     "date": "2026-12-14T20:16:49+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"הצעד האחרון לפני מו\"מ על החוזה\": ארה\"ב בדרך למכירת 48 מטוסי F-35 לסעודיה",
     "date": "2026-12-14T17:08:58+00:00"
-   },
-   {
-    "title": "נתניהו שוקל: בניגוד לחוק, האופוזיציה תחרים את ועדת החקירה הממלכתית",
-    "date": "2026-12-14T17:02:32+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
-    "date": "2026-12-14T21:13:44+00:00"
+    "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
+    "date": "2026-12-14T21:18:33+00:00"
    },
    {
     "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-    "date": "2026-12-14T21:12:59+00:00"
+    "date": "2026-12-14T21:18:10+00:00"
+   },
+   {
+    "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
+    "date": "2026-12-14T21:13:44+00:00"
    },
    {
     "title": "Judge dismisses criminal leak case against James Comey",
@@ -145,13 +149,13 @@
    {
     "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
     "date": "2026-12-14T19:41:38+00:00"
-   },
-   {
-    "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-    "date": "2026-12-14T19:40:23+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Andy Reid, as he approaches 70, is becoming a problem for the Kansas City Chiefs | BOBBY BURACK",
+    "date": "2026-12-14T21:15:42+00:00"
+   },
    {
     "title": "NASCAR's Natalie Decker put her sense of humor on full display in a checkered flag bikini",
     "date": "2026-12-14T21:11:08+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Trump announces 'traditional Christmas' ceasefire in Russia-Ukraine war",
     "date": "2026-12-14T19:40:03+00:00"
-   },
-   {
-    "title": "Unvaccinated teen dies from rare measles complications, marking state’s first death in decades",
-    "date": "2026-12-14T19:20:31+00:00"
    }
   ]
  }
