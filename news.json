@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T07:35:59.999419+00:00",
+ "updated": "2026-12-14T07:41:00.178346+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+    "date": "2026-12-14T07:36:31+00:00"
+   },
+   {
     "title": "Stock futures rise following a losing week for traders: Live updates",
-    "date": "2026-12-14T06:51:51+00:00"
+    "date": "2026-12-14T07:36:17+00:00"
    },
    {
     "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
@@ -129,10 +133,6 @@
    {
     "title": "‘Ominous’ stock market signal has BTIG warning of more downside",
     "date": "2026-12-14T03:45:47+00:00"
-   },
-   {
-    "title": "Microsoft president warns lack of public trust could hold back AI innovation",
-    "date": "2026-12-14T03:39:23+00:00"
    },
    {
     "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
