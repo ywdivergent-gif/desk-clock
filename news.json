@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:41:20.307929+00:00",
+ "updated": "2026-12-14T20:46:20.220550+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Judge dismisses criminal leak case against James Comey",
+    "date": "2026-12-14T20:45:55+00:00"
+   },
+   {
     "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
     "date": "2026-12-14T20:13:44+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Boeing to cut more than 800 workers in Washington state",
     "date": "2026-12-14T19:25:52+00:00"
-   },
-   {
-    "title": "Goldman on how to play defense in this tough market  — without paying up for it",
-    "date": "2026-12-14T19:03:40+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Sophie Cunningham tunes out the haters in her poolside bikini, Army-Navy was perfect & Jordon scrubs Bill",
+    "date": "2026-12-14T20:39:18+00:00"
+   },
    {
     "title": "Could new tech put an end to used car scams?",
     "date": "2026-12-14T20:30:50+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Oklahoma police department folds after officer faces charges for tasing woman, 70, unconscious",
     "date": "2026-12-14T19:13:09+00:00"
-   },
-   {
-    "title": "Reporter’s Notebook: Congress faces year-end scramble after averting government shutdown",
-    "date": "2026-12-14T18:59:04+00:00"
    }
   ]
  }
