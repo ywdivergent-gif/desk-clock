@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:11:20.264369+00:00",
+ "updated": "2026-12-14T20:16:21.401169+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
-    "date": "2026-12-14T20:10:04+00:00"
+    "date": "2026-12-14T20:13:44+00:00"
+   },
+   {
+    "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+    "date": "2026-12-14T20:12:47+00:00"
    },
    {
     "title": "Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern",
@@ -113,10 +117,6 @@
    {
     "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
     "date": "2026-12-14T19:47:54+00:00"
-   },
-   {
-    "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-    "date": "2026-12-14T19:46:20+00:00"
    },
    {
     "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
