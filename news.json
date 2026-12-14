@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T16:01:08.697452+00:00",
+ "updated": "2026-12-14T16:06:08.780317+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הנתון הקשה: פחות דוחות בשנה שבה מספר ההרוגים בדרכים זינק לשיא של שני עשורים",
+    "date": "2026-12-14T15:57:12+00:00"
+   },
    {
     "title": "שרת האוצר התפטרה מהכנסת: ולדימיר בליאק ישוב למשכן",
     "date": "2026-12-14T15:09:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מה השיג ביטול החלטת האו\"ם \"הציונות היא גזענות\"",
     "date": "2026-12-14T11:59:08+00:00"
-   },
-   {
-    "title": "הרוג בכל 34 דקות: המדינה שהפכה לזירת הסכסוך הקטלנית בעולם אחרי אוקראינה",
-    "date": "2026-12-14T11:47:52+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
+    "date": "2026-12-14T16:02:55+00:00"
+   },
+   {
     "title": "Nasdaq climbs nearly 1% as tech stocks rebound from last week’s rout, led by Anthropic: Live updates",
     "date": "2026-12-14T15:55:30+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
     "date": "2026-12-14T14:35:08+00:00"
-   },
-   {
-    "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
-    "date": "2026-12-14T14:32:45+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Ilhan Omar raid docs remain sealed as DOJ scores major win against 15 media outlets",
+    "date": "2026-12-14T15:59:37+00:00"
+   },
    {
     "title": "NYC teen enters plea on murder charge for deadly subway beating of Chinese chef Jacky Liang",
     "date": "2026-12-14T15:51:05+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack",
     "date": "2026-12-14T14:04:03+00:00"
-   },
-   {
-    "title": "EXCLUSIVE: California doctor who fled to Spain with secret passport extradited to US, DOJ says",
-    "date": "2026-12-14T14:00:54+00:00"
    }
   ]
  }
