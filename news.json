@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:46:19.502751+00:00",
+ "updated": "2026-12-14T23:51:18.942884+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-    "date": "2026-12-14T23:29:10+00:00"
+    "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+    "date": "2026-12-14T23:51:05+00:00"
    },
    {
-    "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-    "date": "2026-12-14T23:28:34+00:00"
+    "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+    "date": "2026-12-14T23:41:35+00:00"
+   },
+   {
+    "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+    "date": "2026-12-14T23:29:10+00:00"
    },
    {
     "title": "Judge dismisses criminal leak case against James Comey",
@@ -145,10 +149,6 @@
    {
     "title": "Use the market’s fourth-quarter slide to make these smart tax moves",
     "date": "2026-12-14T20:36:11+00:00"
-   },
-   {
-    "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
-    "date": "2026-12-14T20:12:53+00:00"
    }
   ],
   "fox": [
