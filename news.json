@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:46:08.710136+00:00",
+ "updated": "2026-12-14T14:51:08.737383+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks rise following a losing week for traders: Live updates",
+    "date": "2026-12-14T14:50:52+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
     "date": "2026-12-14T14:44:39+00:00"
    },
    {
     "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
     "date": "2026-12-14T14:40:55+00:00"
-   },
-   {
-    "title": "Stocks rise following a losing week for traders: Live updates",
-    "date": "2026-12-14T14:35:15+00:00"
    },
    {
     "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "NASCAR's decline should be a cautionary tale for college football & there's a new race WAG in the Cup garage!",
+    "date": "2026-12-14T14:43:15+00:00"
+   },
    {
     "title": "When the grid goes down: How solar generators help households produce their own power",
     "date": "2026-12-14T14:37:00+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "LIVE CHAT: G20 summit in Florida as Trump hosts world leaders",
     "date": "2026-12-14T13:28:07+00:00"
-   },
-   {
-    "title": "Bears' Caleb Williams expresses some disappointment in highlight-reel touchdown vs Dolphins",
-    "date": "2026-12-14T13:10:44+00:00"
    }
   ]
  }
