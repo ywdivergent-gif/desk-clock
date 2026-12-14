@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:45:59.968637+00:00",
+ "updated": "2026-12-14T10:51:00.013436+00:00",
  "feeds": {
   "ynet": [
    {
@@ -115,10 +115,6 @@
     "date": "2026-12-14T10:25:06+00:00"
    },
    {
-    "title": "U.S. Treasury yields edge higher as investors weigh further rates hikes",
-    "date": "2026-12-14T10:18:26+00:00"
-   },
-   {
     "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
     "date": "2026-12-14T10:08:57+00:00"
    },
@@ -149,6 +145,10 @@
    {
     "title": "‘Ominous’ stock market signal has BTIG warning of more downside",
     "date": "2026-12-14T03:45:47+00:00"
+   },
+   {
+    "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+    "date": "2026-12-14T03:13:05+00:00"
    }
   ],
   "fox": [
