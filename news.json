@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:06:19.203396+00:00",
+ "updated": "2026-12-14T21:11:19.318563+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+    "date": "2026-12-14T21:09:35+00:00"
+   },
+   {
     "title": "Judge dismisses criminal leak case against James Comey",
-    "date": "2026-12-14T21:01:34+00:00"
+    "date": "2026-12-14T21:07:37+00:00"
    },
    {
     "title": "Credit Karma Tax review 2026: Plans, pricing, early refunds and more",
@@ -145,13 +149,13 @@
    {
     "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
     "date": "2026-12-14T19:40:23+00:00"
-   },
-   {
-    "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
-    "date": "2026-12-14T19:34:37+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Trump-nominated judge dismisses DOJ's third attempt to prosecute James Comey",
+    "date": "2026-12-14T21:01:28+00:00"
+   },
    {
     "title": "Sophie Cunningham tunes out the haters in her poolside bikini, Army-Navy was perfect & Jordon scrubs Bill",
     "date": "2026-12-14T20:39:18+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Tennessee fan helps turn Iowa–Vols social media war into $21,000 for kids hospital ahead of CFP showdown",
     "date": "2026-12-14T19:18:19+00:00"
-   },
-   {
-    "title": "Oklahoma police department folds after officer faces charges for tasing woman, 70, unconscious",
-    "date": "2026-12-14T19:13:09+00:00"
    }
   ]
  }
