@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:26:20.266654+00:00",
+ "updated": "2026-12-14T20:31:21.035036+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
+    "date": "2026-12-14T20:25:31+00:00"
+   },
+   {
     "title": "DOJ moves to deport Iraqi refugee in Kentucky accused of leading al Qaeda attacks on US troops",
     "date": "2026-12-14T20:19:27+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Louvre is moving 'Mona Lisa' to secure area following devastating $102M jewel heist",
     "date": "2026-12-14T18:44:43+00:00"
-   },
-   {
-    "title": "African refugees in Burlington, Vermont face possible deportation over charges involving girls as young as 12",
-    "date": "2026-12-14T18:37:04+00:00"
    }
   ]
  }
