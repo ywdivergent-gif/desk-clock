@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:51:08.634852+00:00",
+ "updated": "2026-12-14T13:56:08.785477+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures rise following a losing week for traders: Live updates",
+    "date": "2026-12-14T13:51:31+00:00"
+   },
+   {
+    "title": "Here are Monday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Meta, Amazon, Apple, Abbott Labs & more",
+    "date": "2026-12-14T13:51:22+00:00"
+   },
+   {
     "title": "Apple has more room to run as resilient iPhone demand overcomes sluggish smartphone market",
     "date": "2026-12-14T13:49:49+00:00"
    },
@@ -119,16 +127,8 @@
     "date": "2026-12-14T13:36:32+00:00"
    },
    {
-    "title": "Here are Monday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Meta, Amazon, Apple, Abbott Labs & more",
-    "date": "2026-12-14T13:28:05+00:00"
-   },
-   {
     "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
     "date": "2026-12-14T13:14:07+00:00"
-   },
-   {
-    "title": "Stock futures rise following a losing week for traders: Live updates",
-    "date": "2026-12-14T13:11:26+00:00"
    },
    {
     "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
