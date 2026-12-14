@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T22:11:19.059894+00:00",
+ "updated": "2026-12-14T22:16:19.324767+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ואם יש צדק",
+    "date": "2026-12-14T22:12:00+00:00"
+   },
    {
     "title": "ועדת האמון והפיוס",
     "date": "2026-12-14T22:10:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שוטר ריסס בת 70 בגז פלפל וחשמל אותה בטייזר - וכל שוטרי העיירה התפטרו | תיעוד",
     "date": "2026-12-14T19:54:36+00:00"
-   },
-   {
-    "title": "מול מנהיגי העולם, פוטין טען על מסך: \"זו לא פלישה\" | הפסגה במועדון הגולף של טראמפ",
-    "date": "2026-12-14T19:43:38+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "The View co-hosts respond to Charles Barkley calling them 'bitter women'",
+    "date": "2026-12-14T22:10:37+00:00"
+   },
+   {
     "title": "Caitlin Clark and Angel Reese will open their 2027 WNBA seasons against each other in Atlanta",
     "date": "2026-12-14T22:01:13+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NASCAR's Natalie Decker put her sense of humor on full display in a checkered flag bikini",
     "date": "2026-12-14T21:11:08+00:00"
-   },
-   {
-    "title": "Trump-nominated judge dismisses DOJ's third attempt to prosecute James Comey",
-    "date": "2026-12-14T21:01:28+00:00"
    }
   ]
  }
