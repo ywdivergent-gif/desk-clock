@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:11:08.725961+00:00",
+ "updated": "2026-12-14T13:16:08.999326+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
+    "date": "2026-12-14T13:13:39+00:00"
+   },
+   {
+    "title": "Stock futures rise following a losing week for traders: Live updates",
+    "date": "2026-12-14T13:11:26+00:00"
+   },
+   {
     "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
     "date": "2026-12-14T13:10:49+00:00"
    },
@@ -117,14 +125,6 @@
    {
     "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
     "date": "2026-12-14T13:01:33+00:00"
-   },
-   {
-    "title": "Stock futures rise following a losing week for traders: Live updates",
-    "date": "2026-12-14T12:40:38+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves premarket: Anthropic, Costco, Principal Financial & more",
-    "date": "2026-12-14T12:38:55+00:00"
    },
    {
     "title": "Bristol Myers, J&J drug fails to prevent repeat strokes in late-stage trial",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Bears' Caleb Williams expresses some disappointment in highlight-reel touchdown vs Dolphins",
+    "date": "2026-12-14T13:10:44+00:00"
+   },
+   {
+    "title": "Hikers spot ancient bones in state park, uncovering 3,500-year-old 'bison jump' site",
+    "date": "2026-12-14T13:00:44+00:00"
+   },
    {
     "title": "Taye Diggs says church ‘rules and regulations’ pushed him away before he reconnected with faith",
     "date": "2026-12-14T13:00:43+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Female athletes' attorneys rip Seattle judge who blocked girls' sports measure in new emergency request",
     "date": "2026-12-14T11:47:36+00:00"
-   },
-   {
-    "title": "NFL Week 14 Sunday takeaways: It’s time for the Eagles to fire Nick Sirianni, and the Jets are still the Jets",
-    "date": "2026-12-14T11:38:28+00:00"
-   },
-   {
-    "title": "It's starting to look like President Donald Trump can identify NFL quarterback talent that others miss",
-    "date": "2026-12-14T11:24:59+00:00"
    }
   ]
  }
