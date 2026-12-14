@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:21:08.482567+00:00",
+ "updated": "2026-12-14T13:26:09.038586+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
+    "date": "2026-12-14T13:14:07+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
     "date": "2026-12-14T13:13:39+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
     "date": "2026-12-14T10:08:57+00:00"
-   },
-   {
-    "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-    "date": "2026-12-14T08:57:27+00:00"
    }
   ],
   "fox": [
