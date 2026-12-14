@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:35:49.194051+00:00",
+ "updated": "2026-12-14T03:40:49.946769+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Microsoft president warns lack of public trust could hold back AI innovation",
+    "date": "2026-12-14T03:39:23+00:00"
+   },
+   {
     "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
     "date": "2026-12-14T03:17:35+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Voters more concerned about corruption in Trump admin. than anywhere else, CNBC survey shows",
     "date": "2026-12-13T17:39:45+00:00"
-   },
-   {
-    "title": "Warsh killed the Fed put. Here's how that changes our approach to stocks",
-    "date": "2026-12-13T17:35:20+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Georgia mayor escorted from meeting after refusing to give up gavel as council adopts ouster charges",
+    "date": "2026-12-14T03:28:15+00:00"
+   },
    {
     "title": "Rams' Kyren Williams explains will always preach wearing Q-Collar to teammates: 'You have to protect yourself'",
     "date": "2026-12-14T03:23:21+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "James Talarico claims ICE would lock up Baby Jesus in Texas if the Holy Family came to America today",
     "date": "2026-12-14T00:58:26+00:00"
-   },
-   {
-    "title": "Mikie Sherrill warns she'll be 'furious' if 2028 Democratic presidential lineup is 'all straight White men'",
-    "date": "2026-12-14T00:37:18+00:00"
    }
   ]
  }
