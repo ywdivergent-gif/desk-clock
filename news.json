@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T06:40:50.235910+00:00",
+ "updated": "2026-12-14T06:45:49.844927+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שני ח\"כים נוספו בלילה: אלו 10 סגני השרים שתתבקש לאשר הממשלה | זו העלות",
+    "date": "2026-12-14T06:37:35+00:00"
+   },
    {
     "title": "מי ישלח את זר הפרחים של איזנקוט?",
     "date": "2026-12-14T06:01:53+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מסבב נוסף מול איראן עד רעידת אדמה: השינויים בפיקוד העורף שיצילו חיים",
     "date": "2026-12-14T04:46:45+00:00"
-   },
-   {
-    "title": "רצח כפול בכפר קרע: שני גברים נורו למוות",
-    "date": "2026-12-14T04:29:50+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
+    "date": "2026-12-14T06:45:07+00:00"
+   },
+   {
+    "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+    "date": "2026-12-14T06:41:02+00:00"
+   },
+   {
     "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
     "date": "2026-12-14T06:28:19+00:00"
    },
    {
     "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
     "date": "2026-12-14T06:27:40+00:00"
-   },
-   {
-    "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-    "date": "2026-12-14T06:25:38+00:00"
    },
    {
     "title": "Stock futures rise following a losing week for traders: Live updates",
@@ -129,10 +133,6 @@
    {
     "title": "Microsoft president warns lack of public trust could hold back AI innovation",
     "date": "2026-12-14T03:39:23+00:00"
-   },
-   {
-    "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
-    "date": "2026-12-14T03:17:35+00:00"
    },
    {
     "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
