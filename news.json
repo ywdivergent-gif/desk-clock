@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T03:10:49.098346+00:00",
+ "updated": "2026-12-14T03:15:49.244081+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Stock futures rise following a losing week for traders: Live updates",
-    "date": "2026-12-14T02:38:00+00:00"
+    "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
+    "date": "2026-12-14T03:13:05+00:00"
    },
    {
-    "title": "Serbia tightens security as death toll from blasts rises to 14",
-    "date": "2026-12-13T23:17:56+00:00"
+    "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
+    "date": "2026-12-14T03:10:30+00:00"
+   },
+   {
+    "title": "Stock futures rise following a losing week for traders: Live updates",
+    "date": "2026-12-14T02:38:00+00:00"
    },
    {
     "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
@@ -143,15 +147,15 @@
     "date": "2026-12-13T17:35:20+00:00"
    },
    {
-    "title": "The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse",
-    "date": "2026-12-13T16:05:01+00:00"
-   },
-   {
     "title": "Anthropic CEO Amodei says AI technology is 'unpredictable' and industry leaders need to be deeply concerned",
     "date": "2026-12-13T15:46:31+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
+    "date": "2026-12-14T03:09:24+00:00"
+   },
    {
     "title": "Tim Walz to join Harvard’s Institute of Politics as spring resident fellow alongside wife",
     "date": "2026-12-14T02:57:32+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Texas teen and sister found shot and buried under concrete in Mexico after vanishing on ATV ride: officials",
     "date": "2026-12-13T23:17:31+00:00"
-   },
-   {
-    "title": "The Bucs and Ravens just played the most entertaining NFL game that almost no one watched",
-    "date": "2026-12-13T22:59:18+00:00"
    }
   ]
  }
