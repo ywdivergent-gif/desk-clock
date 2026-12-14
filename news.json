@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-14T13:01:00.244947+00:00",
+ "updated": "2026-12-14T13:06:00.127659+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "עשרות מיליוני צפיות, רבבות לייקים, יותר מ-100 מדינות: הנאום הוויראלי של לפיד",
+    "title": "מיליוני צפיות, רבבות לייקים, יותר מ-100 מדינות: הנאום הוויראלי של לפיד",
     "date": "2026-12-14T12:59:22+00:00"
    },
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+    "date": "2026-12-14T13:01:33+00:00"
+   },
+   {
     "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
-    "date": "2026-12-14T12:52:23+00:00"
+    "date": "2026-12-14T13:01:17+00:00"
    },
    {
     "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
@@ -145,13 +149,13 @@
    {
     "title": "Microsoft president warns lack of public trust could hold back AI innovation",
     "date": "2026-12-14T07:36:31+00:00"
-   },
-   {
-    "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
-    "date": "2026-12-14T06:49:05+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Taye Diggs says church ‘rules and regulations’ pushed him away before he reconnected with faith",
+    "date": "2026-12-14T13:00:43+00:00"
+   },
    {
     "title": "Bills' Josh Allen fakes the Lambeau Leap, taunts Packers fans after scoring clutch touchdown",
     "date": "2026-12-14T12:36:55+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "It's starting to look like President Donald Trump can identify NFL quarterback talent that others miss",
     "date": "2026-12-14T11:24:59+00:00"
-   },
-   {
-    "title": "California law gives 80-year-old convicted teen killer chance at parole in just 7 years",
-    "date": "2026-12-14T11:00:44+00:00"
    }
   ]
  }
