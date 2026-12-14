@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T21:36:19.104242+00:00",
+ "updated": "2026-12-14T21:41:19.571100+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "צה\"ל תקף בעומק לבנון | אלה המטרות",
+    "date": "2026-12-14T21:35:02+00:00"
+   },
    {
     "title": "שריפה פרצה במגדל רב קומות בירושלים, חשש לעשרות לכודים",
     "date": "2026-12-14T21:16:42+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הרב לנדו מגן על ההצטרפות לממשלה: \"השיקולים שלי היו מצוינים ומבוססים\"",
     "date": "2026-12-14T18:04:24+00:00"
-   },
-   {
-    "title": "ארה\"ב בדרך למכירת 48 מטוסי F-35 לסעודיה, טראמפ: \"הגענו להסכם עם טורקיה\"",
-    "date": "2026-12-14T17:08:58+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+    "date": "2026-12-14T21:36:24+00:00"
+   },
+   {
     "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
     "date": "2026-12-14T21:28:44+00:00"
    },
    {
     "title": "Judge dismisses criminal leak case against James Comey",
     "date": "2026-12-14T21:27:42+00:00"
-   },
-   {
-    "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-    "date": "2026-12-14T21:27:25+00:00"
    },
    {
     "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "How good, or bad, was the preseason college football Associated Press Top 25 poll this year?",
+    "date": "2026-12-14T21:34:18+00:00"
+   },
    {
     "title": "Reparations ‘must shape’ a city’s budget, NYC Commission on Racial Equity tells UN",
     "date": "2026-12-14T21:30:22+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "DOJ moves to deport Iraqi refugee in Kentucky accused of leading al Qaeda attacks on US troops",
     "date": "2026-12-14T20:19:27+00:00"
-   },
-   {
-    "title": "With Stephanie White out, Caitlin Clark’s next coach could be the most important hire in WNBA history",
-    "date": "2026-12-14T20:00:14+00:00"
    }
   ]
  }
