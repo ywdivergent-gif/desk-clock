@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:31:20.488746+00:00",
+ "updated": "2026-12-14T19:36:20.464852+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,15 @@
   "cnbc": [
    {
     "title": "Principal Financial says customers can log in and view their accounts after outage",
-    "date": "2026-12-14T19:30:46+00:00"
+    "date": "2026-12-14T19:35:41+00:00"
+   },
+   {
+    "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
+    "date": "2026-12-14T19:35:19+00:00"
+   },
+   {
+    "title": "Apple stock is not cheap. Why it's still worth it in a market looking for value",
+    "date": "2026-12-14T19:32:04+00:00"
    },
    {
     "title": "Stocks making the biggest moves Monday: RH, Stellantis, Skydance, Oracle, Chipotle & more",
@@ -127,10 +135,6 @@
     "date": "2026-12-14T18:46:10+00:00"
    },
    {
-    "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
-    "date": "2026-12-14T18:18:13+00:00"
-   },
-   {
     "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
     "date": "2026-12-14T17:51:44+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
     "date": "2026-12-14T17:00:01+00:00"
-   },
-   {
-    "title": "Two exchanges on Josh Brown’s list are mounting comebacks. Where they are going as volatility picks up",
-    "date": "2026-12-14T16:40:09+00:00"
    }
   ],
   "fox": [
