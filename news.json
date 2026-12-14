@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:56:20.518266+00:00",
+ "updated": "2026-12-14T21:01:21.165592+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Judge dismisses criminal leak case against James Comey",
+    "date": "2026-12-14T20:57:44+00:00"
+   },
+   {
     "title": "Credit Karma Tax review 2026: Plans, pricing, early refunds and more",
     "date": "2026-12-14T20:51:47+00:00"
    },
    {
-    "title": "Judge dismisses criminal leak case against James Comey",
-    "date": "2026-12-14T20:50:54+00:00"
+    "title": "Use the market’s fourth-quarter slide to make these smart tax moves",
+    "date": "2026-12-14T20:36:11+00:00"
    },
    {
     "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
@@ -145,10 +149,6 @@
    {
     "title": "Options traders see big moves for Oracle's earnings. Here are the trades",
     "date": "2026-12-14T19:34:37+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Monday: RH, Stellantis, Skydance, Oracle, Chipotle & more",
-    "date": "2026-12-14T19:27:13+00:00"
    }
   ],
   "fox": [
