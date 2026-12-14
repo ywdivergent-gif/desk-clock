@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:45:59.627547+00:00",
+ "updated": "2026-12-14T12:51:00.002148+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+    "date": "2026-12-14T12:46:19+00:00"
+   },
+   {
     "title": "Stock futures rise following a losing week for traders: Live updates",
     "date": "2026-12-14T12:40:38+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Nvidia should do the chip sector a favor and cut its guidance, analyst says as peers slash earnings estimates",
     "date": "2026-12-14T06:49:05+00:00"
-   },
-   {
-    "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-    "date": "2026-12-14T06:41:02+00:00"
    }
   ],
   "fox": [
