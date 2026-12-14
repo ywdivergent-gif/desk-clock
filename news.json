@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T06:00:50.119321+00:00",
+ "updated": "2026-12-14T06:05:49.781786+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מי ישלח את זר הפרחים של איזנקוט?",
+    "date": "2026-12-14T06:01:53+00:00"
+   },
    {
     "title": "זה שיכול  למנוע את הקריסה",
     "date": "2026-12-14T05:28:06+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "רצח כפול בכפר קרע: שני גברים נורו למוות",
     "date": "2026-12-14T04:29:50+00:00"
-   },
-   {
-    "title": "טראמפ: \"תחת ממשלת איזנקוט הסיכויים שסעודיה תצטרף להסכמי אברהם טובים יותר\"",
-    "date": "2026-12-14T04:24:54+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Runaway kangaroo leads Texas deputies on late-night chase hopping through suburban neighborhood",
+    "date": "2026-12-14T06:01:20+00:00"
+   },
+   {
     "title": "Josh Allen leads Bills past Packers in fourth-quarter thriller after erasing a 17-point hole at Lambeau",
     "date": "2026-12-14T05:06:26+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Jaxon Smith-Njigba puts NFL single-season receiving record in view after monster day against Giants",
     "date": "2026-12-14T01:32:56+00:00"
-   },
-   {
-    "title": "Sophie Cunningham shows off her football kicking skills and fans want her in Pat McAfee's Kicking Contest",
-    "date": "2026-12-14T01:20:38+00:00"
    }
   ]
  }
