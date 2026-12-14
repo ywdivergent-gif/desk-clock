@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T12:15:59.867521+00:00",
+ "updated": "2026-12-14T12:21:00.005865+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Bristol Myers, J&J drug fails to prevent repeat strokes in late-stage trial",
+    "date": "2026-12-14T12:19:28+00:00"
+   },
+   {
     "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
     "date": "2026-12-14T12:13:32+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
     "date": "2026-12-14T06:27:40+00:00"
-   },
-   {
-    "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
-    "date": "2026-12-14T04:25:20+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Trump weighs in as world leader vows to confront Putin at G20 summit and more top headlines",
+    "date": "2026-12-14T12:16:29+00:00"
+   },
+   {
+    "title": "Ivanka Trump ‘not considering’ UN ambassador role, despite POTUS floating her as possibility",
+    "date": "2026-12-14T12:15:31+00:00"
+   },
    {
     "title": "EXCLUSIVE: Trump delivers 19 straight months of zero border releases as encounters hit historic low",
     "date": "2026-12-14T12:02:52+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Traveler urges ban on smelly plane food after he's 'infuriated' by boiled eggs incident",
     "date": "2026-12-14T11:00:14+00:00"
-   },
-   {
-    "title": "Trump brings world leaders onto his home turf with trade fights and old feuds far from settled",
-    "date": "2026-12-14T11:00:03+00:00"
-   },
-   {
-    "title": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
-    "date": "2026-12-14T10:15:09+00:00"
    }
   ]
  }
