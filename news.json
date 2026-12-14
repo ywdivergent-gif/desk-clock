@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:11:19.318563+00:00",
+ "updated": "2026-12-14T21:16:19.488501+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
+    "date": "2026-12-14T21:13:44+00:00"
+   },
+   {
     "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-    "date": "2026-12-14T21:09:35+00:00"
+    "date": "2026-12-14T21:12:59+00:00"
    },
    {
     "title": "Judge dismisses criminal leak case against James Comey",
-    "date": "2026-12-14T21:07:37+00:00"
+    "date": "2026-12-14T21:11:35+00:00"
    },
    {
     "title": "Credit Karma Tax review 2026: Plans, pricing, early refunds and more",
@@ -117,10 +121,6 @@
    {
     "title": "Use the market’s fourth-quarter slide to make these smart tax moves",
     "date": "2026-12-14T20:36:11+00:00"
-   },
-   {
-    "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
-    "date": "2026-12-14T20:13:44+00:00"
    },
    {
     "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "NASCAR's Natalie Decker put her sense of humor on full display in a checkered flag bikini",
+    "date": "2026-12-14T21:11:08+00:00"
+   },
    {
     "title": "Trump-nominated judge dismisses DOJ's third attempt to prosecute James Comey",
     "date": "2026-12-14T21:01:28+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Unvaccinated teen dies from rare measles complications, marking state’s first death in decades",
     "date": "2026-12-14T19:20:31+00:00"
-   },
-   {
-    "title": "Tennessee fan helps turn Iowa–Vols social media war into $21,000 for kids hospital ahead of CFP showdown",
-    "date": "2026-12-14T19:18:19+00:00"
    }
   ]
  }
