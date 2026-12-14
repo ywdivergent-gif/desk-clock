@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T03:00:49.304167+00:00",
+ "updated": "2026-12-14T03:05:49.521263+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "חיזבאללה מרגיש מאוים - ומנסה להציב קווים אדומים לממשלת לבנון",
+    "date": "2026-12-14T03:00:00+00:00"
+   },
    {
     "title": "\"נלחמנו 3 שנים מסויטות על ועדת חקירה. מתחילים לנשום קצת, זה הרגע שחיכינו לו\"",
     "date": "2026-12-14T02:58:59+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"150 מפרי סדר יידו אבנים לעבר הכוחות\": 9 נעצרו בפינוי 3 מאחזים לא חוקיים ביו\"ש",
     "date": "2026-12-13T19:59:19+00:00"
-   },
-   {
-    "title": "אלו 8 סגני השרים שתתבקש לאשר הממשלה | זו העלות",
-    "date": "2026-12-13T19:43:13+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Tim Walz to join Harvard’s Institute of Politics as spring resident fellow alongside wife",
+    "date": "2026-12-14T02:57:32+00:00"
+   },
+   {
+    "title": "Trump urges 'respectful' G20 summit as UK prime minister vows to confront Putin on Zoom",
+    "date": "2026-12-14T02:56:14+00:00"
+   },
+   {
     "title": "Lori Loughlin says a 'good doctor' helps maintain her youthful appearance: 'Just want to be transparent'",
     "date": "2026-12-14T02:49:10+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "The Bucs and Ravens just played the most entertaining NFL game that almost no one watched",
     "date": "2026-12-13T22:59:18+00:00"
-   },
-   {
-    "title": "Democrats pick Philadelphia for 2028 convention, putting battleground Pennsylvania in the spotlight",
-    "date": "2026-12-13T22:51:25+00:00"
-   },
-   {
-    "title": "Man, 19, killed in mall shooting that triggered Indiana University emergency alert",
-    "date": "2026-12-13T22:43:47+00:00"
    }
   ]
  }
