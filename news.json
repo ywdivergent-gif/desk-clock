@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T12:10:59.700217+00:00",
+ "updated": "2026-12-14T12:15:59.867521+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"לא להתעסק עם משפחת תראבין\": תרגיל העוקץ שהפיל את האחים ממתקן השטיפה",
+    "date": "2026-12-14T12:11:48+00:00"
+   },
    {
     "title": "מה השיג ביטול החלטת האו\"ם \"הציונות היא גזענות\"",
     "date": "2026-12-14T11:59:08+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "צה\"ל יבחן את תחקירי הקרבות מאז 8 באוקטובר: \"ניישיר מבט גם לכישלונות\"",
     "date": "2026-12-14T10:23:15+00:00"
-   },
-   {
-    "title": "\"אפשר להתחיל לנשום\": בעוטף מברכים על הקמת ועדת החקירה - באופוזיציה תוקפים | התגובות",
-    "date": "2026-12-14T09:56:58+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "BP agrees to $3.6 billion deal to exit North Sea production after more than 60 years",
+    "date": "2026-12-14T12:13:32+00:00"
+   },
+   {
     "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
     "date": "2026-12-14T11:57:02+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
     "date": "2026-12-14T10:45:51+00:00"
-   },
-   {
-    "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
-    "date": "2026-12-14T10:33:04+00:00"
    },
    {
     "title": "Last-minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
