@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T05:10:50.076389+00:00",
+ "updated": "2026-12-14T05:15:49.780764+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ללכת בדרך שרון ובגין",
+    "date": "2026-12-14T05:13:43+00:00"
+   },
    {
     "title": "קיימת שגיא בהרב הוועדה לבדיקת טבח באוקטובר",
     "date": "2026-12-14T05:03:12+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "חוד החנית של חיל האוויר - מלבנון עד איראן: עשור להגעת מטוסי ה-\"F-35I אדיר\"",
     "date": "2026-12-14T03:12:22+00:00"
-   },
-   {
-    "title": "חיזבאללה מרגיש מאוים - ומנסה להציב קווים אדומים לממשלת לבנון",
-    "date": "2026-12-14T03:00:00+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Josh Allen leads Bills past Packers in fourth-quarter thriller after erasing a 17-point hole at Lambeau",
+    "date": "2026-12-14T05:06:26+00:00"
+   },
+   {
     "title": "Robert Pattinson says fiancée Suki Waterhouse told him 'be a man' before landing James Bond role",
     "date": "2026-12-14T04:41:16+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Sophie Cunningham shows off her football kicking skills and fans want her in Pat McAfee's Kicking Contest",
     "date": "2026-12-14T01:20:38+00:00"
-   },
-   {
-    "title": "Police blast Netanyahu ally's face with water cannon as ousted PM urges Israelis to 'rise up'",
-    "date": "2026-12-14T01:18:27+00:00"
    }
   ]
  }
