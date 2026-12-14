@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T22:51:19.419591+00:00",
+ "updated": "2026-12-14T22:56:19.229784+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שריפה פרצה במגדל רב קומות בירושלים, בת 70 במצב קשה; חשש לעשרות לכודים",
+    "date": "2026-12-14T22:51:10+00:00"
+   },
    {
     "title": "ואם יש צדק",
     "date": "2026-12-14T22:12:00+00:00"
@@ -29,10 +33,6 @@
    {
     "title": "צה\"ל תקף בעומק לבנון: \"התקבלו דיווחים מתושבים, שתרמו לביצוע\" | אלה המטרות",
     "date": "2026-12-14T21:35:02+00:00"
-   },
-   {
-    "title": "שריפה פרצה במגדל רב קומות בירושלים, חשש לעשרות לכודים | תיעוד",
-    "date": "2026-12-14T21:16:42+00:00"
    },
    {
     "title": "\"בלי שינוי, זה יימשך עשורים\": מאחורי הקלעים של צמצום מנדט ועדת החקירה",
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Judge dismisses criminal leak case against James Comey",
-    "date": "2026-12-14T22:42:01+00:00"
+    "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+    "date": "2026-12-14T22:51:24+00:00"
    },
    {
-    "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-    "date": "2026-12-14T22:31:57+00:00"
+    "title": "Judge dismisses criminal leak case against James Comey",
+    "date": "2026-12-14T22:42:01+00:00"
    },
    {
     "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
