@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T08:50:59.666784+00:00",
+ "updated": "2026-12-14T08:56:00.023398+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גבר מבת ים נעצר, החשד: חשף את איבר מינו בפני נערות בצפון ת\"א",
+    "date": "2026-12-14T08:53:50+00:00"
+   },
    {
     "title": "שלוש חברות כנסת ויתרו - והממשלה תאשר מינוי של 7 סגני שרים | זו העלות",
     "date": "2026-12-14T08:35:21+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "קיימת שגיאה בהרכב הוועדה לבדיקת טבח 7 באוקטובר",
     "date": "2026-12-14T05:03:12+00:00"
-   },
-   {
-    "title": "איפה החקירה על ההתערבות בבחירות?",
-    "date": "2026-12-14T05:01:31+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
+    "date": "2026-12-14T08:51:26+00:00"
+   },
+   {
     "title": "UK says it's ‘almost certain’ Russia was behind energy cyberattack",
     "date": "2026-12-14T08:22:43+00:00"
    },
@@ -144,10 +148,6 @@
    },
    {
     "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
-    "date": "2026-12-13T23:00:01+00:00"
-   },
-   {
-    "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
     "date": "2026-12-13T23:00:01+00:00"
    }
   ],
