@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:26:20.250716+00:00",
+ "updated": "2026-12-14T21:31:19.116589+00:00",
  "feeds": {
   "ynet": [
    {
@@ -47,7 +47,7 @@
     "date": "2026-12-14T18:04:24+00:00"
    },
    {
-    "title": "\"הצעד האחרון לפני מו\"מ על החוזה\": ארה\"ב בדרך למכירת 48 מטוסי F-35 לסעודיה",
+    "title": "ארה\"ב בדרך למכירת 48 מטוסי F-35 לסעודיה, טראמפ: \"הגענו להסכם עם טורקיה\"",
     "date": "2026-12-14T17:08:58+00:00"
    }
   ],
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
-    "date": "2026-12-14T21:25:35+00:00"
+    "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
+    "date": "2026-12-14T21:28:44+00:00"
    },
    {
     "title": "Judge dismisses criminal leak case against James Comey",
-    "date": "2026-12-14T21:23:00+00:00"
+    "date": "2026-12-14T21:27:42+00:00"
+   },
+   {
+    "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
+    "date": "2026-12-14T21:27:25+00:00"
    },
    {
     "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
@@ -145,10 +149,6 @@
    {
     "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
     "date": "2026-12-14T19:47:54+00:00"
-   },
-   {
-    "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-    "date": "2026-12-14T19:46:06+00:00"
    }
   ],
   "fox": [
