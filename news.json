@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:06:08.780317+00:00",
+ "updated": "2026-12-14T16:11:08.890984+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-    "date": "2026-12-14T16:02:55+00:00"
+    "title": "Nasdaq climbs nearly 1% as tech stocks rebound from last week’s rout, led by Anthropic: Live updates",
+    "date": "2026-12-14T16:09:53+00:00"
    },
    {
-    "title": "Nasdaq climbs nearly 1% as tech stocks rebound from last week’s rout, led by Anthropic: Live updates",
-    "date": "2026-12-14T15:55:30+00:00"
+    "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
+    "date": "2026-12-14T16:09:06+00:00"
    },
    {
     "title": "Surging demand for office space gives new life to the Chrysler Building",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Florida turns into a fortress as Trump welcomes world leaders amid heightened security",
+    "date": "2026-12-14T16:01:38+00:00"
+   },
+   {
     "title": "Ilhan Omar raid docs remain sealed as DOJ scores major win against 15 media outlets",
     "date": "2026-12-14T15:59:37+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Former ESPN star Kiana Tom weighs comeback 25 years after network gutlessly pulled the plug on 'Flex Appeal'",
     "date": "2026-12-14T14:04:20+00:00"
-   },
-   {
-    "title": "Eisenkot's cabinet approves Oct 7 investigation over 3 years after terrorist attack",
-    "date": "2026-12-14T14:04:03+00:00"
    }
   ]
  }
