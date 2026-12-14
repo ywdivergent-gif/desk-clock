@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:16:20.086058+00:00",
+ "updated": "2026-12-14T19:21:20.116279+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Principal Financial says customers can log in and view their accounts after outage",
+    "date": "2026-12-14T19:18:13+00:00"
+   },
+   {
+    "title": "Goldman on how to play defense in this tough market  — without paying up for it",
+    "date": "2026-12-14T19:03:40+00:00"
+   },
+   {
     "title": "Boeing to cut more than 800 workers in Washington state",
     "date": "2026-12-14T18:56:51+00:00"
    },
@@ -131,10 +139,6 @@
     "date": "2026-12-14T17:48:53+00:00"
    },
    {
-    "title": "Bristol Myers' next blockbuster hope fails in stroke trial, shares dive",
-    "date": "2026-12-14T17:44:06+00:00"
-   },
-   {
     "title": "Top tech analyst Mahaney gives his favorite picks for 2027",
     "date": "2026-12-14T17:15:56+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Two exchanges on Josh Brown’s list are mounting comebacks. Where they are going as volatility picks up",
     "date": "2026-12-14T16:40:09+00:00"
-   },
-   {
-    "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
-    "date": "2026-12-14T16:09:06+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Oklahoma police department folds after officer faces charges for tasing woman, 70, unconscious",
+    "date": "2026-12-14T19:13:09+00:00"
+   },
    {
     "title": "Reporter’s Notebook: Congress faces year-end scramble after averting government shutdown",
     "date": "2026-12-14T18:59:04+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Leavitt says Talarico is 'not a Christian at heart' after Christmas speech comparing ICE to King Herod",
     "date": "2026-12-14T17:43:50+00:00"
-   },
-   {
-    "title": "Trump’s Mar-a-Lago power dinner draws tech’s biggest names, but one titan is notably absent",
-    "date": "2026-12-14T17:34:03+00:00"
    }
   ]
  }
