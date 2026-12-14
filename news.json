@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:31:09.468774+00:00",
+ "updated": "2026-12-14T18:36:08.843127+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stocks’ comeback attempt fails as S&P 500 retreats with tech and banks lower: Live updates",
-    "date": "2026-12-14T18:26:18+00:00"
+    "date": "2026-12-14T18:32:01+00:00"
    },
    {
     "title": "Stocks making the biggest moves Monday: RH, Stellantis, Skydance, Oracle, Chipotle & more",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "EXCLUSIVE: Inside the push to win Trump’s backing for the next UN chief",
+    "date": "2026-12-14T18:28:56+00:00"
+   },
+   {
+    "title": "Two bucks tear up golf course in what has been labeled the best buck fight of the year",
+    "date": "2026-12-14T18:26:29+00:00"
+   },
+   {
     "title": "Pelosi downplays socialist wing's influence in new Congress, says Democrats 'not beholden to that'",
     "date": "2026-12-14T18:23:42+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "WWE NXT champ Kendal Grey calls being in the John Cena Classic a 'dream come true,' pushes back on critics",
     "date": "2026-12-14T17:05:10+00:00"
-   },
-   {
-    "title": "Mavericks favored to handle struggling Bucks as Cooper Flagg and Kyrie Irving host Milwaukee",
-    "date": "2026-12-14T17:03:25+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Luigi Mangione followed CEO night before assassination, prosecutors say",
-    "date": "2026-12-14T16:59:54+00:00"
    }
   ]
  }
