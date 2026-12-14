@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:40:59.637959+00:00",
+ "updated": "2026-12-14T10:45:59.968637+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures rise following a losing week for traders: Live updates",
+    "date": "2026-12-14T10:44:10+00:00"
+   },
+   {
     "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
     "date": "2026-12-14T10:33:04+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "U.S. Treasury yields edge higher as investors weigh further rates hikes",
     "date": "2026-12-14T10:18:26+00:00"
-   },
-   {
-    "title": "Stock futures rise following a losing week for traders: Live updates",
-    "date": "2026-12-14T10:15:10+00:00"
    },
    {
     "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
