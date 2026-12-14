@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T11:50:59.766237+00:00",
+ "updated": "2026-12-14T11:55:59.669702+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הרוג בכל 34 דקות: המדינה שהפכה לזירת הסכסוך הקטלנית בעולם אחרי אוקראינה",
+    "date": "2026-12-14T11:47:52+00:00"
+   },
    {
     "title": "נוסח ההחלטה שונה ברגע האחרון, המנדט צומצם: אלה הסוגיות שוועדת החקירה תבדוק",
     "date": "2026-12-14T11:43:30+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "1,164 ימים אחרי הטבח: השרים אישרו פה אחד הקמת ועדת חקירה ממלכתית ל-7/10",
     "date": "2026-12-14T09:22:32+00:00"
-   },
-   {
-    "title": "\"נתניהו מחכה להם בפינה\": הסיפוק ביהדות התורה מההסכם - והזעם על נאום קריב",
-    "date": "2026-12-14T09:12:50+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Lincoln Riley on USC missing out on CFP: 'We took this personally,' says it 'will not be forgotten'",
+    "date": "2026-12-14T11:50:35+00:00"
+   },
+   {
     "title": "Female athletes' attorneys rip Seattle judge who blocked girls' sports measure in new emergency request",
     "date": "2026-12-14T11:47:36+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Melania Trump’s wonderful Christmas theme reminded me what my mother taught me",
     "date": "2026-12-14T10:00:03+00:00"
-   },
-   {
-    "title": "Runaway kangaroo leads Texas deputies on late-night chase hopping through suburban neighborhood",
-    "date": "2026-12-14T06:01:20+00:00"
    }
   ]
  }
