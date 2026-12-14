@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T04:35:49.160284+00:00",
+ "updated": "2026-12-14T04:40:49.994928+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures rise following a losing week for traders: Live updates",
+    "date": "2026-12-14T04:38:10+00:00"
+   },
+   {
     "title": "'Finish it all up': Trump says U.S. could go on the 'offensive' against Iran",
     "date": "2026-12-14T04:25:20+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
     "date": "2026-12-14T03:13:05+00:00"
-   },
-   {
-    "title": "Stock futures rise following a losing week for traders: Live updates",
-    "date": "2026-12-14T02:38:00+00:00"
    },
    {
     "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
