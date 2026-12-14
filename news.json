@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T14:56:08.637865+00:00",
+ "updated": "2026-12-14T15:01:08.729061+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הערעור נדחה: הנאשמות מפרשת רצח בניהו רזי ישוחררו למעצר בית",
+    "date": "2026-12-14T14:51:19+00:00"
+   },
    {
     "title": "אייל אשל עלה לקבר בתו רוני עם נוסח ועדת החקירה ל-7/10: \"הבטחתי לך בהלוויה\"",
     "date": "2026-12-14T14:34:43+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נוסח ההחלטה שונה ברגע האחרון, המנדט צומצם: אלה הסוגיות שוועדת החקירה תבדוק",
     "date": "2026-12-14T11:43:30+00:00"
-   },
-   {
-    "title": "הציפיות של טראמפ והמבחן של איזנקוט",
-    "date": "2026-12-14T11:34:01+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks rise following a losing week for traders: Live updates",
-    "date": "2026-12-14T14:53:14+00:00"
+    "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+    "date": "2026-12-14T15:00:11+00:00"
+   },
+   {
+    "title": "Nasdaq climbs nearly 1% as tech stocks rebound from last week’s rout led by Anthropic: Live updates",
+    "date": "2026-12-14T14:59:27+00:00"
+   },
+   {
+    "title": "Should you add gold to your portfolio in 2027?",
+    "date": "2026-12-14T14:58:23+00:00"
+   },
+   {
+    "title": "Tech stocks triggered a signal that could mean more selling into year-end, BTIG says",
+    "date": "2026-12-14T14:52:23+00:00"
    },
    {
     "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
@@ -119,6 +131,10 @@
     "date": "2026-12-14T14:35:08+00:00"
    },
    {
+    "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+    "date": "2026-12-14T14:32:45+00:00"
+   },
+   {
     "title": "Bristol Myers' next blockbuster hopes dented by stroke drug trial failure",
     "date": "2026-12-14T14:23:20+00:00"
    },
@@ -131,24 +147,8 @@
     "date": "2026-12-14T14:15:49+00:00"
    },
    {
-    "title": "Should you add gold to your portfolio in 2027?",
-    "date": "2026-12-14T14:01:20+00:00"
-   },
-   {
-    "title": "Here are Monday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Meta, Amazon, Apple, Abbott Labs & more",
-    "date": "2026-12-14T13:51:22+00:00"
-   },
-   {
     "title": "Apple has more room to run as resilient iPhone demand overcomes sluggish smartphone market",
     "date": "2026-12-14T13:49:49+00:00"
-   },
-   {
-    "title": "AI is not making hedge funds better investors, but allowing them to cut back-office staff, Goldman finds",
-    "date": "2026-12-14T13:14:07+00:00"
-   },
-   {
-    "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
-    "date": "2026-12-14T13:08:19+00:00"
    }
   ],
   "fox": [
