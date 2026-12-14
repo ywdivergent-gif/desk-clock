@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:56:19.325096+00:00",
+ "updated": "2026-12-14T22:01:19.158718+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-14T21:35:02+00:00"
    },
    {
-    "title": "שריפה פרצה במגדל רב קומות בירושלים, חשש לעשרות לכודים",
+    "title": "האש פרצה בקומה מינוס 1 - והתפשטה: חשש לעשרות לכודים בשריפה במגדל בי-ם",
     "date": "2026-12-14T21:16:42+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Tren de Aragua-linked suspects accused of luring girls with fake jobs in Texas sex trafficking case",
+    "date": "2026-12-14T21:53:04+00:00"
+   },
+   {
     "title": "I tested this wildly popular milk frother and it makes café-quality coffee for just $13",
     "date": "2026-12-14T21:50:35+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Could new tech put an end to used car scams?",
     "date": "2026-12-14T20:30:50+00:00"
-   },
-   {
-    "title": "Bill Maher tells Kid Rock to pass apology along to Trump after dinner fallout, says he would do it again",
-    "date": "2026-12-14T20:28:31+00:00"
    }
   ]
  }
