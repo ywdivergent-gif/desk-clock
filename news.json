@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T10:15:59.757732+00:00",
+ "updated": "2026-12-14T10:20:59.653967+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
-    "date": "2026-12-14T10:08:57+00:00"
+    "title": "U.S. Treasury yields edge higher as investors weigh further rates hikes",
+    "date": "2026-12-14T10:18:26+00:00"
    },
    {
-    "title": "U.S. Treasurys edge higher as investors weigh further rates hikes",
-    "date": "2026-12-14T10:07:37+00:00"
+    "title": "Stock futures rise following a losing week for traders: Live updates",
+    "date": "2026-12-14T10:15:10+00:00"
+   },
+   {
+    "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+    "date": "2026-12-14T10:08:57+00:00"
    },
    {
     "title": "Last minute revelation in Lisa Cook hearing: There’s no DOJ case against her",
@@ -145,16 +149,16 @@
    {
     "title": "‘Ominous’ stock market signal has BTIG warning of more downside",
     "date": "2026-12-14T03:45:47+00:00"
-   },
-   {
-    "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
-    "date": "2026-12-14T03:13:05+00:00"
    }
   ],
   "fox": [
    {
     "title": "Trump brings world leaders onto his home turf with trade fights and old feuds far from settled",
     "date": "2026-12-14T11:00:03+00:00"
+   },
+   {
+    "title": "Deadly earthquake rocks northwestern China, killing at least 61 as rescuers brave freezing temperatures",
+    "date": "2026-12-14T10:15:09+00:00"
    },
    {
     "title": "I helped shut down USAID. Its audits were so shockingly bad, we need Congress to act",
@@ -195,10 +199,6 @@
    {
     "title": "Trump meets Saudi defense chief in Florida amid Iran blockade, Houthi strikes",
     "date": "2026-12-14T03:09:24+00:00"
-   },
-   {
-    "title": "Tim Walz to join Harvard’s Institute of Politics as spring resident fellow alongside wife",
-    "date": "2026-12-14T02:57:32+00:00"
    }
   ]
  }
