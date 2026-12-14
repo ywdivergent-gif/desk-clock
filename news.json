@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:31:21.035036+00:00",
+ "updated": "2026-12-14T20:36:20.312527+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Could new tech put an end to used car scams?",
+    "date": "2026-12-14T20:30:50+00:00"
+   },
+   {
+    "title": "Bill Maher tells Kid Rock to pass apology along to Trump after dinner fallout, says he would do it again",
+    "date": "2026-12-14T20:28:31+00:00"
+   },
+   {
     "title": "Burnham warns Putin over 'first-of-its-kind' cyberattack as Russian leader defends Ukraine war at G20",
     "date": "2026-12-14T20:25:31+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Reporter’s Notebook: Congress faces year-end scramble after averting government shutdown",
     "date": "2026-12-14T18:59:04+00:00"
-   },
-   {
-    "title": "Christian social worker speaks out on death threats, job struggles after UK court win",
-    "date": "2026-12-14T18:55:59+00:00"
-   },
-   {
-    "title": "Louvre is moving 'Mona Lisa' to secure area following devastating $102M jewel heist",
-    "date": "2026-12-14T18:44:43+00:00"
    }
   ]
  }
