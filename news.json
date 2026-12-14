@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:21:20.504464+00:00",
+ "updated": "2026-12-14T20:26:20.266654+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "DOJ moves to deport Iraqi refugee in Kentucky accused of leading al Qaeda attacks on US troops",
+    "date": "2026-12-14T20:19:27+00:00"
+   },
+   {
     "title": "With Stephanie White out, Caitlin Clark’s next coach could be the most important hire in WNBA history",
     "date": "2026-12-14T20:00:14+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "African refugees in Burlington, Vermont face possible deportation over charges involving girls as young as 12",
     "date": "2026-12-14T18:37:04+00:00"
-   },
-   {
-    "title": "EXCLUSIVE: Inside the push to win Trump’s backing for the next UN chief",
-    "date": "2026-12-14T18:28:56+00:00"
    }
   ]
  }
