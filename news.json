@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T21:31:19.116589+00:00",
+ "updated": "2026-12-14T21:36:19.104242+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Reparations ‘must shape’ a city’s budget, NYC Commission on Racial Equity tells UN",
+    "date": "2026-12-14T21:30:22+00:00"
+   },
+   {
     "title": "Americans warned of sexual assaults, armed robbery at popular Caribbean hot spot",
     "date": "2026-12-14T21:21:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "With Stephanie White out, Caitlin Clark’s next coach could be the most important hire in WNBA history",
     "date": "2026-12-14T20:00:14+00:00"
-   },
-   {
-    "title": "Former DHS chief urges feds to ‘follow the money’ as China-linked crime rings may be cashing in on US hemp",
-    "date": "2026-12-14T19:55:14+00:00"
    }
   ]
  }
