@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:25:49.677137+00:00",
+ "updated": "2026-12-14T06:30:49.840318+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,15 @@
   "cnbc": [
    {
     "title": "Nvidia should do the chip sector a favor and cut its guidance, Klay’s Aadil Ebrahim says",
-    "date": "2026-12-14T05:46:19+00:00"
+    "date": "2026-12-14T06:28:19+00:00"
+   },
+   {
+    "title": "Trump says India-U.S. deal is 'very close' after Modi's Canada, EU trade wins",
+    "date": "2026-12-14T06:27:40+00:00"
+   },
+   {
+    "title": "Meta outage disrupts Instagram, Facebook and WhatsApp",
+    "date": "2026-12-14T06:25:38+00:00"
    },
    {
     "title": "Stock futures rise following a losing week for traders: Live updates",
@@ -141,14 +149,6 @@
    {
     "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
     "date": "2026-12-13T22:47:31+00:00"
-   },
-   {
-    "title": "U.S. disputes Iran's claim that five oil tankers hit mines and caught fire in the Strait of Hormuz",
-    "date": "2026-12-13T21:13:06+00:00"
-   },
-   {
-    "title": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
-    "date": "2026-12-13T17:42:59+00:00"
    }
   ],
   "fox": [
