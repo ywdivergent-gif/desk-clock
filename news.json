@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:41:08.824476+00:00",
+ "updated": "2026-12-14T13:46:08.973770+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
+    "date": "2026-12-14T13:43:44+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
     "date": "2026-12-14T13:36:32+00:00"
    },
@@ -129,10 +133,6 @@
    {
     "title": "Several major banks just initiated coverage of Anthropic. Why they say it's a buy",
     "date": "2026-12-14T13:04:39+00:00"
-   },
-   {
-    "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
-    "date": "2026-12-14T13:01:33+00:00"
    },
    {
     "title": "Bristol Myers, J&J drug fails to prevent repeat strokes in late-stage trial",
