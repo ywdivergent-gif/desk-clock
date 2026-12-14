@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:26:19.058596+00:00",
+ "updated": "2026-12-14T23:31:19.200949+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-    "date": "2026-12-14T22:51:24+00:00"
+    "date": "2026-12-14T23:28:34+00:00"
    },
    {
     "title": "Judge dismisses criminal leak case against James Comey",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Brazil grabs Russian diesel after tankers abandon US coast as Trump-Putin deal crumbles",
+    "date": "2026-12-14T23:25:13+00:00"
+   },
+   {
     "title": "Popular chip brand announces new 'protein-maxxing' flavor that has customers conflicted",
     "date": "2026-12-14T23:09:28+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "I tested this wildly popular milk frother and it makes café-quality coffee for just $13",
     "date": "2026-12-14T21:50:35+00:00"
-   },
-   {
-    "title": "Illinois is No 1 in the AP Top 25 for the first time since 2005 after LSU knocks off Houston",
-    "date": "2026-12-14T21:46:20+00:00"
    }
   ]
  }
