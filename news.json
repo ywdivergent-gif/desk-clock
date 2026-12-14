@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:41:08.841989+00:00",
+ "updated": "2026-12-14T17:46:08.616360+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Nasdaq wavers as Wall Street tries to recover from last week’s rout: Live updates",
-    "date": "2026-12-14T17:35:43+00:00"
+    "title": "Stocks’ comeback attempt fails as S&P 500 retreats with tech and banks lower: Live updates",
+    "date": "2026-12-14T17:44:57+00:00"
    },
    {
-    "title": "Stocks making the biggest moves midday: Stellantis, Skydance, Oracle, Chipotle & more",
-    "date": "2026-12-14T17:35:34+00:00"
+    "title": "Bristol Myers' next blockbuster hope fails in stroke trial, shares dive",
+    "date": "2026-12-14T17:44:06+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Monday: Stellantis, Skydance, Oracle, Chipotle & more",
+    "date": "2026-12-14T17:44:00+00:00"
    },
    {
     "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
@@ -145,10 +149,6 @@
    {
     "title": "Invest in gold?: The pricing outlook for 2027 as the market, U.S. dollar and rates weigh on metals",
     "date": "2026-12-14T15:45:32+00:00"
-   },
-   {
-    "title": "Hedge funds are all in on AI, allowing them to cut back-office staff, Goldman finds",
-    "date": "2026-12-14T15:27:46+00:00"
    }
   ],
   "fox": [
