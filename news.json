@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T08:20:59.910110+00:00",
+ "updated": "2026-12-14T08:25:59.584163+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "UK says it's ‘almost certain’ Russia was behind energy cyberattack",
+    "date": "2026-12-14T08:22:43+00:00"
+   },
+   {
     "title": "Stock futures rise following a losing week for traders: Live updates",
     "date": "2026-12-14T08:20:19+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
     "date": "2026-12-13T23:00:01+00:00"
-   },
-   {
-    "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-    "date": "2026-12-13T22:47:31+00:00"
    }
   ],
   "fox": [
