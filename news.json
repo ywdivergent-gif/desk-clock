@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T02:55:49.214680+00:00",
+ "updated": "2026-12-14T03:00:49.304167+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"נלחמנו 3 שנים מסויטות על ועדת חקירה. מתחילים לנשום קצת, זה הרגע שחיכינו לו\"",
+    "date": "2026-12-14T02:58:59+00:00"
+   },
    {
     "title": "מתחילים לבלום את הפורעים: תחילת שינוי המגמה ביו\"ש, והאתגר של מערכת הביטחון",
     "date": "2026-12-14T00:51:53+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אלו 8 סגני השרים שתתבקש לאשר הממשלה | זו העלות",
     "date": "2026-12-13T19:43:13+00:00"
-   },
-   {
-    "title": "הערכה: הכטב\"ם שיורט ביום השבעת הממשלה - שוגר מאיראן",
-    "date": "2026-12-13T19:20:31+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Lori Loughlin says a 'good doctor' helps maintain her youthful appearance: 'Just want to be transparent'",
+    "date": "2026-12-14T02:49:10+00:00"
+   },
+   {
     "title": "Mom who lost son to AI sextortion calls out Congress as child safety bill stalls",
     "date": "2026-12-14T02:18:10+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Man, 19, killed in mall shooting that triggered Indiana University emergency alert",
     "date": "2026-12-13T22:43:47+00:00"
-   },
-   {
-    "title": "5 cheap and easy habits to ward off blood sugar spikes",
-    "date": "2026-12-13T22:23:12+00:00"
    }
   ]
  }
