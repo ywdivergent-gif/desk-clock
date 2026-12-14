@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:41:19.046484+00:00",
+ "updated": "2026-12-14T23:46:19.502751+00:00",
  "feeds": {
   "ynet": [
    {
@@ -11,7 +11,7 @@
     "date": "2026-12-14T23:09:17+00:00"
    },
    {
-    "title": "שריפה פרצה במגדל רב קומות בירושלים, בת 70 במצב קשה; חשש לעשרות לכודים",
+    "title": "שריפה פרצה במגדל בירושלים, שני פצועים במצב קשה; חשש לעשרות לכודים",
     "date": "2026-12-14T22:51:10+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Popular weight-loss medication could offer relief for millions with chronic illness",
+    "date": "2026-12-14T23:41:06+00:00"
+   },
+   {
     "title": "Brazil grabs Russian diesel after tankers abandon US coast as Trump-Putin deal crumbles",
     "date": "2026-12-14T23:25:13+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Tren de Aragua-linked suspects accused of luring girls with fake jobs in Texas sex trafficking case",
     "date": "2026-12-14T21:53:04+00:00"
-   },
-   {
-    "title": "I tested this wildly popular milk frother and it makes café-quality coffee for just $13",
-    "date": "2026-12-14T21:50:35+00:00"
    }
   ]
  }
