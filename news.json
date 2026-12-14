@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T17:01:08.730103+00:00",
+ "updated": "2026-12-14T17:06:09.079671+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נתניהו שוקל: האופוזיציה תחרים את ועדת החקירה הממלכתית ל-7/10",
+    "date": "2026-12-14T17:02:32+00:00"
+   },
    {
     "title": "4 מינויים בממשלת איזנקוט בדרך לבג\"ץ: \"המשרדים אינם סידור עבודה לפעילי מפלגות\"",
     "date": "2026-12-14T16:45:04+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נתניהו על ועדת החקירה הממלכתית: \"זו ועדת טיוח שתוצאותיה ידועות מראש\"",
     "date": "2026-12-14T13:25:53+00:00"
-   },
-   {
-    "title": "מיליוני צפיות, רבבות לייקים, יותר מ-100 מדינות: הנאום הוויראלי של לפיד",
-    "date": "2026-12-14T12:59:22+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nasdaq wavers as Wall Street tries to recover from last week’s rout: Live updates",
-    "date": "2026-12-14T17:00:57+00:00"
+    "date": "2026-12-14T17:05:56+00:00"
    },
    {
     "title": "Jim Cramer says these are two stocks to buy for your kids",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "MICHAEL RUIZ: Luigi Mangione followed CEO night before assassination, prosecutors say",
+    "date": "2026-12-14T16:59:54+00:00"
+   },
+   {
     "title": "Dems' grudge against Haley Stevens follows her into her own backyard and sparks city council action",
     "date": "2026-12-14T16:52:13+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ilhan Omar raid docs remain sealed as DOJ scores major win against 15 media outlets",
     "date": "2026-12-14T15:59:37+00:00"
-   },
-   {
-    "title": "NYC teen enters plea on murder charge for deadly subway beating of Chinese chef Jacky Liang",
-    "date": "2026-12-14T15:51:05+00:00"
    }
   ]
  }
