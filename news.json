@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T09:15:59.672406+00:00",
+ "updated": "2026-12-14T09:20:59.972181+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"נתניהו מחכה להם בפינה\": הסיפוק ביהדות התורה מההסכם - והזעם על נאום קריב",
+    "date": "2026-12-14T09:12:50+00:00"
+   },
    {
     "title": "איראן אסרה כניסה על גורמים מאזרבייג'ן בשל קשרים עם ישראל: \"מענישים דיאלוג\"",
     "date": "2026-12-14T09:08:37+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הזמן שחלף לא כיבה את הזעקה",
     "date": "2026-12-14T05:25:48+00:00"
-   },
-   {
-    "title": "ללכת בדרך שרון ובגין",
-    "date": "2026-12-14T05:13:43+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
+    "date": "2026-12-14T09:17:30+00:00"
+   },
+   {
+    "title": "UK says Russia ‘almost certainly’ behind energy cyberattack",
+    "date": "2026-12-14T09:17:13+00:00"
+   },
+   {
     "title": "India's largest airline cancels hundreds of flights amid global Microsoft outage",
     "date": "2026-12-14T08:57:27+00:00"
-   },
-   {
-    "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
-    "date": "2026-12-14T08:51:26+00:00"
-   },
-   {
-    "title": "UK says it's ‘almost certain’ Russia was behind energy cyberattack",
-    "date": "2026-12-14T08:22:43+00:00"
    },
    {
     "title": "Stock futures rise following a losing week for traders: Live updates",
