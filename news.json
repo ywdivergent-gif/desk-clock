@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T09:25:59.965515+00:00",
+ "updated": "2026-12-14T09:30:59.848380+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "1,164 ימים אחרי הטבח: השרים אישרו פה אחד הקמת ועדת חקירה ממלכתית ל-7/10",
+    "date": "2026-12-14T09:22:32+00:00"
+   },
    {
     "title": "\"נתניהו מחכה להם בפינה\": הסיפוק ביהדות התורה מההסכם - והזעם על נאום קריב",
     "date": "2026-12-14T09:12:50+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "זה שיכול  למנוע את הקריסה",
     "date": "2026-12-14T05:28:06+00:00"
-   },
-   {
-    "title": "הזמן שחלף לא כיבה את הזעקה",
-    "date": "2026-12-14T05:25:48+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "US Treasurys edge higher as investors weigh further rates hikes",
+    "date": "2026-12-14T09:27:04+00:00"
+   },
+   {
     "title": "BP agrees $3.6 billion deal to end more than 60 years of North Sea production",
     "date": "2026-12-14T09:17:30+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
     "date": "2026-12-14T03:13:05+00:00"
-   },
-   {
-    "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
-    "date": "2026-12-13T23:00:01+00:00"
    }
   ],
   "fox": [
