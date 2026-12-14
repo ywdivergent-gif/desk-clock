@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:31:19.200949+00:00",
+ "updated": "2026-12-14T23:36:19.011022+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+    "date": "2026-12-14T23:29:10+00:00"
+   },
+   {
     "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
     "date": "2026-12-14T23:28:34+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
     "date": "2026-12-14T20:12:53+00:00"
-   },
-   {
-    "title": "OpenAI rolls out AI that lets users control a computer by talking to it",
-    "date": "2026-12-14T20:12:47+00:00"
    }
   ],
   "fox": [
