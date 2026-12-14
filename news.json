@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T20:01:20.737876+00:00",
+ "updated": "2026-12-14T20:06:20.133191+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,6 +107,10 @@
     "date": "2026-12-14T19:53:23+00:00"
    },
    {
+    "title": "Don't look now: Nasdaq-100 nears ‘death cross’ technical pattern",
+    "date": "2026-12-14T19:51:28+00:00"
+   },
+   {
     "title": "If AI volatility is wrecking your portfolio, check out this sleepy industrial giant, says Mike Khouw",
     "date": "2026-12-14T19:47:54+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Goldman on how to play defense in this tough market  — without paying up for it",
     "date": "2026-12-14T19:03:40+00:00"
-   },
-   {
-    "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
-    "date": "2026-12-14T18:48:42+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "With Stephanie White out, Caitlin Clark’s next coach could be the most important hire in WNBA history",
+    "date": "2026-12-14T20:00:14+00:00"
+   },
    {
     "title": "Former DHS chief urges feds to ‘follow the money’ as China-linked crime rings may be cashing in on US hemp",
     "date": "2026-12-14T19:55:14+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "EXCLUSIVE: Inside the push to win Trump’s backing for the next UN chief",
     "date": "2026-12-14T18:28:56+00:00"
-   },
-   {
-    "title": "Two bucks tear up golf course in what has been labeled the best buck fight of the year",
-    "date": "2026-12-14T18:26:29+00:00"
    }
   ]
  }
