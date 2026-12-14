@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T18:11:08.650549+00:00",
+ "updated": "2026-12-14T18:16:08.693128+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המחדל בצפון נשאר מחוץ לוועדת החקירה: \"רק במזל נמנע 7 באוקטובר על סטרואידים\"",
+    "date": "2026-12-14T18:08:23+00:00"
+   },
    {
     "title": "הרב לנדו מגן על ההצטרפות לממשלה: \"השיקולים שלי היו מצוינים ומבוססים\"",
     "date": "2026-12-14T18:04:24+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איל אשל עלה לקבר בתו רוני עם נוסח ועדת החקירה ל-7/10: \"הבטחתי לך בהלוויה\"",
     "date": "2026-12-14T14:34:43+00:00"
-   },
-   {
-    "title": "נאשם שחנק את אשתו עד אובדן הכרה והכניס למזוודה: \"חייב להעלים אותה\"",
-    "date": "2026-12-14T14:33:18+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Is an Asian inflection point finally here after Jacky Liang's killing?",
+    "date": "2026-12-14T18:08:34+00:00"
+   },
+   {
     "title": "Leavitt says Talarico is 'not a Christian at heart' after Christmas speech comparing ICE to King Herod",
     "date": "2026-12-14T17:43:50+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "WWE star Charlotte Flair treating the John Cena Classic 'like it's WrestleMania'",
     "date": "2026-12-14T16:42:13+00:00"
-   },
-   {
-    "title": "Apple removes 19 fake apps targeting Facebook accounts",
-    "date": "2026-12-14T16:35:23+00:00"
    }
   ]
  }
