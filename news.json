@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T16:56:09.028191+00:00",
+ "updated": "2026-12-14T17:01:08.730103+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,15 @@
   "cnbc": [
    {
     "title": "Nasdaq wavers as Wall Street tries to recover from last week’s rout: Live updates",
-    "date": "2026-12-14T16:55:59+00:00"
+    "date": "2026-12-14T17:00:57+00:00"
    },
    {
     "title": "Jim Cramer says these are two stocks to buy for your kids",
-    "date": "2026-12-14T16:32:53+00:00"
+    "date": "2026-12-14T16:57:26+00:00"
+   },
+   {
+    "title": "Two exchanges on Josh Brown’s list are mounting comebacks. Where they are going as volatility picks up",
+    "date": "2026-12-14T16:40:09+00:00"
    },
    {
     "title": "Principal outage: Darden, Stanley Black & Decker flag 401(k) disruption",
@@ -145,13 +149,13 @@
    {
     "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
     "date": "2026-12-14T14:44:39+00:00"
-   },
-   {
-    "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
-    "date": "2026-12-14T14:40:55+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Dems' grudge against Haley Stevens follows her into her own backyard and sparks city council action",
+    "date": "2026-12-14T16:52:13+00:00"
+   },
    {
     "title": "College wrestler charged with assaulting Turning Point USA leader, leaving her with broken teeth",
     "date": "2026-12-14T16:46:06+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "NYC teen enters plea on murder charge for deadly subway beating of Chinese chef Jacky Liang",
     "date": "2026-12-14T15:51:05+00:00"
-   },
-   {
-    "title": "From crowbars to golf carts, Reddit reveals its go-to hardware store zombie survival picks",
-    "date": "2026-12-14T15:24:59+00:00"
    }
   ]
  }
