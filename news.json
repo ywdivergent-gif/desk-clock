@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:16:19.324767+00:00",
+ "updated": "2026-12-14T22:21:19.136008+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Judge dismisses criminal leak case against James Comey",
+    "date": "2026-12-14T22:20:58+00:00"
+   },
+   {
     "title": "Chipotle to remove nonstick cooking surface after online backlash",
     "date": "2026-12-14T22:00:23+00:00"
    },
    {
     "title": "Oracle stock pops on earnings beat and 80% jump in cloud revenue",
     "date": "2026-12-14T21:56:04+00:00"
-   },
-   {
-    "title": "Judge dismisses criminal leak case against James Comey",
-    "date": "2026-12-14T21:45:50+00:00"
    },
    {
     "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
