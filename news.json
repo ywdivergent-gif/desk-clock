@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-14T10:51:00.013436+00:00",
+ "updated": "2026-12-14T10:56:00.134703+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הלומי קרב זעמו בכנסת: \"מכרתם אותנו בשביל כסף וכיסא\" | צפו במהומה",
+    "date": "2026-12-14T10:54:14+00:00"
+   },
    {
     "title": "צנחן אוקראיני הסתתר מהרוסים 5 שנים - ונמלט מהשטח הכבוש על רחפן ענק | תיעוד חריג",
     "date": "2026-12-14T10:25:43+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "השרה קרן טרנר התפטרה מהכנסת - והנציג היחיד מקו העימות ייכנס במקומה",
     "date": "2026-12-14T07:39:20+00:00"
-   },
-   {
-    "title": "איזנקוט: \"התחייבנו שתוך שנה וחצי יפורק חמאס. תפקידנו לעשות זאת\"",
-    "date": "2026-12-14T07:38:10+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
+    "date": "2026-12-14T10:45:51+00:00"
+   },
+   {
     "title": "Stock futures rise following a losing week for traders: Live updates",
     "date": "2026-12-14T10:44:10+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "‘Ominous’ stock market signal has BTIG warning of more downside",
     "date": "2026-12-14T03:45:47+00:00"
-   },
-   {
-    "title": "Boeing unveils order for up to 20 jets on the eve of U.S.-Vietnam trade pact",
-    "date": "2026-12-14T03:13:05+00:00"
    }
   ],
   "fox": [
