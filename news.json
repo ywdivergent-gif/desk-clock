@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T18:26:08.905692+00:00",
+ "updated": "2026-12-14T18:31:09.468774+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Monday: RH, Stellantis, Skydance, Oracle, Chipotle & more",
-    "date": "2026-12-14T18:25:32+00:00"
+    "title": "Stocks’ comeback attempt fails as S&P 500 retreats with tech and banks lower: Live updates",
+    "date": "2026-12-14T18:26:18+00:00"
    },
    {
-    "title": "Stocks’ comeback attempt fails as S&P 500 retreats with tech and banks lower: Live updates",
-    "date": "2026-12-14T18:23:55+00:00"
+    "title": "Stocks making the biggest moves Monday: RH, Stellantis, Skydance, Oracle, Chipotle & more",
+    "date": "2026-12-14T18:25:32+00:00"
    },
    {
     "title": "What is P-256 — and why are banks, governments and Big Tech on high alert",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Pelosi downplays socialist wing's influence in new Congress, says Democrats 'not beholden to that'",
+    "date": "2026-12-14T18:23:42+00:00"
+   },
+   {
     "title": "DeSantis gives clear answer on possible 2030 campaign",
     "date": "2026-12-14T18:19:33+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "MICHAEL RUIZ: Luigi Mangione followed CEO night before assassination, prosecutors say",
     "date": "2026-12-14T16:59:54+00:00"
-   },
-   {
-    "title": "Dems' grudge against Haley Stevens follows her into her own backyard and sparks city council action",
-    "date": "2026-12-14T16:52:13+00:00"
    }
   ]
  }
