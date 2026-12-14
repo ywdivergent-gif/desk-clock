@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T13:46:08.973770+00:00",
+ "updated": "2026-12-14T13:51:08.634852+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Apple has more room to run as resilient iPhone demand overcomes sluggish smartphone market",
+    "date": "2026-12-14T13:49:49+00:00"
+   },
+   {
     "title": "Nominate a company for CNBC's 15th annual Disruptor 50 list",
     "date": "2026-12-14T13:43:44+00:00"
+   },
+   {
+    "title": "We're selling more shares of a big 2026 winner to protect profits",
+    "date": "2026-12-14T13:41:04+00:00"
    },
    {
     "title": "Stocks making the biggest moves Monday: Anthropic, Costco, Principal Financial & more",
@@ -131,10 +139,6 @@
     "date": "2026-12-14T13:08:19+00:00"
    },
    {
-    "title": "Several major banks just initiated coverage of Anthropic. Why they say it's a buy",
-    "date": "2026-12-14T13:04:39+00:00"
-   },
-   {
     "title": "Bristol Myers, J&J drug fails to prevent repeat strokes in late-stage trial",
     "date": "2026-12-14T12:19:28+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Rio Tinto bets $4 billion on copper growth despite AI jitters",
     "date": "2026-12-14T11:57:02+00:00"
-   },
-   {
-    "title": "The 'Big Short 2'? Why this hedge fund sees echoes of the dot-com bust and 2008 in life insurers’ private credit bets",
-    "date": "2026-12-14T10:45:51+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Country music star Avery Anna opens up about the role of Christian faith in her life and music",
+    "date": "2026-12-14T13:42:03+00:00"
+   },
    {
     "title": "LIVE CHAT: G20 summit in Florida as Trump hosts world leaders",
     "date": "2026-12-14T13:28:07+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Chinese 3D printers used at US nuclear weapons lab as Pentagon ban on foreign tech looms",
     "date": "2026-12-14T12:00:08+00:00"
-   },
-   {
-    "title": "Lincoln Riley on USC missing out on CFP: 'We took this personally,' says it 'will not be forgotten'",
-    "date": "2026-12-14T11:50:35+00:00"
    }
   ]
  }
