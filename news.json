@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:07:15.832593+00:00",
+ "updated": "2026-12-15T18:12:14.372864+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
-    "date": "2026-12-15T18:04:42+00:00"
+    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+    "date": "2026-12-15T18:11:49+00:00"
    },
    {
     "title": "Stocks making the biggest moves Tuesday: Oracle, Pfizer, Cloudflare & more",
-    "date": "2026-12-15T18:02:08+00:00"
+    "date": "2026-12-15T18:09:07+00:00"
+   },
+   {
+    "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+    "date": "2026-12-15T18:04:42+00:00"
    },
    {
     "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
@@ -141,10 +145,6 @@
    {
     "title": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
     "date": "2026-12-15T16:49:18+00:00"
-   },
-   {
-    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-    "date": "2026-12-15T16:37:59+00:00"
    },
    {
     "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
