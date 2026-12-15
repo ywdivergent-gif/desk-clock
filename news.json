@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-15T13:02:05.502506+00:00",
+ "updated": "2026-12-15T13:07:04.821427+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אחרי שהתנגד בהשבעה: ה\"אצבע בעין\" של גולדקנופף לפרוש",
+    "date": "2026-12-15T13:01:49+00:00"
+   },
    {
     "title": "\"סכנה לציבור\": בית המשפט קבע - הנאשם ברצח ספיר נחום ישוחרר למוסד שיקומי",
     "date": "2026-12-15T12:49:38+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "כהונת סמוטריץ' - נזק כבד לקשרים הכלכליים עם העולם",
     "date": "2026-12-15T10:03:38+00:00"
-   },
-   {
-    "title": "המבחן הראשון של איזנקוט: ציפוף השורות לקראת התקציב - והמסר של שרת האוצר לליברמן",
-    "date": "2026-12-15T10:01:58+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Locals crowded out in their own city push back as fees jump 80% for outsiders",
+    "date": "2026-12-15T13:00:21+00:00"
+   },
+   {
+    "title": "EXCLUSIVE: Trump’s nationwide crime crackdown gains momentum as governors rally behind White House",
+    "date": "2026-12-15T13:00:13+00:00"
+   },
+   {
     "title": "Lawyer for 15-year-old suspect claims Jacky Liang escalated deadly subway clash before beating death",
     "date": "2026-12-15T12:30:24+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Martina Navratilova sounds off on socialism concerns, Gaines-Omar feud and feeling unwelcome at Pride events",
     "date": "2026-12-15T11:50:06+00:00"
-   },
-   {
-    "title": "Masked burglars terrorize LA's wealthiest neighborhoods as suspects remain at large in string of break-ins",
-    "date": "2026-12-15T11:00:58+00:00"
-   },
-   {
-    "title": "UFO file includes 2006 email to White House official claiming US recovered 'alien body' near Canadian border",
-    "date": "2026-12-15T11:00:51+00:00"
    }
   ]
  }
