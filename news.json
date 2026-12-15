@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:41:40.906804+00:00",
+ "updated": "2026-12-15T04:46:40.771314+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
+    "date": "2026-12-15T04:43:03+00:00"
+   },
+   {
     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
     "date": "2026-12-15T04:29:26+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
     "date": "2026-12-14T23:51:05+00:00"
-   },
-   {
-    "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-    "date": "2026-12-14T23:41:35+00:00"
    },
    {
     "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
