@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-15T19:47:14.638083+00:00",
+ "updated": "2026-12-15T19:52:15.088284+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איזנקוט בוחן את אבטחת משפחת נתניהו, רה\"מ לשעבר: \"יישא באחריות למותנו\"",
+    "date": "2026-12-15T19:46:23+00:00"
+   },
    {
     "title": "הקבינט כונס לראשונה: עסק בכל הזירות, השרים קיבלו סקירות עומק על איראן",
     "date": "2026-12-15T18:15:28+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "לראשונה מ-2018: ראש ממשלה ישראלי צפוי להשתתף פיזית בפורום דאבוס",
     "date": "2026-12-15T15:19:59+00:00"
-   },
-   {
-    "title": "זמיר מותח קו אדום לשר הביטחון: המזכיר הצבאי נשאר בתפקיד כרגע",
-    "date": "2026-12-15T15:08:04+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-    "date": "2026-12-15T19:39:56+00:00"
+    "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+    "date": "2026-12-15T19:48:32+00:00"
    },
    {
-    "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
-    "date": "2026-12-15T19:38:26+00:00"
+    "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
+    "date": "2026-12-15T19:39:56+00:00"
    },
    {
     "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Prosecutors move to drop charges against Utah Tech student accused of assaulting TPUSA chapter leader",
+    "date": "2026-12-15T19:46:35+00:00"
+   },
+   {
     "title": "Great gifts you can still get in time for Christmas, plus winter essentials",
     "date": "2026-12-15T19:37:05+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Grizzly bear and her yearling chase off an uninvited wolf trying to crash their dinner",
     "date": "2026-12-15T18:48:05+00:00"
-   },
-   {
-    "title": "Argentina president keeps cards close to his chest at G20 summit amid 200-year UK territory dispute",
-    "date": "2026-12-15T18:38:44+00:00"
    }
   ]
  }
