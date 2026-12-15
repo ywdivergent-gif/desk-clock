@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:27:14.817314+00:00",
+ "updated": "2026-12-15T18:32:14.769577+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Oracle pops 10% as analysts applaud earnings momentum",
+    "date": "2026-12-15T18:30:16+00:00"
+   },
+   {
+    "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+    "date": "2026-12-15T18:28:58+00:00"
+   },
+   {
     "title": "Shopify's stock is setting up for a big move higher. Here's what the charts say",
     "date": "2026-12-15T18:23:52+00:00"
    },
@@ -141,17 +149,13 @@
    {
     "title": "Wall Street strategists see an AI bull market revival in 2027. Here's what they're predicting",
     "date": "2026-12-15T17:00:33+00:00"
-   },
-   {
-    "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-    "date": "2026-12-15T16:54:45+00:00"
-   },
-   {
-    "title": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
-    "date": "2026-12-15T16:53:22+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Florida daycare operator, jail deputy husband charged after 20-pound pet raccoon kills 4-month-old girl",
+    "date": "2026-12-15T18:27:22+00:00"
+   },
    {
     "title": "Indiana head coach Curt Cignetti rips CFP seeding snub as business decision for ESPN, Disney",
     "date": "2026-12-15T18:26:39+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Cowboys fan Shaquille O'Neal points at players, not coaches, amid rollercoaster season: 'Have to step up'",
     "date": "2026-12-15T16:37:43+00:00"
-   },
-   {
-    "title": "JAY CLAYTON: As DNI, I'm warning Congress — don't let our top anti-terror tool go dark",
-    "date": "2026-12-15T16:30:55+00:00"
    }
   ]
  }
