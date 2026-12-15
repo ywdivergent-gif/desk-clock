@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:22:13.904934+00:00",
+ "updated": "2026-12-15T22:27:13.254723+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
-    "date": "2026-12-15T22:17:06+00:00"
+    "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+    "date": "2026-12-15T22:25:03+00:00"
    },
    {
-    "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
-    "date": "2026-12-15T22:15:51+00:00"
+    "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+    "date": "2026-12-15T22:17:06+00:00"
    },
    {
     "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Texas deputy tumbles onto highway as immigration stop erupts into chaos beneath overpass",
+    "date": "2026-12-15T22:19:56+00:00"
+   },
+   {
     "title": "Ex-WNBA player says Caitlin Clark, Angel Reese offer blueprint to elevate women’s flag football",
     "date": "2026-12-15T22:11:03+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "College soccer coach seems to take a shot at Trump, cries ‘racism & bigotry’ over foreign-born roster critics",
     "date": "2026-12-15T21:28:15+00:00"
-   },
-   {
-    "title": "30 last-minute Christmas gifts you can still grab on Amazon",
-    "date": "2026-12-15T21:13:12+00:00"
    }
   ]
  }
