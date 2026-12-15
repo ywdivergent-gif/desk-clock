@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:42:05.630104+00:00",
+ "updated": "2026-12-15T15:47:05.372960+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-    "date": "2026-12-15T15:24:59+00:00"
+    "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+    "date": "2026-12-15T15:45:20+00:00"
    },
    {
-    "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-    "date": "2026-12-15T15:23:46+00:00"
+    "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+    "date": "2026-12-15T15:45:12+00:00"
+   },
+   {
+    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+    "date": "2026-12-15T15:24:59+00:00"
    },
    {
     "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
@@ -145,13 +149,13 @@
    {
     "title": "We're buying more of a newer position as the market enters oversold territory",
     "date": "2026-12-15T14:27:57+00:00"
-   },
-   {
-    "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
-    "date": "2026-12-15T14:25:53+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Warren Buffett names two CNBC employees in his will",
+    "date": "2026-12-15T15:41:47+00:00"
+   },
    {
     "title": "New docs offer glimpse into what happened inside Omar's house during surprise pre-dawn raid",
     "date": "2026-12-15T15:34:30+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "EXCLUSIVE: Hawley invokes America's founding with push for national day of prayer and fasting",
     "date": "2026-12-15T14:00:32+00:00"
-   },
-   {
-    "title": "Isabel May shares how she got Tim McGraw to shatter during emotional '1883' death scene",
-    "date": "2026-12-15T13:47:01+00:00"
    }
   ]
  }
