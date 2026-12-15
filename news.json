@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:37:05.553221+00:00",
+ "updated": "2026-12-15T13:42:04.891192+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
-    "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-    "date": "2026-12-15T13:33:05+00:00"
+    "title": "Stocks futures rise as tech rebounds after Oracle earnings beat: Live updates",
+    "date": "2026-12-15T13:41:26+00:00"
+   },
+   {
+    "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+    "date": "2026-12-15T13:40:37+00:00"
+   },
+   {
+    "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+    "date": "2026-12-15T13:37:26+00:00"
+   },
+   {
+    "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+    "date": "2026-12-15T13:30:01+00:00"
    },
    {
     "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
     "date": "2026-12-15T13:20:29+00:00"
-   },
-   {
-    "title": "Stock futures are higher as investors await wholesale inflation report: Live updates",
-    "date": "2026-12-15T12:59:31+00:00"
    },
    {
     "title": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
@@ -131,10 +139,6 @@
     "date": "2026-12-15T12:24:43+00:00"
    },
    {
-    "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
-    "date": "2026-12-15T12:00:01+00:00"
-   },
-   {
     "title": "CNBC's Becky Quick on Warren Buffett's will: 'I'm not getting any money'",
     "date": "2026-12-15T11:57:47+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Read the email threatening to end the Lakers' TV deal",
     "date": "2026-12-15T10:29:23+00:00"
-   },
-   {
-    "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
-    "date": "2026-12-15T10:17:58+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Man arrested after 2 strangers hit in head with hammer by midtown Manhattan subway station",
+    "date": "2026-12-15T13:36:26+00:00"
+   },
+   {
+    "title": "Columbia University protesters confront former Obama cabinet member, accuse him of profiting from 'genocide'",
+    "date": "2026-12-15T13:35:55+00:00"
+   },
    {
     "title": "Travis Hunter gets last laugh with DK Metcalf after heated exchange in Jaguars' beatdown of Steelers",
     "date": "2026-12-15T13:32:04+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Packers fans are fed up with Matt LaFleur after coaching gaffe helps Bills erase a 17-point deficit",
     "date": "2026-12-15T12:23:43+00:00"
-   },
-   {
-    "title": "John Cena Classic winners, match rankings and more",
-    "date": "2026-12-15T12:21:58+00:00"
-   },
-   {
-    "title": "Former President George W Bush credits Pelosi with 'patriotism,' 'faith' and 'compassion'",
-    "date": "2026-12-15T12:20:12+00:00"
    }
   ]
  }
