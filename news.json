@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:47:14.813536+00:00",
+ "updated": "2026-12-15T20:52:14.398586+00:00",
  "feeds": {
   "ynet": [
    {
@@ -11,7 +11,7 @@
     "date": "2026-12-15T20:13:53+00:00"
    },
    {
-    "title": "הכניסה לירושלים נחסמה: מכת\"זית מפזרת מתפרעים, הסתה ונזק לאוטובוסים",
+    "title": "התפרעות אלימה בי-ם: קריאות הסתה ותקיפת רכבי ערבים - במחאה נגד הממשלה",
     "date": "2026-12-15T20:05:48+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+    "date": "2026-12-15T20:49:39+00:00"
+   },
+   {
     "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
     "date": "2026-12-15T20:34:26+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
     "date": "2026-12-15T20:25:57+00:00"
-   },
-   {
-    "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-    "date": "2026-12-15T20:21:31+00:00"
    },
    {
     "title": "Investors can pick up extra yield in these 'quintessential' tax-free bonds",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Bijan Robinson plays for the Lord, Disney panhandlers have no shame & the great airplane seat debate",
+    "date": "2026-12-15T20:45:07+00:00"
+   },
+   {
+    "title": "Mamdani’s rent freeze faces an affordability reckoning as socialists eye 2028",
+    "date": "2026-12-15T20:42:43+00:00"
+   },
    {
     "title": "Multiple people shot near Charleston shopping center, police say",
     "date": "2026-12-15T20:32:37+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Border Patrol agent charged with murder in fatal shooting of Alex Pretti during Minnesota operation",
     "date": "2026-12-15T19:49:14+00:00"
-   },
-   {
-    "title": "Prosecutors move to drop charges against Utah Tech student accused of assaulting TPUSA chapter leader",
-    "date": "2026-12-15T19:46:35+00:00"
-   },
-   {
-    "title": "Great gifts you can still get in time for Christmas, plus winter essentials",
-    "date": "2026-12-15T19:37:05+00:00"
    }
   ]
  }
