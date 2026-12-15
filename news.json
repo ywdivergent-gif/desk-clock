@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:52:05.262614+00:00",
+ "updated": "2026-12-15T16:57:05.538051+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
-    "date": "2026-12-15T16:49:11+00:00"
+    "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+    "date": "2026-12-15T16:54:45+00:00"
    },
    {
     "title": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
-    "date": "2026-12-15T16:45:06+00:00"
+    "date": "2026-12-15T16:53:22+00:00"
+   },
+   {
+    "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+    "date": "2026-12-15T16:49:11+00:00"
    },
    {
     "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
@@ -145,13 +149,17 @@
    {
     "title": "Two Wall Street strategists are already getting cold feet on their 2027 targets",
     "date": "2026-12-15T14:58:47+00:00"
-   },
-   {
-    "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-    "date": "2026-12-15T14:43:24+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "UK politicians play nightmare game of catch at Miami's Hard Rock Stadium ahead of G20 summit",
+    "date": "2026-12-15T16:49:53+00:00"
+   },
+   {
+    "title": "Russia breaks down how Trump could end Ukraine war after Biden, Europe fell short: ‘Much more realistic’",
+    "date": "2026-12-15T16:47:58+00:00"
+   },
    {
     "title": "Cowboys fan Shaquille O'Neal points at players, not coaches, amid rollercoaster season: 'Have to step up'",
     "date": "2026-12-15T16:37:43+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Warren Buffett names two CNBC employees in his will",
     "date": "2026-12-15T15:41:47+00:00"
-   },
-   {
-    "title": "New docs offer glimpse into what happened inside Omar's house during surprise pre-dawn raid",
-    "date": "2026-12-15T15:34:30+00:00"
-   },
-   {
-    "title": "7 edible Christmas gifts for everyone from home cooks to dessert lovers",
-    "date": "2026-12-15T15:15:40+00:00"
    }
   ]
  }
