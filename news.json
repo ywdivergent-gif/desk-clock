@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-15T15:12:05.642230+00:00",
+ "updated": "2026-12-15T15:17:05.422940+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ההודעות השונות אחרי הדחות המזכ\"צים, והבהרת הרמטכ\"ל: לא המלצתי להחליפם",
+    "date": "2026-12-15T15:08:04+00:00"
+   },
    {
     "title": "חתני הנובל למען הסטודנט שבמעצר מנהלי: \"הוא בתנאים לא אנושיים\"",
     "date": "2026-12-15T14:59:16+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מי יהיו חברי ועדת החקירה הממלכתית? השמות שהועלו - והקושי המרכזי",
     "date": "2026-12-15T12:42:30+00:00"
-   },
-   {
-    "title": "השרה אלטשולר התרגשה עד דמעות בטקס: \"מודה להוריי שלא קיצצו לי את הכנפיים\"",
-    "date": "2026-12-15T12:11:47+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Bucs' Bucky Irving posts cryptic messages about making 'tough decisions' leading to retirement speculation",
+    "date": "2026-12-15T15:14:43+00:00"
+   },
+   {
+    "title": "Schumer gets early Christmas gift as GOP's Senate majority shrinks",
+    "date": "2026-12-15T15:14:17+00:00"
+   },
+   {
     "title": "Lee Majors and Farrah Fawcett’s marriage unraveled after she fell for Ryan O’Neal",
     "date": "2026-12-15T15:00:55+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Man arrested after 2 strangers hit in head with hammer by Midtown Manhattan subway station",
     "date": "2026-12-15T13:36:26+00:00"
-   },
-   {
-    "title": "Columbia University protesters confront former Obama Cabinet member, accuse him of profiting from 'genocide'",
-    "date": "2026-12-15T13:35:55+00:00"
-   },
-   {
-    "title": "Travis Hunter gets last laugh with DK Metcalf after heated exchange in Jaguars' beatdown of Steelers",
-    "date": "2026-12-15T13:32:04+00:00"
    }
   ]
  }
