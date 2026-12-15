@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:06:52.835394+00:00",
+ "updated": "2026-12-15T11:11:52.891446+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "AstraZeneca to buy obesity drugmaker Rhythm in $11.2 billion deal",
+    "date": "2026-12-15T11:07:02+00:00"
+   },
+   {
     "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
     "date": "2026-12-15T11:00:01+00:00"
    },
@@ -129,10 +133,6 @@
    {
     "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
     "date": "2026-12-15T08:33:48+00:00"
-   },
-   {
-    "title": "Treasury yields steady as traders brace for wholesale inflation data",
-    "date": "2026-12-15T07:26:04+00:00"
    },
    {
     "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
