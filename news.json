@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:37:05.733449+00:00",
+ "updated": "2026-12-15T14:42:05.627990+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Tuesday: Oracle, Pfizer, Cloudflare & more",
+    "date": "2026-12-15T14:41:53+00:00"
+   },
+   {
+    "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+    "date": "2026-12-15T14:41:00+00:00"
+   },
+   {
     "title": "This GLP-1 maker has room to run thanks to new product launches, Morgan Stanley says",
-    "date": "2026-12-15T14:36:28+00:00"
+    "date": "2026-12-15T14:37:09+00:00"
    },
    {
     "title": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
@@ -131,10 +139,6 @@
     "date": "2026-12-15T14:20:51+00:00"
    },
    {
-    "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-    "date": "2026-12-15T14:20:04+00:00"
-   },
-   {
     "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
     "date": "2026-12-15T14:11:38+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
     "date": "2026-12-15T14:07:49+00:00"
-   },
-   {
-    "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-    "date": "2026-12-15T13:46:00+00:00"
    }
   ],
   "fox": [
