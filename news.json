@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:32:05.185806+00:00",
+ "updated": "2026-12-15T17:37:05.674015+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Hochul signs law allowing prosecutors and judges to get around mandatory minimum sentences in some cases",
+    "date": "2026-12-15T17:36:31+00:00"
+   },
+   {
     "title": "MICHAEL RUIZ: Lindsay Clancy sets sights on ex-husband's phone and questions early police work",
     "date": "2026-12-15T17:29:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Senate sends Melania Trump-backed foster care bill to president's desk",
     "date": "2026-12-15T16:00:42+00:00"
-   },
-   {
-    "title": "Trump admin agrees to unwind DOGE layoff plans — but the union victory only goes so far",
-    "date": "2026-12-15T15:59:50+00:00"
    }
   ]
  }
