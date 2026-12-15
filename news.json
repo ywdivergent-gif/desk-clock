@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:17:05.655889+00:00",
+ "updated": "2026-12-15T13:22:05.238945+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+    "date": "2026-12-15T13:20:29+00:00"
+   },
+   {
     "title": "Stock futures are higher as investors await wholesale inflation report: Live updates",
     "date": "2026-12-15T12:59:31+00:00"
    },
@@ -131,8 +135,8 @@
     "date": "2026-12-15T12:00:01+00:00"
    },
    {
-    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-    "date": "2026-12-15T11:56:54+00:00"
+    "title": "CNBC's Becky Quick on Warren Buffett's will: 'I'm not getting any money'",
+    "date": "2026-12-15T11:57:47+00:00"
    },
    {
     "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -145,10 +149,6 @@
    {
     "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
     "date": "2026-12-15T10:17:58+00:00"
-   },
-   {
-    "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
-    "date": "2026-12-15T10:15:42+00:00"
    }
   ],
   "fox": [
