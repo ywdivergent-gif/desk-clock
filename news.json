@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:22:14.401139+00:00",
+ "updated": "2026-12-15T18:27:14.817314+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Shopify's stock is setting up for a big move higher. Here's what the charts say",
+    "date": "2026-12-15T18:23:52+00:00"
+   },
+   {
+    "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+    "date": "2026-12-15T18:23:44+00:00"
+   },
+   {
     "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-    "date": "2026-12-15T18:20:12+00:00"
+    "date": "2026-12-15T18:22:44+00:00"
    },
    {
     "title": "Stocks making the biggest moves midday: Nvidia, Oracle, Cloudflare, Kodiak Sciences & more",
@@ -123,20 +131,12 @@
     "date": "2026-12-15T18:02:45+00:00"
    },
    {
-    "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
-    "date": "2026-12-15T17:48:45+00:00"
-   },
-   {
     "title": "Grail's cancer blood test gets U.S. approval",
     "date": "2026-12-15T17:39:22+00:00"
    },
    {
     "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
     "date": "2026-12-15T17:26:04+00:00"
-   },
-   {
-    "title": "JPMorgan adds Microsoft to favorite stocks list, saying it is cheap",
-    "date": "2026-12-15T17:15:44+00:00"
    },
    {
     "title": "Wall Street strategists see an AI bull market revival in 2027. Here's what they're predicting",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Indiana head coach Curt Cignetti rips CFP seeding snub as business decision for ESPN, Disney",
+    "date": "2026-12-15T18:26:39+00:00"
+   },
    {
     "title": "Mamdani blames NY law for shielding 12-year-old subway beating suspect — a law his fellow Dems could change",
     "date": "2026-12-15T17:56:28+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "JAY CLAYTON: As DNI, I'm warning Congress — don't let our top anti-terror tool go dark",
     "date": "2026-12-15T16:30:55+00:00"
-   },
-   {
-    "title": "Suspected serial killer tormented ex-wives years before four women's bodies were found: report",
-    "date": "2026-12-15T16:26:20+00:00"
    }
   ]
  }
