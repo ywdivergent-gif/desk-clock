@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:11:40.626652+00:00",
+ "updated": "2026-12-15T01:16:41.030652+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Frankie Valli, 92, remains in intensive care unit as health concerns continue",
+    "date": "2026-12-15T01:12:05+00:00"
+   },
+   {
+    "title": "Lakers' local TV partner says it will stop paying $200M annual rights fee with it 'closing up shop:' report",
+    "date": "2026-12-15T01:07:42+00:00"
+   },
+   {
     "title": "DOJ slams 'despicable' Minnesota fraudsters, sentenced to prison in $250M Feeding Our Future scam",
     "date": "2026-12-15T01:00:42+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Popular chip brand announces new 'protein-maxxing' flavor that has customers conflicted",
     "date": "2026-12-14T23:09:28+00:00"
-   },
-   {
-    "title": "'Odyssey' director Christopher Nolan says movies should not be a 'disguise for political discourse'",
-    "date": "2026-12-14T22:54:12+00:00"
-   },
-   {
-    "title": "WATCH: Ukraine turns drone warfare on its head with lifesaving battlefield innovation",
-    "date": "2026-12-14T22:35:45+00:00"
    }
   ]
  }
