@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:07:05.661186+00:00",
+ "updated": "2026-12-15T15:12:05.642230+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+    "date": "2026-12-15T15:07:29+00:00"
+   },
+   {
     "title": "The economy isn't doing Main Street many favors",
     "date": "2026-12-15T14:45:59+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
     "date": "2026-12-15T14:11:38+00:00"
-   },
-   {
-    "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-    "date": "2026-12-15T14:07:49+00:00"
    }
   ],
   "fox": [
