@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:47:13.300579+00:00",
+ "updated": "2026-12-15T21:52:14.570276+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+    "date": "2026-12-15T21:48:51+00:00"
+   },
+   {
     "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
     "date": "2026-12-15T21:46:32+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
     "date": "2026-12-15T20:10:10+00:00"
-   },
-   {
-    "title": "How falling oil prices can take pressure off the Fed and help stocks",
-    "date": "2026-12-15T19:55:58+00:00"
    }
   ],
   "fox": [
