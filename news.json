@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:52:05.651106+00:00",
+ "updated": "2026-12-15T15:57:05.750284+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
+    "date": "2026-12-15T15:52:18+00:00"
+   },
+   {
     "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
     "date": "2026-12-15T15:45:20+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
     "date": "2026-12-15T15:24:59+00:00"
-   },
-   {
-    "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
-    "date": "2026-12-15T15:00:01+00:00"
    },
    {
     "title": "Two Wall Street strategists are already getting cold feet on their 2027 targets",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Shaquille O'Neal praises Shedeur Sanders for key Browns wins, handling the media: 'Sky's the limit'",
+    "date": "2026-12-15T15:53:56+00:00"
+   },
    {
     "title": "Christa Pike's botched execution sparks fight over lethal drug testing and supplier secrecy",
     "date": "2026-12-15T15:46:59+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Giants QB Jaxson Dart's girlfriend Marissa Ayers details his wild years-long effort to win her over",
     "date": "2026-12-15T14:12:57+00:00"
-   },
-   {
-    "title": "WWE legend Torrie Wilson still No 1 in fans' hearts as she makes appearance at John Cena Classic",
-    "date": "2026-12-15T14:07:47+00:00"
    }
   ]
  }
