@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:26:40.625826+00:00",
+ "updated": "2026-12-15T05:31:40.823839+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
+    "date": "2026-12-15T05:26:24+00:00"
+   },
+   {
     "title": "Stock futures are slightly higher as investors await wholesale inflation report: Live updates",
     "date": "2026-12-15T05:18:03+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
     "date": "2026-12-14T22:27:41+00:00"
-   },
-   {
-    "title": "Chipotle to remove nonstick cooking surface after online backlash",
-    "date": "2026-12-14T22:00:23+00:00"
    }
   ],
   "fox": [
