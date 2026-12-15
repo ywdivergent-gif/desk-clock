@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:36:52.906253+00:00",
+ "updated": "2026-12-15T09:41:53.056533+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+    "date": "2026-12-15T09:41:20+00:00"
+   },
+   {
+    "title": "Stock futures are higher as investors await wholesale inflation report: Live updates",
+    "date": "2026-12-15T09:40:22+00:00"
+   },
+   {
     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
     "date": "2026-12-15T09:10:31+00:00"
    },
@@ -113,10 +121,6 @@
    {
     "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
     "date": "2026-12-15T08:33:48+00:00"
-   },
-   {
-    "title": "Stock futures are higher as investors await wholesale inflation report: Live updates",
-    "date": "2026-12-15T08:27:42+00:00"
    },
    {
     "title": "Treasury yields steady as traders brace for wholesale inflation data",
@@ -145,10 +149,6 @@
    {
     "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
     "date": "2026-12-14T23:29:10+00:00"
-   },
-   {
-    "title": "Judge dismisses criminal leak case against James Comey",
-    "date": "2026-12-14T22:42:01+00:00"
    }
   ],
   "fox": [
