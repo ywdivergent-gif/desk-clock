@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:47:05.576321+00:00",
+ "updated": "2026-12-15T17:52:05.450011+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,11 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves Tuesday: Oracle, Pfizer, Cloudflare & more",
-    "date": "2026-12-15T17:42:36+00:00"
+    "date": "2026-12-15T17:49:09+00:00"
    },
    {
     "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
-    "date": "2026-12-15T17:42:13+00:00"
+    "date": "2026-12-15T17:48:45+00:00"
    },
    {
     "title": "Grail's cancer blood test gets U.S. approval",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "AI detects all 13 kidney cancers in screening trial",
+    "date": "2026-12-15T17:50:47+00:00"
+   },
+   {
     "title": "Kennesaw State football betting line at +6 against Tulsa as transfer portal thins both rosters",
     "date": "2026-12-15T17:37:49+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "‘Sickening’ Pelosi tribute from President Bush sparks conservative firestorm",
     "date": "2026-12-15T16:17:13+00:00"
-   },
-   {
-    "title": "Enes Freedom escalates lawsuit vs Chicago Sky as he seeks courtside return for team's 2027 home opener",
-    "date": "2026-12-15T16:09:16+00:00"
    }
   ]
  }
