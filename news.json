@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:12:05.071579+00:00",
+ "updated": "2026-12-15T16:17:05.500103+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
+    "date": "2026-12-15T16:13:49+00:00"
+   },
+   {
     "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
     "date": "2026-12-15T16:03:58+00:00"
    },
@@ -143,12 +147,8 @@
     "date": "2026-12-15T14:34:41+00:00"
    },
    {
-    "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-    "date": "2026-12-15T14:28:59+00:00"
-   },
-   {
-    "title": "We're buying more of a newer position as the market enters oversold territory",
-    "date": "2026-12-15T14:27:57+00:00"
+    "title": "10-year Treasury yield ticks higher after November core producer prices were higher than expected",
+    "date": "2026-12-15T14:30:21+00:00"
    }
   ],
   "fox": [
