@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:56:53.031188+00:00",
+ "updated": "2026-12-15T10:01:52.832832+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "The $1.5 trillion plan to supercharge America and usher in a new golden age",
+    "date": "2026-12-15T09:50:37+00:00"
+   },
+   {
     "title": "Hemp industry faces 'apocalyptic existential crisis' as new federal THC cap wipes out shelves",
     "date": "2026-12-15T09:15:39+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Frankie Valli, 92, remains in intensive care unit as health concerns continue",
     "date": "2026-12-15T01:12:05+00:00"
-   },
-   {
-    "title": "Lakers' local TV partner says it will stop paying $200M annual rights fee with it 'closing up shop:' report",
-    "date": "2026-12-15T01:07:42+00:00"
    }
   ]
  }
