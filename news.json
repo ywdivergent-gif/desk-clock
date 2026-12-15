@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-15T20:12:14.282217+00:00",
+ "updated": "2026-12-15T20:17:14.608812+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המהלך של ליברמן שנבלם בקו אדום בצבא: \"הוא עשה בדיוק מה שכ\"ץ עשה לפניו\"",
+    "date": "2026-12-15T20:13:53+00:00"
+   },
    {
     "title": "הכניסה לירושלים נחסמה: מכת\"זית מפזרת מתפרעים, הסתה ונזק לאוטובוסים",
     "date": "2026-12-15T20:05:48+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הגשם חוזר לביקור קצר: התחזית המלאה",
     "date": "2026-12-15T16:04:50+00:00"
-   },
-   {
-    "title": "טראמפ: נספק מהר F-35 לטורקיה. אדון עם איזנקוט על איראן - הוא לא ייתן להם נשק גרעיני",
-    "date": "2026-12-15T15:47:25+00:00"
    }
   ],
   "ynetnews": [
@@ -103,20 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Investors can pick up extra yield in these 'quintessential' tax-free bonds",
+    "date": "2026-12-15T20:17:04+00:00"
+   },
+   {
+    "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+    "date": "2026-12-15T20:15:20+00:00"
+   },
+   {
+    "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
+    "date": "2026-12-15T20:10:10+00:00"
+   },
+   {
     "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
     "date": "2026-12-15T20:06:21+00:00"
    },
    {
-    "title": "Investors can pick up extra yield in these 'quintessential' tax-free bonds",
-    "date": "2026-12-15T19:59:06+00:00"
-   },
-   {
     "title": "How falling oil prices can take pressure off the Fed and help stocks",
     "date": "2026-12-15T19:55:58+00:00"
-   },
-   {
-    "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
-    "date": "2026-12-15T19:48:32+00:00"
    },
    {
     "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
@@ -145,10 +149,6 @@
    {
     "title": "Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers—here's what you can do",
     "date": "2026-12-15T19:10:30+00:00"
-   },
-   {
-    "title": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
-    "date": "2026-12-15T19:09:55+00:00"
    }
   ],
   "fox": [
