@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:12:14.251114+00:00",
+ "updated": "2026-12-15T19:17:14.844916+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Ex-NFL player says he was 'forced' to take the COVID-19 vaccine by his Cardinals defensive coordinator",
+    "date": "2026-12-15T19:07:10+00:00"
+   },
+   {
     "title": "Obama, quick to comment on George Floyd, is silent on Jacky Liang killing",
     "date": "2026-12-15T18:55:41+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "AI detects all 13 kidney cancers in screening trial",
     "date": "2026-12-15T17:50:47+00:00"
-   },
-   {
-    "title": "Kennesaw State football betting line at +6 against Tulsa as transfer portal thins both rosters",
-    "date": "2026-12-15T17:37:49+00:00"
    }
   ]
  }
