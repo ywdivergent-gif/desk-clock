@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-15T12:12:05.355245+00:00",
+ "updated": "2026-12-15T12:17:04.752896+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "השרה אלטשולר התרגשה עד דמעות בטקס: \"מודה להוריי שלא קיצצו לי את הכנפיים\"",
+    "date": "2026-12-15T12:11:47+00:00"
+   },
    {
     "title": "תעלומה מטרידה ליד לוס אנג'לס: גופות ואפר של 28 בני אדם נמצאו במשאית גנובה ונטושה",
     "date": "2026-12-15T11:35:40+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "4 שנות מאסר לדוגמנית האונליפאנס מישראל, ש\"הפילה\" גם שחקן פורנו: \"גנבה כל דבר\"",
     "date": "2026-12-15T09:43:31+00:00"
-   },
-   {
-    "title": "השרה המוחרמת לא חזרה בה מההשוואה לאפרטהייד, לפיד: \"אי אפשר לשכנע בלי לדבר\"",
-    "date": "2026-12-15T09:30:06+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
+    "date": "2026-12-15T12:13:43+00:00"
+   },
+   {
     "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
     "date": "2026-12-15T12:00:01+00:00"
    },
@@ -123,6 +127,10 @@
     "date": "2026-12-15T10:29:23+00:00"
    },
    {
+    "title": "Nvidia halts China shipments of several AI chips that meet U.S. export rules: Reuters",
+    "date": "2026-12-15T10:17:58+00:00"
+   },
+   {
     "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
     "date": "2026-12-15T10:15:42+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
     "date": "2026-12-15T08:33:48+00:00"
-   },
-   {
-    "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-    "date": "2026-12-15T03:30:00+00:00"
-   },
-   {
-    "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
-    "date": "2026-12-15T00:30:14+00:00"
    }
   ],
   "fox": [
