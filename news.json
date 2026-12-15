@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:56:52.893540+00:00",
+ "updated": "2026-12-15T09:01:52.994058+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+    "date": "2026-12-15T08:58:13+00:00"
+   },
+   {
     "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
     "date": "2026-12-15T08:33:48+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
     "date": "2026-12-15T05:37:05+00:00"
-   },
-   {
-    "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-    "date": "2026-12-15T05:34:32+00:00"
    },
    {
     "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
