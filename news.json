@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T10:36:52.862034+00:00",
+ "updated": "2026-12-15T10:41:52.969442+00:00",
  "feeds": {
   "ynet": [
    {
@@ -139,19 +139,23 @@
     "date": "2026-12-15T00:30:14+00:00"
    },
    {
+    "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
+    "date": "2026-12-15T00:06:26+00:00"
+   },
+   {
     "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
     "date": "2026-12-14T23:51:05+00:00"
    },
    {
     "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
     "date": "2026-12-14T23:29:10+00:00"
-   },
-   {
-    "title": "Judge dismisses criminal leak case against James Comey",
-    "date": "2026-12-14T22:42:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Trump's biggest Miami summit sit-down comes as tech scandal, looming trade deadline test US-China ties",
+    "date": "2026-12-15T10:31:18+00:00"
+   },
    {
     "title": "JD Vance is flirting with Big Government policies and risking his GOP future",
     "date": "2026-12-15T10:00:45+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Newly released subway video appears to show teens harass, surround Jacky Liang before fatal beating",
     "date": "2026-12-15T02:06:35+00:00"
-   },
-   {
-    "title": "Oregon Ducks star quarterback Dante Moore makes shocking announcement about NFL future",
-    "date": "2026-12-15T01:53:01+00:00"
    }
   ]
  }
