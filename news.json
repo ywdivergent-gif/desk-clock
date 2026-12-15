@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T13:47:05.237895+00:00",
+ "updated": "2026-12-15T13:52:05.265668+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-    "date": "2026-12-15T13:46:00+00:00"
+    "title": "Principal says core systems restored after outage",
+    "date": "2026-12-15T13:50:49+00:00"
    },
    {
     "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-    "date": "2026-12-15T13:45:33+00:00"
+    "date": "2026-12-15T13:50:28+00:00"
+   },
+   {
+    "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+    "date": "2026-12-15T13:46:00+00:00"
    },
    {
     "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
@@ -119,8 +123,16 @@
     "date": "2026-12-15T13:33:05+00:00"
    },
    {
+    "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+    "date": "2026-12-15T13:30:01+00:00"
+   },
+   {
     "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
     "date": "2026-12-15T13:20:29+00:00"
+   },
+   {
+    "title": "Here are Tuesday's biggest analyst calls: Nvidia, CoreWeave, Microsoft, Oracle, Tyson Foods, Broadcom & more",
+    "date": "2026-12-15T13:17:23+00:00"
    },
    {
     "title": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
@@ -137,27 +149,23 @@
    {
     "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
     "date": "2026-12-15T12:24:43+00:00"
-   },
-   {
-    "title": "CNBC's Becky Quick on Warren Buffett's will: 'I'm not getting any money'",
-    "date": "2026-12-15T11:57:47+00:00"
-   },
-   {
-    "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-    "date": "2026-12-15T11:00:01+00:00"
-   },
-   {
-    "title": "Read the email threatening to end the Lakers' TV deal",
-    "date": "2026-12-15T10:29:23+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Isabel May shares how she got Tim McGraw to shatter during emotional '1883' death scene",
+    "date": "2026-12-15T13:47:01+00:00"
+   },
+   {
+    "title": "WHAT DO YOU THINK? George W Bush praises Nancy Pelosi",
+    "date": "2026-12-15T13:46:13+00:00"
+   },
    {
     "title": "Man arrested after 2 strangers hit in head with hammer by Midtown Manhattan subway station",
     "date": "2026-12-15T13:36:26+00:00"
    },
    {
-    "title": "Columbia University protesters confront former Obama cabinet member, accuse him of profiting from 'genocide'",
+    "title": "Columbia University protesters confront former Obama Cabinet member, accuse him of profiting from 'genocide'",
     "date": "2026-12-15T13:35:55+00:00"
    },
    {
@@ -191,14 +199,6 @@
    {
     "title": "Lawyer for 15-year-old suspect claims Jacky Liang escalated deadly subway clash before beating death",
     "date": "2026-12-15T12:30:24+00:00"
-   },
-   {
-    "title": "Newly released video appears to show teens harass Jacky Liang before fatal beating and more top headlines",
-    "date": "2026-12-15T12:27:24+00:00"
-   },
-   {
-    "title": "Packers fans are fed up with Matt LaFleur after coaching gaffe helps Bills erase a 17-point deficit",
-    "date": "2026-12-15T12:23:43+00:00"
    }
   ]
  }
