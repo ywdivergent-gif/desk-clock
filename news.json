@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:12:13.190533+00:00",
+ "updated": "2026-12-15T21:17:13.074293+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates",
-    "date": "2026-12-15T21:10:09+00:00"
+    "date": "2026-12-15T21:15:36+00:00"
+   },
+   {
+    "title": "Investors can pick up extra yield in a 'quintessential' tax-free bond",
+    "date": "2026-12-15T21:14:32+00:00"
    },
    {
     "title": "Oracle pops 10% as analysts applaud earnings momentum",
@@ -125,10 +129,6 @@
    {
     "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
     "date": "2026-12-15T20:25:57+00:00"
-   },
-   {
-    "title": "Investors can pick up extra yield in these 'quintessential' tax-free bonds",
-    "date": "2026-12-15T20:17:04+00:00"
    },
    {
     "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Trump will sit for deposition in January for BBC defamation trial",
+    "date": "2026-12-15T21:10:56+00:00"
+   },
    {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 FanCash Bonus for Nuggets vs Trail Blazers",
     "date": "2026-12-15T20:49:59+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Betr Promo Code FOXNEWS Unlocks a $200 Bonus and 4x Free Picks for Nuggets vs Trail Blazers",
     "date": "2026-12-15T19:57:03+00:00"
-   },
-   {
-    "title": "Super Bowl odds update: The favorites worth buying, the ones to fade and the sleepers hiding in plain sight",
-    "date": "2026-12-15T19:53:12+00:00"
    }
   ]
  }
