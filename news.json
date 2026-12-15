@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:22:05.667441+00:00",
+ "updated": "2026-12-15T15:27:05.220751+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+    "date": "2026-12-15T15:24:59+00:00"
+   },
+   {
     "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-    "date": "2026-12-15T15:07:29+00:00"
+    "date": "2026-12-15T15:23:46+00:00"
    },
    {
     "title": "Two Wall Street strategists are already getting cold feet on their 2027 targets",
@@ -113,10 +117,6 @@
    {
     "title": "The economy isn't doing Main Street many favors",
     "date": "2026-12-15T14:45:59+00:00"
-   },
-   {
-    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-    "date": "2026-12-15T14:43:54+00:00"
    },
    {
     "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
