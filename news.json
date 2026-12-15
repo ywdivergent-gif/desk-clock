@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:37:13.902170+00:00",
+ "updated": "2026-12-15T20:42:14.239129+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,6 +107,14 @@
     "date": "2026-12-15T20:34:26+00:00"
    },
    {
+    "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
+    "date": "2026-12-15T20:28:45+00:00"
+   },
+   {
+    "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
+    "date": "2026-12-15T20:25:57+00:00"
+   },
+   {
     "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
     "date": "2026-12-15T20:21:31+00:00"
    },
@@ -135,23 +143,19 @@
     "date": "2026-12-15T19:31:53+00:00"
    },
    {
-    "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
-    "date": "2026-12-15T19:27:27+00:00"
-   },
-   {
     "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
     "date": "2026-12-15T19:25:23+00:00"
    },
    {
     "title": "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
     "date": "2026-12-15T19:13:23+00:00"
-   },
-   {
-    "title": "Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers—here's what you can do",
-    "date": "2026-12-15T19:10:30+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Multiple people shot near Charleston shopping center, police say",
+    "date": "2026-12-15T20:32:37+00:00"
+   },
    {
     "title": "Liberty Mutual data breach may expose photos of your home",
     "date": "2026-12-15T20:30:30+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Great gifts you can still get in time for Christmas, plus winter essentials",
     "date": "2026-12-15T19:37:05+00:00"
-   },
-   {
-    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash Ahead of Spurs vs Cavaliers",
-    "date": "2026-12-15T19:34:29+00:00"
    }
   ]
  }
