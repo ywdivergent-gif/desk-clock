@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-15T13:32:05.558371+00:00",
+ "updated": "2026-12-15T13:37:05.553221+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ממלכתית? פריטטית? דיאטתית? נתניהו לא רצה שום חקירה נקודה",
+    "date": "2026-12-15T13:31:49+00:00"
+   },
    {
     "title": "רובוטים הגנתיים, חטיבה חדשה: כך נערך צה\"ל למתקפת פתע מהצפון - ולתמרון בתגובה",
     "date": "2026-12-15T13:27:11+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אחרי רה\"מ איזנקוט: גם שר הביטחון ליברמן מדיח את מזכירו הצבאי",
     "date": "2026-12-15T10:45:06+00:00"
-   },
-   {
-    "title": "רק בפרשת מוסלי, בשלב זה: ערן חייא יואשם בניסיון חיסול ראש ארגון הפשע",
-    "date": "2026-12-15T10:32:47+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+    "date": "2026-12-15T13:33:05+00:00"
+   },
+   {
     "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
     "date": "2026-12-15T13:20:29+00:00"
    },
@@ -127,10 +131,6 @@
     "date": "2026-12-15T12:24:43+00:00"
    },
    {
-    "title": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
-    "date": "2026-12-15T12:13:43+00:00"
-   },
-   {
     "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
     "date": "2026-12-15T12:00:01+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Travis Hunter gets last laugh with DK Metcalf after heated exchange in Jaguars' beatdown of Steelers",
+    "date": "2026-12-15T13:32:04+00:00"
+   },
+   {
+    "title": "The Killers guitarist shares chilling footage of intruders after wife leaps from window with baby to escape",
+    "date": "2026-12-15T13:31:03+00:00"
+   },
    {
     "title": "Brave New York City subway riders form human shield around teen being yelled at by unstable man",
     "date": "2026-12-15T13:27:09+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Former President George W Bush credits Pelosi with 'patriotism,' 'faith' and 'compassion'",
     "date": "2026-12-15T12:20:12+00:00"
-   },
-   {
-    "title": "Eagles doc coincidentally takes leave amid Hurts investigation; Bills' Superman returns; Browns' big chance",
-    "date": "2026-12-15T12:06:12+00:00"
-   },
-   {
-    "title": "From high school track to the Trail Blazers, transgender activism grips Portland's sports scene",
-    "date": "2026-12-15T12:03:02+00:00"
    }
   ]
  }
