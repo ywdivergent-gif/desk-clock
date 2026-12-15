@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:27:05.227395+00:00",
+ "updated": "2026-12-15T17:32:05.185806+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+    "date": "2026-12-15T17:31:42+00:00"
+   },
+   {
     "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
     "date": "2026-12-15T17:26:04+00:00"
    },
    {
     "title": "JPMorgan adds Microsoft to favorite stocks list, saying it is cheap",
     "date": "2026-12-15T17:15:44+00:00"
-   },
-   {
-    "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
-    "date": "2026-12-15T17:15:36+00:00"
    },
    {
     "title": "Wall Street strategists see an AI bull market revival in 2027. Here's what they're predicting",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "MICHAEL RUIZ: Lindsay Clancy sets sights on ex-husband's phone and questions early police work",
+    "date": "2026-12-15T17:29:23+00:00"
+   },
    {
     "title": "Buffalo Bulls face North Texas Mean Green in Frisco Football Classic to open bowl season",
     "date": "2026-12-15T17:01:57+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Trump admin agrees to unwind DOGE layoff plans — but the union victory only goes so far",
     "date": "2026-12-15T15:59:50+00:00"
-   },
-   {
-    "title": "Shaquille O'Neal praises Shedeur Sanders for key Browns wins, handling the media: 'Sky's the limit'",
-    "date": "2026-12-15T15:53:56+00:00"
    }
   ]
  }
