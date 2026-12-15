@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T05:46:40.571720+00:00",
+ "updated": "2026-12-15T05:51:40.804935+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "קלצ'ניקוב וחומר דליק ברכב גנוב: ניסיון חיסול סוכל ליד נצרת; 6 נעצרו בפשיטה",
+    "date": "2026-12-15T05:42:09+00:00"
+   },
+   {
+    "title": "במקום השני - מהירות מופרזת: הסיבות לתאונות הקטלניות | הרשימה המלאה",
+    "date": "2026-12-15T05:40:41+00:00"
+   },
    {
     "title": "הדוח העגום של \"לתת\": 3 מיליון ישראלים חיים בעוני, יותר ילדים הלכו לישון רעבים",
     "date": "2026-12-15T04:39:56+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "ועדת האמון והפיוס",
     "date": "2026-12-14T22:10:00+00:00"
-   },
-   {
-    "title": "החור השחור של הצפון: ועדת החקירה ששכחה את נסראללה",
-    "date": "2026-12-14T22:08:00+00:00"
-   },
-   {
-    "title": "ועדה במעמד צד אחד",
-    "date": "2026-12-14T22:06:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures are slightly higher as investors await wholesale inflation report: Live updates",
+    "date": "2026-12-15T05:50:24+00:00"
+   },
+   {
     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
     "date": "2026-12-15T05:37:05+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
     "date": "2026-12-15T05:26:24+00:00"
-   },
-   {
-    "title": "Stock futures are slightly higher as investors await wholesale inflation report: Live updates",
-    "date": "2026-12-15T05:18:03+00:00"
    },
    {
     "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
