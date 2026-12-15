@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:02:05.284193+00:00",
+ "updated": "2026-12-15T16:07:05.700608+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Senate sends Melania Trump-backed foster care bill to president's desk",
+    "date": "2026-12-15T16:00:42+00:00"
+   },
+   {
     "title": "Trump admin agrees to unwind DOGE layoff plans — but the union victory only goes so far",
     "date": "2026-12-15T15:59:50+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Jacky Liang's killing: I won't blame all Black people, and I won't excuse the system",
     "date": "2026-12-15T14:50:16+00:00"
-   },
-   {
-    "title": "'Painter' preview goes viral as Walton Goggins takes on ex-Green Beret role in new action movie",
-    "date": "2026-12-15T14:41:33+00:00"
    }
   ]
  }
