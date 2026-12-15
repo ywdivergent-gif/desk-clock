@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:27:05.095399+00:00",
+ "updated": "2026-12-15T12:32:05.421643+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
+    "date": "2026-12-15T12:26:17+00:00"
+   },
+   {
     "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
     "date": "2026-12-15T12:24:43+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
     "date": "2026-12-15T08:58:13+00:00"
-   },
-   {
-    "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-    "date": "2026-12-15T08:33:48+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Newly released video appears to show teens harass Jacky Liang before fatal beating and more top headlines",
+    "date": "2026-12-15T12:27:24+00:00"
+   },
    {
     "title": "Packers fans are fed up with Matt LaFleur after coaching gaffe helps Bills erase a 17-point deficit",
     "date": "2026-12-15T12:23:43+00:00"
@@ -161,7 +165,7 @@
     "date": "2026-12-15T12:21:58+00:00"
    },
    {
-    "title": "Former President George W. Bush credits Pelosi with 'patriotism,' 'faith' and 'compassion'",
+    "title": "Former President George W Bush credits Pelosi with 'patriotism,' 'faith' and 'compassion'",
     "date": "2026-12-15T12:20:12+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Church draws DOJ backing after accusing Dem-led city of crossing the line on religious freedom",
     "date": "2026-12-15T11:00:42+00:00"
-   },
-   {
-    "title": "Common nutrient in red meat and workout pills could turn dangerous when you get sick",
-    "date": "2026-12-15T11:00:41+00:00"
    }
   ]
  }
