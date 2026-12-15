@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-15T22:12:13.089991+00:00",
+ "updated": "2026-12-15T22:17:13.381446+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מחלוקת לשם שמיים",
+    "date": "2026-12-15T22:11:59+00:00"
+   },
+   {
+    "title": "מכתב לשרת החינוך החדשה",
+    "date": "2026-12-15T22:10:11+00:00"
+   },
+   {
+    "title": "תמרורי אזהרה בדרך לאמת",
+    "date": "2026-12-15T22:08:30+00:00"
+   },
    {
     "title": "אין מקום לגזענות",
     "date": "2026-12-15T22:06:16+00:00"
@@ -37,18 +49,6 @@
    {
     "title": "אובדן שליטה בירושלים: מחאה נגד הממשלה הפכה למסע ציד נגד ערבים",
     "date": "2026-12-15T20:05:48+00:00"
-   },
-   {
-    "title": "הקבינט כונס לראשונה: עסק בכל הזירות, השרים קיבלו סקירות עומק על איראן",
-    "date": "2026-12-15T18:15:28+00:00"
-   },
-   {
-    "title": "הוגדר כ\"אחד המשמעותיים\", 1.4 ק\"מ בתוך הר: היעד המבוצר שהותקף בעומק לבנון",
-    "date": "2026-12-15T17:41:22+00:00"
-   },
-   {
-    "title": "אחרי יותר מ-3 שנים: היערכות להענקת עיטורים למאות שוטרים על גבורתם ב-7/10",
-    "date": "2026-12-15T17:37:07+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+    "date": "2026-12-15T22:16:40+00:00"
+   },
+   {
+    "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+    "date": "2026-12-15T22:15:51+00:00"
+   },
+   {
     "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-    "date": "2026-12-15T22:01:15+00:00"
+    "date": "2026-12-15T22:12:47+00:00"
    },
    {
     "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
@@ -121,10 +129,6 @@
    {
     "title": "Stocks making the biggest moves Tuesday: Nvidia, Oracle, Cloudflare, Kodiak Sciences & more",
     "date": "2026-12-15T21:44:35+00:00"
-   },
-   {
-    "title": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
-    "date": "2026-12-15T21:23:39+00:00"
    },
    {
     "title": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates",
@@ -145,10 +149,6 @@
    {
     "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
     "date": "2026-12-15T20:28:45+00:00"
-   },
-   {
-    "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
-    "date": "2026-12-15T20:25:57+00:00"
    }
   ],
   "fox": [
