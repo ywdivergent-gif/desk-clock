@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T22:42:13.096920+00:00",
+ "updated": "2026-12-15T22:47:13.321438+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Sherrone Moore's ex assistant sues Michigan over alleged coercion, manipulation by former coach",
+    "date": "2026-12-15T22:39:38+00:00"
+   },
+   {
     "title": "NYC attorney hits back at Don Lemon after clash over Jacky Liang coverage, rejects 'MAGA' label",
     "date": "2026-12-15T22:30:35+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Investigators probe small-town alderman’s stabbing death as homicide, stay silent on possible political motive",
     "date": "2026-12-15T21:57:52+00:00"
-   },
-   {
-    "title": "Dem walks away from Black Caucus she helped found with scathing memo alleging hostility behind closed doors",
-    "date": "2026-12-15T21:55:00+00:00"
    }
   ]
  }
