@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-15T15:17:05.422940+00:00",
+ "updated": "2026-12-15T15:22:05.667441+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "ההודעות השונות אחרי הדחות המזכ\"צים, והבהרת הרמטכ\"ל: לא המלצתי להחליפם",
+    "title": "לראשונה מ-2018: ראש ממשלה ישראלי צפוי להשתתף פיזית בפורום דאבוס",
+    "date": "2026-12-15T15:19:59+00:00"
+   },
+   {
+    "title": "זמיר מותח קו אדום לשר הביטחון: המזכיר הצבאי נשאר בתפקיד כרגע",
     "date": "2026-12-15T15:08:04+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "למרות המשבר ביחסים: עלייה בסחר עם מדינות עוינות לישראל | הנתונים המלאים",
     "date": "2026-12-15T12:48:43+00:00"
-   },
-   {
-    "title": "מי יהיו חברי ועדת החקירה הממלכתית? השמות שהועלו - והקושי המרכזי",
-    "date": "2026-12-15T12:42:30+00:00"
    }
   ],
   "ynetnews": [
@@ -107,6 +107,10 @@
     "date": "2026-12-15T15:07:29+00:00"
    },
    {
+    "title": "Two Wall Street strategists are already getting cold feet on their 2027 targets",
+    "date": "2026-12-15T14:58:47+00:00"
+   },
+   {
     "title": "The economy isn't doing Main Street many favors",
     "date": "2026-12-15T14:45:59+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
     "date": "2026-12-15T14:20:51+00:00"
-   },
-   {
-    "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
-    "date": "2026-12-15T14:11:38+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "7 edible Christmas gifts for everyone from home cooks to dessert lovers",
+    "date": "2026-12-15T15:15:40+00:00"
+   },
    {
     "title": "Bucs' Bucky Irving posts cryptic messages about making 'tough decisions' leading to retirement speculation",
     "date": "2026-12-15T15:14:43+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "WHAT DO YOU THINK? George W Bush praises Nancy Pelosi",
     "date": "2026-12-15T13:46:13+00:00"
-   },
-   {
-    "title": "Man arrested after 2 strangers hit in head with hammer by Midtown Manhattan subway station",
-    "date": "2026-12-15T13:36:26+00:00"
    }
   ]
  }
