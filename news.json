@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-15T14:22:05.449350+00:00",
+ "updated": "2026-12-15T14:27:05.818422+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"סירות ההצלה נמסו, רצו לתוך האש\". העדות מהתופת במכלית הענק שאיראן הפציצה",
+    "date": "2026-12-15T14:18:44+00:00"
+   },
    {
     "title": "הפרקליטות מתנערת מאחריות להתעמרות שמיוחסת לשרה נתניהו: \"לא עובדת מדינה\"",
     "date": "2026-12-15T14:13:53+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "כשנכדיו ברכב: שוטר תנועה הורשע בתקיפת קטוע רגליים - ושבירת ידו",
     "date": "2026-12-15T11:28:17+00:00"
-   },
-   {
-    "title": "פרשה מזעזעת במרכז הארץ: שניים יואשמו - אנסו ילד במשך שנים",
-    "date": "2026-12-15T11:09:34+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+    "date": "2026-12-15T14:25:53+00:00"
+   },
+   {
     "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
     "date": "2026-12-15T14:20:51+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
     "date": "2026-12-15T13:20:29+00:00"
-   },
-   {
-    "title": "Here are Tuesday's biggest analyst calls: Nvidia, CoreWeave, Microsoft, Oracle, Tyson Foods, Broadcom & more",
-    "date": "2026-12-15T13:17:23+00:00"
    }
   ],
   "fox": [
