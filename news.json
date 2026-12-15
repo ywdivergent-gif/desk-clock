@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:32:14.769577+00:00",
+ "updated": "2026-12-15T18:37:14.104249+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
+    "date": "2026-12-15T18:36:45+00:00"
+   },
+   {
     "title": "Oracle pops 10% as analysts applaud earnings momentum",
     "date": "2026-12-15T18:30:16+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
     "date": "2026-12-15T17:26:04+00:00"
-   },
-   {
-    "title": "Wall Street strategists see an AI bull market revival in 2027. Here's what they're predicting",
-    "date": "2026-12-15T17:00:33+00:00"
    }
   ],
   "fox": [
