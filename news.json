@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-15T14:17:05.098399+00:00",
+ "updated": "2026-12-15T14:22:05.449350+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הפרקליטות מתנערת מאחריות להתעמרות שמיוחסת לשרה נתניהו: \"לא עובדת מדינה\"",
+    "date": "2026-12-15T14:13:53+00:00"
+   },
    {
     "title": "ממלכתית? פריטטית? דיאטתית? נתניהו לא רצה שום חקירה נקודה",
     "date": "2026-12-15T13:31:49+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "פרשה מזעזעת במרכז הארץ: שניים יואשמו - אנסו ילד במשך שנים",
     "date": "2026-12-15T11:09:34+00:00"
-   },
-   {
-    "title": "אחרי רה\"מ איזנקוט: גם שר הביטחון ליברמן מדיח את מזכירו הצבאי",
-    "date": "2026-12-15T10:45:06+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+    "date": "2026-12-15T14:20:51+00:00"
+   },
+   {
+    "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+    "date": "2026-12-15T14:20:35+00:00"
+   },
+   {
     "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
     "date": "2026-12-15T14:11:38+00:00"
    },
@@ -113,14 +121,6 @@
    {
     "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
     "date": "2026-12-15T14:07:49+00:00"
-   },
-   {
-    "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-    "date": "2026-12-15T14:06:56+00:00"
-   },
-   {
-    "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
-    "date": "2026-12-15T13:51:08+00:00"
    },
    {
     "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
