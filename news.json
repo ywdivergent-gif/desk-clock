@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:11:19.213419+00:00",
+ "updated": "2026-12-15T00:16:19.142446+00:00",
  "feeds": {
   "ynet": [
    {
@@ -11,7 +11,7 @@
     "date": "2026-12-14T23:09:17+00:00"
    },
    {
-    "title": "שריפה פרצה במגדל בירושלים, שני פצועים במצב קשה; חשש לעשרות לכודים",
+    "title": "שריפה פרצה במגדל בירושלים, שני פצועים במצב קשה; 53 לכודים חולצו",
     "date": "2026-12-14T22:51:10+00:00"
    },
    {
@@ -111,6 +111,10 @@
     "date": "2026-12-14T23:41:35+00:00"
    },
    {
+    "title": "Jim Cramer says Wall Street is taking a Goldilocks approach to picking stocks",
+    "date": "2026-12-14T23:41:07+00:00"
+   },
+   {
     "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
     "date": "2026-12-14T23:29:10+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "CNBC Points Pro: Which Bilt housing rewards option is best for me?",
     "date": "2026-12-14T21:00:32+00:00"
-   },
-   {
-    "title": "Use the market’s fourth-quarter slide to make these smart tax moves",
-    "date": "2026-12-14T20:36:11+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Michael Strahan says John Harbaugh has made Giants 'expect to win' – and it needs to show in the next 4 games",
+    "date": "2026-12-15T00:09:47+00:00"
+   },
    {
     "title": "49ers fan wouldn't stop fighting until he left in handcuffs after Rams fan set off parking lot brawl",
     "date": "2026-12-14T23:49:48+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Caitlin Clark and Angel Reese will open their 2027 WNBA seasons against each other in Atlanta",
     "date": "2026-12-14T22:01:13+00:00"
-   },
-   {
-    "title": "Ms Rachel floated by DSA members as longshot 2028 presidential candidate: report",
-    "date": "2026-12-14T22:00:48+00:00"
    }
   ]
  }
