@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:32:05.421643+00:00",
+ "updated": "2026-12-15T12:37:04.832460+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Lawyer for 15-year-old suspect claims Jacky Liang escalated deadly subway clash before beating death",
+    "date": "2026-12-15T12:30:24+00:00"
+   },
+   {
     "title": "Newly released video appears to show teens harass Jacky Liang before fatal beating and more top headlines",
     "date": "2026-12-15T12:27:24+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "UFO file includes 2006 email to White House official claiming US recovered 'alien body' near Canadian border",
     "date": "2026-12-15T11:00:51+00:00"
-   },
-   {
-    "title": "Church draws DOJ backing after accusing Dem-led city of crossing the line on religious freedom",
-    "date": "2026-12-15T11:00:42+00:00"
    }
   ]
  }
