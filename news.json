@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T05:31:40.823839+00:00",
+ "updated": "2026-12-15T05:36:40.620153+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
+    "date": "2026-12-15T05:34:32+00:00"
+   },
+   {
     "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
     "date": "2026-12-15T05:26:24+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Judge dismisses criminal leak case against James Comey",
     "date": "2026-12-14T22:42:01+00:00"
-   },
-   {
-    "title": "Apple delays AI listening features for Apple Watch to 'address feedback'",
-    "date": "2026-12-14T22:27:41+00:00"
    }
   ],
   "fox": [
