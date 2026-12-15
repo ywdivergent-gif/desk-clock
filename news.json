@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-15T16:07:05.700608+00:00",
+ "updated": "2026-12-15T16:12:05.071579+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הגשם חוזר לביקור קצר: התחזית המלאה",
+    "date": "2026-12-15T16:04:50+00:00"
+   },
    {
     "title": "טראמפ: נספק מהר F-35 לטורקיה. אדון עם איזנקוט על איראן - הוא לא ייתן להם נשק גרעיני",
     "date": "2026-12-15T15:47:25+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אחרי שהתנגד בהשבעה: ה\"אצבע בעין\" של גולדקנופף לפרוש",
     "date": "2026-12-15T13:01:49+00:00"
-   },
-   {
-    "title": "\"סכנה לציבור\": בית המשפט קבע - הנאשם ברצח ספיר נחום ישוחרר למוסד שיקומי",
-    "date": "2026-12-15T12:49:38+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+    "date": "2026-12-15T16:03:58+00:00"
+   },
+   {
     "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
     "date": "2026-12-15T15:52:18+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Two Wall Street strategists are already getting cold feet on their 2027 targets",
     "date": "2026-12-15T14:58:47+00:00"
-   },
-   {
-    "title": "The economy isn't doing Main Street many favors",
-    "date": "2026-12-15T14:45:59+00:00"
    },
    {
     "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Enes Freedom escalates lawsuit vs Chicago Sky as he seeks courtside return for team's 2027 home opener",
+    "date": "2026-12-15T16:09:16+00:00"
+   },
    {
     "title": "Senate sends Melania Trump-backed foster care bill to president's desk",
     "date": "2026-12-15T16:00:42+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "GOP congressman leads push urging Texas Gov-elect Gina Hinojosa to extend border crackdown",
     "date": "2026-12-15T15:00:23+00:00"
-   },
-   {
-    "title": "Jacky Liang's killing: I won't blame all Black people, and I won't excuse the system",
-    "date": "2026-12-15T14:50:16+00:00"
    }
   ]
  }
