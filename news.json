@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:27:14.895463+00:00",
+ "updated": "2026-12-15T19:32:13.974087+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Tuesday: Nvidia, Oracle, Cloudflare, Kodiak Sciences & more",
+    "date": "2026-12-15T19:31:53+00:00"
+   },
+   {
+    "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+    "date": "2026-12-15T19:27:27+00:00"
+   },
+   {
     "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
     "date": "2026-12-15T19:25:19+00:00"
    },
@@ -139,19 +147,19 @@
     "date": "2026-12-15T18:22:44+00:00"
    },
    {
-    "title": "Stocks making the biggest moves midday: Nvidia, Oracle, Cloudflare, Kodiak Sciences & more",
-    "date": "2026-12-15T18:13:15+00:00"
-   },
-   {
     "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
     "date": "2026-12-15T18:04:42+00:00"
-   },
-   {
-    "title": "Grail's cancer blood test gets U.S. approval",
-    "date": "2026-12-15T17:39:22+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "NY Dems’ new law reducing violent criminal sentences signed just days before fatal subway beating",
+    "date": "2026-12-15T19:23:28+00:00"
+   },
+   {
+    "title": "Blue city council battles mayor over police budget cuts after illegal immigrant accused of killing local chief",
+    "date": "2026-12-15T19:22:51+00:00"
+   },
    {
     "title": "Guns N' Roses singer Axl Rose shoves fan outside Australian hotel after posing for photos",
     "date": "2026-12-15T19:19:15+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Hochul announces $350M subway safety push, says Jacky Liang’s fatal beating motivated crackdown",
     "date": "2026-12-15T18:32:45+00:00"
-   },
-   {
-    "title": "Florida daycare operator, jail deputy husband charged after 20-pound pet raccoon kills 4-month-old girl",
-    "date": "2026-12-15T18:27:22+00:00"
-   },
-   {
-    "title": "Indiana head coach Curt Cignetti rips CFP seeding snub as business decision for ESPN, Disney",
-    "date": "2026-12-15T18:26:39+00:00"
    }
   ]
  }
