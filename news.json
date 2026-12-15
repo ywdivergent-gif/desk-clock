@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:31:40.860649+00:00",
+ "updated": "2026-12-15T04:36:40.674288+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+    "date": "2026-12-15T04:29:26+00:00"
+   },
+   {
+    "title": "Stock futures are slightly higher as investors await wholesale inflation report: Live updates",
+    "date": "2026-12-15T03:40:11+00:00"
+   },
+   {
     "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
     "date": "2026-12-15T03:30:00+00:00"
    },
@@ -141,17 +149,13 @@
    {
     "title": "Texas data centers could triple state electric grid demand and take up land nearly the size of Austin",
     "date": "2026-12-14T21:28:44+00:00"
-   },
-   {
-    "title": "Stellantis stock falls as automaker cuts North American production to reduce inventories, costs",
-    "date": "2026-12-14T21:18:33+00:00"
-   },
-   {
-    "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
-    "date": "2026-12-14T21:13:44+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "JK Dobbins scores in his Jaguars debut as Steelers handed first loss since Aaron Rodgers' debacle",
+    "date": "2026-12-15T04:29:24+00:00"
+   },
    {
     "title": "WWE's WrestleMania 43 dates announced, setting up one-night overlap with company's biggest rival",
     "date": "2026-12-15T04:09:32+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "NYC councilmember's Chinese takeout post to honor slain chef Jacky Liang accused of being 'performance art'",
     "date": "2026-12-15T00:51:01+00:00"
-   },
-   {
-    "title": "Caregiver sings as she pockets dementia patient’s cash, then panics when she spots camera",
-    "date": "2026-12-15T00:25:07+00:00"
    }
   ]
  }
