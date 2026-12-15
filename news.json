@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:42:05.627990+00:00",
+ "updated": "2026-12-15T14:47:05.560564+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Tuesday: Oracle, Pfizer, Cloudflare & more",
-    "date": "2026-12-15T14:41:53+00:00"
+    "title": "The economy isn't doing Main Street many favors",
+    "date": "2026-12-15T14:45:59+00:00"
+   },
+   {
+    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+    "date": "2026-12-15T14:43:54+00:00"
    },
    {
     "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
-    "date": "2026-12-15T14:41:00+00:00"
+    "date": "2026-12-15T14:43:24+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Tuesday: Oracle, Pfizer, Cloudflare & more",
+    "date": "2026-12-15T14:41:53+00:00"
    },
    {
     "title": "This GLP-1 maker has room to run thanks to new product launches, Morgan Stanley says",
@@ -117,10 +125,6 @@
    {
     "title": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
     "date": "2026-12-15T14:34:41+00:00"
-   },
-   {
-    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-    "date": "2026-12-15T14:33:47+00:00"
    },
    {
     "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
@@ -143,15 +147,15 @@
     "date": "2026-12-15T14:11:38+00:00"
    },
    {
-    "title": "The economy isn't doing Main Street many favors",
-    "date": "2026-12-15T14:11:07+00:00"
-   },
-   {
     "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
     "date": "2026-12-15T14:07:49+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "'Painter' preview goes viral as Walton Goggins takes on ex-Green Beret role in new action movie",
+    "date": "2026-12-15T14:41:33+00:00"
+   },
    {
     "title": "Giants QB Jaxson Dart's girlfriend Marissa Ayers details his wild years-long effort to win her over",
     "date": "2026-12-15T14:12:57+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Former WWE prospect charged in deadly Florida crash, officials say",
     "date": "2026-12-15T13:07:31+00:00"
-   },
-   {
-    "title": "Trump admin cuts off federal aid to Minnesota amid 'rampant' fraud",
-    "date": "2026-12-15T13:07:24+00:00"
    }
   ]
  }
