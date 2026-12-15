@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:22:05.121323+00:00",
+ "updated": "2026-12-15T12:27:05.095399+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Santoli: How the stock market lost its mojo instead of getting a normal year-end bid",
+    "date": "2026-12-15T12:24:43+00:00"
+   },
+   {
     "title": "Pfizer unveils soft 2027 forecast, expecting $5 billion hit from patent expirations",
     "date": "2026-12-15T12:13:43+00:00"
    },
@@ -145,13 +149,21 @@
    {
     "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
     "date": "2026-12-15T08:33:48+00:00"
-   },
-   {
-    "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
-    "date": "2026-12-15T03:30:00+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Packers fans are fed up with Matt LaFleur after coaching gaffe helps Bills erase a 17-point deficit",
+    "date": "2026-12-15T12:23:43+00:00"
+   },
+   {
+    "title": "John Cena Classic winners, match rankings and more",
+    "date": "2026-12-15T12:21:58+00:00"
+   },
+   {
+    "title": "Former President George W. Bush credits Pelosi with 'patriotism,' 'faith' and 'compassion'",
+    "date": "2026-12-15T12:20:12+00:00"
+   },
    {
     "title": "Eagles doc coincidentally takes leave amid Hurts investigation; Bills' Superman returns; Browns' big chance",
     "date": "2026-12-15T12:06:12+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Common nutrient in red meat and workout pills could turn dangerous when you get sick",
     "date": "2026-12-15T11:00:41+00:00"
-   },
-   {
-    "title": "Uproar ensues as immigrant Florida official fails to recite Pledge of Allegiance: 'Slow death of America’",
-    "date": "2026-12-15T11:00:31+00:00"
-   },
-   {
-    "title": "Trump's biggest Miami summit sit-down comes as tech scandal, looming trade deadline test US-China ties",
-    "date": "2026-12-15T10:31:18+00:00"
-   },
-   {
-    "title": "JD Vance is flirting with big government policies and risking his GOP future",
-    "date": "2026-12-15T10:00:45+00:00"
    }
   ]
  }
