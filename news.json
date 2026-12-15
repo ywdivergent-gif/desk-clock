@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T22:02:13.084003+00:00",
+ "updated": "2026-12-15T22:07:13.319139+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הכוכב חוזר למסלולו",
+    "date": "2026-12-15T22:03:00+00:00"
+   },
+   {
+    "title": "העת לתפיסת ביטחון חדשה",
+    "date": "2026-12-15T22:01:00+00:00"
+   },
    {
     "title": "\"איש המפתח\" של האמריקנים בישראל - ובליץ הפגישות עם בכירים במועצת טראמפ",
     "date": "2026-12-15T21:45:09+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "הלוחם תקף שוטר באלימות קשה - ובוטלה הרשעתו: \"התעלמו משירותו הצבאי המשמעותי\"",
     "date": "2026-12-15T17:19:21+00:00"
-   },
-   {
-    "title": "השראה משיקגו, ניסיונות שוד בתל אביב: הנערים שמטילים אימה ליד התיכון היוקרתי",
-    "date": "2026-12-15T16:48:32+00:00"
-   },
-   {
-    "title": "עסקת השבויים הענקית - והמזכר האירופי שהודלף: \"טראמפ לא ברווז צולע, הוא Angry Bird\"",
-    "date": "2026-12-15T16:48:14+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
+    "date": "2026-12-15T22:01:15+00:00"
+   },
+   {
     "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
     "date": "2026-12-15T21:55:43+00:00"
    },
@@ -145,13 +149,25 @@
    {
     "title": "Coinbase launches stock perpetual futures for U.S. customers in push toward round-the-clock trading",
     "date": "2026-12-15T20:25:57+00:00"
-   },
-   {
-    "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
-    "date": "2026-12-15T20:10:10+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Democratic Party chair agrees he'll be 'furious' if 2028 lineup is all straight White men",
+    "date": "2026-12-15T22:00:24+00:00"
+   },
+   {
+    "title": "Investigators probe small-town alderman’s stabbing death as homicide, stay silent on possible political motive",
+    "date": "2026-12-15T21:57:52+00:00"
+   },
+   {
+    "title": "Dem walks away from Black Caucus she helped found with scathing memo alleging hostility behind closed doors",
+    "date": "2026-12-15T21:55:00+00:00"
+   },
+   {
+    "title": "TNA Knockout Mila Moore enjoying her time with the company, shares how she got into wrestling and more",
+    "date": "2026-12-15T21:54:54+00:00"
+   },
    {
     "title": "Deion Sanders slams critics who tried to make Shedeur 'out to be a dumb negro' prior to son's Browns success",
     "date": "2026-12-15T21:50:29+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "Bijan Robinson plays for the Lord, Disney panhandlers have no shame & the great airplane seat debate",
     "date": "2026-12-15T20:45:07+00:00"
-   },
-   {
-    "title": "Mamdani’s rent freeze faces an affordability reckoning as socialists eye 2028",
-    "date": "2026-12-15T20:42:43+00:00"
-   },
-   {
-    "title": "Multiple people shot near Charleston shopping center, police say",
-    "date": "2026-12-15T20:32:37+00:00"
-   },
-   {
-    "title": "Liberty Mutual data breach may expose photos of your home",
-    "date": "2026-12-15T20:30:30+00:00"
-   },
-   {
-    "title": "Los Angeles residents pin hopes on socialist mayor as homelessness rises ahead of Olympics",
-    "date": "2026-12-15T20:22:38+00:00"
    }
   ]
  }
