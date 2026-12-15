@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:42:15.023011+00:00",
+ "updated": "2026-12-15T18:47:14.475727+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+    "date": "2026-12-15T18:46:42+00:00"
+   },
+   {
     "title": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
     "date": "2026-12-15T18:36:45+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Shopify's stock is setting up for a big move higher. Here's what the charts say",
     "date": "2026-12-15T18:23:52+00:00"
-   },
-   {
-    "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
-    "date": "2026-12-15T18:23:44+00:00"
    },
    {
     "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Argentina president keeps cards close to his chest at G20 summit amid 200-year UK territory dispute",
+    "date": "2026-12-15T18:38:44+00:00"
+   },
    {
     "title": "Folks are convinced LeBron James' hole-in-one is fake, and he's given us reasons to speculate",
     "date": "2026-12-15T18:33:05+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Iconic '90s beverage mix returns after decades of fan petitions and requests",
     "date": "2026-12-15T16:53:38+00:00"
-   },
-   {
-    "title": "UK politicians play nightmare game of catch at Miami's Hard Rock Stadium ahead of G20 summit",
-    "date": "2026-12-15T16:49:53+00:00"
    }
   ]
  }
