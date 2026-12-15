@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T10:06:52.898988+00:00",
+ "updated": "2026-12-15T10:11:52.863137+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "כהונת סמוטריץ' - נזק כבד לקשרים הכלכליים עם העולם",
+    "date": "2026-12-15T10:03:38+00:00"
+   },
+   {
+    "title": "המבחן הראשון של איזנקוט: ציפוף השורות לקראת התקציב - והמסר של שרת האוצר לליברמן",
+    "date": "2026-12-15T10:01:58+00:00"
+   },
    {
     "title": "סוף \"צוק איתן\" מבוא לשבעה באוקטובר - ועדת חקירה",
     "date": "2026-12-15T09:49:16+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "\"אם זה יקרה - לא נהיה בממשלה\" | תנאי יעקב אשר, וההסבר שלו לכניסה לקואליציה",
     "date": "2026-12-15T07:13:48+00:00"
-   },
-   {
-    "title": "נתניהו מנסה לערער על לגיטימיות ועדת 7/10. מה יקרה למי שיסרב לשתף פעולה?",
-    "date": "2026-12-15T06:44:30+00:00"
-   },
-   {
-    "title": "אותר בריא ושלם בבית כנסת ילד שהחלו חיפושים אחריו באשקלון",
-    "date": "2026-12-15T06:24:43+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
-    "date": "2026-12-15T09:50:26+00:00"
+    "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+    "date": "2026-12-15T10:00:01+00:00"
    },
    {
-    "title": "Stock futures are higher as investors await wholesale inflation report: Live updates",
-    "date": "2026-12-15T09:40:22+00:00"
+    "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
+    "date": "2026-12-15T09:50:26+00:00"
    },
    {
     "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
