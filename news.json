@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:22:14.555746+00:00",
+ "updated": "2026-12-15T19:27:14.895463+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+    "date": "2026-12-15T19:25:19+00:00"
+   },
+   {
     "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
     "date": "2026-12-15T19:21:47+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "How Harvard prof, top Obama economist Jason Furman is tweaking Vanguard portfolio to save on taxes",
     "date": "2026-12-15T19:09:55+00:00"
-   },
-   {
-    "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
-    "date": "2026-12-15T19:09:29+00:00"
    },
    {
     "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Guns N' Roses singer Axl Rose shoves fan outside Australian hotel after posing for photos",
+    "date": "2026-12-15T19:19:15+00:00"
+   },
    {
     "title": "Betr Promo Code FOXNEWS: Get $200 and 4x Free Picks for Spurs vs Cavaliers",
     "date": "2026-12-15T19:13:50+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Indiana head coach Curt Cignetti rips CFP seeding snub as business decision for ESPN, Disney",
     "date": "2026-12-15T18:26:39+00:00"
-   },
-   {
-    "title": "Mamdani blames NY law for shielding 12-year-old subway beating suspect — a law his fellow Dems could change",
-    "date": "2026-12-15T17:56:28+00:00"
    }
   ]
  }
