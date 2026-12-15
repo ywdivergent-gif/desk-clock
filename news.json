@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-15T21:42:13.022145+00:00",
+ "updated": "2026-12-15T21:47:13.300579+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"איש המפתח\" של האמריקנים בישראל - ובליץ הפגישות עם בכירים במועצת טראמפ",
+    "date": "2026-12-15T21:45:09+00:00"
+   },
    {
     "title": "כמה מהר תקבל טורקיה F-35, מה יכול לבלום אותה - ומה תעשה ישראל",
     "date": "2026-12-15T20:54:18+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "עסקת השבויים הענקית - והמזכר האירופי שהודלף: \"טראמפ לא ברווז צולע, הוא Angry Bird\"",
     "date": "2026-12-15T16:48:14+00:00"
-   },
-   {
-    "title": "מול המצלמות: מרפסת קרסה בבית שמש, גבר נפצע קשה | תיעוד",
-    "date": "2026-12-15T16:25:15+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
+    "date": "2026-12-15T21:46:32+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Tuesday: Nvidia, Oracle, Cloudflare, Kodiak Sciences & more",
-    "date": "2026-12-15T21:41:31+00:00"
+    "date": "2026-12-15T21:44:35+00:00"
    },
    {
     "title": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
@@ -145,13 +149,13 @@
    {
     "title": "How falling oil prices can take pressure off the Fed and help stocks",
     "date": "2026-12-15T19:55:58+00:00"
-   },
-   {
-    "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
-    "date": "2026-12-15T19:37:12+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "What happens in your bathroom doesn’t stay there, new virus study reveals",
+    "date": "2026-12-15T21:40:30+00:00"
+   },
    {
     "title": "College soccer coach seems to take a shot at Trump, cries ‘racism & bigotry’ over foreign-born roster critics",
     "date": "2026-12-15T21:28:15+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "New head coach Brian Kelly makes Western Michigan debut by rolling onto field in Ford Bronco",
     "date": "2026-12-15T20:21:53+00:00"
-   },
-   {
-    "title": "CBS News adds editor's note after omitting Jacky Liang murder suspect's family member flipping off crowd",
-    "date": "2026-12-15T20:17:29+00:00"
    }
   ]
  }
