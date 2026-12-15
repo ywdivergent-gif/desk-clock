@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-15T16:27:06.202975+00:00",
+ "updated": "2026-12-15T16:32:06.948393+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מול המצלמות: מרפסת קרסה בבית שמש, גבר נפצע קשה | תיעוד",
+    "date": "2026-12-15T16:25:15+00:00"
+   },
    {
     "title": "כבר ב-2024 הזהירו מ\"מלכודת אש\" במגדל, ואז פרצה השריפה | מפת הלכודים ושרשרת הכשלים",
     "date": "2026-12-15T16:23:41+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "רובוטים הגנתיים, חטיבה חדשה: כך נערך צה\"ל למתקפת פתע מהצפון - ולתמרון בתגובה",
     "date": "2026-12-15T13:27:11+00:00"
-   },
-   {
-    "title": "קאלאס הודיעה ללפיד: נבטל את הצעת הסנקציות שאיימה על ההייטק הישראלי",
-    "date": "2026-12-15T13:25:24+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Suspected serial killer tormented ex-wives years before four women's bodies were found: report",
+    "date": "2026-12-15T16:26:20+00:00"
+   },
+   {
     "title": "‘Sickening’ Pelosi tribute from President Bush sparks conservative firestorm",
     "date": "2026-12-15T16:17:13+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Schumer gets early Christmas gift as GOP's Senate majority shrinks",
     "date": "2026-12-15T15:14:17+00:00"
-   },
-   {
-    "title": "Lee Majors and Farrah Fawcett’s marriage unraveled after she fell for Ryan O’Neal",
-    "date": "2026-12-15T15:00:55+00:00"
    }
   ]
  }
