@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:47:22.946057+00:00",
+ "updated": "2026-12-15T23:52:22.601040+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Patriots' AJ Brown ineligible to return for regular season, ending disappointing first season in New England",
+    "date": "2026-12-15T23:43:48+00:00"
+   },
+   {
     "title": "Mike Florio hasn't taken a day off in 23 years, claims to have worked 8,300 days straight | Bobby Burack",
     "date": "2026-12-15T23:40:58+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Knicks' Jalen Brunson has touching reflection to winning title after being named AP Male Athlete of the Year",
     "date": "2026-12-15T22:57:53+00:00"
-   },
-   {
-    "title": "Wisconsin Badgers men's hockey players used a roll of hockey tape to subdue home intruder",
-    "date": "2026-12-15T22:55:10+00:00"
    }
   ]
  }
