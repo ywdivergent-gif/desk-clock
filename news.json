@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T20:52:14.398586+00:00",
+ "updated": "2026-12-15T20:57:14.205106+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "כמה מהר תקבל טורקיה F-35, מה יכול לבלום אותה - ומה תעשה ישראל",
+    "date": "2026-12-15T20:54:18+00:00"
+   },
+   {
+    "title": "איזנקוט בוחן את אבטחת משפחת נתניהו, רה\"מ לשעבר: \"יישא באחריות למותנו\"",
+    "date": "2026-12-15T20:52:20+00:00"
+   },
    {
     "title": "נאשם באיומים על ח\"כים ואשת תקשורת: \"פתחתי ארגון של ציידי ביביסטים\"",
     "date": "2026-12-15T20:26:50+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "מול המצלמות: מרפסת קרסה בבית שמש, גבר נפצע קשה | תיעוד",
     "date": "2026-12-15T16:25:15+00:00"
-   },
-   {
-    "title": "\"אין כדוגמתו בארץ\": האזהרה מתסריט לונדון בירושלים, הכשלים ומפת הלכודים",
-    "date": "2026-12-15T16:23:41+00:00"
-   },
-   {
-    "title": "הגשם חוזר לביקור קצר: התחזית המלאה",
-    "date": "2026-12-15T16:04:50+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+    "date": "2026-12-15T20:55:54+00:00"
+   },
+   {
     "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
     "date": "2026-12-15T20:49:39+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Investors can pick up extra yield in these 'quintessential' tax-free bonds",
     "date": "2026-12-15T20:17:04+00:00"
-   },
-   {
-    "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
-    "date": "2026-12-15T20:15:20+00:00"
    },
    {
     "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 FanCash Bonus for Nuggets vs Trail Blazers",
+    "date": "2026-12-15T20:49:59+00:00"
+   },
    {
     "title": "Bijan Robinson plays for the Lord, Disney panhandlers have no shame & the great airplane seat debate",
     "date": "2026-12-15T20:45:07+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Super Bowl odds update: The favorites worth buying, the ones to fade and the sleepers hiding in plain sight",
     "date": "2026-12-15T19:53:12+00:00"
-   },
-   {
-    "title": "Border Patrol agent charged with murder in fatal shooting of Alex Pretti during Minnesota operation",
-    "date": "2026-12-15T19:49:14+00:00"
    }
   ]
  }
