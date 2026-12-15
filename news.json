@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:01:40.672979+00:00",
+ "updated": "2026-12-15T01:06:40.696939+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "DOJ slams 'despicable' Minnesota fraudsters, sentenced to prison in $250M Feeding Our Future scam",
+    "date": "2026-12-15T01:00:42+00:00"
+   },
+   {
     "title": "NYC councilmember's Chinese takeout post to honor slain chef Jacky Liang accused of being 'performance art'",
     "date": "2026-12-15T00:51:01+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "WATCH: Ukraine turns drone warfare on its head with lifesaving battlefield innovation",
     "date": "2026-12-14T22:35:45+00:00"
-   },
-   {
-    "title": "Quarterback Jalen Kitna breaks silence about child pornography arrest and plea that have impacted NFL chances",
-    "date": "2026-12-14T22:34:16+00:00"
    }
   ]
  }
