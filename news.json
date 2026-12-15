@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-15T14:32:05.263367+00:00",
+ "updated": "2026-12-15T14:37:05.733449+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "כשאיזנקוט הגיב בקור רוח לנאום בנט: \"אנחנו בשטח השמדה - בואו נסתער\"",
+    "date": "2026-12-15T14:32:57+00:00"
+   },
    {
     "title": "\"סירות ההצלה נמסו, רצו לתוך האש\". העדות מהתופת במכלית הענק שאיראן הפציצה",
     "date": "2026-12-15T14:18:44+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "תעלומה מטרידה ליד לוס אנג'לס: גופות ואפר של 28 בני אדם נמצאו במשאית גנובה ונטושה",
     "date": "2026-12-15T11:35:40+00:00"
-   },
-   {
-    "title": "כשנכדיו ברכב: שוטר תנועה הורשע בתקיפת קטוע רגליים - ושבירת ידו",
-    "date": "2026-12-15T11:28:17+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "This GLP-1 maker has room to run thanks to new product launches, Morgan Stanley says",
+    "date": "2026-12-15T14:36:28+00:00"
+   },
+   {
+    "title": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+    "date": "2026-12-15T14:34:41+00:00"
+   },
+   {
+    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+    "date": "2026-12-15T14:33:47+00:00"
+   },
+   {
     "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
     "date": "2026-12-15T14:28:59+00:00"
+   },
+   {
+    "title": "We're buying more of a newer position as the market enters oversold territory",
+    "date": "2026-12-15T14:27:57+00:00"
    },
    {
     "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
@@ -115,8 +131,8 @@
     "date": "2026-12-15T14:20:51+00:00"
    },
    {
-    "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
-    "date": "2026-12-15T14:20:35+00:00"
+    "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
+    "date": "2026-12-15T14:20:04+00:00"
    },
    {
     "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
@@ -133,22 +149,6 @@
    {
     "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
     "date": "2026-12-15T13:46:00+00:00"
-   },
-   {
-    "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
-    "date": "2026-12-15T13:43:57+00:00"
-   },
-   {
-    "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
-    "date": "2026-12-15T13:40:37+00:00"
-   },
-   {
-    "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-    "date": "2026-12-15T13:33:05+00:00"
-   },
-   {
-    "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-    "date": "2026-12-15T13:30:01+00:00"
    }
   ],
   "fox": [
