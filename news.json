@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T16:47:05.204832+00:00",
+ "updated": "2026-12-15T16:52:05.262614+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "השראה משיקגו, ניסיונות שוד בתל אביב: הנערים שמטילים אימה ליד התיכון היוקרתי",
+    "date": "2026-12-15T16:48:32+00:00"
+   },
+   {
+    "title": "עסקת השבויים הענקית - ו\"ניצחון\" הקרמלין: הבכיר הרוסי כיכב באחוזת טראמפ",
+    "date": "2026-12-15T16:48:14+00:00"
+   },
    {
     "title": "מול המצלמות: מרפסת קרסה בבית שמש, גבר נפצע קשה | תיעוד",
     "date": "2026-12-15T16:25:15+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "הפרקליטות מתנערת מאחריות להתעמרות שמיוחסת לשרה נתניהו: \"לא עובדת מדינה\"",
     "date": "2026-12-15T14:13:53+00:00"
-   },
-   {
-    "title": "ממלכתית? פריטטית? דיאטתית? נתניהו לא רצה שום חקירה נקודה",
-    "date": "2026-12-15T13:31:49+00:00"
-   },
-   {
-    "title": "רובוטים הגנתיים, חטיבה חדשה: כך נערך צה\"ל למתקפת פתע מהצפון - ולתמרון בתגובה",
-    "date": "2026-12-15T13:27:11+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-    "date": "2026-12-15T16:37:59+00:00"
+    "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
+    "date": "2026-12-15T16:49:11+00:00"
    },
    {
-    "title": "Dow falls 400 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
-    "date": "2026-12-15T16:33:06+00:00"
+    "title": "Lakers accuse Charter of possible ‘theft’ after company threatens to shut down TV deal: Read the letter",
+    "date": "2026-12-15T16:45:06+00:00"
+   },
+   {
+    "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
+    "date": "2026-12-15T16:42:27+00:00"
+   },
+   {
+    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+    "date": "2026-12-15T16:37:59+00:00"
    },
    {
     "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
@@ -141,14 +149,6 @@
    {
     "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
     "date": "2026-12-15T14:43:24+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Tuesday: Oracle, Pfizer, Cloudflare & more",
-    "date": "2026-12-15T14:41:53+00:00"
-   },
-   {
-    "title": "10-year Treasury yield ticks higher after November core producer prices were higher than expected",
-    "date": "2026-12-15T14:30:21+00:00"
    }
   ],
   "fox": [
