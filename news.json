@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T00:51:40.828672+00:00",
+ "updated": "2026-12-15T00:56:41.231387+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "NYC councilmember's Chinese takeout post to honor slain chef Jacky Liang accused of being 'performance art'",
+    "date": "2026-12-15T00:51:01+00:00"
+   },
+   {
     "title": "Caregiver sings as she pockets dementia patient’s cash, then panics when she spots camera",
     "date": "2026-12-15T00:25:07+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Quarterback Jalen Kitna breaks silence about child pornography arrest and plea that have impacted NFL chances",
     "date": "2026-12-14T22:34:16+00:00"
-   },
-   {
-    "title": "US fends off Iran strike on American forces in Kuwait at dawn after Hengam Island attack",
-    "date": "2026-12-14T22:26:54+00:00"
    }
   ]
  }
