@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T04:11:41.906523+00:00",
+ "updated": "2026-12-15T04:16:40.678524+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "WWE's WrestleMania 43 dates announced, setting up one-night overlap with company's biggest rival",
+    "date": "2026-12-15T04:09:32+00:00"
+   },
+   {
     "title": "Warren Buffett’s will reveals massive gifts to family and longtime Berkshire Hathaway workers",
     "date": "2026-12-15T02:53:03+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Caregiver sings as she pockets dementia patient’s cash, then panics when she spots camera",
     "date": "2026-12-15T00:25:07+00:00"
-   },
-   {
-    "title": "'90s teen idol Tiffani Thiessen's holiday cocktail video has 'Saved by the Bell' fans losing their minds",
-    "date": "2026-12-15T00:18:58+00:00"
    }
   ]
  }
