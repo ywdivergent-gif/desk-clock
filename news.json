@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:56:52.986512+00:00",
+ "updated": "2026-12-15T12:01:52.906798+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm",
-    "date": "2026-12-15T11:49:59+00:00"
+    "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+    "date": "2026-12-15T12:00:01+00:00"
    },
    {
     "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-    "date": "2026-12-15T11:35:01+00:00"
+    "date": "2026-12-15T11:56:54+00:00"
+   },
+   {
+    "title": "AstraZeneca strikes $11 billion deal for obesity drugmaker Rhythm",
+    "date": "2026-12-15T11:49:59+00:00"
    },
    {
     "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
@@ -145,10 +149,6 @@
    {
     "title": "Cloudflare CEO: AI will make the internet safer, but expect some disruption first",
     "date": "2026-12-15T00:30:14+00:00"
-   },
-   {
-    "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
-    "date": "2026-12-15T00:06:26+00:00"
    }
   ],
   "fox": [
