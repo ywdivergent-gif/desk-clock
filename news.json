@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:52:05.275213+00:00",
+ "updated": "2026-12-15T14:57:05.385532+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Jacky Liang's killing: I won't blame all Black people, and I won't excuse the system",
+    "date": "2026-12-15T14:50:16+00:00"
+   },
+   {
     "title": "'Painter' preview goes viral as Walton Goggins takes on ex-Green Beret role in new action movie",
     "date": "2026-12-15T14:41:33+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Brave New York City subway riders form human shield around teen being yelled at by unstable man",
     "date": "2026-12-15T13:27:09+00:00"
-   },
-   {
-    "title": "Former WWE prospect charged in deadly Florida crash, officials say",
-    "date": "2026-12-15T13:07:31+00:00"
    }
   ]
  }
