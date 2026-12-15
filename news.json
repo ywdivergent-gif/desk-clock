@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:17:14.608812+00:00",
+ "updated": "2026-12-15T20:22:14.791184+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+    "date": "2026-12-15T20:21:31+00:00"
+   },
+   {
     "title": "Investors can pick up extra yield in these 'quintessential' tax-free bonds",
     "date": "2026-12-15T20:17:04+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
     "date": "2026-12-15T20:10:10+00:00"
-   },
-   {
-    "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-    "date": "2026-12-15T20:06:21+00:00"
    },
    {
     "title": "How falling oil prices can take pressure off the Fed and help stocks",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "BetMGM Bonus Code FOXNEWS: Cover Your First Nuggets vs Trail Blazers Bet up to $1500",
+    "date": "2026-12-15T20:14:23+00:00"
+   },
    {
     "title": "'Jackhammer'-like noise and rough seas turn family cruise into ordeal, passenger says",
     "date": "2026-12-15T20:05:08+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Betr Promo Code FOXNEWS: Get $200 and 4x Free Picks for Spurs vs Cavaliers",
     "date": "2026-12-15T19:13:50+00:00"
-   },
-   {
-    "title": "Ex-NFL player says he was 'forced' to take the COVID-19 vaccine by his Cardinals defensive coordinator",
-    "date": "2026-12-15T19:07:10+00:00"
    }
   ]
  }
