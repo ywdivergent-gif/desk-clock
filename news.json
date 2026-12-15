@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:06:53.024338+00:00",
+ "updated": "2026-12-15T09:11:52.852417+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
+    "date": "2026-12-15T09:10:31+00:00"
+   },
+   {
     "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
     "date": "2026-12-15T08:58:13+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Treasury yields steady as traders brace for wholesale inflation data",
     "date": "2026-12-15T07:26:04+00:00"
-   },
-   {
-    "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-    "date": "2026-12-15T05:37:05+00:00"
    },
    {
     "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
