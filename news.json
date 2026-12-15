@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:17:05.500103+00:00",
+ "updated": "2026-12-15T16:22:05.614358+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
+    "date": "2026-12-15T16:17:11+00:00"
+   },
+   {
     "title": "Airbus to increase fuselage production in the U.S. with big North Carolina expansion",
     "date": "2026-12-15T16:13:49+00:00"
    },
    {
     "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
     "date": "2026-12-15T16:03:58+00:00"
+   },
+   {
+    "title": "IBM’s transformation is creating a compelling opportunity for investors. Why I’m buying",
+    "date": "2026-12-15T15:58:30+00:00"
    },
    {
     "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
@@ -139,19 +147,15 @@
     "date": "2026-12-15T14:41:53+00:00"
    },
    {
-    "title": "This GLP-1 maker has room to run thanks to new product launches, Morgan Stanley says",
-    "date": "2026-12-15T14:37:09+00:00"
-   },
-   {
-    "title": "Property Play: Startup raises $41 million to put mini data centers inside existing office buildings, hotels and warehouses",
-    "date": "2026-12-15T14:34:41+00:00"
-   },
-   {
     "title": "10-year Treasury yield ticks higher after November core producer prices were higher than expected",
     "date": "2026-12-15T14:30:21+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "‘Sickening’ Pelosi tribute from President Bush sparks conservative firestorm",
+    "date": "2026-12-15T16:17:13+00:00"
+   },
    {
     "title": "Enes Freedom escalates lawsuit vs Chicago Sky as he seeks courtside return for team's 2027 home opener",
     "date": "2026-12-15T16:09:16+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Lee Majors and Farrah Fawcett’s marriage unraveled after she fell for Ryan O’Neal",
     "date": "2026-12-15T15:00:55+00:00"
-   },
-   {
-    "title": "GOP congressman leads push urging Texas Gov-elect Gina Hinojosa to extend border crackdown",
-    "date": "2026-12-15T15:00:23+00:00"
    }
   ]
  }
