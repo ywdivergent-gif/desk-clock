@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:26:53.018549+00:00",
+ "updated": "2026-12-15T07:31:52.931813+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Treasury yields steady as traders brace for wholesale inflation data",
+    "date": "2026-12-15T07:26:04+00:00"
+   },
+   {
     "title": "Stock futures are slightly higher as investors await wholesale inflation report: Live updates",
     "date": "2026-12-15T05:50:24+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
     "date": "2026-12-14T23:29:10+00:00"
-   },
-   {
-    "title": "Judge dismisses criminal leak case against James Comey",
-    "date": "2026-12-14T22:42:01+00:00"
    }
   ],
   "fox": [
