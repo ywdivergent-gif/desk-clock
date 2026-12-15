@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:02:06.306552+00:00",
+ "updated": "2026-12-15T17:07:05.094334+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Wall Street strategists see an AI bull market revival in 2027. Here's what they're predicting",
+    "date": "2026-12-15T17:00:33+00:00"
+   },
+   {
     "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
     "date": "2026-12-15T16:54:45+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
     "date": "2026-12-15T15:45:20+00:00"
-   },
-   {
-    "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-    "date": "2026-12-15T15:45:12+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Buffalo Bulls face North Texas Mean Green in Frisco Football Classic to open bowl season",
+    "date": "2026-12-15T17:01:57+00:00"
+   },
    {
     "title": "Iconic '90s beverage mix returns after decades of fan petitions and requests",
     "date": "2026-12-15T16:53:38+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Shaquille O'Neal praises Shedeur Sanders for key Browns wins, handling the media: 'Sky's the limit'",
     "date": "2026-12-15T15:53:56+00:00"
-   },
-   {
-    "title": "Christa Pike's botched execution sparks fight over lethal drug testing and supplier secrecy",
-    "date": "2026-12-15T15:46:59+00:00"
    }
   ]
  }
