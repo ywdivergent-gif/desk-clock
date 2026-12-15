@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:52:15.088284+00:00",
+ "updated": "2026-12-15T19:57:14.586679+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+    "date": "2026-12-15T19:56:53+00:00"
+   },
+   {
+    "title": "How falling oil prices can take pressure off the Fed and help stocks",
+    "date": "2026-12-15T19:55:58+00:00"
+   },
+   {
     "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
     "date": "2026-12-15T19:48:32+00:00"
    },
@@ -141,17 +149,13 @@
    {
     "title": "Oracle pops 10% as analysts applaud earnings momentum",
     "date": "2026-12-15T18:30:16+00:00"
-   },
-   {
-    "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
-    "date": "2026-12-15T18:28:58+00:00"
-   },
-   {
-    "title": "Shopify's stock is setting up for a big move higher. Here's what the charts say",
-    "date": "2026-12-15T18:23:52+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Border Patrol agent charged with murder in fatal shooting of Alex Pretti during Minnesota operation",
+    "date": "2026-12-15T19:49:14+00:00"
+   },
    {
     "title": "Prosecutors move to drop charges against Utah Tech student accused of assaulting TPUSA chapter leader",
     "date": "2026-12-15T19:46:35+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Fox News Digital marks best month ever in November among multiplatform unique visitors",
     "date": "2026-12-15T18:52:02+00:00"
-   },
-   {
-    "title": "Grizzly bear and her yearling chase off an uninvited wolf trying to crash their dinner",
-    "date": "2026-12-15T18:48:05+00:00"
    }
   ]
  }
