@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T02:46:41.010682+00:00",
+ "updated": "2026-12-15T02:51:40.626672+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid",
+    "date": "2026-12-15T02:46:04+00:00"
+   },
+   {
     "title": "Newly released subway video appears to show teens harass, surround Jacky Liang before fatal beating",
     "date": "2026-12-15T02:06:35+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ro Khanna says Democrats need to investigate and prosecute ICE officers once they take power",
     "date": "2026-12-15T00:18:57+00:00"
-   },
-   {
-    "title": "Michael Strahan says John Harbaugh has made Giants 'expect to win' – and it needs to show in the next 4 games",
-    "date": "2026-12-15T00:09:47+00:00"
    }
   ]
  }
