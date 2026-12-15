@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:51:52.968755+00:00",
+ "updated": "2026-12-15T11:56:52.986512+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Martina Navratilova sounds off on socialism concerns, Gaines-Omar feud and feeling unwelcome at Pride events",
+    "date": "2026-12-15T11:50:06+00:00"
+   },
+   {
     "title": "Masked burglars terrorize LA's wealthiest neighborhoods as suspects remain at large in string of break-ins",
     "date": "2026-12-15T11:00:58+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Two aircraft collide on taxiway at JFK Airport, three injuries reported",
     "date": "2026-12-15T07:43:15+00:00"
-   },
-   {
-    "title": "JK Dobbins scores in his Jaguars debut as Steelers handed first loss since Aaron Rodgers' debacle",
-    "date": "2026-12-15T04:29:24+00:00"
    }
   ]
  }
