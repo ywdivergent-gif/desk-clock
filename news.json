@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:57:14.205106+00:00",
+ "updated": "2026-12-15T21:02:14.612326+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
-    "date": "2026-12-15T20:55:54+00:00"
+    "title": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates",
+    "date": "2026-12-15T21:02:01+00:00"
+   },
+   {
+    "title": "Oracle pops 10% as analysts applaud earnings momentum",
+    "date": "2026-12-15T21:01:02+00:00"
    },
    {
     "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
@@ -145,10 +149,6 @@
    {
     "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
     "date": "2026-12-15T19:25:23+00:00"
-   },
-   {
-    "title": "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
-    "date": "2026-12-15T19:13:23+00:00"
    }
   ],
   "fox": [
