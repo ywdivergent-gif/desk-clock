@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T07:46:53.014424+00:00",
+ "updated": "2026-12-15T07:51:52.875966+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Two aircraft collide on taxiway at JFK Airport, three injuries reported",
+    "date": "2026-12-15T07:43:15+00:00"
+   },
+   {
     "title": "JK Dobbins scores in his Jaguars debut as Steelers handed first loss since Aaron Rodgers' debacle",
     "date": "2026-12-15T04:29:24+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "DOJ slams 'despicable' Minnesota fraudsters, sentenced to prison in $250M Feeding Our Future scam",
     "date": "2026-12-15T01:00:42+00:00"
-   },
-   {
-    "title": "NYC councilmember's Chinese takeout post to honor slain chef Jacky Liang accused of being 'performance art'",
-    "date": "2026-12-15T00:51:01+00:00"
    }
   ]
  }
