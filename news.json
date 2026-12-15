@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T09:11:52.852417+00:00",
+ "updated": "2026-12-15T09:16:52.809841+00:00",
  "feeds": {
   "ynet": [
    {
@@ -123,10 +123,6 @@
     "date": "2026-12-15T07:26:04+00:00"
    },
    {
-    "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
-    "date": "2026-12-15T05:26:24+00:00"
-   },
-   {
     "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
     "date": "2026-12-15T04:43:03+00:00"
    },
@@ -149,6 +145,10 @@
    {
     "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
     "date": "2026-12-14T23:29:10+00:00"
+   },
+   {
+    "title": "Judge dismisses criminal leak case against James Comey",
+    "date": "2026-12-14T22:42:01+00:00"
    }
   ],
   "fox": [
