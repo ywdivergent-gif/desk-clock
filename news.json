@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:52:05.450011+00:00",
+ "updated": "2026-12-15T17:57:14.535781+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves Tuesday: Oracle, Pfizer, Cloudflare & more",
-    "date": "2026-12-15T17:49:09+00:00"
+    "date": "2026-12-15T17:56:58+00:00"
    },
    {
     "title": "Dow falls 600 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Mamdani blames NY law for shielding 12-year-old subway beating suspect — a law his fellow Dems could change",
+    "date": "2026-12-15T17:56:28+00:00"
+   },
+   {
     "title": "AI detects all 13 kidney cancers in screening trial",
     "date": "2026-12-15T17:50:47+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Suspected serial killer tormented ex-wives years before four women's bodies were found: report",
     "date": "2026-12-15T16:26:20+00:00"
-   },
-   {
-    "title": "‘Sickening’ Pelosi tribute from President Bush sparks conservative firestorm",
-    "date": "2026-12-15T16:17:13+00:00"
    }
   ]
  }
