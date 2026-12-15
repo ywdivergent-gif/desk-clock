@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T01:31:40.711632+00:00",
+ "updated": "2026-12-15T01:36:40.593416+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Merriam-Webster crowns ‘agency’ word of the year as AI stirs fears over who’s in control",
+    "date": "2026-12-15T01:30:31+00:00"
+   },
+   {
+    "title": "Guardian Angles' Curtis Sliwa criticizes NYC subway security strategy following fatal beating of Jacky Liang",
+    "date": "2026-12-15T01:27:47+00:00"
+   },
+   {
     "title": "Frankie Valli, 92, remains in intensive care unit as health concerns continue",
     "date": "2026-12-15T01:12:05+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Popular weight-loss medication could offer relief for millions with chronic illness",
     "date": "2026-12-14T23:41:06+00:00"
-   },
-   {
-    "title": "Brazil grabs Russian diesel after tankers abandon US coast as Trump-Putin deal crumbles",
-    "date": "2026-12-14T23:25:13+00:00"
-   },
-   {
-    "title": "Popular chip brand announces new 'protein-maxxing' flavor that has customers conflicted",
-    "date": "2026-12-14T23:09:28+00:00"
    }
   ]
  }
