@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T08:31:52.945798+00:00",
+ "updated": "2026-12-15T08:36:52.762367+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
+    "date": "2026-12-15T08:33:48+00:00"
+   },
+   {
     "title": "Stock futures are higher as investors await wholesale inflation report: Live updates",
     "date": "2026-12-15T08:27:42+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say",
     "date": "2026-12-15T05:26:24+00:00"
-   },
-   {
-    "title": "Trump touts $500 billion India trade deal as 'one of the biggest ever.' Here are 3 big takeaways",
-    "date": "2026-12-15T05:03:54+00:00"
    },
    {
     "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
