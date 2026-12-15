@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:47:05.695008+00:00",
+ "updated": "2026-12-15T12:52:04.987772+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves premarket: Oracle, Pfizer, Cloudflare & more",
+    "date": "2026-12-15T12:50:27+00:00"
+   },
+   {
+    "title": "Australian central bank sells almost half its gold reserves as U.S. dollar strength weighs",
+    "date": "2026-12-15T12:45:08+00:00"
+   },
+   {
+    "title": "Oracle earnings beat the Street. What analysts are saying",
+    "date": "2026-12-15T12:45:05+00:00"
+   },
+   {
     "title": "Higher gift prices loom over holiday shopping, but few shoppers plan to spend more, CNBC survey finds",
     "date": "2026-12-15T12:26:17+00:00"
    },
@@ -137,18 +149,6 @@
    {
     "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
     "date": "2026-12-15T10:15:42+00:00"
-   },
-   {
-    "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
-    "date": "2026-12-15T10:00:01+00:00"
-   },
-   {
-    "title": "Nvidia shares erase all gains since Jensen Huang returned as CEO",
-    "date": "2026-12-15T09:10:31+00:00"
-   },
-   {
-    "title": "G20 meeting tests a U.S.-China relationship that looks likely to deteriorate further",
-    "date": "2026-12-15T08:58:13+00:00"
    }
   ],
   "fox": [
