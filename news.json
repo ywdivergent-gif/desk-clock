@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T21:22:13.547579+00:00",
+ "updated": "2026-12-15T21:27:13.365583+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "UnitedHealth issues mixed 2027 outlook as it cuts costs",
+    "date": "2026-12-15T21:23:39+00:00"
+   },
+   {
     "title": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates",
     "date": "2026-12-15T21:21:08+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Stocks making the biggest moves Tuesday: Nvidia, Oracle, Cloudflare, Kodiak Sciences & more",
     "date": "2026-12-15T19:31:53+00:00"
-   },
-   {
-    "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-    "date": "2026-12-15T19:25:23+00:00"
    }
   ],
   "fox": [
@@ -157,7 +157,7 @@
     "date": "2026-12-15T21:13:12+00:00"
    },
    {
-    "title": "Americans stuck changing their clocks as GOP clash derails permanent Daylight Saving Time push",
+    "title": "Americans stuck changing their clocks as GOP clash derails permanent daylight saving time push",
     "date": "2026-12-15T21:12:57+00:00"
    },
    {
