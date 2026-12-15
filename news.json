@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:16:52.943210+00:00",
+ "updated": "2026-12-15T11:21:52.927282+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
+    "date": "2026-12-15T11:20:30+00:00"
+   },
+   {
     "title": "AstraZeneca to buy obesity drugmaker Rhythm in $11.2 billion deal",
     "date": "2026-12-15T11:07:02+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Coalition of 24 states seek to halt federal regulator’s prediction market rule",
     "date": "2026-12-15T00:06:26+00:00"
-   },
-   {
-    "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
-    "date": "2026-12-14T23:51:05+00:00"
    }
   ],
   "fox": [
