@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T11:01:52.898837+00:00",
+ "updated": "2026-12-15T11:06:52.835394+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump's cyber chief pick invested in Anthropic after helping Pentagon blacklist AI giant",
+    "date": "2026-12-15T11:00:01+00:00"
+   },
+   {
     "title": "Read the email threatening to end the Lakers' TV deal",
     "date": "2026-12-15T10:29:23+00:00"
    },
@@ -145,13 +149,25 @@
    {
     "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
     "date": "2026-12-14T23:51:05+00:00"
-   },
-   {
-    "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-    "date": "2026-12-14T23:29:10+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Masked burglars terrorize LA's wealthiest neighborhoods as suspects remain at large in string of break-ins",
+    "date": "2026-12-15T11:00:58+00:00"
+   },
+   {
+    "title": "Church draws DOJ backing after accusing Dem-led city of crossing the line on religious freedom",
+    "date": "2026-12-15T11:00:42+00:00"
+   },
+   {
+    "title": "Common nutrient in red meat and workout pills could turn dangerous when you get sick",
+    "date": "2026-12-15T11:00:41+00:00"
+   },
+   {
+    "title": "Uproar ensues as immigrant Florida official fails to recite Pledge of Allegiance: 'Slow death of America’",
+    "date": "2026-12-15T11:00:31+00:00"
+   },
    {
     "title": "Trump's biggest Miami summit sit-down comes as tech scandal, looming trade deadline test US-China ties",
     "date": "2026-12-15T10:31:18+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "JK Dobbins scores in his Jaguars debut as Steelers handed first loss since Aaron Rodgers' debacle",
     "date": "2026-12-15T04:29:24+00:00"
-   },
-   {
-    "title": "WWE's WrestleMania 43 dates announced, setting up one-night overlap with company's biggest rival",
-    "date": "2026-12-15T04:09:32+00:00"
-   },
-   {
-    "title": "Warren Buffett’s will reveals massive gifts to family and longtime Berkshire Hathaway workers",
-    "date": "2026-12-15T02:53:03+00:00"
-   },
-   {
-    "title": "ISIS terrorist tied to al-Baghdadi, 2019 Manbij bombing captured in major Syrian raid",
-    "date": "2026-12-15T02:46:04+00:00"
-   },
-   {
-    "title": "Newly released subway video appears to show teens harass, surround Jacky Liang before fatal beating",
-    "date": "2026-12-15T02:06:35+00:00"
    }
   ]
  }
