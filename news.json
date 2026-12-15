@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T18:52:14.143192+00:00",
+ "updated": "2026-12-15T18:57:14.240482+00:00",
  "feeds": {
   "ynet": [
    {
@@ -131,10 +131,6 @@
     "date": "2026-12-15T18:13:15+00:00"
    },
    {
-    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-    "date": "2026-12-15T18:11:49+00:00"
-   },
-   {
     "title": "Gas prices fall to the lowest since early March but are stubbornly high for mid-December",
     "date": "2026-12-15T18:04:42+00:00"
    },
@@ -149,9 +145,17 @@
    {
     "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
     "date": "2026-12-15T17:26:04+00:00"
+   },
+   {
+    "title": "Wall Street strategists see an AI bull market revival in 2027. Here's what they're predicting",
+    "date": "2026-12-15T17:00:33+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Grizzly bear and her yearling chase off an uninvited wolf trying to crash their dinner",
+    "date": "2026-12-15T18:48:05+00:00"
+   },
    {
     "title": "Argentina president keeps cards close to his chest at G20 summit amid 200-year UK territory dispute",
     "date": "2026-12-15T18:38:44+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Buffalo Bulls face North Texas Mean Green in Frisco Football Classic to open bowl season",
     "date": "2026-12-15T17:01:57+00:00"
-   },
-   {
-    "title": "Iconic '90s beverage mix returns after decades of fan petitions and requests",
-    "date": "2026-12-15T16:53:38+00:00"
    }
   ]
  }
