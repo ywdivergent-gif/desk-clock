@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:27:05.818422+00:00",
+ "updated": "2026-12-15T14:32:05.263367+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Exxon told senators a proposed oil windfall tax would raise fuel costs",
+    "date": "2026-12-15T14:28:59+00:00"
+   },
+   {
     "title": "Western leaders confront Putin over Ukraine war at Trump’s G20 summit",
     "date": "2026-12-15T14:25:53+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
     "date": "2026-12-15T13:30:01+00:00"
-   },
-   {
-    "title": "Tesla shares rise as Musk's EV maker gets EU approval for assisted driving system",
-    "date": "2026-12-15T13:20:29+00:00"
    }
   ],
   "fox": [
