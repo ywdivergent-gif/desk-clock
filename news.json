@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-15T23:12:13.155306+00:00",
+ "updated": "2026-12-15T23:17:13.484205+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אובדן שליטה בירושלים: מחאה נגד הממשלה הפכה למסע ציד נגד ערבים",
+    "date": "2026-12-15T23:09:02+00:00"
+   },
    {
     "title": "מחלוקת לשם שמיים",
     "date": "2026-12-15T22:11:59+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "המהלך של ליברמן שנבלם בקו אדום בצבא: \"הוא עשה בדיוק מה שכ\"ץ עשה לפניו\"",
     "date": "2026-12-15T20:13:53+00:00"
-   },
-   {
-    "title": "אובדן שליטה בירושלים: מחאה נגד הממשלה הפכה למסע ציד נגד ערבים",
-    "date": "2026-12-15T20:05:48+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+    "date": "2026-12-15T23:16:17+00:00"
+   },
+   {
+    "title": "New York becomes second U.S. city to ban personalized pricing",
+    "date": "2026-12-15T22:58:33+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Tuesday: Nvidia, Oracle, Cloudflare, Kodiak Sciences & more",
     "date": "2026-12-15T22:35:37+00:00"
    },
    {
     "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
     "date": "2026-12-15T22:25:03+00:00"
-   },
-   {
-    "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
-    "date": "2026-12-15T22:17:06+00:00"
    },
    {
     "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
@@ -145,13 +149,17 @@
    {
     "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
     "date": "2026-12-15T20:34:26+00:00"
-   },
-   {
-    "title": "IRS staffing shortages limit in-person help for taxpayers, federal watchdog says",
-    "date": "2026-12-15T20:28:45+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Leaked UK envoy memo calls Trump more ‘angry bird’ than ‘lame duck’ within hours of G20 handover",
+    "date": "2026-12-15T23:06:44+00:00"
+   },
+   {
+    "title": "FDA approves first blood test to screen for dozens of cancers in older adults",
+    "date": "2026-12-15T23:02:51+00:00"
+   },
    {
     "title": "Brooke Shields' husband Chris Henchy arrested on DWI charge in the Hamptons",
     "date": "2026-12-15T23:00:16+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Ex-WNBA player says Caitlin Clark, Angel Reese offer blueprint to elevate women’s flag football",
     "date": "2026-12-15T22:11:03+00:00"
-   },
-   {
-    "title": "Which NFL teams can actually win the Super Bowl? Ranking all 32 at the season’s three-quarter pole",
-    "date": "2026-12-15T22:05:42+00:00"
-   },
-   {
-    "title": "American Heart Association to reverse retraction of doctor's paper critical of racial preferences in medicine",
-    "date": "2026-12-15T22:05:13+00:00"
    }
   ]
  }
