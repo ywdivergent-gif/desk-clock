@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-15T13:27:05.650980+00:00",
+ "updated": "2026-12-15T13:32:05.558371+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "רובוטים הגנתיים, חטיבה חדשה: כך נערך צה\"ל למתקפת פתע מהצפון - ולתמרון בתגובה",
+    "date": "2026-12-15T13:27:11+00:00"
+   },
+   {
+    "title": "קאלאס הודיעה ללפיד: נבטל את הצעת הסנקציות שאיימה על ההייטק הישראלי",
+    "date": "2026-12-15T13:25:24+00:00"
+   },
    {
     "title": "אחרי שהתנגד בהשבעה: ה\"אצבע בעין\" של גולדקנופף לפרוש",
     "date": "2026-12-15T13:01:49+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "רק בפרשת מוסלי, בשלב זה: ערן חייא יואשם בניסיון חיסול ראש ארגון הפשע",
     "date": "2026-12-15T10:32:47+00:00"
-   },
-   {
-    "title": "העקיצה של שרת התחבורה למירי רגב בטקס החילופים: \"הרמזורים היחידים יהיו בכביש\"",
-    "date": "2026-12-15T10:14:19+00:00"
-   },
-   {
-    "title": "כהונת סמוטריץ' - נזק כבד לקשרים הכלכליים עם העולם",
-    "date": "2026-12-15T10:03:38+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Brave New York City subway riders form human shield around teen being yelled at by unstable man",
+    "date": "2026-12-15T13:27:09+00:00"
+   },
+   {
     "title": "Former WWE prospect charged in deadly Florida crash, officials say",
     "date": "2026-12-15T13:07:31+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "From high school track to the Trail Blazers, transgender activism grips Portland's sports scene",
     "date": "2026-12-15T12:03:02+00:00"
-   },
-   {
-    "title": "Terrence Howard regrets blaming parents in Jacky Liang killing while Azealia Banks doubles down on racist rant",
-    "date": "2026-12-15T12:00:28+00:00"
    }
   ]
  }
