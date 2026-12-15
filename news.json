@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-15T22:07:13.319139+00:00",
+ "updated": "2026-12-15T22:12:13.089991+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אין מקום לגזענות",
+    "date": "2026-12-15T22:06:16+00:00"
+   },
    {
     "title": "הכוכב חוזר למסלולו",
     "date": "2026-12-15T22:03:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אחרי יותר מ-3 שנים: היערכות להענקת עיטורים למאות שוטרים על גבורתם ב-7/10",
     "date": "2026-12-15T17:37:07+00:00"
-   },
-   {
-    "title": "הלוחם תקף שוטר באלימות קשה - ובוטלה הרשעתו: \"התעלמו משירותו הצבאי המשמעותי\"",
-    "date": "2026-12-15T17:19:21+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Which NFL teams can actually win the Super Bowl? Ranking all 32 at the season’s three-quarter pole",
+    "date": "2026-12-15T22:05:42+00:00"
+   },
+   {
+    "title": "American Heart Association to reverse retraction of doctor's paper critical of racial preferences in medicine",
+    "date": "2026-12-15T22:05:13+00:00"
+   },
+   {
+    "title": "Chipotle makes grill change after backlash over 'forever chemicals'",
+    "date": "2026-12-15T22:02:31+00:00"
+   },
+   {
     "title": "Democratic Party chair agrees he'll be 'furious' if 2028 lineup is all straight White men",
     "date": "2026-12-15T22:00:24+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Americans stuck changing their clocks as GOP clash derails permanent daylight saving time push",
     "date": "2026-12-15T21:12:57+00:00"
-   },
-   {
-    "title": "Trump will sit for deposition in January for BBC defamation trial",
-    "date": "2026-12-15T21:10:56+00:00"
-   },
-   {
-    "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 FanCash Bonus for Nuggets vs Trail Blazers",
-    "date": "2026-12-15T20:49:59+00:00"
-   },
-   {
-    "title": "Bijan Robinson plays for the Lord, Disney panhandlers have no shame & the great airplane seat debate",
-    "date": "2026-12-15T20:45:07+00:00"
    }
   ]
  }
