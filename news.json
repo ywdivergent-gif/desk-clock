@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-15T20:27:14.202921+00:00",
+ "updated": "2026-12-15T20:32:14.578357+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נאשם באיומים על ח\"כים ואשת תקשורת: \"פתחתי ארגון של ציידי ביביסטים\"",
+    "date": "2026-12-15T20:26:50+00:00"
+   },
    {
     "title": "המהלך של ליברמן שנבלם בקו אדום בצבא: \"הוא עשה בדיוק מה שכ\"ץ עשה לפניו\"",
     "date": "2026-12-15T20:13:53+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הגשם חוזר לביקור קצר: התחזית המלאה",
     "date": "2026-12-15T16:04:50+00:00"
-   },
-   {
-    "title": "טראמפ: נספק מהר F-35 לטורקיה. אדון עם איזנקוט על איראן - הוא לא ייתן להם נשק גרעיני",
-    "date": "2026-12-15T15:47:25+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Los Angeles residents pin hopes on socialist mayor as homelessness rises ahead of Olympics",
+    "date": "2026-12-15T20:22:38+00:00"
+   },
+   {
     "title": "New head coach Brian Kelly makes Western Michigan debut by rolling onto field in Ford Bronco",
     "date": "2026-12-15T20:21:53+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NY Dems’ new law reducing violent criminal sentences signed just days before fatal subway beating",
     "date": "2026-12-15T19:23:28+00:00"
-   },
-   {
-    "title": "Blue city council battles mayor over police budget cuts after illegal immigrant accused of killing local chief",
-    "date": "2026-12-15T19:22:51+00:00"
    }
   ]
  }
