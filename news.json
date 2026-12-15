@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-15T09:16:52.809841+00:00",
+ "updated": "2026-12-15T09:21:52.819740+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "בכבאות בודקים חשד להצתה | הממצאים שאותרו במגדל, והעדות: \"היה עשן פסיכי\"",
+    "title": "בטקס בלי לוין, הבטיח שר המשפטים החדש: \"צריך רפורמה - למען האזרח\"",
+    "date": "2026-12-15T09:13:24+00:00"
+   },
+   {
+    "title": "נבדק חשד להצתה במגדל: העדות על \"עשן פסיכי\" - ומכתב האזהרה לכבאות מ\"מלכודת מוות בבניין\"",
     "date": "2026-12-15T08:42:53+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "התחזית: קר מהרגיל, לקראת ימים גשומים שילוו בסופות רעמים וחשש מהצפות",
     "date": "2026-12-15T03:56:29+00:00"
-   },
-   {
-    "title": "המהפכה של לוין נמחקת: בוטל סופית גם החוק להחלשת היועמ\"ש",
-    "date": "2026-12-15T03:13:14+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Hemp industry faces 'apocalyptic existential crisis' as new federal THC cap wipes out shelves",
+    "date": "2026-12-15T09:15:39+00:00"
+   },
+   {
     "title": "Two aircraft collide on taxiway at JFK Airport, three injuries reported",
     "date": "2026-12-15T07:43:15+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Lakers' local TV partner says it will stop paying $200M annual rights fee with it 'closing up shop:' report",
     "date": "2026-12-15T01:07:42+00:00"
-   },
-   {
-    "title": "DOJ slams 'despicable' Minnesota fraudsters, sentenced to prison in $250M Feeding Our Future scam",
-    "date": "2026-12-15T01:00:42+00:00"
    }
   ]
  }
