@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T17:22:05.597845+00:00",
+ "updated": "2026-12-15T17:27:05.227395+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Principal 401(k) customers can transact again after nearly two weeks of disruptions",
+    "date": "2026-12-15T17:26:04+00:00"
+   },
+   {
+    "title": "JPMorgan adds Microsoft to favorite stocks list, saying it is cheap",
+    "date": "2026-12-15T17:15:44+00:00"
+   },
+   {
     "title": "Dow falls 500 points as another comeback attempt fails with Nvidia hitting new low for year: Live updates",
     "date": "2026-12-15T17:15:36+00:00"
    },
@@ -139,16 +147,8 @@
     "date": "2026-12-15T16:13:49+00:00"
    },
    {
-    "title": "IBM’s transformation is creating a compelling opportunity for investors. Why I’m buying",
-    "date": "2026-12-15T15:58:30+00:00"
-   },
-   {
     "title": "Layoff and buyout packages are shrinking: How workers can negotiate better terms",
     "date": "2026-12-15T15:52:18+00:00"
-   },
-   {
-    "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-    "date": "2026-12-15T15:45:20+00:00"
    }
   ],
   "fox": [
