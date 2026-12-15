@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:27:13.699597+00:00",
+ "updated": "2026-12-15T23:32:13.491623+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Zelenskyy offers to 'go out' if Putin ends war as Trump pushes for Ukraine election",
+    "date": "2026-12-15T23:18:47+00:00"
+   },
+   {
+    "title": "Major League Baseball, MLB Players Association have reportedly agreed on a major postseason change",
+    "date": "2026-12-15T23:18:08+00:00"
+   },
+   {
     "title": "Leaked UK envoy memo calls Trump more ‘angry bird’ than ‘lame duck’ within hours of G20 handover",
     "date": "2026-12-15T23:06:44+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Texas Tech in QB chaos before CFP clash with Miami after Thomas Castellanos ruled ineligible by Kentucky court",
     "date": "2026-12-15T22:23:57+00:00"
-   },
-   {
-    "title": "Texas deputy tumbles onto highway as immigration stop erupts into chaos beneath overpass",
-    "date": "2026-12-15T22:19:56+00:00"
-   },
-   {
-    "title": "Ex-WNBA player says Caitlin Clark, Angel Reese offer blueprint to elevate women’s flag football",
-    "date": "2026-12-15T22:11:03+00:00"
    }
   ]
  }
