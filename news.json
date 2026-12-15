@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:17:14.844916+00:00",
+ "updated": "2026-12-15T19:22:14.555746+00:00",
  "feeds": {
   "ynet": [
    {
@@ -15,7 +15,7 @@
     "date": "2026-12-15T17:37:07+00:00"
    },
    {
-    "title": "הלוחם תקף שוטר באלימות קשה - וזוכה: \"התעלמו משירותו הצבאי המשמעותי\"",
+    "title": "הלוחם תקף שוטר באלימות קשה - ובוטלה הרשעתו: \"התעלמו משירותו הצבאי המשמעותי\"",
     "date": "2026-12-15T17:19:21+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
+    "date": "2026-12-15T19:21:47+00:00"
+   },
+   {
     "title": "Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers—here's what you can do",
     "date": "2026-12-15T19:10:30+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "OpenAI's Altman, Brockman try to shape DC's AI regulation push",
     "date": "2026-12-15T19:05:34+00:00"
-   },
-   {
-    "title": "10-year Treasury yield slides as traders once again seek safety from equity sell-off",
-    "date": "2026-12-15T19:00:46+00:00"
    },
    {
     "title": "Oracle pops 10% as analysts applaud earnings momentum",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Betr Promo Code FOXNEWS: Get $200 and 4x Free Picks for Spurs vs Cavaliers",
+    "date": "2026-12-15T19:13:50+00:00"
+   },
    {
     "title": "Ex-NFL player says he was 'forced' to take the COVID-19 vaccine by his Cardinals defensive coordinator",
     "date": "2026-12-15T19:07:10+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Mamdani blames NY law for shielding 12-year-old subway beating suspect — a law his fellow Dems could change",
     "date": "2026-12-15T17:56:28+00:00"
-   },
-   {
-    "title": "AI detects all 13 kidney cancers in screening trial",
-    "date": "2026-12-15T17:50:47+00:00"
    }
   ]
  }
