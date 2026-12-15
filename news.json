@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-15T03:11:40.639239+00:00",
+ "updated": "2026-12-15T03:16:41.152307+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בוטל סופית החוק להחלשת היועץ המשפטי לממשלה",
+    "date": "2026-12-15T03:13:14+00:00"
+   },
    {
     "title": "אחרי הקרע: טאקר קרלסון מתקרב לטראמפ, ומזהיר אותו מהדחה בגלל איראן",
     "date": "2026-12-15T03:00:47+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בתקווה שלא נידרש",
     "date": "2026-12-14T22:02:00+00:00"
-   },
-   {
-    "title": "שנה לפיגוע המשולב בעמק: \"המחבל רצח את אביב - ולקח את החיים של כולנו\"",
-    "date": "2026-12-14T22:00:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Read the email threatening to end the Lakers' TV deal",
+    "date": "2026-12-15T03:13:14+00:00"
+   },
+   {
     "title": "China's economy shows continued weakness in November as key economic indicators disappoint",
     "date": "2026-12-15T03:06:55+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Principal says customers can view accounts after outage, but full functionality not yet restored",
     "date": "2026-12-14T21:13:44+00:00"
-   },
-   {
-    "title": "Should you skip your employer's 401(k)? Here's what financial planners say",
-    "date": "2026-12-14T21:13:38+00:00"
    }
   ],
   "fox": [
