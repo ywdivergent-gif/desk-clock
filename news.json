@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:22:40.855726+00:00",
+ "updated": "2026-12-16T15:27:41.040762+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+    "date": "2026-12-16T15:27:07+00:00"
+   },
+   {
+    "title": "S&P 500 bounces after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
+    "date": "2026-12-16T15:26:50+00:00"
+   },
+   {
     "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
     "date": "2026-12-16T15:21:03+00:00"
    },
    {
-    "title": "Apple announces $8.5 billion deal with Micron for memory",
-    "date": "2026-12-16T15:18:58+00:00"
+    "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
+    "date": "2026-12-16T15:20:25+00:00"
    },
    {
-    "title": "Dow falls for sixth day, S&P 500 clings to slim 2026 gain: Live updates",
-    "date": "2026-12-16T15:15:20+00:00"
+    "title": "Apple announces $8.5 billion deal with Micron for memory",
+    "date": "2026-12-16T15:18:58+00:00"
    },
    {
     "title": "Property Play: Major technology partnership announced to make buildings healthier",
@@ -121,10 +129,6 @@
    {
     "title": "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
     "date": "2026-12-16T15:09:38+00:00"
-   },
-   {
-    "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-    "date": "2026-12-16T15:00:01+00:00"
    },
    {
     "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
@@ -145,13 +149,17 @@
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
     "date": "2026-12-16T14:06:20+00:00"
-   },
-   {
-    "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
-    "date": "2026-12-16T14:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "China says Trump told Xi US is 'willing to export more chips'",
+    "date": "2026-12-16T15:22:37+00:00"
+   },
+   {
+    "title": "San Francisco woman threatened to kill off-duty federal agent before fatal shooting, video shows",
+    "date": "2026-12-16T15:20:04+00:00"
+   },
    {
     "title": "Rory McIlroy set to co-design golf course that will host the 2031 Ryder Cup in Europe",
     "date": "2026-12-16T15:14:25+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Prince Harry can’t make Princess Diana film from ‘pool house in Montecito’ as UK move sparks tension: expert",
     "date": "2026-12-16T14:00:58+00:00"
-   },
-   {
-    "title": "Riley Green says watching Ella Langley's rise in country music has been 'pretty amazing'",
-    "date": "2026-12-16T13:47:28+00:00"
-   },
-   {
-    "title": "CBS News rocked by buyouts as editor Bari Weiss attempts to navigate through network's challenges",
-    "date": "2026-12-16T13:46:14+00:00"
    }
   ]
  }
