@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:42:40.944942+00:00",
+ "updated": "2026-12-16T12:47:40.821431+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures bounce as S&P 500 tries to cling to 2026 gain: Live updates",
+    "date": "2026-12-16T12:46:08+00:00"
+   },
+   {
+    "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+    "date": "2026-12-16T12:44:33+00:00"
+   },
+   {
     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
     "date": "2026-12-16T12:42:00+00:00"
    },
    {
-    "title": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates",
-    "date": "2026-12-16T12:37:51+00:00"
+    "title": "Caterpillar has struggled recently. Barclays says its a buy heading into 2027",
+    "date": "2026-12-16T12:39:37+00:00"
+   },
+   {
+    "title": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
+    "date": "2026-12-16T12:35:53+00:00"
    },
    {
     "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
@@ -135,20 +147,8 @@
     "date": "2026-12-16T11:49:06+00:00"
    },
    {
-    "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-    "date": "2026-12-16T11:00:02+00:00"
-   },
-   {
-    "title": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
-    "date": "2026-12-16T10:30:01+00:00"
-   },
-   {
-    "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
-    "date": "2026-12-16T10:21:11+00:00"
-   },
-   {
-    "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-    "date": "2026-12-16T07:58:06+00:00"
+    "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+    "date": "2026-12-16T11:35:20+00:00"
    }
   ],
   "fox": [
