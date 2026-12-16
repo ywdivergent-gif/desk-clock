@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T18:57:52.673812+00:00",
+ "updated": "2026-12-16T19:02:52.289538+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גשם עז בת\"א - לפני ההפוגה שבדרך: הנקודות האדומות במכ\"ם, והתחזית המלאה",
+    "date": "2026-12-16T18:55:51+00:00"
+   },
    {
     "title": "גל הירש התפטר מתפקידו כמתאם השבויים והנעדרים",
     "date": "2026-12-16T18:46:09+00:00"
@@ -37,10 +41,6 @@
    {
     "title": "דריסה ליד יצהר: נהג פלסטיני נמלט מפורעים יהודים, פגע בקצין - והסגיר עצמו",
     "date": "2026-12-16T16:40:30+00:00"
-   },
-   {
-    "title": "הגשמים יתחזקו - לפני ההפוגה: התחזית המלאה, השיאנית והמכ\"ם",
-    "date": "2026-12-16T16:35:43+00:00"
    },
    {
     "title": "בעקבות מחדל פליי דובאי: ההחלטה שקיבלה שרת התחבורה החדשה",
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
+    "date": "2026-12-16T19:02:28+00:00"
+   },
+   {
     "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
     "date": "2026-12-16T18:52:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
     "date": "2026-12-16T18:01:41+00:00"
-   },
-   {
-    "title": "We're buying more of this high-quality stock as its sell-off continues",
-    "date": "2026-12-16T17:58:53+00:00"
    }
   ],
   "fox": [
