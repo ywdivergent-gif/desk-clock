@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T18:42:52.901903+00:00",
+ "updated": "2026-12-16T18:47:52.258118+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "היזם הישראלי ששוחרר מהכלא תובע 428 מיליון דולר מקפריסין: \"פעלה נגד עסקיו\"",
+    "date": "2026-12-16T18:39:51+00:00"
+   },
    {
     "title": "לראשונה תחת ממשלת איזנקוט: אושרו כ-3,104 יחידות דיור בהתנחלויות",
     "date": "2026-12-16T18:23:32+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "פגז ארטילרי של צה\"ל פגע במוצב או\"ם בסוריה: 3 הרוגים ופצועים מהכוח הבינלאומי",
     "date": "2026-12-16T14:37:56+00:00"
-   },
-   {
-    "title": "הבעל שנקשר לפרשת פיצוץ הרכב באיילון נעצר: חשד שחטף אדם כדי לסחוט אותו",
-    "date": "2026-12-16T14:08:48+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+    "date": "2026-12-16T18:44:55+00:00"
+   },
+   {
     "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
     "date": "2026-12-16T18:41:16+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "We're buying more of this high-quality stock as its sell-off continues",
     "date": "2026-12-16T17:58:53+00:00"
-   },
-   {
-    "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
-    "date": "2026-12-16T17:57:28+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Uber passenger said he felt 'held hostage' during unusual late-night airport ride",
+    "date": "2026-12-16T18:45:14+00:00"
+   },
    {
     "title": "Socialist mayor takes credit for LA homelessness overhaul as HUD chief calls her claim 'fake news'",
     "date": "2026-12-16T18:40:07+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "14 last-minute book gifts from $10, including reads from your favorite Fox hosts",
     "date": "2026-12-16T17:27:47+00:00"
-   },
-   {
-    "title": "Sex Pistols cancel concerts last-minute as guitarist Steve Jones is hospitalized",
-    "date": "2026-12-16T17:26:59+00:00"
    }
   ]
  }
