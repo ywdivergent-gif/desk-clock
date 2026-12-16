@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:22:22.430923+00:00",
+ "updated": "2026-12-16T00:27:22.745476+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Josh Shapiro breaks from Democratic Party, joins Trump's education tax credit program",
+    "date": "2026-12-16T00:21:52+00:00"
+   },
+   {
+    "title": "House panel examines Project MKUltra links, second-gun claims in RFK assassination",
+    "date": "2026-12-16T00:18:21+00:00"
+   },
+   {
     "title": "'West Wing' actor Timothy Busfield's lawyer vows 'full exoneration' after New Mexico refiles charges",
     "date": "2026-12-16T00:14:21+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Portland's WNBA team plays with fire with sneaky swipe at Fever in schedule release video",
     "date": "2026-12-15T23:24:34+00:00"
-   },
-   {
-    "title": "Zelenskyy offers to 'go out' if Putin ends war as Trump pushes for Ukraine election",
-    "date": "2026-12-15T23:18:47+00:00"
-   },
-   {
-    "title": "Major League Baseball, MLB Players Association have reportedly agreed on a major postseason change",
-    "date": "2026-12-15T23:18:08+00:00"
    }
   ]
  }
