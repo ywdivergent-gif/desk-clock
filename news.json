@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T18:27:52.711348+00:00",
+ "updated": "2026-12-16T18:32:52.530846+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לראשונה תחת ממשלת איזנקוט: אושרו כ-3,104 יחידות דיור בהתנחלויות",
+    "date": "2026-12-16T18:23:32+00:00"
+   },
    {
     "title": "אדם מתבצר בדירה בפתח תקווה עם רימון: חבלנים וימ\"מ הוזעקו, הרחוב נסגר",
     "date": "2026-12-16T17:33:47+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הבעל שנקשר לפרשת פיצוץ הרכב באיילון נעצר: חשד שחטף אדם כדי לסחוט אותו",
     "date": "2026-12-16T14:08:48+00:00"
-   },
-   {
-    "title": "ברוסיה של פוטין, גם \"פליקס הברזל\" מעידן הטרור האדום חוזר להיות גיבור",
-    "date": "2026-12-16T13:36:57+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Wednesday: Fervo Energy, Rocket Lab, Jabil, Ciena & more",
+    "date": "2026-12-16T18:31:42+00:00"
+   },
+   {
     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
     "date": "2026-12-16T18:21:38+00:00"
    },
@@ -127,10 +131,6 @@
     "date": "2026-12-16T18:01:41+00:00"
    },
    {
-    "title": "Stocks making the biggest moves midday: Fervo Energy, Rocket Lab, Jabil, Ciena & more",
-    "date": "2026-12-16T17:59:10+00:00"
-   },
-   {
     "title": "We're buying more of this high-quality stock as its sell-off continues",
     "date": "2026-12-16T17:58:53+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "OutKick readers share their wildest mountain lion encounters after big cat videos go viral",
+    "date": "2026-12-16T18:30:33+00:00"
+   },
    {
     "title": "Buccaneers release statement amid Bucky Irving retirement speculation after running back's cryptic posts",
     "date": "2026-12-16T18:20:19+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Agriculture Secretary Brooke Rollins vows Supreme Court fight after judge blocks Christian holiday emails",
     "date": "2026-12-16T17:17:15+00:00"
-   },
-   {
-    "title": "Cowboys' Jerry Jones has glowing words for Bill Belichick as rumors run rampant about NFL legend's pro return",
-    "date": "2026-12-16T17:07:21+00:00"
    }
   ]
  }
