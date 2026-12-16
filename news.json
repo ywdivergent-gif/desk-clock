@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:52:52.513323+00:00",
+ "updated": "2026-12-16T19:57:52.818634+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,15 +104,15 @@
   "cnbc": [
    {
     "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
-    "date": "2026-12-16T19:51:20+00:00"
+    "date": "2026-12-16T19:57:02+00:00"
+   },
+   {
+    "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+    "date": "2026-12-16T19:55:39+00:00"
    },
    {
     "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
     "date": "2026-12-16T19:46:38+00:00"
-   },
-   {
-    "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-    "date": "2026-12-16T19:45:51+00:00"
    },
    {
     "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "DAVID MARCUS: These 6 factions will decide if the MAGA movement lives or dies",
+    "date": "2026-12-16T19:52:58+00:00"
+   },
+   {
+    "title": "Fans pounce on Ex-NBA player after his Victor Wembanyama take backfires spectacularly",
+    "date": "2026-12-16T19:50:16+00:00"
+   },
+   {
     "title": "Socialist councilman under fire over Pledge of Allegiance move right after taking office: 'Just the beginning'",
     "date": "2026-12-16T19:45:02+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Reporter’s Notebook: Three bills test Congress as time runs out amid Christmas crunch",
     "date": "2026-12-16T19:07:18+00:00"
-   },
-   {
-    "title": "Uber passenger said he felt 'held hostage' during unusual late-night airport ride",
-    "date": "2026-12-16T18:45:14+00:00"
-   },
-   {
-    "title": "Socialist mayor takes credit for LA homelessness overhaul as HUD chief calls her claim 'fake news'",
-    "date": "2026-12-16T18:40:07+00:00"
    }
   ]
  }
