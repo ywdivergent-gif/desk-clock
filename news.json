@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T12:27:40.824196+00:00",
+ "updated": "2026-12-16T12:32:41.313219+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בסעודיה מצננים התלהבות, ומציבים תנאים לאיזנקוט: אם יסכים - נארח אותו בריאד",
+    "date": "2026-12-16T12:21:24+00:00"
+   },
    {
     "title": "סערת \"מס BBC\" על כל משפחה בבריטניה: \"לא ניתן שיקרוס, זו תהיה דעיכה לאומית\"",
     "date": "2026-12-16T11:53:39+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אחרי שנות הנתק עם נתניהו: מפת ההזדמנויות עם מדינות ערב - והמחיר",
     "date": "2026-12-16T09:21:22+00:00"
-   },
-   {
-    "title": "חקיקות גוש השינוי: רפורמה משפטית שקטה",
-    "date": "2026-12-16T09:09:16+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Four state attorneys general sue leading AI companies over safety concerns",
+    "date": "2026-12-16T12:25:32+00:00"
+   },
+   {
     "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
     "date": "2026-12-16T12:25:01+00:00"
    },
@@ -127,10 +131,6 @@
     "date": "2026-12-16T11:49:06+00:00"
    },
    {
-    "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
-    "date": "2026-12-16T11:35:20+00:00"
-   },
-   {
     "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
     "date": "2026-12-16T11:00:02+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Bucs' Bucky Irving appears to announce retirement with shocking post amid career-best season",
+    "date": "2026-12-16T12:27:26+00:00"
+   },
+   {
+    "title": "Girls’ sports movement hits breaking point after SCOTUS setback and more top headlines",
+    "date": "2026-12-16T12:27:12+00:00"
+   },
    {
     "title": "Meloni comes face to face with Trump months after his brutal ‘restraining order’ jab",
     "date": "2026-12-16T12:09:47+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Mayor apologizes for ordering flags raised after they were lowered for slain police officer",
     "date": "2026-12-16T11:30:50+00:00"
-   },
-   {
-    "title": "Colorado school district battles ACLU over right to ban 'sexually explicit' library books",
-    "date": "2026-12-16T11:30:39+00:00"
-   },
-   {
-    "title": "Stephanie White had to go, but Caitlin Clark deserves plenty of blame for the Fever's shortcomings",
-    "date": "2026-12-16T11:26:00+00:00"
    }
   ]
  }
