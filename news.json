@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:32:41.479881+00:00",
+ "updated": "2026-12-16T13:37:40.960979+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Wednesday: Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
+    "date": "2026-12-16T13:36:54+00:00"
+   },
+   {
     "title": "S&P 500 futures bounce as benchmark clings to 2026 gain: Live updates",
-    "date": "2026-12-16T13:31:14+00:00"
+    "date": "2026-12-16T13:36:16+00:00"
    },
    {
     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
@@ -125,10 +129,6 @@
    {
     "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
     "date": "2026-12-16T12:53:55+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves premarket: Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
-    "date": "2026-12-16T12:45:51+00:00"
    },
    {
     "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
