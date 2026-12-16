@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T16:02:42.250728+00:00",
+ "updated": "2026-12-16T16:07:41.189910+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בעקבות מחדל פליי דובאי: ההחלטה שקיבלה שרת התחבורה החדשה",
+    "date": "2026-12-16T16:03:44+00:00"
+   },
    {
     "title": "סערה במל\"ג בעקבות עריכה מגמתית של פרוטוקול ישיבה: \"עלול להטעות את בג\"ץ\"",
     "date": "2026-12-16T15:15:53+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שעון החול של איזנקוט והחרדים מתהפך - והבהרת הרב הבכיר: \"אף חרדי לא יתגייס\"",
     "date": "2026-12-16T11:51:13+00:00"
-   },
-   {
-    "title": "\"קו חם\" לאלימות: צעיר הקים קו טלפוני לחסידי ברלנד לתקיפת ערבים ושוטרים",
-    "date": "2026-12-16T11:31:33+00:00"
    }
   ],
   "ynetnews": [
@@ -103,20 +103,28 @@
   ],
   "cnbc": [
    {
+    "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+    "date": "2026-12-16T16:06:36+00:00"
+   },
+   {
+    "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+    "date": "2026-12-16T16:05:33+00:00"
+   },
+   {
+    "title": "WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner",
+    "date": "2026-12-16T16:04:56+00:00"
+   },
+   {
     "title": "S&P 500 rises after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
-    "date": "2026-12-16T15:59:25+00:00"
+    "date": "2026-12-16T16:04:24+00:00"
+   },
+   {
+    "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+    "date": "2026-12-16T16:00:01+00:00"
    },
    {
     "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
     "date": "2026-12-16T15:57:09+00:00"
-   },
-   {
-    "title": "WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner",
-    "date": "2026-12-16T15:55:10+00:00"
-   },
-   {
-    "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-    "date": "2026-12-16T15:28:03+00:00"
    },
    {
     "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
@@ -131,10 +139,6 @@
     "date": "2026-12-16T15:14:09+00:00"
    },
    {
-    "title": "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
-    "date": "2026-12-16T15:09:38+00:00"
-   },
-   {
     "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
     "date": "2026-12-16T14:58:27+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "The stock market has a new biggest worry heading into 2027 that has replaced tech valuations",
     "date": "2026-12-16T14:49:21+00:00"
-   },
-   {
-    "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
-    "date": "2026-12-16T14:45:46+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Alito, Thomas rip Supreme Court over ‘refusal to protect’ girl who alleges assault by trans wrestler",
+    "date": "2026-12-16T15:55:32+00:00"
+   },
    {
     "title": "Learn to cook with Gordon Ramsay for 50% off during the MasterClass year-end sale",
     "date": "2026-12-16T15:45:50+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Historic city rakes in $18M from tourist tax as locals clash over cash grab",
     "date": "2026-12-16T14:54:53+00:00"
-   },
-   {
-    "title": "'Ill-served': Dems push $1T spending hike amid inflation, rising rates — warn against debate over how to pay",
-    "date": "2026-12-16T14:54:27+00:00"
    }
   ]
  }
