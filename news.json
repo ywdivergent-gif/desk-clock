@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:27:40.953678+00:00",
+ "updated": "2026-12-16T14:32:40.783150+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,11 @@
   "cnbc": [
    {
     "title": "Apple announces $8.5 billion deal with Micron for memory",
-    "date": "2026-12-16T14:26:33+00:00"
+    "date": "2026-12-16T14:32:28+00:00"
    },
    {
-    "title": "S&P 500 futures bounce as benchmark clings to 2026 gain: Live updates",
-    "date": "2026-12-16T14:16:43+00:00"
+    "title": "S&P 500 bounces after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
+    "date": "2026-12-16T14:31:28+00:00"
    },
    {
     "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
@@ -135,10 +135,6 @@
     "date": "2026-12-16T13:37:30+00:00"
    },
    {
-    "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-    "date": "2026-12-16T13:28:10+00:00"
-   },
-   {
     "title": "Automobile stocks are struggling. This one is a buy, HSBC says",
     "date": "2026-12-16T13:09:00+00:00"
    },
@@ -149,6 +145,10 @@
    {
     "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
     "date": "2026-12-16T12:53:55+00:00"
+   },
+   {
+    "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+    "date": "2026-12-16T12:44:33+00:00"
    }
   ],
   "fox": [
