@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:57:54.698588+00:00",
+ "updated": "2026-12-16T17:02:52.595892+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+    "date": "2026-12-16T16:59:29+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
     "date": "2026-12-16T16:52:17+00:00"
    },
    {
     "title": "S&P 500 rises after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
     "date": "2026-12-16T16:45:27+00:00"
-   },
-   {
-    "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-    "date": "2026-12-16T16:44:28+00:00"
    },
    {
     "title": "Apple announces $8.5 billion deal with Micron for memory",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "South Alabama vs Fresno State in the San Juan Bowl with the over as today's top pick",
+    "date": "2026-12-16T17:00:09+00:00"
+   },
    {
     "title": "Rogan locks horns with William Shatner, defends Elon Musk's Twitter purchase and DOGE impact",
     "date": "2026-12-16T16:55:30+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Hochul pressed in interview on law allowing judges to approve lesser sentences",
     "date": "2026-12-16T16:15:24+00:00"
-   },
-   {
-    "title": "Former 'super mayor' Tiffany Henyard accused of using taxpayer funds for 'glam squad', lavish trips: feds",
-    "date": "2026-12-16T16:15:07+00:00"
    }
   ]
  }
