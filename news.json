@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:37:53.720405+00:00",
+ "updated": "2026-12-16T20:42:52.247969+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Massive fire erupts at Texas chemical plant, prompting shelter-in-place advisory",
+    "date": "2026-12-16T20:39:26+00:00"
+   },
+   {
+    "title": "Transgender activists target HBO 'Harry Potter' series premiere over JK Rowling's views",
+    "date": "2026-12-16T20:37:50+00:00"
+   },
+   {
     "title": "Turn your ceiling into a starry night with the galaxy projector thousands are buying",
     "date": "2026-12-16T20:31:53+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Illegal immigrant Lyft driver accused of raping passenger was released into US under Biden admin, DHS says",
     "date": "2026-12-16T19:32:57+00:00"
-   },
-   {
-    "title": "Trump administration sues Houston Mayor John Whitmire over executive order limiting ICE cooperation",
-    "date": "2026-12-16T19:32:17+00:00"
-   },
-   {
-    "title": "Charles Barkley bends a knee to 'bitter women' on 'The View' after heated back-and-forth",
-    "date": "2026-12-16T19:31:01+00:00"
    }
   ]
  }
