@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-16T17:37:52.332561+00:00",
+ "updated": "2026-12-16T17:42:52.242480+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אדם מתבצר בביתו בפתח תקווה עם רימון, חבלנים הוזעקו",
+    "date": "2026-12-16T17:33:47+00:00"
+   },
    {
     "title": "ה\"דף החדש\" עם אירופה - והחיבוק מהאמירויות: איזנקוט יבקר באבו דאבי?",
     "date": "2026-12-16T17:28:43+00:00"
    },
    {
-    "title": "הכוח ירה \"להפגין נוכחות ולשבש תוכניות\", הפגז סטה מהמסלול - ו-3 נפאלים נהרגו בחרמון הסורי",
+    "title": "הפגז סטה, 4 נפאלים נהרגו בחרמון הסורי: התקרית החריגה, והחשש מלחץ אמריקני לנסיגה",
     "date": "2026-12-16T17:21:40+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "ברוסיה של פוטין, גם \"פליקס הברזל\" מעידן הטרור האדום חוזר להיות גיבור",
     "date": "2026-12-16T13:36:57+00:00"
-   },
-   {
-    "title": "איזנקוט ממשיך לאייש את הכוורת: מינה את היועץ המדיני של שרון ואולמרט",
-    "date": "2026-12-16T13:15:52+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "The AI honeymoon is over. How to invest in tech for 2027",
+    "date": "2026-12-16T17:38:07+00:00"
+   },
+   {
+    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+    "date": "2026-12-16T17:37:36+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
     "date": "2026-12-16T17:35:36+00:00"
    },
@@ -141,17 +149,13 @@
    {
     "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
     "date": "2026-12-16T16:39:42+00:00"
-   },
-   {
-    "title": "Jim Cramer's key to this oversold market and the chip stock 'you want to own'",
-    "date": "2026-12-16T16:27:45+00:00"
-   },
-   {
-    "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-    "date": "2026-12-16T16:20:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Sen Rand Paul suggests VP JD Vance believes 'the way we win is being softer on socialism'",
+    "date": "2026-12-16T17:40:38+00:00"
+   },
    {
     "title": "14 last-minute book gifts from $10, including reads from your favorite Fox hosts",
     "date": "2026-12-16T17:27:47+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "How to stream safely while traveling for the holidays",
     "date": "2026-12-16T16:38:43+00:00"
-   },
-   {
-    "title": "Model sent to prison for burglarizing the homes of 'sugar daddies' and younger women she met on dating apps",
-    "date": "2026-12-16T16:34:43+00:00"
    }
   ]
  }
