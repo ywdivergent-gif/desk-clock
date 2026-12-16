@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:17:22.732206+00:00",
+ "updated": "2026-12-16T01:22:22.797981+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Florida sheriff says no charges in death of newly elected commissioner’s son killed while camping",
+    "date": "2026-12-16T01:15:30+00:00"
+   },
+   {
     "title": "College Football Playoff odds: Title odds, first-round lines and three sleepers",
     "date": "2026-12-16T01:06:24+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "SCOTUS denies female wrestler's emergency appeal over concerns about trans athletes",
     "date": "2026-12-15T23:53:17+00:00"
-   },
-   {
-    "title": "Patriots' AJ Brown ineligible to return for regular season, ending disappointing first season in New England",
-    "date": "2026-12-15T23:43:48+00:00"
    }
   ]
  }
