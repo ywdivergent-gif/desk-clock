@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:33:00.501669+00:00",
+ "updated": "2026-12-16T23:38:00.785041+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,10 +103,6 @@
   ],
   "cnbc": [
    {
-    "title": "Stock futures rise as S&P 500 fights to maintain 2026 gains: Live updates",
-    "date": "2026-12-16T23:27:13+00:00"
-   },
-   {
     "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
     "date": "2026-12-16T23:18:14+00:00"
    },
@@ -149,9 +145,17 @@
    {
     "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
     "date": "2026-12-16T21:18:51+00:00"
+   },
+   {
+    "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
+    "date": "2026-12-16T21:15:47+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Biden-era abortion pill rules under scrutiny as study finds pregnancy-loss death rate surged nearly 50%",
+    "date": "2026-12-16T23:34:31+00:00"
+   },
    {
     "title": "Senators cross the aisle to end 'toothless discipline' for campus antisemitism",
     "date": "2026-12-16T23:30:09+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Fox News Poll: Voters feel safe, want tougher sentencing",
     "date": "2026-12-16T23:00:04+00:00"
-   },
-   {
-    "title": "Fox News Poll: Voters want leaders to compromise but expect gridlock",
-    "date": "2026-12-16T23:00:02+00:00"
    }
   ]
  }
