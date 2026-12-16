@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T16:37:41.010557+00:00",
+ "updated": "2026-12-16T16:42:41.503911+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הגשמים יתחזקו - לפני ההפוגה: התחזית המלאה, השיאנית והמכ\"ם",
+    "date": "2026-12-16T16:35:43+00:00"
+   },
    {
     "title": "בעקבות מחדל פליי דובאי: ההחלטה שקיבלה שרת התחבורה החדשה",
     "date": "2026-12-16T16:03:44+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "סערת \"מס BBC\" על כל משפחה בבריטניה: \"לא ניתן שיקרוס, זו תהיה דעיכה לאומית\"",
     "date": "2026-12-16T11:53:39+00:00"
-   },
-   {
-    "title": "שעון החול של איזנקוט והחרדים מתהפך - והבהרת הרב הבכיר: \"אף חרדי לא יתגייס\"",
-    "date": "2026-12-16T11:51:13+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
+    "date": "2026-12-16T16:39:42+00:00"
+   },
+   {
+    "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+    "date": "2026-12-16T16:39:34+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
     "date": "2026-12-16T16:36:30+00:00"
    },
@@ -127,10 +135,6 @@
     "date": "2026-12-16T16:20:01+00:00"
    },
    {
-    "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-    "date": "2026-12-16T16:06:36+00:00"
-   },
-   {
     "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
     "date": "2026-12-16T16:05:33+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Buy these underperforming dogs for a new year ‘bounce trade,’ says Wolfe Research",
     "date": "2026-12-16T16:01:57+00:00"
-   },
-   {
-    "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-    "date": "2026-12-16T16:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Model sent to prison for burglarizing the homes of 'sugar daddies' and younger women she met on dating apps",
+    "date": "2026-12-16T16:34:43+00:00"
+   },
+   {
+    "title": "Old rivals LSU and Ole Miss find themselves in full blown offseason war over assistant coaches",
+    "date": "2026-12-16T16:32:27+00:00"
+   },
    {
     "title": "DHS to end temporary protected status for Sudan after 29 years",
     "date": "2026-12-16T16:29:28+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Learn to cook with Gordon Ramsay for 50% off during the MasterClass year-end sale",
     "date": "2026-12-16T15:45:50+00:00"
-   },
-   {
-    "title": "'I'm the only outsider': Diplomat with decades-long Trump ties makes unlikely play to lead UN",
-    "date": "2026-12-16T15:44:19+00:00"
-   },
-   {
-    "title": "Taylor Sheridan's 'Dutton Ranch' and 'The Madison' get major update ahead of second seasons",
-    "date": "2026-12-16T15:37:31+00:00"
    }
   ]
  }
