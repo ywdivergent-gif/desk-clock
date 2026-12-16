@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:12:22.697347+00:00",
+ "updated": "2026-12-16T01:17:22.732206+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
+    "date": "2026-12-16T01:16:48+00:00"
+   },
+   {
     "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
     "date": "2026-12-16T01:07:06+00:00"
    },
@@ -137,10 +141,6 @@
    {
     "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
     "date": "2026-12-15T22:12:47+00:00"
-   },
-   {
-    "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-    "date": "2026-12-15T21:55:43+00:00"
    },
    {
     "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
