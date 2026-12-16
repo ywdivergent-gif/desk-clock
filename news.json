@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:12:22.547141+00:00",
+ "updated": "2026-12-16T00:17:22.606894+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Colombia expels Cuban, Nicaraguan diplomats on deadline as Trump warns of ‘failed nation’",
+    "date": "2026-12-16T00:11:30+00:00"
+   },
+   {
     "title": "Olympic boxer with male sex-determining gene pummels 44-year-old woman in controversial return to the ring",
     "date": "2026-12-16T00:02:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Leaked UK envoy memo calls Trump more ‘angry bird’ than ‘lame duck’ within hours of G20 handover",
     "date": "2026-12-15T23:06:44+00:00"
-   },
-   {
-    "title": "FDA approves first blood test to screen for dozens of cancers in older adults",
-    "date": "2026-12-15T23:02:51+00:00"
    }
   ]
  }
