@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:27:52.765577+00:00",
+ "updated": "2026-12-16T20:32:52.215427+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "AOC recounts her own subway fears after opposing National Guard solution after fatal chef beating",
+    "date": "2026-12-16T20:26:47+00:00"
+   },
+   {
     "title": "Texas teacher arrested for allegedly using police-style lights to stop 17-year-old driver",
     "date": "2026-12-16T20:22:39+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "More than 12M visas issued without interviews or fingerprints under pandemic-era policy, watchdog finds",
     "date": "2026-12-16T19:24:07+00:00"
-   },
-   {
-    "title": "Are retailers using your data to charge you more?",
-    "date": "2026-12-16T19:10:49+00:00"
    }
   ]
  }
