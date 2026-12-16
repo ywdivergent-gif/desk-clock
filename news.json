@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:17:51.243278+00:00",
+ "updated": "2026-12-16T21:22:51.288761+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
+    "date": "2026-12-16T21:18:51+00:00"
+   },
+   {
     "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
     "date": "2026-12-16T21:15:47+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
     "date": "2026-12-16T19:46:38+00:00"
-   },
-   {
-    "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
-    "date": "2026-12-16T19:40:34+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Hillary Clinton endorses court expansion, scrapping filibuster and ending Electoral College, citing 2016 loss",
+    "date": "2026-12-16T21:13:50+00:00"
+   },
+   {
+    "title": "Biden EPA weighted DEI scores over financial warnings in $20B green-grant ‘Titanic’ rush, major report finds",
+    "date": "2026-12-16T21:13:41+00:00"
+   },
    {
     "title": "Best gifts for country music fans: Vinyl, band tees, concert tickets and more, starting at $15",
     "date": "2026-12-16T21:02:36+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Texas teacher arrested for allegedly using police-style lights to stop 17-year-old driver",
     "date": "2026-12-16T20:22:39+00:00"
-   },
-   {
-    "title": "Pathetic wannabe broadcaster Mark Jones calls Caitlin Clark an 'overrated coach killer'",
-    "date": "2026-12-16T20:15:44+00:00"
-   },
-   {
-    "title": "UN chief’s farewell presser puts him on defensive over official’s antisemitism controversy",
-    "date": "2026-12-16T20:09:56+00:00"
    }
   ]
  }
