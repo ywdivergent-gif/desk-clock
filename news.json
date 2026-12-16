@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:52:52.904076+00:00",
+ "updated": "2026-12-16T20:57:52.655620+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Options Action: A massive trade just happened in Anthropic",
+    "date": "2026-12-16T20:56:25+00:00"
+   },
+   {
     "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
-    "date": "2026-12-16T20:51:04+00:00"
+    "date": "2026-12-16T20:55:35+00:00"
    },
    {
     "title": "Apple announces $8.5 billion deal with Micron for memory",
@@ -133,10 +137,6 @@
    {
     "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
     "date": "2026-12-16T20:13:36+00:00"
-   },
-   {
-    "title": "Options Action: A massive trade just happened in Anthropic",
-    "date": "2026-12-16T20:02:07+00:00"
    },
    {
     "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
