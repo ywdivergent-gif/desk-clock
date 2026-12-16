@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:37:40.707265+00:00",
+ "updated": "2026-12-16T14:42:41.102612+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Apple announces $8.5 billion deal with Micron for memory",
-    "date": "2026-12-16T14:37:13+00:00"
+    "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
+    "date": "2026-12-16T14:40:42+00:00"
    },
    {
     "title": "S&P 500 bounces after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
-    "date": "2026-12-16T14:34:36+00:00"
+    "date": "2026-12-16T14:39:29+00:00"
+   },
+   {
+    "title": "Apple announces $8.5 billion deal with Micron for memory",
+    "date": "2026-12-16T14:38:50+00:00"
    },
    {
     "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
@@ -131,10 +135,6 @@
     "date": "2026-12-16T13:45:03+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Wednesday: Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
-    "date": "2026-12-16T13:37:30+00:00"
-   },
-   {
     "title": "Automobile stocks are struggling. This one is a buy, HSBC says",
     "date": "2026-12-16T13:09:00+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "WWE star Stephanie Vaquer shares how much pressure was put on her to drop complaint against abuser",
+    "date": "2026-12-16T14:36:05+00:00"
+   },
    {
     "title": "Trump’s Iran blockade nears crucial deadline as Tehran scrambles to keep regime afloat",
     "date": "2026-12-16T14:15:48+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Chiefs' Travis Kelce says him yelling at coaches 'gets taken way out of context'",
     "date": "2026-12-16T12:59:58+00:00"
-   },
-   {
-    "title": "Nvidia CEO Jensen Huang reportedly tells Congress he had more affairs with foreign women",
-    "date": "2026-12-16T12:47:29+00:00"
    }
   ]
  }
