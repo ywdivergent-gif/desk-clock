@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:27:41.271305+00:00",
+ "updated": "2026-12-16T16:32:40.842023+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Apple announces $8.5 billion deal with Micron for memory",
+    "date": "2026-12-16T16:29:41+00:00"
+   },
+   {
     "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
-    "date": "2026-12-16T16:27:05+00:00"
+    "date": "2026-12-16T16:27:51+00:00"
+   },
+   {
+    "title": "Jim Cramer's key to this oversold market and the chip stock 'you want to own'",
+    "date": "2026-12-16T16:27:45+00:00"
    },
    {
     "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
@@ -141,17 +149,17 @@
    {
     "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
     "date": "2026-12-16T16:00:01+00:00"
-   },
-   {
-    "title": "Samsung ups Texas investment to $133 billion, will build three more chip fabs",
-    "date": "2026-12-16T15:57:09+00:00"
-   },
-   {
-    "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
-    "date": "2026-12-16T15:27:07+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "DHS to end temporary protected status for Sudan after 29 years",
+    "date": "2026-12-16T16:29:28+00:00"
+   },
+   {
+    "title": "US special forces soldier admits winning $400K on Polymarket on Maduro, says it was a 'bet on my own life'",
+    "date": "2026-12-16T16:20:52+00:00"
+   },
    {
     "title": "Cruise line imposes strict new ban on popular item across all ships in December",
     "date": "2026-12-16T16:20:14+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Taylor Sheridan's 'Dutton Ranch' and 'The Madison' get major update ahead of second seasons",
     "date": "2026-12-16T15:37:31+00:00"
-   },
-   {
-    "title": "Nazi salute, death threats and abuse fuel antisemitism concerns in UK's National Health Service",
-    "date": "2026-12-16T15:36:39+00:00"
-   },
-   {
-    "title": "Lightning pull goalie under a minute into third period, give up earliest ENG in NHL history",
-    "date": "2026-12-16T15:31:52+00:00"
    }
   ]
  }
