@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T07:12:31.026133+00:00",
+ "updated": "2026-12-16T07:17:31.353225+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מכתב ארגוני המילואים לרמטכ\"ל, והעקיצה על \"הדגלים האדומים\"",
+    "date": "2026-12-16T07:07:32+00:00"
+   },
    {
     "title": "בין התייעלות, לפגיעה בשירותים: המחלוקת על סגירת המשרד לשוויון חברתי",
     "date": "2026-12-16T06:50:42+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מחלוקת לשם שמיים",
     "date": "2026-12-15T22:11:59+00:00"
-   },
-   {
-    "title": "מכתב לשרת החינוך החדשה",
-    "date": "2026-12-15T22:10:11+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-    "date": "2026-12-16T07:10:07+00:00"
+    "title": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+    "date": "2026-12-16T07:17:11+00:00"
    },
    {
-    "title": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates",
-    "date": "2026-12-16T05:42:35+00:00"
+    "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+    "date": "2026-12-16T07:10:07+00:00"
    },
    {
     "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
