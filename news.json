@@ -1,9 +1,17 @@
 {
- "updated": "2026-12-16T17:02:52.595892+00:00",
+ "updated": "2026-12-16T17:07:53.128685+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "פצוע קשה מדריסה בצומת יצהר, הנהג הפלסטיני המשיך בנסיעה והסגיר עצמו",
+    "title": "איזנקוט \"מחזיר את הגלגל אחורה\": ההימור על היועץ המדיני החדש | פרשנות",
+    "date": "2026-12-16T17:03:24+00:00"
+   },
+   {
+    "title": "מועצת חכמי התורה של ש\"ס קבעה: לא מצטרפים לממשלת איזנקוט",
+    "date": "2026-12-16T16:54:34+00:00"
+   },
+   {
+    "title": "ישראלי נדרס ונפצע קשה בצומת יצהר, הנהג הפלסטיני הסגיר עצמו",
     "date": "2026-12-16T16:40:30+00:00"
    },
    {
@@ -41,14 +49,6 @@
    {
     "title": "35 שנות יחסים בין אוקראינה לישראל: \"אנחנו מתוכנתים להיות יותר מחברים\"",
     "date": "2026-12-16T12:50:22+00:00"
-   },
-   {
-    "title": "יאיר גולן: \"נבחן מחדש בהקדם האפשרי את המדיניות בבתי הכלא\"",
-    "date": "2026-12-16T12:46:23+00:00"
-   },
-   {
-    "title": "סעודיה מצננת התלהבות, ומציבה תנאים לאיזנקוט: \"אם יסכים - נארח אותו בריאד\"",
-    "date": "2026-12-16T12:21:24+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,28 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 rises after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
+    "date": "2026-12-16T17:07:33+00:00"
+   },
+   {
+    "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+    "date": "2026-12-16T17:04:36+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
+    "date": "2026-12-16T17:02:45+00:00"
+   },
+   {
+    "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
+    "date": "2026-12-16T17:00:01+00:00"
+   },
+   {
     "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
     "date": "2026-12-16T16:59:29+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
-    "date": "2026-12-16T16:52:17+00:00"
-   },
-   {
-    "title": "S&P 500 rises after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
-    "date": "2026-12-16T16:45:27+00:00"
+    "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+    "date": "2026-12-16T16:57:30+00:00"
    },
    {
     "title": "Apple announces $8.5 billion deal with Micron for memory",
@@ -121,14 +133,6 @@
    {
     "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
     "date": "2026-12-16T16:39:42+00:00"
-   },
-   {
-    "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-    "date": "2026-12-16T16:39:34+00:00"
-   },
-   {
-    "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
-    "date": "2026-12-16T16:27:51+00:00"
    },
    {
     "title": "Jim Cramer's key to this oversold market and the chip stock 'you want to own'",
@@ -145,10 +149,6 @@
    {
     "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
     "date": "2026-12-16T16:03:55+00:00"
-   },
-   {
-    "title": "Buy these underperforming dogs for a new year ‘bounce trade,’ says Wolfe Research",
-    "date": "2026-12-16T16:01:57+00:00"
    }
   ],
   "fox": [
