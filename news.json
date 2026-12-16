@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:07:53.128685+00:00",
+ "updated": "2026-12-16T17:12:52.450333+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Buy these underperforming dogs for a new year ‘bounce trade,’ says Wolfe Research",
+    "date": "2026-12-16T17:11:48+00:00"
+   },
+   {
     "title": "S&P 500 rises after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
-    "date": "2026-12-16T17:07:33+00:00"
+    "date": "2026-12-16T17:09:44+00:00"
    },
    {
     "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
@@ -145,13 +149,17 @@
    {
     "title": "WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner",
     "date": "2026-12-16T16:04:56+00:00"
-   },
-   {
-    "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
-    "date": "2026-12-16T16:03:55+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Cowboys' Jerry Jones has glowing words for Bill Belichick as rumors run rampant about NFL legend's pro return",
+    "date": "2026-12-16T17:07:21+00:00"
+   },
+   {
+    "title": "Licensed gun owner turns tables on armed robbery crew in deadly shooting: report",
+    "date": "2026-12-16T17:07:01+00:00"
+   },
    {
     "title": "South Alabama vs Fresno State in the San Juan Bowl with the over as today's top pick",
     "date": "2026-12-16T17:00:09+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Nearly 7 years after COVID hit, California stands alone with a $20B debt — and businesses are paying the price",
     "date": "2026-12-16T16:19:09+00:00"
-   },
-   {
-    "title": "The United Nations has one last chance to finally earn back America's trust",
-    "date": "2026-12-16T16:18:58+00:00"
-   },
-   {
-    "title": "Hochul pressed in interview on law allowing judges to approve lesser sentences",
-    "date": "2026-12-16T16:15:24+00:00"
    }
   ]
  }
