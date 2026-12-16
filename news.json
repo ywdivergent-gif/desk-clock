@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:57:22.980119+00:00",
+ "updated": "2026-12-16T02:02:22.549858+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+    "date": "2026-12-16T01:58:30+00:00"
+   },
+   {
     "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
     "date": "2026-12-16T01:30:39+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
     "date": "2026-12-16T01:14:13+00:00"
-   },
-   {
-    "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
-    "date": "2026-12-16T01:07:06+00:00"
    },
    {
     "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Arch Manning addresses viral photo of him in a sling that sent Texas fans into a panic",
+    "date": "2026-12-16T01:56:34+00:00"
+   },
+   {
+    "title": "Hungary and Slovakia block Ukraine, Moldova EU membership bids in last-minute standoff",
+    "date": "2026-12-16T01:53:29+00:00"
+   },
+   {
+    "title": "North Carolina high school teacher smiles in mugshot after arrest over alleged student sex act",
+    "date": "2026-12-16T01:48:19+00:00"
+   },
+   {
     "title": "Democratic Gov JB Pritzker signs bills that could revive Bears stadium plans in Illinois",
     "date": "2026-12-16T01:40:58+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Salute to Veterans bowl honors America's heroes, kicks off college football FBS bowl season",
     "date": "2026-12-16T00:50:53+00:00"
-   },
-   {
-    "title": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
-    "date": "2026-12-16T00:35:55+00:00"
-   },
-   {
-    "title": "Josh Shapiro breaks from Democratic Party, joins Trump's education tax credit program",
-    "date": "2026-12-16T00:21:52+00:00"
-   },
-   {
-    "title": "House panel examines Project MKUltra links, second-gun claims in RFK assassination",
-    "date": "2026-12-16T00:18:21+00:00"
    }
   ]
  }
