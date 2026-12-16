@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:02:54.227441+00:00",
+ "updated": "2026-12-16T22:07:51.114512+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Justice Department breached as part of AI-powered hacking wave",
+    "date": "2026-12-16T22:01:35+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: Fervo Energy, Rocket Lab, Jabil, Ciena & more",
     "date": "2026-12-16T21:49:36+00:00"
+   },
+   {
+    "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
+    "date": "2026-12-16T21:37:47+00:00"
    },
    {
     "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
@@ -141,14 +149,6 @@
    {
     "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
     "date": "2026-12-16T20:33:01+00:00"
-   },
-   {
-    "title": "Why we don't agree with a Salesforce sell call — plus, can the market hang on here",
-    "date": "2026-12-16T20:23:36+00:00"
-   },
-   {
-    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-    "date": "2026-12-16T20:13:36+00:00"
    }
   ],
   "fox": [
