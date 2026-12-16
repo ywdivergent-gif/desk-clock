@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:47:40.874460+00:00",
+ "updated": "2026-12-16T11:52:41.111187+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Procter & Gamble is a buy into 2027 as it embraces AI, Piper Sandler says",
+    "date": "2026-12-16T11:49:06+00:00"
+   },
+   {
     "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
     "date": "2026-12-16T11:35:20+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
     "date": "2026-12-16T01:30:39+00:00"
-   },
-   {
-    "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
-    "date": "2026-12-16T01:16:48+00:00"
    }
   ],
   "fox": [
