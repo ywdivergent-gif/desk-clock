@@ -1,13 +1,21 @@
 {
- "updated": "2026-12-16T10:12:31.357917+00:00",
+ "updated": "2026-12-16T10:17:30.924879+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ועדת חקירה ממלכתית: האמון מתחיל מההרכב",
+    "date": "2026-12-16T10:11:35+00:00"
+   },
+   {
+    "title": "הזנחה מזעזעת בפלורידה: דביבון מחמד הרג תינוקת שהושארה לבד בפעוטון",
+    "date": "2026-12-16T10:10:52+00:00"
+   },
    {
     "title": "משבר אמון",
     "date": "2026-12-16T10:00:08+00:00"
    },
    {
-    "title": "נשיא העליון עמית נפגש עם חיות ופוגלמן: \"מועמדים לראשות ועדת החקירה הממלכתית\"",
+    "title": "נשיא העליון עמית נפגש עם חיות ופוגלמן: \"המועמדים לראשות ועדת החקירה הממלכתית\"",
     "date": "2026-12-16T09:51:48+00:00"
    },
    {
@@ -41,14 +49,6 @@
    {
     "title": "29 שנות מאסר לגבר שרצח את אשתו, אחרי שנים של התעללות: \"הילדים מצאו אותה מדממת\"",
     "date": "2026-12-16T08:12:57+00:00"
-   },
-   {
-    "title": "טראמפ: בלי שער הניצחון שלי - וושינגטון חשופה למתקפה קטלנית, זה מצב חירום צבאי",
-    "date": "2026-12-16T08:02:24+00:00"
-   },
-   {
-    "title": "השגרירה היא רק ההתחלה: \"ירח הדבש\" של ישראל ומרוקו - והאינטרסים שמאחוריו",
-    "date": "2026-12-16T07:50:41+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
+    "date": "2026-12-16T10:12:03+00:00"
+   },
+   {
     "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
     "date": "2026-12-16T10:08:15+00:00"
    },
    {
-    "title": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates",
-    "date": "2026-12-16T09:39:18+00:00"
-   },
-   {
-    "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
-    "date": "2026-12-16T07:34:44+00:00"
+    "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+    "date": "2026-12-16T07:58:06+00:00"
    },
    {
     "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
@@ -125,6 +125,10 @@
    {
     "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
     "date": "2026-12-16T03:40:23+00:00"
+   },
+   {
+    "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+    "date": "2026-12-16T02:54:29+00:00"
    },
    {
     "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
@@ -145,10 +149,6 @@
    {
     "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
     "date": "2026-12-15T23:05:19+00:00"
-   },
-   {
-    "title": "New York becomes second U.S. city to ban personalized pricing",
-    "date": "2026-12-15T22:58:33+00:00"
    }
   ],
   "fox": [
