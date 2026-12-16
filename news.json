@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:42:40.638270+00:00",
+ "updated": "2026-12-16T15:47:41.999176+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "S&P 500 bounces after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
-    "date": "2026-12-16T15:30:03+00:00"
+    "date": "2026-12-16T15:46:06+00:00"
    },
    {
     "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
@@ -131,6 +131,10 @@
     "date": "2026-12-16T15:14:09+00:00"
    },
    {
+    "title": "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
+    "date": "2026-12-16T15:09:38+00:00"
+   },
+   {
     "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
     "date": "2026-12-16T14:58:27+00:00"
    },
@@ -145,13 +149,21 @@
    {
     "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
     "date": "2026-12-16T14:45:46+00:00"
-   },
-   {
-    "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
-    "date": "2026-12-16T14:06:20+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "'I'm the only outsider': Diplomat with decades-long Trump ties makes unlikely play to lead UN",
+    "date": "2026-12-16T15:44:19+00:00"
+   },
+   {
+    "title": "Taylor Sheridan's 'Dutton Ranch' and 'The Madison' get major update ahead of second seasons",
+    "date": "2026-12-16T15:37:31+00:00"
+   },
+   {
+    "title": "Nazi salute, death threats and abuse fuel antisemitism concerns in UK's National Health Service",
+    "date": "2026-12-16T15:36:39+00:00"
+   },
    {
     "title": "Lightning pull goalie under a minute into third period, give up earliest ENG in NHL history",
     "date": "2026-12-16T15:31:52+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Germany's AfD targets illegal migration as Austrian politician tells asylum seekers 'Our country, our rules'",
     "date": "2026-12-16T14:49:20+00:00"
-   },
-   {
-    "title": "WWE star Stephanie Vaquer shares how much pressure was put on her to drop complaint against abuser",
-    "date": "2026-12-16T14:36:05+00:00"
-   },
-   {
-    "title": "Trump’s Iran blockade nears crucial deadline as Tehran scrambles to keep regime afloat",
-    "date": "2026-12-16T14:15:48+00:00"
-   },
-   {
-    "title": "Olivia Dunne brings holiday cheer for Miller Lite as Bud Light bets on Peyton Manning and George Kittle",
-    "date": "2026-12-16T14:11:33+00:00"
    }
   ]
  }
