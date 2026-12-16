@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:22:52.760705+00:00",
+ "updated": "2026-12-16T19:27:52.139763+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "A massive trade just happened in Anthropic. Watch Options Action live",
+    "date": "2026-12-16T19:27:28+00:00"
+   },
+   {
     "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-    "date": "2026-12-16T19:18:37+00:00"
+    "date": "2026-12-16T19:26:11+00:00"
    },
    {
     "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
@@ -145,13 +149,13 @@
    {
     "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
     "date": "2026-12-16T18:09:56+00:00"
-   },
-   {
-    "title": "Google to pay $1 billion, let schools opt out of AI mode in FTC settlement",
-    "date": "2026-12-16T18:06:55+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "More than 12M visas issued without interviews or fingerprints under pandemic-era policy, watchdog finds",
+    "date": "2026-12-16T19:24:07+00:00"
+   },
    {
     "title": "Are retailers using your data to charge you more?",
     "date": "2026-12-16T19:10:49+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "7 SCOTUS justices give no explanation for denying emergency relief to female wrestler alleged assault victim",
     "date": "2026-12-16T18:12:15+00:00"
-   },
-   {
-    "title": "NYPD detectives' union backs proposal to add 580 officers to ranks after Jacky Liang killing",
-    "date": "2026-12-16T18:08:33+00:00"
    }
   ]
  }
