@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T14:47:40.680698+00:00",
+ "updated": "2026-12-16T14:52:41.140355+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "דיווח ראשוני: הרוגים ופצועים מכוח האו\"ם בסוריה מירי שוגג של צה\"ל",
+    "title": "פגז ארטילרי של צה\"ל פגע במתקן או\"ם בסוריה: 2 הרוגים ופצועים מהכוח הבינלאומי",
     "date": "2026-12-16T14:37:56+00:00"
    },
    {
@@ -103,24 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Apple announces $8.5 billion deal with Micron for memory",
+    "date": "2026-12-16T14:51:32+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
+    "date": "2026-12-16T14:51:22+00:00"
+   },
+   {
+    "title": "Supreme Court to hear Trump appeal in $83M E. Jean Carroll case",
+    "date": "2026-12-16T14:49:47+00:00"
+   },
+   {
     "title": "S&P 500 bounces after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
     "date": "2026-12-16T14:46:27+00:00"
    },
    {
     "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
     "date": "2026-12-16T14:45:46+00:00"
-   },
-   {
-    "title": "Supreme Court to hear Trump appeal in $83M E. Jean Carroll case",
-    "date": "2026-12-16T14:45:24+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
-    "date": "2026-12-16T14:40:42+00:00"
-   },
-   {
-    "title": "Apple announces $8.5 billion deal with Micron for memory",
-    "date": "2026-12-16T14:38:50+00:00"
    },
    {
     "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Germany's AfD targets illegal migration as Austrian politician tells asylum seekers 'Our country, our rules'",
+    "date": "2026-12-16T14:49:20+00:00"
+   },
    {
     "title": "WWE star Stephanie Vaquer shares how much pressure was put on her to drop complaint against abuser",
     "date": "2026-12-16T14:36:05+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Wisconsin diver searching for trash discovers 1,000-year-old dugout canoe on lake bottom",
     "date": "2026-12-16T13:00:40+00:00"
-   },
-   {
-    "title": "Chiefs' Travis Kelce says him yelling at coaches 'gets taken way out of context'",
-    "date": "2026-12-16T12:59:58+00:00"
    }
   ]
  }
