@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T11:57:40.618423+00:00",
+ "updated": "2026-12-16T12:02:41.100537+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "סערת \"מס BBC\" על כל משפחה בבריטניה: \"לא ניתן שיקרוס, זו תהיה דעיכה לאומית\"",
+    "date": "2026-12-16T11:53:39+00:00"
+   },
    {
     "title": "שעון החול של איזנקוט והחרדים מתהפך: 5 חודשים, שני חוקי גיוס ומוקש תקציבי אחד",
     "date": "2026-12-16T11:51:13+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "חקיקות גוש השינוי: רפורמה משפטית שקטה",
     "date": "2026-12-16T09:09:16+00:00"
-   },
-   {
-    "title": "מסירים איומים והמניה של ישראל עולה שוב",
-    "date": "2026-12-16T09:03:50+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+    "date": "2026-12-16T12:00:01+00:00"
+   },
+   {
+    "title": "The mortgage market is 'frozen,' says MBA economist",
+    "date": "2026-12-16T12:00:01+00:00"
+   },
+   {
+    "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
+    "date": "2026-12-16T12:00:01+00:00"
+   },
+   {
     "title": "Procter & Gamble is a buy into 2027 as it embraces AI, Piper Sandler says",
     "date": "2026-12-16T11:49:06+00:00"
    },
@@ -115,16 +127,16 @@
     "date": "2026-12-16T11:00:02+00:00"
    },
    {
+    "title": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+    "date": "2026-12-16T10:55:40+00:00"
+   },
+   {
     "title": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
     "date": "2026-12-16T10:30:01+00:00"
    },
    {
     "title": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
     "date": "2026-12-16T10:21:11+00:00"
-   },
-   {
-    "title": "The Dow and Nasdaq have erased their 2026 gains. These markets are still ahead",
-    "date": "2026-12-16T10:12:03+00:00"
    },
    {
     "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
@@ -137,21 +149,13 @@
    {
     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
     "date": "2026-12-16T07:25:17+00:00"
-   },
-   {
-    "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
-    "date": "2026-12-16T03:40:23+00:00"
-   },
-   {
-    "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-    "date": "2026-12-16T02:54:29+00:00"
-   },
-   {
-    "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-    "date": "2026-12-16T01:30:39+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Curt Cignetti blasts CFP selection committee, SEC: 'USC would be the second best team in the SEC'",
+    "date": "2026-12-16T11:55:55+00:00"
+   },
    {
     "title": "Troy Aikman to still work with ESPN following Super Bowl, producing Cowboys doc",
     "date": "2026-12-16T11:31:56+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Warren Buffett’s death may have just handed the left a massive secret weapon ahead of election season",
     "date": "2026-12-16T10:00:44+00:00"
-   },
-   {
-    "title": "The higher AOC climbs, the greater the threat to the Founders' vision",
-    "date": "2026-12-16T09:50:29+00:00"
    }
   ]
  }
