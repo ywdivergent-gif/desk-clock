@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:42:22.898435+00:00",
+ "updated": "2026-12-16T01:47:23.612844+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Democratic Gov JB Pritzker signs bills that could revive Bears stadium plans in Illinois",
+    "date": "2026-12-16T01:40:58+00:00"
+   },
+   {
     "title": "College football analyst Joey Galloway goes duck hunting, instantly regrets his choices",
     "date": "2026-12-16T01:36:35+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "House panel examines Project MKUltra links, second-gun claims in RFK assassination",
     "date": "2026-12-16T00:18:21+00:00"
-   },
-   {
-    "title": "'West Wing' actor Timothy Busfield's lawyer vows 'full exoneration' after New Mexico refiles charges",
-    "date": "2026-12-16T00:14:21+00:00"
    }
   ]
  }
