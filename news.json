@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:07:40.945591+00:00",
+ "updated": "2026-12-16T15:12:40.846710+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+    "date": "2026-12-16T15:12:10+00:00"
+   },
+   {
+    "title": "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
+    "date": "2026-12-16T15:09:38+00:00"
+   },
+   {
     "title": "Dow falls for sixth day, S&P 500 clings to slim 2026 gain: Live updates",
     "date": "2026-12-16T15:06:34+00:00"
    },
    {
-    "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-    "date": "2026-12-16T15:04:36+00:00"
+    "title": "Property Play: Major technology partnership announced to make buildings healthier",
+    "date": "2026-12-16T15:03:50+00:00"
    },
    {
     "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
@@ -141,17 +149,13 @@
    {
     "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
     "date": "2026-12-16T13:52:39+00:00"
-   },
-   {
-    "title": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more",
-    "date": "2026-12-16T13:45:03+00:00"
-   },
-   {
-    "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-    "date": "2026-12-16T12:55:28+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Campbell's confirms beloved soup is gone for good while fans race to find remaining cans",
+    "date": "2026-12-16T15:08:36+00:00"
+   },
    {
     "title": "Historic city rakes in $18M from tourist tax as locals clash over cash grab",
     "date": "2026-12-16T14:54:53+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Think tank's drug smuggling report derailed by critics over what its own chart proves on illegal immigration",
     "date": "2026-12-16T13:41:18+00:00"
-   },
-   {
-    "title": "LIVE CHAT: SCOTUS rejects female wrestler’s relief over competing against trans athletes, Alito dissents",
-    "date": "2026-12-16T13:29:05+00:00"
    }
   ]
  }
