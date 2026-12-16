@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:32:52.530846+00:00",
+ "updated": "2026-12-16T18:37:52.883652+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+    "date": "2026-12-16T18:35:10+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: Fervo Energy, Rocket Lab, Jabil, Ciena & more",
     "date": "2026-12-16T18:31:42+00:00"
+   },
+   {
+    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+    "date": "2026-12-16T18:28:36+00:00"
    },
    {
     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
@@ -117,6 +125,10 @@
    {
     "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
     "date": "2026-12-16T18:15:10+00:00"
+   },
+   {
+    "title": "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist",
+    "date": "2026-12-16T18:15:01+00:00"
    },
    {
     "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
@@ -135,20 +147,8 @@
     "date": "2026-12-16T17:58:53+00:00"
    },
    {
-    "title": "Why U.S. home sales could stay weak even if mortgage rates fall",
-    "date": "2026-12-16T17:58:22+00:00"
-   },
-   {
     "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
     "date": "2026-12-16T17:57:28+00:00"
-   },
-   {
-    "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-    "date": "2026-12-16T17:52:01+00:00"
-   },
-   {
-    "title": "The AI honeymoon is over. How to invest in tech for 2027",
-    "date": "2026-12-16T17:38:07+00:00"
    }
   ],
   "fox": [
