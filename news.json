@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T03:02:22.802106+00:00",
+ "updated": "2026-12-16T03:07:22.657367+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נעלמות מהמרחב הציבורי: החיים של נשים תחת שלטון הטליבאן",
+    "date": "2026-12-16T03:00:00+00:00"
+   },
    {
     "title": "יממה אחרי האש במגדל בי-ם: 9 נפגעים בשריפה בקריית מוצקין, בהם אישה במצב קשה",
     "date": "2026-12-16T02:52:40+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"איש המפתח\" של האמריקנים בישראל - ובליץ הפגישות עם בכירים במועצת טראמפ",
     "date": "2026-12-15T21:45:09+00:00"
-   },
-   {
-    "title": "איזנקוט בוחן את אבטחת משפחת נתניהו, רה\"מ לשעבר: \"יישא באחריות למותנו\"",
-    "date": "2026-12-15T20:52:20+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Conservative group urges House leaders to reauthorize select committee on China in wake of Nvidia scandal",
+    "date": "2026-12-16T02:58:42+00:00"
+   },
+   {
     "title": "Colombia eyes extraditing four suspects to US over alleged plot to assassinate president",
     "date": "2026-12-16T02:47:42+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fox News set to finish 30th anniversary year with dominant performance across platforms throughout 2026",
     "date": "2026-12-16T01:21:09+00:00"
-   },
-   {
-    "title": "Florida sheriff says no charges in death of newly elected commissioner’s son killed while camping",
-    "date": "2026-12-16T01:15:30+00:00"
    }
   ]
  }
