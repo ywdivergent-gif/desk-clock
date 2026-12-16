@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T17:57:52.417586+00:00",
+ "updated": "2026-12-16T18:02:52.444934+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "אדם מתבצר בדירה בפתח תקווה עם רימון, חבלנים הוזעקו",
+    "title": "אדם מתבצר בדירה בפתח תקווה עם רימון: חבלנים וימ\"מ הוזעקו, הרחוב נסגר",
     "date": "2026-12-16T17:33:47+00:00"
    },
    {
@@ -103,6 +103,26 @@
   ],
   "cnbc": [
    {
+    "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+    "date": "2026-12-16T18:01:41+00:00"
+   },
+   {
+    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+    "date": "2026-12-16T18:01:01+00:00"
+   },
+   {
+    "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
+    "date": "2026-12-16T18:00:16+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves midday: Fervo Energy, Rocket Lab, Jabil, Ciena & more",
+    "date": "2026-12-16T17:59:10+00:00"
+   },
+   {
+    "title": "We're buying more of this high-quality stock as its sell-off continues",
+    "date": "2026-12-16T17:58:53+00:00"
+   },
+   {
     "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
     "date": "2026-12-16T17:57:28+00:00"
    },
@@ -111,20 +131,8 @@
     "date": "2026-12-16T17:52:01+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
-    "date": "2026-12-16T17:50:10+00:00"
-   },
-   {
-    "title": "We're buying more of this high-quality stock as its sell-off continues",
-    "date": "2026-12-16T17:42:22+00:00"
-   },
-   {
     "title": "The AI honeymoon is over. How to invest in tech for 2027",
     "date": "2026-12-16T17:38:07+00:00"
-   },
-   {
-    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-    "date": "2026-12-16T17:37:36+00:00"
    },
    {
     "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
@@ -139,16 +147,8 @@
     "date": "2026-12-16T17:11:48+00:00"
    },
    {
-    "title": "S&P 500 rises after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
-    "date": "2026-12-16T17:09:44+00:00"
-   },
-   {
     "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
     "date": "2026-12-16T16:59:29+00:00"
-   },
-   {
-    "title": "Apple announces $8.5 billion deal with Micron for memory",
-    "date": "2026-12-16T16:42:26+00:00"
    }
   ],
   "fox": [
