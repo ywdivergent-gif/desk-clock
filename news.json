@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:17:40.927829+00:00",
+ "updated": "2026-12-16T11:22:40.979120+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trans athlete empowerment resurgence brews as SCOTUS denies alleged wrestling assault victim emergency relief",
+    "date": "2026-12-16T11:17:42+00:00"
+   },
+   {
     "title": "Florida HOA battle leaves man, 78, behind bars after standing up for homeowners alleging corruption",
     "date": "2026-12-16T11:00:48+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Conservative group urges House leaders to reauthorize select committee on China in wake of Nvidia scandal",
     "date": "2026-12-16T02:58:42+00:00"
-   },
-   {
-    "title": "Colombia eyes extraditing four suspects to US over alleged plot to assassinate president",
-    "date": "2026-12-16T02:47:42+00:00"
    }
   ]
  }
