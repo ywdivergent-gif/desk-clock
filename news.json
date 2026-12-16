@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:18:00.469506+00:00",
+ "updated": "2026-12-16T23:23:00.412189+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures rise as S&P 500 fights to maintain 2026 gains: Live updates",
+    "date": "2026-12-16T23:21:55+00:00"
+   },
+   {
+    "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+    "date": "2026-12-16T23:18:14+00:00"
+   },
+   {
     "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
     "date": "2026-12-16T23:14:02+00:00"
    },
@@ -111,20 +119,12 @@
     "date": "2026-12-16T23:12:09+00:00"
    },
    {
-    "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-    "date": "2026-12-16T23:11:51+00:00"
-   },
-   {
     "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
     "date": "2026-12-16T23:11:24+00:00"
    },
    {
     "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
     "date": "2026-12-16T23:10:02+00:00"
-   },
-   {
-    "title": "Stock futures tick higher as S&P 500 fights to maintain 2026 gains: Live updates",
-    "date": "2026-12-16T23:05:40+00:00"
    },
    {
     "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Betr Promo Code FOXNEWS: Claim $200 and 4x Free Picks for Tonight's NBA Slate, Starting With Celtics-Wizards",
+    "date": "2026-12-16T23:20:49+00:00"
+   },
    {
     "title": "Huckabee meets new Israeli PM Eisenkot ahead of high-stakes Mar-a-Lago talks with Trump",
     "date": "2026-12-16T23:14:34+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers",
     "date": "2026-12-16T22:36:49+00:00"
-   },
-   {
-    "title": "'Possible vampire': Frosty bitten on video as barefoot man leaves inflatable Christmas snowman deflated",
-    "date": "2026-12-16T22:27:35+00:00"
    }
   ]
  }
