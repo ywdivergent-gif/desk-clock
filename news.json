@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:17:53.455511+00:00",
+ "updated": "2026-12-16T17:22:52.249559+00:00",
  "feeds": {
   "ynet": [
    {
@@ -11,7 +11,7 @@
     "date": "2026-12-16T16:54:34+00:00"
    },
    {
-    "title": "ישראלי נדרס ונפצע קשה בצומת יצהר, הנהג הפלסטיני הסגיר עצמו",
+    "title": "ישראלי נדרס ונפצע קשה בצומת יצהר, נהג המשאית הפלסטיני הסגיר עצמו",
     "date": "2026-12-16T16:40:30+00:00"
    },
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+    "date": "2026-12-16T17:18:16+00:00"
+   },
+   {
     "title": "Buy these underperforming dogs for a new year ‘bounce trade,’ says Wolfe Research",
     "date": "2026-12-16T17:11:48+00:00"
    },
    {
     "title": "S&P 500 rises after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
     "date": "2026-12-16T17:09:44+00:00"
-   },
-   {
-    "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-    "date": "2026-12-16T17:04:36+00:00"
    },
    {
     "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Agriculture Secretary Brooke Rollins vows Supreme Court fight after judge blocks Christian holiday emails",
+    "date": "2026-12-16T17:17:15+00:00"
+   },
    {
     "title": "Cowboys' Jerry Jones has glowing words for Bill Belichick as rumors run rampant about NFL legend's pro return",
     "date": "2026-12-16T17:07:21+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Cruise line imposes strict new ban on popular item across all ships in December",
     "date": "2026-12-16T16:20:14+00:00"
-   },
-   {
-    "title": "Nearly 7 years after COVID hit, California stands alone with a $20B debt — and businesses are paying the price",
-    "date": "2026-12-16T16:19:09+00:00"
    }
   ]
  }
