@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:02:22.785168+00:00",
+ "updated": "2026-12-16T04:07:22.939874+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "NBA panel reviews Damian Lillard's status as possible new blood clots raise concerns: report",
+    "date": "2026-12-16T03:59:17+00:00"
+   },
+   {
     "title": "Conservative group urges House leaders to reauthorize select committee on China in wake of Nvidia scandal",
     "date": "2026-12-16T02:58:42+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Longtime Kansas City, Oakland Athletics Hall of Fame broadcaster Monte Moore passes away, team announces",
     "date": "2026-12-16T01:28:14+00:00"
-   },
-   {
-    "title": "Fox News set to finish 30th anniversary year with dominant performance across platforms throughout 2026",
-    "date": "2026-12-16T01:21:09+00:00"
    }
   ]
  }
