@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T02:57:23.129295+00:00",
+ "updated": "2026-12-16T03:02:22.802106+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "יממה אחרי האש במגדל בי-ם: 9 נפגעים בשריפה בקריית מוצקין, בהם אישה במצב קשה",
+    "date": "2026-12-16T02:52:40+00:00"
+   },
    {
     "title": "סוכן הגירה מואשם ברצח מפגין, כשנה אחרי הירי שהסעיר את אמריקה: \"טראמפ אשם\"",
     "date": "2026-12-16T02:11:03+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט בוחן את אבטחת משפחת נתניהו, רה\"מ לשעבר: \"יישא באחריות למותנו\"",
     "date": "2026-12-15T20:52:20+00:00"
-   },
-   {
-    "title": "נאשם באיומים על ח\"כים ואשת תקשורת: \"פתחתי ארגון של ציידי ביביסטים\"",
-    "date": "2026-12-15T20:26:50+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Colombia eyes extraditing four suspects to US over alleged plot to assassinate president",
+    "date": "2026-12-16T02:47:42+00:00"
+   },
+   {
     "title": "Left for dead, Protect College Sports Act passes house vote and sets up Senate showdown as the clock ticks",
     "date": "2026-12-16T02:35:29+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Florida sheriff says no charges in death of newly elected commissioner’s son killed while camping",
     "date": "2026-12-16T01:15:30+00:00"
-   },
-   {
-    "title": "College Football Playoff odds: Title odds, first-round lines and three sleepers",
-    "date": "2026-12-16T01:06:24+00:00"
    }
   ]
  }
