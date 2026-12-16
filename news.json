@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T09:02:31.422111+00:00",
+ "updated": "2026-12-16T09:07:31.262540+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מסירים איומים והמניה של ישראל עולה שוב",
+    "date": "2026-12-16T09:03:50+00:00"
+   },
    {
     "title": "המשטרה מתגאה ב\"סיכול\" הברחה: חבילת סמים קשורה לבלונים אותרה בשכונה באילת | תיעוד",
     "date": "2026-12-16T08:50:06+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "השר לשעבר המקורב ללפיד מסמן את היעד הבא: \"אשמח מאוד להיות שגריר במרוקו\"",
     "date": "2026-12-16T05:15:59+00:00"
-   },
-   {
-    "title": "הגשם יתחזק בלילה, חשש להצפות ושיטפונות - ומתי ההפוגה? | התחזית",
-    "date": "2026-12-16T04:16:32+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates",
-    "date": "2026-12-16T08:42:04+00:00"
+    "date": "2026-12-16T09:03:14+00:00"
    },
    {
     "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump’s G20 victory lap mixes ambitious promises with blunt warnings for allies and adversaries",
+    "date": "2026-12-16T09:00:23+00:00"
+   },
+   {
     "title": "NBA panel reviews Damian Lillard's status as possible new blood clots raise concerns: report",
     "date": "2026-12-16T03:59:17+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "College football analyst Joey Galloway goes duck hunting, instantly regrets his choices",
     "date": "2026-12-16T01:36:35+00:00"
-   },
-   {
-    "title": "Longtime Kansas City, Oakland Athletics Hall of Fame broadcaster Monte Moore passes away, team announces",
-    "date": "2026-12-16T01:28:14+00:00"
    }
   ]
  }
