@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:07:22.737072+00:00",
+ "updated": "2026-12-16T02:12:28.404956+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
+    "date": "2026-12-16T01:58:26+00:00"
+   },
+   {
     "title": "Arch Manning addresses viral photo of him in a sling that sent Texas fans into a panic",
     "date": "2026-12-16T01:56:34+00:00"
    },
@@ -165,7 +169,7 @@
     "date": "2026-12-16T01:48:19+00:00"
    },
    {
-    "title": "Democratic Gov JB Pritzker signs bills that could revive Bears stadium plans in Illinois",
+    "title": "Democratic Gov JB Pritzker signs bill that could revive Bears stadium plans in Illinois",
     "date": "2026-12-16T01:40:58+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Christian Pulisic has moved up to hold hands in public status with Megan Moroney as singer embraces WAG life",
     "date": "2026-12-16T00:52:21+00:00"
-   },
-   {
-    "title": "Salute to Veterans bowl honors America's heroes, kicks off college football FBS bowl season",
-    "date": "2026-12-16T00:50:53+00:00"
    }
   ]
  }
