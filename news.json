@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:17:22.606894+00:00",
+ "updated": "2026-12-16T00:22:22.430923+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "'West Wing' actor Timothy Busfield's lawyer vows 'full exoneration' after New Mexico refiles charges",
+    "date": "2026-12-16T00:14:21+00:00"
+   },
+   {
     "title": "Colombia expels Cuban, Nicaraguan diplomats on deadline as Trump warns of ‘failed nation’",
     "date": "2026-12-16T00:11:30+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Major League Baseball, MLB Players Association have reportedly agreed on a major postseason change",
     "date": "2026-12-15T23:18:08+00:00"
-   },
-   {
-    "title": "Leaked UK envoy memo calls Trump more ‘angry bird’ than ‘lame duck’ within hours of G20 handover",
-    "date": "2026-12-15T23:06:44+00:00"
    }
   ]
  }
