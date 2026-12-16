@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:37:33.027335+00:00",
+ "updated": "2026-12-16T07:42:30.958405+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
+    "date": "2026-12-16T07:34:44+00:00"
+   },
+   {
     "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
     "date": "2026-12-16T07:26:47+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "New York becomes second U.S. city to ban personalized pricing",
     "date": "2026-12-15T22:58:33+00:00"
-   },
-   {
-    "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
-    "date": "2026-12-15T22:25:03+00:00"
    }
   ],
   "fox": [
