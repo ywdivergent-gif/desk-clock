@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:57:31.329004+00:00",
+ "updated": "2026-12-16T08:02:31.090785+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
+    "date": "2026-12-16T07:58:06+00:00"
+   },
+   {
     "title": "Treasury yields steady ahead of retail sales data as stock sell-off drives bond demand",
     "date": "2026-12-16T07:34:44+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates",
     "date": "2026-12-16T07:17:11+00:00"
-   },
-   {
-    "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
-    "date": "2026-12-16T07:10:07+00:00"
    },
    {
     "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
