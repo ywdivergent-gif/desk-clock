@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T12:47:40.821431+00:00",
+ "updated": "2026-12-16T12:52:40.885110+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "יאיר גולן: \"נבחן מחדש בהקדם האפשרי את המדיניות בבתי הכלא\"",
+    "date": "2026-12-16T12:46:23+00:00"
+   },
    {
     "title": "סעודיה מצננת התלהבות, ומציבה תנאים לאיזנקוט: \"אם יסכים - נארח אותו בריאד\"",
     "date": "2026-12-16T12:21:24+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ההימור של דרעי: למה ש\"ס בחרה בנתניהו על פני השררה אצל איזנקוט",
     "date": "2026-12-16T09:34:21+00:00"
-   },
-   {
-    "title": "אחרי שנות הנתק עם נתניהו: מפת ההזדמנויות עם מדינות ערב - והמחיר",
-    "date": "2026-12-16T09:21:22+00:00"
    }
   ],
   "ynetnews": [
@@ -104,15 +104,19 @@
   "cnbc": [
    {
     "title": "Stock futures bounce as S&P 500 tries to cling to 2026 gain: Live updates",
-    "date": "2026-12-16T12:46:08+00:00"
+    "date": "2026-12-16T12:52:32+00:00"
+   },
+   {
+    "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+    "date": "2026-12-16T12:48:14+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves premarket: Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
+    "date": "2026-12-16T12:45:51+00:00"
    },
    {
     "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
     "date": "2026-12-16T12:44:33+00:00"
-   },
-   {
-    "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
-    "date": "2026-12-16T12:42:00+00:00"
    },
    {
     "title": "Caterpillar has struggled recently. Barclays says its a buy heading into 2027",
@@ -145,13 +149,13 @@
    {
     "title": "Procter & Gamble is a buy into 2027 as it embraces AI, Piper Sandler says",
     "date": "2026-12-16T11:49:06+00:00"
-   },
-   {
-    "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
-    "date": "2026-12-16T11:35:20+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Nvidia CEO Jensen Huang reportedly tells Congress he had more affairs with foreign women",
+    "date": "2026-12-16T12:47:29+00:00"
+   },
    {
     "title": "Tech executive allegedly stabbed to death by teenage son in affluent suburb: police",
     "date": "2026-12-16T12:30:43+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Curt Cignetti blasts CFP selection committee, SEC: 'USC would be the second best team in the SEC'",
     "date": "2026-12-16T11:55:55+00:00"
-   },
-   {
-    "title": "Troy Aikman to still work with ESPN following Super Bowl, producing Cowboys doc",
-    "date": "2026-12-16T11:31:56+00:00"
    }
   ]
  }
