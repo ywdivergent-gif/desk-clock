@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:22:41.121160+00:00",
+ "updated": "2026-12-16T16:27:41.271305+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
+    "date": "2026-12-16T16:27:05+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
+    "date": "2026-12-16T16:26:50+00:00"
+   },
+   {
     "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
     "date": "2026-12-16T16:20:01+00:00"
    },
@@ -141,17 +149,21 @@
    {
     "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
     "date": "2026-12-16T15:27:07+00:00"
-   },
-   {
-    "title": "Apple announces $8.5 billion deal with Micron for memory",
-    "date": "2026-12-16T15:18:58+00:00"
-   },
-   {
-    "title": "Property Play: Major technology partnership announced to make buildings healthier",
-    "date": "2026-12-16T15:14:09+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Cruise line imposes strict new ban on popular item across all ships in December",
+    "date": "2026-12-16T16:20:14+00:00"
+   },
+   {
+    "title": "Nearly 7 years after COVID hit, California stands alone with a $20B debt — and businesses are paying the price",
+    "date": "2026-12-16T16:19:09+00:00"
+   },
+   {
+    "title": "The United Nations has one last chance to finally earn back America's trust",
+    "date": "2026-12-16T16:18:58+00:00"
+   },
    {
     "title": "Hochul pressed in interview on law allowing judges to approve lesser sentences",
     "date": "2026-12-16T16:15:24+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Lightning pull goalie under a minute into third period, give up earliest ENG in NHL history",
     "date": "2026-12-16T15:31:52+00:00"
-   },
-   {
-    "title": "Gretchen Wilson calls out double standard after Ella Langley faces backlash over deer hunting photos",
-    "date": "2026-12-16T15:26:02+00:00"
-   },
-   {
-    "title": "China says Trump told Xi US is 'willing to export more chips'",
-    "date": "2026-12-16T15:22:37+00:00"
-   },
-   {
-    "title": "San Francisco woman threatened to kill off-duty federal agent before fatal shooting, video shows",
-    "date": "2026-12-16T15:20:04+00:00"
    }
   ]
  }
