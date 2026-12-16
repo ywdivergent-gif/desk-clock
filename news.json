@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T11:07:31.223308+00:00",
+ "updated": "2026-12-16T11:12:41.006232+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+    "date": "2026-12-16T11:00:02+00:00"
+   },
+   {
     "title": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
     "date": "2026-12-16T10:30:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
     "date": "2026-12-15T23:16:17+00:00"
-   },
-   {
-    "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
-    "date": "2026-12-15T23:05:19+00:00"
    }
   ],
   "fox": [
