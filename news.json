@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:37:41.037190+00:00",
+ "updated": "2026-12-16T12:42:40.944942+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Four state attorneys general sue leading AI companies over safety concerns",
-    "date": "2026-12-16T12:35:12+00:00"
+    "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+    "date": "2026-12-16T12:42:00+00:00"
+   },
+   {
+    "title": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+    "date": "2026-12-16T12:37:51+00:00"
    },
    {
     "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
@@ -133,10 +137,6 @@
    {
     "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
     "date": "2026-12-16T11:00:02+00:00"
-   },
-   {
-    "title": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates",
-    "date": "2026-12-16T10:55:40+00:00"
    },
    {
     "title": "Trump's handling of AI gets low marks from most voters, CNBC survey shows",
