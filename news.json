@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T09:52:30.991206+00:00",
+ "updated": "2026-12-16T09:57:31.573417+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "The higher AOC climbs, the greater the threat to the Founders' vision",
+    "date": "2026-12-16T09:50:29+00:00"
+   },
+   {
+    "title": "It's time to destroy the status quo and rescue the American Dream",
+    "date": "2026-12-16T09:50:18+00:00"
+   },
+   {
     "title": "Trump’s G20 victory lap mixes ambitious promises with blunt warnings for allies and adversaries",
     "date": "2026-12-16T09:00:23+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "North Carolina high school teacher smiles in mugshot after arrest over alleged student sex act",
     "date": "2026-12-16T01:48:19+00:00"
-   },
-   {
-    "title": "Democratic Gov JB Pritzker signs bill that could revive Bears stadium plans in Illinois",
-    "date": "2026-12-16T01:40:58+00:00"
-   },
-   {
-    "title": "College football analyst Joey Galloway goes duck hunting, instantly regrets his choices",
-    "date": "2026-12-16T01:36:35+00:00"
    }
   ]
  }
