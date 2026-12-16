@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:07:51.114512+00:00",
+ "updated": "2026-12-16T22:12:51.643143+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+    "date": "2026-12-16T22:11:21+00:00"
+   },
+   {
     "title": "Justice Department breached as part of AI-powered hacking wave",
     "date": "2026-12-16T22:01:35+00:00"
    },
@@ -127,10 +131,6 @@
     "date": "2026-12-16T21:15:47+00:00"
    },
    {
-    "title": "Charles Schwab's thinkorswim trading platform experiencing outage",
-    "date": "2026-12-16T21:06:02+00:00"
-   },
-   {
     "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
     "date": "2026-12-16T21:00:15+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Feds target violent NYC subway crime as police chief warns 'the status quo is intolerable'",
+    "date": "2026-12-16T22:01:51+00:00"
+   },
    {
     "title": "Women's college volleyball star Harper Murray exposes hateful social media messages after crushing loss",
     "date": "2026-12-16T21:56:13+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Best gifts for country music fans: Vinyl, band tees, concert tickets and more, starting at $15",
     "date": "2026-12-16T21:02:36+00:00"
-   },
-   {
-    "title": "Lexie Hull had such a good time on her bikini-filled honeymoon she's already thinking about a return trip",
-    "date": "2026-12-16T20:59:34+00:00"
    }
   ]
  }
