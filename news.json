@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T16:42:41.503911+00:00",
+ "updated": "2026-12-16T16:47:41.723228+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "פצוע קשה מדריסה ליד יצהר, ככל הנראה הרקע אינו לאומני",
+    "date": "2026-12-16T16:40:30+00:00"
+   },
    {
     "title": "הגשמים יתחזקו - לפני ההפוגה: התחזית המלאה, השיאנית והמכ\"ם",
     "date": "2026-12-16T16:35:43+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "סעודיה מצננת התלהבות, ומציבה תנאים לאיזנקוט: \"אם יסכים - נארח אותו בריאד\"",
     "date": "2026-12-16T12:21:24+00:00"
-   },
-   {
-    "title": "סערת \"מס BBC\" על כל משפחה בבריטניה: \"לא ניתן שיקרוס, זו תהיה דעיכה לאומית\"",
-    "date": "2026-12-16T11:53:39+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 rises after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
+    "date": "2026-12-16T16:45:27+00:00"
+   },
+   {
+    "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+    "date": "2026-12-16T16:44:28+00:00"
+   },
+   {
+    "title": "Apple announces $8.5 billion deal with Micron for memory",
+    "date": "2026-12-16T16:42:26+00:00"
+   },
+   {
     "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
     "date": "2026-12-16T16:39:42+00:00"
    },
@@ -115,14 +127,6 @@
     "date": "2026-12-16T16:36:30+00:00"
    },
    {
-    "title": "S&P 500 rises after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
-    "date": "2026-12-16T16:33:28+00:00"
-   },
-   {
-    "title": "Apple announces $8.5 billion deal with Micron for memory",
-    "date": "2026-12-16T16:29:41+00:00"
-   },
-   {
     "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
     "date": "2026-12-16T16:27:51+00:00"
    },
@@ -133,10 +137,6 @@
    {
     "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
     "date": "2026-12-16T16:20:01+00:00"
-   },
-   {
-    "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
-    "date": "2026-12-16T16:05:33+00:00"
    },
    {
     "title": "WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "How to stream safely while traveling for the holidays",
+    "date": "2026-12-16T16:38:43+00:00"
+   },
    {
     "title": "Model sent to prison for burglarizing the homes of 'sugar daddies' and younger women she met on dating apps",
     "date": "2026-12-16T16:34:43+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Alito, Thomas rip Supreme Court over ‘refusal to protect’ girl who alleges assault by trans wrestler",
     "date": "2026-12-16T15:55:32+00:00"
-   },
-   {
-    "title": "Learn to cook with Gordon Ramsay for 50% off during the MasterClass year-end sale",
-    "date": "2026-12-16T15:45:50+00:00"
    }
   ]
  }
