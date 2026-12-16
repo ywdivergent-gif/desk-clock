@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:22:52.312762+00:00",
+ "updated": "2026-12-16T20:27:52.765577+00:00",
  "feeds": {
   "ynet": [
    {
@@ -31,7 +31,7 @@
     "date": "2026-12-16T18:23:32+00:00"
    },
    {
-    "title": "אדם מתבצר בדירה בפתח תקווה עם רימון: חבלנים וימ\"מ הוזעקו, הרחוב נסגר",
+    "title": "צעיר מתבצר בדירה בפתח תקווה עם רימון: חבלנים וימ\"מ הוזעקו, הרחוב נסגר",
     "date": "2026-12-16T17:33:47+00:00"
    },
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
+    "date": "2026-12-16T20:24:55+00:00"
+   },
+   {
+    "title": "Why we don't agree with a Salesforce sell call — plus, can the market hang on here",
+    "date": "2026-12-16T20:23:36+00:00"
+   },
+   {
     "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
     "date": "2026-12-16T20:17:21+00:00"
    },
@@ -111,20 +119,12 @@
     "date": "2026-12-16T20:13:36+00:00"
    },
    {
-    "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
-    "date": "2026-12-16T20:12:03+00:00"
-   },
-   {
     "title": "Options Action: A massive trade just happened in Anthropic",
     "date": "2026-12-16T20:02:07+00:00"
    },
    {
     "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
     "date": "2026-12-16T19:46:38+00:00"
-   },
-   {
-    "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
-    "date": "2026-12-16T19:42:05+00:00"
    },
    {
     "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Texas teacher arrested for allegedly using police-style lights to stop 17-year-old driver",
+    "date": "2026-12-16T20:22:39+00:00"
+   },
    {
     "title": "Pathetic wannabe broadcaster Mark Jones calls Caitlin Clark an 'overrated coach killer'",
     "date": "2026-12-16T20:15:44+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Are retailers using your data to charge you more?",
     "date": "2026-12-16T19:10:49+00:00"
-   },
-   {
-    "title": "2026 edition of Army-Navy rivalry becomes second-most-watched game in series since 1990",
-    "date": "2026-12-16T19:10:35+00:00"
    }
   ]
  }
