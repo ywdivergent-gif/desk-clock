@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:12:22.445246+00:00",
+ "updated": "2026-12-16T04:17:22.694463+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+    "date": "2026-12-16T04:13:32+00:00"
+   },
+   {
     "title": "SEC gives WisdomTree 'no-action' blessing for tokenization of core U.S. stock market index ETF",
     "date": "2026-12-16T03:40:23+00:00"
    },
@@ -137,10 +141,6 @@
    {
     "title": "New York becomes second U.S. city to ban personalized pricing",
     "date": "2026-12-15T22:58:33+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Tuesday: Nvidia, Oracle, Cloudflare, Kodiak Sciences & more",
-    "date": "2026-12-15T22:35:37+00:00"
    },
    {
     "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
