@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:47:41.999176+00:00",
+ "updated": "2026-12-16T15:52:40.837241+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "S&P 500 bounces after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
-    "date": "2026-12-16T15:46:06+00:00"
+    "date": "2026-12-16T15:49:08+00:00"
    },
    {
     "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Learn to cook with Gordon Ramsay for 50% off during the MasterClass year-end sale",
+    "date": "2026-12-16T15:45:50+00:00"
+   },
+   {
     "title": "'I'm the only outsider': Diplomat with decades-long Trump ties makes unlikely play to lead UN",
     "date": "2026-12-16T15:44:19+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "'Ill-served': Dems push $1T spending hike amid inflation, rising rates — warn against debate over how to pay",
     "date": "2026-12-16T14:54:27+00:00"
-   },
-   {
-    "title": "Germany's AfD targets illegal migration as Austrian politician tells asylum seekers 'Our country, our rules'",
-    "date": "2026-12-16T14:49:20+00:00"
    }
   ]
  }
