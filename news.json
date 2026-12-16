@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:02:53.782582+00:00",
+ "updated": "2026-12-16T21:07:51.262300+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds: Live updates",
+    "date": "2026-12-16T21:04:24+00:00"
+   },
+   {
     "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
     "date": "2026-12-16T21:00:15+00:00"
    },
@@ -127,10 +131,6 @@
     "date": "2026-12-16T20:33:01+00:00"
    },
    {
-    "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
-    "date": "2026-12-16T20:24:55+00:00"
-   },
-   {
     "title": "Why we don't agree with a Salesforce sell call — plus, can the market hang on here",
     "date": "2026-12-16T20:23:36+00:00"
    },
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Best gifts for country music fans: Vinyl, band tees, concert tickets and more, starting at $15",
+    "date": "2026-12-16T21:02:36+00:00"
+   },
+   {
+    "title": "Lexie Hull had such a good time on her bikini-filled honeymoon she's already thinking about a return trip",
+    "date": "2026-12-16T20:59:34+00:00"
+   },
+   {
     "title": "MIKE DAVIS: Chuck Grassley reaches 300 judicial confirmations under Trump as Senate races to finish",
     "date": "2026-12-16T20:50:53+00:00"
    },
@@ -165,7 +173,7 @@
     "date": "2026-12-16T20:43:00+00:00"
    },
    {
-    "title": "Massive fire erupts at Texas chemical plant, prompting shelter-in-place advisory",
+    "title": "Massive fire erupts at Texas chemical plant, prompting shelter-in-place activation",
     "date": "2026-12-16T20:39:26+00:00"
    },
    {
@@ -191,14 +199,6 @@
    {
     "title": "UN chief’s farewell presser puts him on defensive over official’s antisemitism controversy",
     "date": "2026-12-16T20:09:56+00:00"
-   },
-   {
-    "title": "DAVID MARCUS: These 6 factions will decide if the MAGA movement lives or dies",
-    "date": "2026-12-16T19:52:58+00:00"
-   },
-   {
-    "title": "Fans pounce on Ex-NBA player after his Victor Wembanyama take backfires spectacularly",
-    "date": "2026-12-16T19:50:16+00:00"
    }
   ]
  }
