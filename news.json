@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:02:22.740807+00:00",
+ "updated": "2026-12-16T01:07:22.607168+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-    "date": "2026-12-16T01:00:44+00:00"
+    "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+    "date": "2026-12-16T01:07:06+00:00"
    },
    {
-    "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
-    "date": "2026-12-16T00:40:36+00:00"
+    "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+    "date": "2026-12-16T01:02:27+00:00"
    },
    {
     "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Whoopi Goldberg admits to hiring an immigrant worker, claims he was 'disappeared' by Trump admin",
+    "date": "2026-12-16T01:01:08+00:00"
+   },
+   {
     "title": "Christian Pulisic has moved up to hold hands in public status with Megan Moroney as singer embraces WAG life",
     "date": "2026-12-16T00:52:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Mike Florio hasn't taken a day off in 23 years, claims to have worked 8,300 days straight | Bobby Burack",
     "date": "2026-12-15T23:40:58+00:00"
-   },
-   {
-    "title": "Florida halal butcher shop owner arrested upon return to US amid animal cruelty investigation",
-    "date": "2026-12-15T23:38:34+00:00"
    }
   ]
  }
