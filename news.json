@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:13:00.582342+00:00",
+ "updated": "2026-12-16T23:18:00.469506+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+    "date": "2026-12-16T23:14:02+00:00"
+   },
+   {
     "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
     "date": "2026-12-16T23:12:09+00:00"
+   },
+   {
+    "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+    "date": "2026-12-16T23:11:51+00:00"
    },
    {
     "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
@@ -131,10 +139,6 @@
     "date": "2026-12-16T22:11:21+00:00"
    },
    {
-    "title": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
-    "date": "2026-12-16T22:08:35+00:00"
-   },
-   {
     "title": "Justice Department breached as part of AI-powered hacking wave",
     "date": "2026-12-16T22:01:35+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
     "date": "2026-12-16T21:18:51+00:00"
-   },
-   {
-    "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
-    "date": "2026-12-16T21:15:47+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Huckabee meets new Israeli PM Eisenkot ahead of high-stakes Mar-a-Lago talks with Trump",
+    "date": "2026-12-16T23:14:34+00:00"
+   },
    {
     "title": "BetMGM Bonus Code FOXNEWS Covers Your First NBA Bet up to $1500 Tonight, Celtics-Wizards, Lakers-Timberwolves",
     "date": "2026-12-16T23:10:44+00:00"
@@ -173,7 +177,7 @@
     "date": "2026-12-16T23:00:04+00:00"
    },
    {
-    "title": "Fox News Poll: Voters want leaders to compromise, but expect gridlock",
+    "title": "Fox News Poll: Voters want leaders to compromise but expect gridlock",
     "date": "2026-12-16T23:00:02+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "'Possible vampire': Frosty bitten on video as barefoot man leaves inflatable Christmas snowman deflated",
     "date": "2026-12-16T22:27:35+00:00"
-   },
-   {
-    "title": "JD Vance celebrates ‘proud dad moment’ after 9-year-old son bags 10-point buck",
-    "date": "2026-12-16T22:24:27+00:00"
    }
   ]
  }
