@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:07:52.425569+00:00",
+ "updated": "2026-12-16T19:12:52.960551+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Wednesday: Fervo Energy, Rocket Lab, Jabil, Ciena & more",
+    "date": "2026-12-16T19:12:22+00:00"
+   },
+   {
     "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
     "date": "2026-12-16T19:02:28+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
     "date": "2026-12-16T18:35:10+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Fervo Energy, Rocket Lab, Jabil, Ciena & more",
-    "date": "2026-12-16T18:31:42+00:00"
    },
    {
     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
@@ -152,6 +152,22 @@
    }
   ],
   "fox": [
+   {
+    "title": "Are retailers using your data to charge you more?",
+    "date": "2026-12-16T19:10:49+00:00"
+   },
+   {
+    "title": "2026 edition of Army-Navy rivalry becomes second-most-watched game in series since 1990",
+    "date": "2026-12-16T19:10:35+00:00"
+   },
+   {
+    "title": "Avid outdoorsman reports witnessing a white Bigfoot dumpster diving for pumpkins in an Ohio apartment complex",
+    "date": "2026-12-16T19:08:48+00:00"
+   },
+   {
+    "title": "Reporter’s Notebook: Three bills test Congress as time runs out amid Christmas crunch",
+    "date": "2026-12-16T19:07:18+00:00"
+   },
    {
     "title": "Uber passenger said he felt 'held hostage' during unusual late-night airport ride",
     "date": "2026-12-16T18:45:14+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "NYPD detectives' union backs proposal to add 580 officers to ranks after Jacky Liang killing",
     "date": "2026-12-16T18:08:33+00:00"
-   },
-   {
-    "title": "Why the Suns plus the point spread is the NBA betting play tonight against the Pistons",
-    "date": "2026-12-16T18:03:14+00:00"
-   },
-   {
-    "title": "Child of Chinese illegal immigrants in US custody in connection to attempted bombing at Air Force base",
-    "date": "2026-12-16T17:50:00+00:00"
-   },
-   {
-    "title": "Sen Rand Paul suggests VP JD Vance believes 'the way we win is being softer on socialism'",
-    "date": "2026-12-16T17:40:38+00:00"
-   },
-   {
-    "title": "14 last-minute book gifts from $10, including reads from your favorite Fox hosts",
-    "date": "2026-12-16T17:27:47+00:00"
    }
   ]
  }
