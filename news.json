@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:32:51.618441+00:00",
+ "updated": "2026-12-16T21:37:51.135965+00:00",
  "feeds": {
   "ynet": [
    {
@@ -119,10 +119,6 @@
     "date": "2026-12-16T21:15:47+00:00"
    },
    {
-    "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds",
-    "date": "2026-12-16T21:14:34+00:00"
-   },
-   {
     "title": "Charles Schwab's thinkorswim trading platform experiencing outage",
     "date": "2026-12-16T21:06:02+00:00"
    },
@@ -149,9 +145,29 @@
    {
     "title": "Why we don't agree with a Salesforce sell call — plus, can the market hang on here",
     "date": "2026-12-16T20:23:36+00:00"
+   },
+   {
+    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+    "date": "2026-12-16T20:13:36+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "They warned of invasive genital exams, but are silent on a wrestler’s alleged sexual assault | Matt Calkins",
+    "date": "2026-12-16T21:33:08+00:00"
+   },
+   {
+    "title": "I tested this Gordon Ramsay-endorsed knife duo from HexClad and it performs — snap it up for 44% off",
+    "date": "2026-12-16T21:31:05+00:00"
+   },
+   {
+    "title": "Daily hair loss pill could attract ‘GLP-1’ buzz without side effects, drugmaker says",
+    "date": "2026-12-16T21:31:02+00:00"
+   },
+   {
+    "title": "Mountain bike legend Brandon Semenuk explains how he pulled off a never-before-seen backflip stunt",
+    "date": "2026-12-16T21:30:29+00:00"
+   },
    {
     "title": "Hillary Clinton endorses court expansion, scrapping filibuster and ending Electoral College, citing 2016 loss",
     "date": "2026-12-16T21:13:50+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "Massive fire erupts at Texas chemical plant, prompting shelter-in-place activation",
     "date": "2026-12-16T20:39:26+00:00"
-   },
-   {
-    "title": "Transgender activists target HBO 'Harry Potter' series premiere over JK Rowling's views",
-    "date": "2026-12-16T20:37:50+00:00"
-   },
-   {
-    "title": "Turn your ceiling into a starry night with the galaxy projector thousands are buying",
-    "date": "2026-12-16T20:31:53+00:00"
-   },
-   {
-    "title": "AOC recounts her own subway fears after opposing National Guard solution in wake of fatal chef beating",
-    "date": "2026-12-16T20:26:47+00:00"
-   },
-   {
-    "title": "Texas teacher arrested for allegedly using police-style lights to stop 17-year-old driver",
-    "date": "2026-12-16T20:22:39+00:00"
    }
   ]
  }
