@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:27:52.139763+00:00",
+ "updated": "2026-12-16T19:32:52.824436+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "A massive trade just happened in Anthropic. Watch Options Action live",
-    "date": "2026-12-16T19:27:28+00:00"
+    "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+    "date": "2026-12-16T19:31:52+00:00"
    },
    {
-    "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-    "date": "2026-12-16T19:26:11+00:00"
+    "title": "A massive trade just happened in Anthropic. Watch Options Action live",
+    "date": "2026-12-16T19:31:42+00:00"
    },
    {
     "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
-    "date": "2026-12-16T19:18:08+00:00"
+    "date": "2026-12-16T19:28:50+00:00"
+   },
+   {
+    "title": "UBS loves SpaceX and these other top picks for 2027",
+    "date": "2026-12-16T19:18:26+00:00"
    },
    {
     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
@@ -145,13 +149,13 @@
    {
     "title": "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist",
     "date": "2026-12-16T18:15:01+00:00"
-   },
-   {
-    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-    "date": "2026-12-16T18:09:56+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Charles Barkley bends a knee to 'bitter women' on 'The View' after heated back-and-forth",
+    "date": "2026-12-16T19:31:01+00:00"
+   },
    {
     "title": "More than 12M visas issued without interviews or fingerprints under pandemic-era policy, watchdog finds",
     "date": "2026-12-16T19:24:07+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Buccaneers release statement amid Bucky Irving retirement speculation after running back's cryptic posts",
     "date": "2026-12-16T18:20:19+00:00"
-   },
-   {
-    "title": "7 SCOTUS justices give no explanation for denying emergency relief to female wrestler alleged assault victim",
-    "date": "2026-12-16T18:12:15+00:00"
    }
   ]
  }
