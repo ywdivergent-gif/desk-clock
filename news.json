@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T12:52:40.885110+00:00",
+ "updated": "2026-12-16T12:57:41.032520+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "35 שנות יחסים בין אוקראינה לישראל: \"אנחנו מתוכנתים להיות יותר מחברים\"",
+    "date": "2026-12-16T12:50:22+00:00"
+   },
    {
     "title": "יאיר גולן: \"נבחן מחדש בהקדם האפשרי את המדיניות בבתי הכלא\"",
     "date": "2026-12-16T12:46:23+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "צה\"ל הכריז על פרופיל רפואי חדש | זו המשמעות",
     "date": "2026-12-16T09:45:28+00:00"
-   },
-   {
-    "title": "ההימור של דרעי: למה ש\"ס בחרה בנתניהו על פני השררה אצל איזנקוט",
-    "date": "2026-12-16T09:34:21+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+    "date": "2026-12-16T12:55:28+00:00"
+   },
+   {
     "title": "Stock futures bounce as S&P 500 tries to cling to 2026 gain: Live updates",
-    "date": "2026-12-16T12:52:32+00:00"
+    "date": "2026-12-16T12:54:01+00:00"
+   },
+   {
+    "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
+    "date": "2026-12-16T12:53:55+00:00"
    },
    {
     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
@@ -125,14 +133,6 @@
    {
     "title": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
     "date": "2026-12-16T12:35:53+00:00"
-   },
-   {
-    "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
-    "date": "2026-12-16T12:25:01+00:00"
-   },
-   {
-    "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
-    "date": "2026-12-16T12:09:42+00:00"
    },
    {
     "title": "The mortgage market is 'frozen,' says MBA economist",
