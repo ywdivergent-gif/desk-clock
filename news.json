@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:02:22.699653+00:00",
+ "updated": "2026-12-16T00:07:22.725971+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Olympic boxer with male sex-determining gene pummels 44-year-old woman in controversial return to the ring",
+    "date": "2026-12-16T00:02:23+00:00"
+   },
+   {
     "title": "SCOTUS denies female wrestler's emergency appeal over concerns about trans athletes",
     "date": "2026-12-15T23:53:17+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "FDA approves first blood test to screen for dozens of cancers in older adults",
     "date": "2026-12-15T23:02:51+00:00"
-   },
-   {
-    "title": "Brooke Shields' husband Chris Henchy arrested on DWI charge in the Hamptons",
-    "date": "2026-12-15T23:00:16+00:00"
    }
   ]
  }
