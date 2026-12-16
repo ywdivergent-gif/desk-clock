@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:07:40.819406+00:00",
+ "updated": "2026-12-16T13:12:40.922735+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures bounce as S&P 500 tries to cling to 2026 gain: Live updates",
+    "date": "2026-12-16T13:10:36+00:00"
+   },
+   {
+    "title": "Automobile stocks are struggling. This one is a buy, HSBC says",
+    "date": "2026-12-16T13:09:00+00:00"
+   },
+   {
     "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
     "date": "2026-12-16T13:00:01+00:00"
    },
    {
     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
     "date": "2026-12-16T12:55:28+00:00"
-   },
-   {
-    "title": "Stock futures bounce as S&P 500 tries to cling to 2026 gain: Live updates",
-    "date": "2026-12-16T12:54:01+00:00"
    },
    {
     "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
@@ -144,10 +148,6 @@
    },
    {
     "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-    "date": "2026-12-16T12:00:01+00:00"
-   },
-   {
-    "title": "Dems' bill would pause SpaceX's federal funding until Ukraine Starlink probes are complete",
     "date": "2026-12-16T12:00:01+00:00"
    }
   ],
