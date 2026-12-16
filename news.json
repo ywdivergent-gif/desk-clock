@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T12:22:40.811600+00:00",
+ "updated": "2026-12-16T12:27:40.824196+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
+    "date": "2026-12-16T12:25:01+00:00"
+   },
+   {
     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
     "date": "2026-12-16T12:09:42+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump tells Xi U.S. is willing to export more chips to China, Xinhua says",
     "date": "2026-12-16T07:58:06+00:00"
-   },
-   {
-    "title": "‘Putin wants to make a deal,’ Trump says, but Zelenskyy likely does not",
-    "date": "2026-12-16T07:26:47+00:00"
    }
   ],
   "fox": [
