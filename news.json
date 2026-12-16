@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T04:57:22.574113+00:00",
+ "updated": "2026-12-16T05:02:22.854858+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+    "date": "2026-12-16T05:00:22+00:00"
+   },
+   {
     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
     "date": "2026-12-16T04:13:32+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
     "date": "2026-12-15T22:25:03+00:00"
-   },
-   {
-    "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
-    "date": "2026-12-15T21:48:51+00:00"
    }
   ],
   "fox": [
