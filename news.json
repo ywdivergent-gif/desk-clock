@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:32:22.867390+00:00",
+ "updated": "2026-12-16T00:37:22.568384+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
-    "date": "2026-12-15T23:16:17+00:00"
+    "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+    "date": "2026-12-16T00:36:15+00:00"
+   },
+   {
+    "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
+    "date": "2026-12-16T00:14:11+00:00"
+   },
+   {
+    "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
+    "date": "2026-12-15T23:30:07+00:00"
    },
    {
     "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
@@ -139,16 +147,8 @@
     "date": "2026-12-15T21:46:32+00:00"
    },
    {
-    "title": "Dow tumbles nearly 800 points and wipes out 2026 gains as Nvidia shares drop: Live updates",
-    "date": "2026-12-15T21:21:08+00:00"
-   },
-   {
     "title": "Investors can pick up extra yield in a 'quintessential' tax-free bond",
     "date": "2026-12-15T21:14:32+00:00"
-   },
-   {
-    "title": "Doubts around Oracle reflect uncertainty across the entire AI trade",
-    "date": "2026-12-15T21:05:38+00:00"
    }
   ],
   "fox": [
