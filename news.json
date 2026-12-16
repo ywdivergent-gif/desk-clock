@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T16:17:41.363134+00:00",
+ "updated": "2026-12-16T16:22:41.121160+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
+    "date": "2026-12-16T16:20:01+00:00"
+   },
+   {
     "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
     "date": "2026-12-16T16:06:36+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Property Play: Major technology partnership announced to make buildings healthier",
     "date": "2026-12-16T15:14:09+00:00"
-   },
-   {
-    "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
-    "date": "2026-12-16T14:58:27+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Hochul pressed in interview on law allowing judges to approve lesser sentences",
+    "date": "2026-12-16T16:15:24+00:00"
+   },
+   {
+    "title": "Former 'super mayor' Tiffany Henyard accused of using taxpayer funds for 'glam squad', lavish trips: feds",
+    "date": "2026-12-16T16:15:07+00:00"
+   },
    {
     "title": "This $26 snow broom tackles heavy snow that flimsy brushes can't handle",
     "date": "2026-12-16T16:08:40+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "San Francisco woman threatened to kill off-duty federal agent before fatal shooting, video shows",
     "date": "2026-12-16T15:20:04+00:00"
-   },
-   {
-    "title": "Rory McIlroy set to co-design golf course that will host the 2031 Ryder Cup in Europe",
-    "date": "2026-12-16T15:14:25+00:00"
-   },
-   {
-    "title": "Campbell's confirms beloved soup is gone for good while fans race to find remaining cans",
-    "date": "2026-12-16T15:08:36+00:00"
    }
   ]
  }
