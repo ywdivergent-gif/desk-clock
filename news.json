@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-16T11:32:40.931669+00:00",
+ "updated": "2026-12-16T11:37:40.929125+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"קו חם\" לאלימות: צעיר הקים קו טלפוני לחסידי ברלנד לתקיפת ערבים ושוטרים",
+    "date": "2026-12-16T11:31:33+00:00"
+   },
+   {
+    "title": "חשד לניסיון אונס בראשון לציון: שלף אישה מהרכב באיומי סכין, היא נאבקה והצליחה להבריחו",
+    "date": "2026-12-16T11:29:16+00:00"
+   },
    {
     "title": "ועדת חקירה ממלכתית: האמון מתחיל מההרכב",
     "date": "2026-12-16T10:11:35+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "המשטרה מתגאה ב\"סיכול\" הברחה: חבילת סמים קשורה לבלונים אותרה בשכונה באילת | תיעוד",
     "date": "2026-12-16T08:50:06+00:00"
-   },
-   {
-    "title": "\"כל מה שמעניין אותך זה פורנו\": המחלקה היהודית בשב\"כ נתבעת בגין אמירות מיניות",
-    "date": "2026-12-16T08:31:33+00:00"
-   },
-   {
-    "title": "29 שנות מאסר לגבר שרצח את אשתו, אחרי שנים של התעללות: \"הילדים מצאו אותה מדממת\"",
-    "date": "2026-12-16T08:12:57+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Kalshi asks Supreme Court to send rulings on sports contracts back to appeals courts",
+    "date": "2026-12-16T11:35:20+00:00"
+   },
+   {
     "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
     "date": "2026-12-16T11:00:02+00:00"
    },
@@ -145,13 +149,21 @@
    {
     "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
     "date": "2026-12-16T01:16:48+00:00"
-   },
-   {
-    "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
-    "date": "2026-12-15T23:16:17+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Troy Aikman to still work with ESPN following Super Bowl, producing Cowboys doc",
+    "date": "2026-12-16T11:31:56+00:00"
+   },
+   {
+    "title": "Mayor apologizes for ordering flags raised after they were lowered for slain police officer",
+    "date": "2026-12-16T11:30:50+00:00"
+   },
+   {
+    "title": "Colorado school district battles ACLU over right to ban 'sexually explicit' library books",
+    "date": "2026-12-16T11:30:39+00:00"
+   },
    {
     "title": "Stephanie White had to go, but Caitlin Clark deserves plenty of blame for the Fever's shortcomings",
     "date": "2026-12-16T11:26:00+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "The higher AOC climbs, the greater the threat to the Founders' vision",
     "date": "2026-12-16T09:50:29+00:00"
-   },
-   {
-    "title": "It's time to destroy the status quo and rescue the American Dream",
-    "date": "2026-12-16T09:50:18+00:00"
-   },
-   {
-    "title": "Trump’s G20 victory lap mixes ambitious promises with blunt warnings for allies and adversaries",
-    "date": "2026-12-16T09:00:23+00:00"
-   },
-   {
-    "title": "NBA panel reviews Damian Lillard's status as possible new blood clots raise concerns: report",
-    "date": "2026-12-16T03:59:17+00:00"
    }
   ]
  }
