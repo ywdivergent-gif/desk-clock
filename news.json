@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:37:52.883652+00:00",
+ "updated": "2026-12-16T18:42:52.901903+00:00",
  "feeds": {
   "ynet": [
    {
@@ -27,7 +27,7 @@
     "date": "2026-12-16T16:54:34+00:00"
    },
    {
-    "title": "דריסה ליד יצהר: נהג פלסטיני נמלט מזורקי אבנים יהודים, פגע בישראלי - והסגיר עצמו",
+    "title": "דריסה ליד יצהר: נהג פלסטיני נמלט מפורעים יהודים, פגע בקצין - והסגיר עצמו",
     "date": "2026-12-16T16:40:30+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
+    "date": "2026-12-16T18:41:16+00:00"
+   },
+   {
     "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
     "date": "2026-12-16T18:35:10+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
     "date": "2026-12-16T18:19:10+00:00"
-   },
-   {
-    "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
-    "date": "2026-12-16T18:15:10+00:00"
    },
    {
     "title": "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist",
@@ -152,6 +152,18 @@
    }
   ],
   "fox": [
+   {
+    "title": "Socialist mayor takes credit for LA homelessness overhaul as HUD chief calls her claim 'fake news'",
+    "date": "2026-12-16T18:40:07+00:00"
+   },
+   {
+    "title": "Tom Brady says first Super Bowl loss to the Giants is 'biggest regret I've had as an athlete'",
+    "date": "2026-12-16T18:38:40+00:00"
+   },
+   {
+    "title": "Treasury sanctions massive alleged Caribbean cocaine network located 50 miles from US shore",
+    "date": "2026-12-16T18:38:20+00:00"
+   },
    {
     "title": "OutKick readers share their wildest mountain lion encounters after big cat videos go viral",
     "date": "2026-12-16T18:30:33+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Sex Pistols cancel concerts last-minute as guitarist Steve Jones is hospitalized",
     "date": "2026-12-16T17:26:59+00:00"
-   },
-   {
-    "title": "Tulsa headset radio outage leads to play-calling chaos in Salute to Veterans Bowl against Kennesaw State",
-    "date": "2026-12-16T17:23:07+00:00"
-   },
-   {
-    "title": "Left-wing mayor ousted in historic New England city recently flooded with Somali migrants",
-    "date": "2026-12-16T17:21:41+00:00"
-   },
-   {
-    "title": "Agriculture Secretary Brooke Rollins vows Supreme Court fight after judge blocks Christian holiday emails",
-    "date": "2026-12-16T17:17:15+00:00"
    }
   ]
  }
