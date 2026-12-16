@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T15:17:41.097734+00:00",
+ "updated": "2026-12-16T15:22:40.855726+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "סערה במל\"ג בעקבות עריכה מגמתית של פרוטוקול ישיבה: \"עלול להטעות את בג\"ץ\"",
+    "date": "2026-12-16T15:15:53+00:00"
+   },
    {
     "title": "פגז ארטילרי של צה\"ל פגע במתקן או\"ם בסוריה: 2 הרוגים ופצועים מהכוח הבינלאומי",
     "date": "2026-12-16T14:37:56+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"קו חם\" לאלימות: צעיר הקים קו טלפוני לחסידי ברלנד לתקיפת ערבים ושוטרים",
     "date": "2026-12-16T11:31:33+00:00"
-   },
-   {
-    "title": "חשד לניסיון אונס בראשון לציון: שלף אישה מהרכב באיומי סכין, היא נאבקה והצליחה להבריחו",
-    "date": "2026-12-16T11:29:16+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
+    "date": "2026-12-16T15:21:03+00:00"
+   },
+   {
+    "title": "Apple announces $8.5 billion deal with Micron for memory",
+    "date": "2026-12-16T15:18:58+00:00"
+   },
+   {
     "title": "Dow falls for sixth day, S&P 500 clings to slim 2026 gain: Live updates",
     "date": "2026-12-16T15:15:20+00:00"
    },
@@ -111,20 +119,16 @@
     "date": "2026-12-16T15:14:09+00:00"
    },
    {
-    "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
-    "date": "2026-12-16T15:13:35+00:00"
-   },
-   {
     "title": "Principal’s 401(k) accounts are back online after outage. What to check when you log in",
     "date": "2026-12-16T15:09:38+00:00"
    },
    {
-    "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
-    "date": "2026-12-16T14:58:27+00:00"
+    "title": "Homebuilders warn frozen housing market could impact 2027 economy, as sentiment drops to 15-year low",
+    "date": "2026-12-16T15:00:01+00:00"
    },
    {
-    "title": "Apple announces $8.5 billion deal with Micron for memory",
-    "date": "2026-12-16T14:53:36+00:00"
+    "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+    "date": "2026-12-16T14:58:27+00:00"
    },
    {
     "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
@@ -145,13 +149,13 @@
    {
     "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
     "date": "2026-12-16T14:00:01+00:00"
-   },
-   {
-    "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
-    "date": "2026-12-16T13:52:39+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Rory McIlroy set to co-design golf course that will host the 2031 Ryder Cup in Europe",
+    "date": "2026-12-16T15:14:25+00:00"
+   },
    {
     "title": "Campbell's confirms beloved soup is gone for good while fans race to find remaining cans",
     "date": "2026-12-16T15:08:36+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "CBS News rocked by buyouts as editor Bari Weiss attempts to navigate through network's challenges",
     "date": "2026-12-16T13:46:14+00:00"
-   },
-   {
-    "title": "Think tank's drug smuggling report derailed by critics over what its own chart proves on illegal immigration",
-    "date": "2026-12-16T13:41:18+00:00"
    }
   ]
  }
