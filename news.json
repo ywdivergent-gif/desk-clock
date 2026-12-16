@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T01:27:22.679370+00:00",
+ "updated": "2026-12-16T01:32:22.883251+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+    "date": "2026-12-16T01:30:39+00:00"
+   },
+   {
     "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
     "date": "2026-12-16T01:16:48+00:00"
    },
    {
-    "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
-    "date": "2026-12-16T01:07:06+00:00"
+    "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+    "date": "2026-12-16T01:14:13+00:00"
    },
    {
-    "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
-    "date": "2026-12-16T01:02:27+00:00"
+    "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+    "date": "2026-12-16T01:07:06+00:00"
    },
    {
     "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
@@ -145,10 +149,6 @@
    {
     "title": "People from all walks of life are using AI more than ever before, CNBC survey finds",
     "date": "2026-12-15T21:48:51+00:00"
-   },
-   {
-    "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
-    "date": "2026-12-15T21:46:32+00:00"
    }
   ],
   "fox": [
