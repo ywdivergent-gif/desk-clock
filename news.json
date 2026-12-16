@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T02:52:22.822385+00:00",
+ "updated": "2026-12-16T02:57:23.129295+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+    "date": "2026-12-16T02:54:29+00:00"
+   },
+   {
     "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
     "date": "2026-12-16T01:58:30+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Border Patrol agent charged with murder of Alex Pretti in Minneapolis",
     "date": "2026-12-16T01:16:48+00:00"
-   },
-   {
-    "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
-    "date": "2026-12-16T01:14:13+00:00"
    },
    {
     "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
