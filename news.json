@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T17:22:52.249559+00:00",
+ "updated": "2026-12-16T17:27:52.632373+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הכוח ירה \"להפגין נוכחות ולשבש תוכניות\", הפגז סטה מהמסלול - ו-3 נפאלים נהרגו בחרמון הסורי",
+    "date": "2026-12-16T17:21:40+00:00"
+   },
    {
     "title": "איזנקוט \"מחזיר את הגלגל אחורה\": ההימור על היועץ המדיני החדש | פרשנות",
     "date": "2026-12-16T17:03:24+00:00"
@@ -11,7 +15,7 @@
     "date": "2026-12-16T16:54:34+00:00"
    },
    {
-    "title": "ישראלי נדרס ונפצע קשה בצומת יצהר, נהג המשאית הפלסטיני הסגיר עצמו",
+    "title": "דריסה ליד יצהר: נהג פלסטיני נמלט מזורקי אבנים יהודים, פגע בישראלי - והסגיר עצמו",
     "date": "2026-12-16T16:40:30+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "החוקר זיהה חבלות על פני האישה שנחשדה בגניבת רכב: בעלה נעצר - והואשם בתקיפה",
     "date": "2026-12-16T12:58:16+00:00"
-   },
-   {
-    "title": "35 שנות יחסים בין אוקראינה לישראל: \"אנחנו מתוכנתים להיות יותר מחברים\"",
-    "date": "2026-12-16T12:50:22+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
+    "date": "2026-12-16T17:23:08+00:00"
+   },
+   {
     "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
     "date": "2026-12-16T17:18:16+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "S&P 500 rises after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
     "date": "2026-12-16T17:09:44+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
-    "date": "2026-12-16T17:02:45+00:00"
    },
    {
     "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Tulsa headset radio outage leads to play-calling chaos in Salute to Veterans Bowl against Kennesaw State",
+    "date": "2026-12-16T17:23:07+00:00"
+   },
+   {
+    "title": "Left-wing mayor ousted in historic New England city recently flooded with Somali migrants",
+    "date": "2026-12-16T17:21:41+00:00"
+   },
    {
     "title": "Agriculture Secretary Brooke Rollins vows Supreme Court fight after judge blocks Christian holiday emails",
     "date": "2026-12-16T17:17:15+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "DHS to end temporary protected status for Sudan after 29 years",
     "date": "2026-12-16T16:29:28+00:00"
-   },
-   {
-    "title": "US special forces soldier admits winning $400K on Polymarket on Maduro, says it was a 'bet on my own life'",
-    "date": "2026-12-16T16:20:52+00:00"
-   },
-   {
-    "title": "Cruise line imposes strict new ban on popular item across all ships in December",
-    "date": "2026-12-16T16:20:14+00:00"
    }
   ]
  }
