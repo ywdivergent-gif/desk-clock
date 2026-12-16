@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:12:52.359693+00:00",
+ "updated": "2026-12-16T18:17:52.319597+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
-    "date": "2026-12-16T18:11:19+00:00"
+    "date": "2026-12-16T18:15:10+00:00"
    },
    {
     "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "7 SCOTUS justices give no explanation for denying emergency relief to female wrestler alleged assault victim",
+    "date": "2026-12-16T18:12:15+00:00"
+   },
+   {
     "title": "NYPD detectives' union backs proposal to add 580 officers to ranks after Jacky Liang killing",
     "date": "2026-12-16T18:08:33+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Licensed gun owner turns tables on armed robbery crew in deadly shooting: report",
     "date": "2026-12-16T17:07:01+00:00"
-   },
-   {
-    "title": "South Alabama vs Fresno State in the San Juan Bowl with the over as today's top pick",
-    "date": "2026-12-16T17:00:09+00:00"
    }
   ]
  }
