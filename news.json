@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T17:27:52.632373+00:00",
+ "updated": "2026-12-16T17:32:52.757270+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ה\"דף החדש\" עם אירופה - והחיבוק מהאמירויות: איזנקוט יבקר באבו דאבי?",
+    "date": "2026-12-16T17:28:43+00:00"
+   },
    {
     "title": "הכוח ירה \"להפגין נוכחות ולשבש תוכניות\", הפגז סטה מהמסלול - ו-3 נפאלים נהרגו בחרמון הסורי",
     "date": "2026-12-16T17:21:40+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט ממשיך לאייש את הכוורת: מינה את היועץ המדיני של שרון ואולמרט",
     "date": "2026-12-16T13:15:52+00:00"
-   },
-   {
-    "title": "החוקר זיהה חבלות על פני האישה שנחשדה בגניבת רכב: בעלה נעצר - והואשם בתקיפה",
-    "date": "2026-12-16T12:58:16+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
-    "date": "2026-12-16T17:23:08+00:00"
+    "date": "2026-12-16T17:31:20+00:00"
+   },
+   {
+    "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+    "date": "2026-12-16T17:30:02+00:00"
    },
    {
     "title": "Supreme Court to hear appeal of $83M verdict against Trump in E. Jean Carroll case",
@@ -145,13 +149,17 @@
    {
     "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
     "date": "2026-12-16T16:20:01+00:00"
-   },
-   {
-    "title": "WNBA MVP A'ja Wilson says the league needs a ‘player-first’ commissioner",
-    "date": "2026-12-16T16:04:56+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "14 last-minute book gifts from $10, including reads from your favorite Fox hosts",
+    "date": "2026-12-16T17:27:47+00:00"
+   },
+   {
+    "title": "Sex Pistols cancel concerts last-minute as guitarist Steve Jones is hospitalized",
+    "date": "2026-12-16T17:26:59+00:00"
+   },
    {
     "title": "Tulsa headset radio outage leads to play-calling chaos in Salute to Veterans Bowl against Kennesaw State",
     "date": "2026-12-16T17:23:07+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Model sent to prison for burglarizing the homes of 'sugar daddies' and younger women she met on dating apps",
     "date": "2026-12-16T16:34:43+00:00"
-   },
-   {
-    "title": "Old rivals LSU and Ole Miss find themselves in full blown offseason war over assistant coaches",
-    "date": "2026-12-16T16:32:27+00:00"
-   },
-   {
-    "title": "DHS to end temporary protected status for Sudan after 29 years",
-    "date": "2026-12-16T16:29:28+00:00"
    }
   ]
  }
