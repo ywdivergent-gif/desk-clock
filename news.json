@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:07:51.262300+00:00",
+ "updated": "2026-12-16T21:12:51.430319+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Charles Schwab's thinkorswim trading platform experiencing outage",
+    "date": "2026-12-16T21:06:02+00:00"
+   },
+   {
     "title": "Dow jumps 200 points to snap 5-day slide; S&P 500 clings to 2026 gain as tech rebounds: Live updates",
     "date": "2026-12-16T21:04:24+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Kathryn Minshew: Jensen Huang isn’t the problem with corporate America, he’s a symptom",
     "date": "2026-12-16T19:40:34+00:00"
-   },
-   {
-    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-    "date": "2026-12-16T19:37:50+00:00"
    }
   ],
   "fox": [
