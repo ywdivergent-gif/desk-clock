@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-16T17:47:52.509201+00:00",
+ "updated": "2026-12-16T17:52:53.108374+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "אדם מתבצר בביתו בפתח תקווה עם רימון, חבלנים הוזעקו",
+    "title": "אדם מתבצר בדירה בפתח תקווה עם רימון, חבלנים הוזעקו",
     "date": "2026-12-16T17:33:47+00:00"
    },
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+    "date": "2026-12-16T17:52:01+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
-    "date": "2026-12-16T17:47:00+00:00"
+    "date": "2026-12-16T17:50:10+00:00"
+   },
+   {
+    "title": "We're buying more of this high-quality stock as its sell-off continues",
+    "date": "2026-12-16T17:42:22+00:00"
    },
    {
     "title": "The AI honeymoon is over. How to invest in tech for 2027",
@@ -139,19 +147,15 @@
     "date": "2026-12-16T16:59:29+00:00"
    },
    {
-    "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-    "date": "2026-12-16T16:57:30+00:00"
-   },
-   {
     "title": "Apple announces $8.5 billion deal with Micron for memory",
     "date": "2026-12-16T16:42:26+00:00"
-   },
-   {
-    "title": "Google launches its most powerful cyber AI model as rival labs weigh hacking risks",
-    "date": "2026-12-16T16:39:42+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Child of Chinese illegal immigrants in US custody in connection to attempted bombing at Air Force base",
+    "date": "2026-12-16T17:50:00+00:00"
+   },
    {
     "title": "Sen Rand Paul suggests VP JD Vance believes 'the way we win is being softer on socialism'",
     "date": "2026-12-16T17:40:38+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "GOP holdouts could block $1.15T defense bill as House prepares to skip town for Christmas",
     "date": "2026-12-16T16:51:51+00:00"
-   },
-   {
-    "title": "How to stream safely while traveling for the holidays",
-    "date": "2026-12-16T16:38:43+00:00"
    }
   ]
  }
