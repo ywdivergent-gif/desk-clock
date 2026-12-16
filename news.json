@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T00:37:22.568384+00:00",
+ "updated": "2026-12-16T00:42:22.665860+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Stock futures fall as S&P 500 teeters on brink of losing gains for 2026: Live updates",
-    "date": "2026-12-16T00:36:15+00:00"
+    "date": "2026-12-16T00:40:36+00:00"
+   },
+   {
+    "title": "Japan exports growth in November sharply misses estimates, imports overshoot expectations",
+    "date": "2026-12-16T00:28:45+00:00"
    },
    {
     "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
@@ -145,13 +149,13 @@
    {
     "title": "H&R Block to pay $5 million in refunds in free tax filing settlement",
     "date": "2026-12-15T21:46:32+00:00"
-   },
-   {
-    "title": "Investors can pick up extra yield in a 'quintessential' tax-free bond",
-    "date": "2026-12-15T21:14:32+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "President Trump declares America 'undisputed leader of the world' as G20 summit concludes",
+    "date": "2026-12-16T00:35:55+00:00"
+   },
    {
     "title": "Josh Shapiro breaks from Democratic Party, joins Trump's education tax credit program",
     "date": "2026-12-16T00:21:52+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "FIRST ON FOX: Rising antisemitism in 2026 turned anti-Israel hostility into direct targeting of Jews, ADL says",
     "date": "2026-12-15T23:30:22+00:00"
-   },
-   {
-    "title": "Portland's WNBA team plays with fire with sneaky swipe at Fever in schedule release video",
-    "date": "2026-12-15T23:24:34+00:00"
    }
   ]
  }
