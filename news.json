@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T10:02:31.051329+00:00",
+ "updated": "2026-12-16T10:07:31.043383+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "משבר אמון",
+    "date": "2026-12-16T10:00:08+00:00"
+   },
    {
     "title": "נשיא העליון עמית נפגש עם חיות ופוגלמן: \"מועמדים לראשות ועדת החקירה הממלכתית\"",
     "date": "2026-12-16T09:51:48+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "השגרירה היא רק ההתחלה: \"ירח הדבש\" של ישראל ומרוקו - והאינטרסים שמאחוריו",
     "date": "2026-12-16T07:50:41+00:00"
-   },
-   {
-    "title": "גולן זימן את המפכ\"ל לדיון דחוף, איזנקוט גינה את הפורעים בירושלים: \"גזענות. קו אדום\"",
-    "date": "2026-12-16T07:26:19+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "LA's socialist mayor's first speech backfires when she calls out 'greatest danger' facing city: 'Insulting'",
+    "date": "2026-12-16T10:00:46+00:00"
+   },
+   {
+    "title": "America banned their language, then Navajo Code Talkers helped win WWII",
+    "date": "2026-12-16T10:00:44+00:00"
+   },
+   {
+    "title": "Warren Buffett’s death may have just handed the left a massive secret weapon ahead of election season",
+    "date": "2026-12-16T10:00:44+00:00"
+   },
+   {
     "title": "The higher AOC climbs, the greater the threat to the Founders' vision",
     "date": "2026-12-16T09:50:29+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
     "date": "2026-12-16T01:58:26+00:00"
-   },
-   {
-    "title": "Arch Manning addresses viral photo of him in a sling that sent Texas fans into a panic",
-    "date": "2026-12-16T01:56:34+00:00"
-   },
-   {
-    "title": "Hungary and Slovakia block Ukraine, Moldova EU membership bids in last-minute standoff",
-    "date": "2026-12-16T01:53:29+00:00"
-   },
-   {
-    "title": "North Carolina high school teacher smiles in mugshot after arrest over alleged student sex act",
-    "date": "2026-12-16T01:48:19+00:00"
    }
   ]
  }
