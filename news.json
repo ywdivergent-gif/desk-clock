@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T02:12:28.404956+00:00",
+ "updated": "2026-12-16T02:17:22.617481+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "סוכן הגירה מואשם ברצח מפגין, כשנה אחרי הירי שהסעיר את אמריקה: \"טראמפ אשם\"",
+    "date": "2026-12-16T02:11:03+00:00"
+   },
    {
     "title": "כמה מהר תקבל טורקיה F-35, מה יכול לבלום אותה - ומה תעשה ישראל",
     "date": "2026-12-15T23:19:09+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נאשם באיומים על ח\"כים ואשת תקשורת: \"פתחתי ארגון של ציידי ביביסטים\"",
     "date": "2026-12-15T20:26:50+00:00"
-   },
-   {
-    "title": "המהלך של ליברמן שנבלם בקו אדום בצבא: \"הוא עשה בדיוק מה שכ\"ץ עשה לפניו\"",
-    "date": "2026-12-15T20:13:53+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trent Williams offers reality check, warns 49ers against embracing 'unstoppable' label",
+    "date": "2026-12-16T02:03:22+00:00"
+   },
+   {
     "title": "Iran orders military to 'neutralize' US blockade, warns it can seize US warplanes",
     "date": "2026-12-16T01:58:26+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Whoopi Goldberg admits to hiring an immigrant worker, claims he was 'disappeared' by Trump admin",
     "date": "2026-12-16T01:01:08+00:00"
-   },
-   {
-    "title": "Christian Pulisic has moved up to hold hands in public status with Megan Moroney as singer embraces WAG life",
-    "date": "2026-12-16T00:52:21+00:00"
    }
   ]
  }
