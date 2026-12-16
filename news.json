@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T20:12:52.347431+00:00",
+ "updated": "2026-12-16T20:17:52.523295+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+    "date": "2026-12-16T20:17:21+00:00"
+   },
+   {
+    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+    "date": "2026-12-16T20:13:36+00:00"
+   },
+   {
     "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
     "date": "2026-12-16T20:12:03+00:00"
    },
    {
     "title": "Options Action: A massive trade just happened in Anthropic",
     "date": "2026-12-16T20:02:07+00:00"
-   },
-   {
-    "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-    "date": "2026-12-16T20:01:23+00:00"
    },
    {
     "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
@@ -145,13 +149,13 @@
    {
     "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
     "date": "2026-12-16T19:02:28+00:00"
-   },
-   {
-    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-    "date": "2026-12-16T18:52:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Pathetic wannabe broadcaster Mark Jones calls Caitlin Clark an 'overrated coach killer'",
+    "date": "2026-12-16T20:15:44+00:00"
+   },
    {
     "title": "UN chief’s farewell presser puts him on defensive over official’s antisemitism controversy",
     "date": "2026-12-16T20:09:56+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "2026 edition of Army-Navy rivalry becomes second-most-watched game in series since 1990",
     "date": "2026-12-16T19:10:35+00:00"
-   },
-   {
-    "title": "Avid outdoorsman reports witnessing a white Bigfoot dumpster diving for pumpkins in an Ohio apartment complex",
-    "date": "2026-12-16T19:08:48+00:00"
    }
   ]
  }
