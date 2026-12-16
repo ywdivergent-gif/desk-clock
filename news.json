@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T15:32:40.909953+00:00",
+ "updated": "2026-12-16T15:37:40.891499+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Lightning pull goalie under a minute into third period, give up earliest ENG in NHL history",
+    "date": "2026-12-16T15:31:52+00:00"
+   },
+   {
     "title": "Gretchen Wilson calls out double standard after Ella Langley faces backlash over deer hunting photos",
     "date": "2026-12-16T15:26:02+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Olivia Dunne brings holiday cheer for Miller Lite as Bud Light bets on Peyton Manning and George Kittle",
     "date": "2026-12-16T14:11:33+00:00"
-   },
-   {
-    "title": "Olivia Dunne, the First Lady of MLB, takes blowtorch to Forbes writer for 'hit piece' on Paul Skenes",
-    "date": "2026-12-16T14:08:39+00:00"
    }
   ]
  }
