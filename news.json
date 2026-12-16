@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:27:51.831380+00:00",
+ "updated": "2026-12-16T21:32:51.618441+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Wednesday: Fervo Energy, Rocket Lab, Jabil, Ciena & more",
+    "date": "2026-12-16T21:30:07+00:00"
+   },
+   {
+    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+    "date": "2026-12-16T21:29:28+00:00"
+   },
+   {
     "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
     "date": "2026-12-16T21:18:51+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Why we don't agree with a Salesforce sell call — plus, can the market hang on here",
     "date": "2026-12-16T20:23:36+00:00"
-   },
-   {
-    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-    "date": "2026-12-16T20:13:36+00:00"
-   },
-   {
-    "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
-    "date": "2026-12-16T19:46:38+00:00"
    }
   ],
   "fox": [
