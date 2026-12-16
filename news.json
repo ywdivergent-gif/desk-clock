@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T13:37:40.960979+00:00",
+ "updated": "2026-12-16T13:42:40.644090+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ברוסיה של פוטין, גם \"פליקס הברזל\" מעידן הטרור האדום חוזר להיות גיבור",
+    "date": "2026-12-16T13:36:57+00:00"
+   },
    {
     "title": "איזנקוט ממשיך לאייש את הכוורת: מינה את היועץ המדיני של שרון ואולמרט",
     "date": "2026-12-16T13:15:52+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הזנחה מזעזעת בפלורידה: דביבון מחמד הרג תינוקת שהושארה לבד בפעוטון",
     "date": "2026-12-16T10:10:52+00:00"
-   },
-   {
-    "title": "משבר אמון",
-    "date": "2026-12-16T10:00:08+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Wednesday: Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
-    "date": "2026-12-16T13:36:54+00:00"
+    "title": "S&P 500 futures bounce as benchmark clings to 2026 gain: Live updates",
+    "date": "2026-12-16T13:39:05+00:00"
    },
    {
-    "title": "S&P 500 futures bounce as benchmark clings to 2026 gain: Live updates",
-    "date": "2026-12-16T13:36:16+00:00"
+    "title": "Stocks making the biggest moves Wednesday: Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
+    "date": "2026-12-16T13:37:30+00:00"
    },
    {
     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
