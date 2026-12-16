@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:32:52.824436+00:00",
+ "updated": "2026-12-16T19:37:52.709947+00:00",
  "feeds": {
   "ynet": [
    {
@@ -43,7 +43,7 @@
     "date": "2026-12-16T16:40:30+00:00"
    },
    {
-    "title": "בעקבות מחדל פליי דובאי: ההחלטה שקיבלה שרת התחבורה החדשה",
+    "title": "בעקבות מחדל פליי דובאי: ההחלטה של שרת התחבורה טרנר - וקרב הגרסאות מול רגב",
     "date": "2026-12-16T16:03:44+00:00"
    },
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+    "date": "2026-12-16T19:37:37+00:00"
+   },
+   {
+    "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
+    "date": "2026-12-16T19:35:07+00:00"
+   },
+   {
     "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-    "date": "2026-12-16T19:31:52+00:00"
+    "date": "2026-12-16T19:33:04+00:00"
    },
    {
     "title": "A massive trade just happened in Anthropic. Watch Options Action live",
     "date": "2026-12-16T19:31:42+00:00"
-   },
-   {
-    "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
-    "date": "2026-12-16T19:28:50+00:00"
    },
    {
     "title": "UBS loves SpaceX and these other top picks for 2027",
@@ -145,13 +149,17 @@
    {
     "title": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
     "date": "2026-12-16T18:19:10+00:00"
-   },
-   {
-    "title": "Use 5 phrases to respond to family 'guilt traps' during the holidays—without causing a fight, says Harvard-trained psychologist",
-    "date": "2026-12-16T18:15:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Illegal immigrant Lyft driver accused of raping passenger was released into US under Biden admin, DHS says",
+    "date": "2026-12-16T19:32:57+00:00"
+   },
+   {
+    "title": "Trump administration sues Houston Mayor John Whitmire over executive order limiting ICE cooperation",
+    "date": "2026-12-16T19:32:17+00:00"
+   },
    {
     "title": "Charles Barkley bends a knee to 'bitter women' on 'The View' after heated back-and-forth",
     "date": "2026-12-16T19:31:01+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Treasury sanctions massive alleged Caribbean cocaine network located 50 miles from US shore",
     "date": "2026-12-16T18:38:20+00:00"
-   },
-   {
-    "title": "OutKick readers share their wildest mountain lion encounters after big cat videos go viral",
-    "date": "2026-12-16T18:30:33+00:00"
-   },
-   {
-    "title": "Buccaneers release statement amid Bucky Irving retirement speculation after running back's cryptic posts",
-    "date": "2026-12-16T18:20:19+00:00"
    }
   ]
  }
