@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T14:02:41.082198+00:00",
+ "updated": "2026-12-16T14:07:40.885764+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
+    "date": "2026-12-16T14:06:43+00:00"
+   },
+   {
+    "title": "Jim Cramer's top 10 things to watch in the stock market Wednesday",
+    "date": "2026-12-16T14:06:20+00:00"
+   },
+   {
     "title": "S&P 500 futures bounce as benchmark clings to 2026 gain: Live updates",
-    "date": "2026-12-16T14:02:13+00:00"
+    "date": "2026-12-16T14:04:12+00:00"
+   },
+   {
+    "title": "American Airlines hikes frequent flyer status requirements for the first time in years. Here's what's changing",
+    "date": "2026-12-16T14:00:01+00:00"
    },
    {
     "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
@@ -127,10 +139,6 @@
     "date": "2026-12-16T13:09:00+00:00"
    },
    {
-    "title": "Apple is capping Siri AI just as it gives users more reasons to try it",
-    "date": "2026-12-16T13:00:01+00:00"
-   },
-   {
     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
     "date": "2026-12-16T12:55:28+00:00"
    },
@@ -141,17 +149,13 @@
    {
     "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
     "date": "2026-12-16T12:44:33+00:00"
-   },
-   {
-    "title": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
-    "date": "2026-12-16T12:35:53+00:00"
-   },
-   {
-    "title": "The mortgage market is 'frozen,' says MBA economist",
-    "date": "2026-12-16T12:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Prince Harry can’t make Princess Diana film from ‘pool house in Montecito’ as UK move sparks tension: expert",
+    "date": "2026-12-16T14:00:58+00:00"
+   },
    {
     "title": "Riley Green says watching Ella Langley's rise in country music has been 'pretty amazing'",
     "date": "2026-12-16T13:47:28+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Girls’ sports movement hits breaking point after SCOTUS setback and more top headlines",
     "date": "2026-12-16T12:27:12+00:00"
-   },
-   {
-    "title": "Meloni comes face to face with Trump months after his brutal ‘restraining order’ jab",
-    "date": "2026-12-16T12:09:47+00:00"
    }
   ]
  }
