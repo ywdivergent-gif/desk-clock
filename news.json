@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T22:27:51.153458+00:00",
+ "updated": "2026-12-16T22:32:51.614600+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,6 +107,10 @@
     "date": "2026-12-16T22:11:21+00:00"
    },
    {
+    "title": "Jim Cramer calls Starbucks a buy as shares slide but business momentum builds",
+    "date": "2026-12-16T22:08:35+00:00"
+   },
+   {
     "title": "Justice Department breached as part of AI-powered hacking wave",
     "date": "2026-12-16T22:01:35+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
     "date": "2026-12-16T20:33:59+00:00"
-   },
-   {
-    "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-    "date": "2026-12-16T20:33:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "JD Vance celebrates ‘proud dad moment’ after 9-year-old son bags 10-point buck",
+    "date": "2026-12-16T22:24:27+00:00"
+   },
    {
     "title": "Prepare for all your holiday cooking with a fresh set of HexClad pots and pans while it’s more than $450 off",
     "date": "2026-12-16T22:20:34+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Hillary Clinton endorses court expansion, scrapping filibuster and ending Electoral College, citing 2016 loss",
     "date": "2026-12-16T21:13:50+00:00"
-   },
-   {
-    "title": "Biden EPA weighted DEI scores over financial warnings in $20B green-grant ‘Titanic’ rush, major report finds",
-    "date": "2026-12-16T21:13:41+00:00"
    }
   ]
  }
