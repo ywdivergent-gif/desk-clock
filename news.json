@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:23:00.412189+00:00",
+ "updated": "2026-12-16T23:28:00.451813+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures rise as S&P 500 fights to maintain 2026 gains: Live updates",
-    "date": "2026-12-16T23:21:55+00:00"
+    "date": "2026-12-16T23:27:13+00:00"
    },
    {
     "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "‘Landman’ stars Ali Larter, Billy Bob Thornton spark fan frenzy with dramatic season 3 photos: ‘Let’s gooo’",
+    "date": "2026-12-16T23:26:35+00:00"
+   },
+   {
     "title": "Betr Promo Code FOXNEWS: Claim $200 and 4x Free Picks for Tonight's NBA Slate, Starting With Celtics-Wizards",
     "date": "2026-12-16T23:20:49+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "A'ja Wilson wants a 'player-first' WNBA commissioner, and that's the last thing the league needs",
     "date": "2026-12-16T22:37:13+00:00"
-   },
-   {
-    "title": "Israeli forces fire into Syria compound 'by mistake,' killing four UN peacekeepers",
-    "date": "2026-12-16T22:36:49+00:00"
    }
   ]
  }
