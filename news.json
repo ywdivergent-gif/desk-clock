@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:07:52.758595+00:00",
+ "updated": "2026-12-16T18:12:52.359693+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-    "date": "2026-12-16T18:01:41+00:00"
+    "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
+    "date": "2026-12-16T18:11:19+00:00"
    },
    {
     "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-    "date": "2026-12-16T18:01:01+00:00"
+    "date": "2026-12-16T18:09:56+00:00"
    },
    {
-    "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
-    "date": "2026-12-16T18:00:16+00:00"
+    "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+    "date": "2026-12-16T18:01:41+00:00"
    },
    {
     "title": "Stocks making the biggest moves midday: Fervo Energy, Rocket Lab, Jabil, Ciena & more",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "NYPD detectives' union backs proposal to add 580 officers to ranks after Jacky Liang killing",
+    "date": "2026-12-16T18:08:33+00:00"
+   },
    {
     "title": "Why the Suns plus the point spread is the NBA betting play tonight against the Pistons",
     "date": "2026-12-16T18:03:14+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "South Alabama vs Fresno State in the San Juan Bowl with the over as today's top pick",
     "date": "2026-12-16T17:00:09+00:00"
-   },
-   {
-    "title": "Rogan locks horns with William Shatner, defends Elon Musk's Twitter purchase and DOGE impact",
-    "date": "2026-12-16T16:55:30+00:00"
    }
   ]
  }
