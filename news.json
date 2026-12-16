@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:53:00.426247+00:00",
+ "updated": "2026-12-16T23:58:00.785956+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Senate passes bill banning Chinese automakers in U.S.",
+    "date": "2026-12-16T23:54:43+00:00"
+   },
+   {
     "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
     "date": "2026-12-16T23:48:39+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Stocks making the biggest moves Wednesday: Fervo Energy, Rocket Lab, Jabil, Ciena & more",
     "date": "2026-12-16T21:49:36+00:00"
-   },
-   {
-    "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
-    "date": "2026-12-16T21:18:51+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "NBA poised to expand to 32 teams with Las Vegas, Seattle franchises expected to be awarded franchises: report",
+    "date": "2026-12-16T23:56:16+00:00"
+   },
    {
     "title": "Biden-era abortion pill rules under scrutiny as study finds pregnancy-loss death rate surged nearly 50%",
     "date": "2026-12-16T23:34:31+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Antonio Brown chimes in on Bucky Irving, willing to offer advice amid running back's retirement speculation",
     "date": "2026-12-16T23:00:13+00:00"
-   },
-   {
-    "title": "Fox News Poll: Voters feel safe, want tougher sentencing",
-    "date": "2026-12-16T23:00:04+00:00"
    }
   ]
  }
