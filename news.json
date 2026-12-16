@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T12:57:41.032520+00:00",
+ "updated": "2026-12-16T13:02:40.967394+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "החוקר זיהה חבלות על פני האישה שנחשדה בגניבת רכב: בעלה נעצר - והואשם בתקיפה",
+    "date": "2026-12-16T12:58:16+00:00"
+   },
    {
     "title": "35 שנות יחסים בין אוקראינה לישראל: \"אנחנו מתוכנתים להיות יותר מחברים\"",
     "date": "2026-12-16T12:50:22+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נשיא העליון עמית נפגש עם חיות ופוגלמן: \"המועמדים לראשות ועדת החקירה הממלכתית\"",
     "date": "2026-12-16T09:51:48+00:00"
-   },
-   {
-    "title": "צה\"ל הכריז על פרופיל רפואי חדש | זו המשמעות",
-    "date": "2026-12-16T09:45:28+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Chiefs' Travis Kelce says him yelling at coaches 'gets taken way out of context'",
+    "date": "2026-12-16T12:59:58+00:00"
+   },
+   {
     "title": "Nvidia CEO Jensen Huang reportedly tells Congress he had more affairs with foreign women",
     "date": "2026-12-16T12:47:29+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Simple breath test could catch America’s deadliest cancer without a painful biopsy",
     "date": "2026-12-16T12:00:07+00:00"
-   },
-   {
-    "title": "Curt Cignetti blasts CFP selection committee, SEC: 'USC would be the second best team in the SEC'",
-    "date": "2026-12-16T11:55:55+00:00"
    }
   ]
  }
