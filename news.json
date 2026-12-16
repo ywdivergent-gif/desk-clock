@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T20:42:52.247969+00:00",
+ "updated": "2026-12-16T20:47:52.163855+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הקיפו את האוטובוס, קראו \"מוות לערבים!\": נהג אוטובוס הותקף בידי פעילי ימין | תיעוד",
+    "date": "2026-12-16T20:40:08+00:00"
+   },
    {
     "title": "תקפו ערבים, וחופשיים: מחסום הפחד שנפרץ - וההנחיות של גולן למפכ\"ל",
     "date": "2026-12-16T19:48:13+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט \"מחזיר את הגלגל אחורה\": ההימור על היועץ המדיני החדש | פרשנות",
     "date": "2026-12-16T17:03:24+00:00"
-   },
-   {
-    "title": "מועצת חכמי התורה של ש\"ס קבעה: לא מצטרפים לממשלת איזנקוט",
-    "date": "2026-12-16T16:54:34+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Howard Lutnick will testify Thursday. He's already started answering questions",
+    "date": "2026-12-16T20:42:53+00:00"
+   },
+   {
     "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
     "date": "2026-12-16T20:33:59+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
     "date": "2026-12-16T19:15:44+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Fervo Energy, Rocket Lab, Jabil, Ciena & more",
-    "date": "2026-12-16T19:12:22+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Fans in awe of the field conditions for tonight's San Juan bowl, WNBA's Lexie Hull hits beach, Livvy goes off!",
+    "date": "2026-12-16T20:44:05+00:00"
+   },
+   {
+    "title": "Cam Newton continues to shade Brock Purdy, says Shedeur Sanders has more upside than the Pro Bowler",
+    "date": "2026-12-16T20:43:00+00:00"
+   },
    {
     "title": "Massive fire erupts at Texas chemical plant, prompting shelter-in-place advisory",
     "date": "2026-12-16T20:39:26+00:00"
@@ -165,7 +173,7 @@
     "date": "2026-12-16T20:31:53+00:00"
    },
    {
-    "title": "AOC recounts her own subway fears after opposing National Guard solution after fatal chef beating",
+    "title": "AOC recounts her own subway fears after opposing National Guard solution in wake of fatal chef beating",
     "date": "2026-12-16T20:26:47+00:00"
    },
    {
@@ -191,14 +199,6 @@
    {
     "title": "Socialist councilman under fire over Pledge of Allegiance move right after taking office: 'Just the beginning'",
     "date": "2026-12-16T19:45:02+00:00"
-   },
-   {
-    "title": "Trump welcomes Turkey back into fighter jet program 7 years after its expulsion over Russian arms deal",
-    "date": "2026-12-16T19:45:00+00:00"
-   },
-   {
-    "title": "Illegal immigrant Lyft driver accused of raping passenger was released into US under Biden admin, DHS says",
-    "date": "2026-12-16T19:32:57+00:00"
    }
   ]
  }
