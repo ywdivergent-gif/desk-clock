@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:47:41.315414+00:00",
+ "updated": "2026-12-16T13:52:40.717984+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "UnitedHealth restructures PBM as standalone unit, issues mixed 2027 outlook",
+    "date": "2026-12-16T13:51:10+00:00"
+   },
+   {
+    "title": "Here are Wednesday's biggest analyst calls: Nvidia, Apple, Anthropic, SpaceX, GM, Caterpillar, P&G & more",
+    "date": "2026-12-16T13:45:03+00:00"
+   },
+   {
     "title": "S&P 500 futures bounce as benchmark clings to 2026 gain: Live updates",
     "date": "2026-12-16T13:39:05+00:00"
    },
@@ -135,23 +143,27 @@
     "date": "2026-12-16T12:44:33+00:00"
    },
    {
-    "title": "Caterpillar has struggled recently. Barclays says its a buy heading into 2027",
-    "date": "2026-12-16T12:39:37+00:00"
-   },
-   {
     "title": "Why AstraZeneca just bet $11 billion on a tiny corner of the obesity market",
     "date": "2026-12-16T12:35:53+00:00"
    },
    {
     "title": "The mortgage market is 'frozen,' says MBA economist",
     "date": "2026-12-16T12:00:01+00:00"
-   },
-   {
-    "title": "Can the government, and billions of dollars, make flying safer and more efficient?",
-    "date": "2026-12-16T12:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Riley Green says watching Ella Langley's rise in country music has been 'pretty amazing'",
+    "date": "2026-12-16T13:47:28+00:00"
+   },
+   {
+    "title": "CBS News rocked by buyouts as editor Bari Weiss attempts to navigate through network's challenges",
+    "date": "2026-12-16T13:46:14+00:00"
+   },
+   {
+    "title": "Think tank's drug smuggling report derailed by critics over what its own chart proves on illegal immigration",
+    "date": "2026-12-16T13:41:18+00:00"
+   },
    {
     "title": "LIVE CHAT: SCOTUS rejects female wrestler’s relief over competing against trans athletes, Alito dissents",
     "date": "2026-12-16T13:29:05+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Meloni comes face to face with Trump months after his brutal ‘restraining order’ jab",
     "date": "2026-12-16T12:09:47+00:00"
-   },
-   {
-    "title": "Wife, 66, accused of plotting husband's murder with 19-year-old 'situationship' lover: sheriff",
-    "date": "2026-12-16T12:00:58+00:00"
-   },
-   {
-    "title": "GOP targets DC's soft-on-crime laws after 19-year-old gunman walks away with probation",
-    "date": "2026-12-16T12:00:35+00:00"
-   },
-   {
-    "title": "NASA administrator says new telescope is just the beginning of new age of exploration",
-    "date": "2026-12-16T12:00:13+00:00"
    }
   ]
  }
