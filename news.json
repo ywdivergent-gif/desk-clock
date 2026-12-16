@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-16T14:42:41.102612+00:00",
+ "updated": "2026-12-16T14:47:40.680698+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "דיווח ראשוני: הרוגים ופצועים מכוח האו\"ם בסוריה מירי שוגג של צה\"ל",
+    "date": "2026-12-16T14:37:56+00:00"
+   },
    {
     "title": "הבעל שנקשר לפרשת פיצוץ הרכב באיילון נעצר: חשד שחטף אדם כדי לסחוט אותו",
     "date": "2026-12-16T14:08:48+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "חשד לניסיון אונס בראשון לציון: שלף אישה מהרכב באיומי סכין, היא נאבקה והצליחה להבריחו",
     "date": "2026-12-16T11:29:16+00:00"
-   },
-   {
-    "title": "ועדת חקירה ממלכתית: האמון מתחיל מההרכב",
-    "date": "2026-12-16T10:11:35+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
-    "date": "2026-12-16T14:40:42+00:00"
+    "title": "S&P 500 bounces after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
+    "date": "2026-12-16T14:46:27+00:00"
    },
    {
-    "title": "S&P 500 bounces after nearly wiping out 2026 gain as Micron leads chip stock comeback: Live updates",
-    "date": "2026-12-16T14:39:29+00:00"
+    "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete",
+    "date": "2026-12-16T14:45:46+00:00"
+   },
+   {
+    "title": "Supreme Court to hear Trump appeal in $83M E. Jean Carroll case",
+    "date": "2026-12-16T14:45:24+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Wednesday: Jabil, Allstate, Nvidia, Trimble, Cleveland-Cliffs & more",
+    "date": "2026-12-16T14:40:42+00:00"
    },
    {
     "title": "Apple announces $8.5 billion deal with Micron for memory",
@@ -141,14 +149,6 @@
    {
     "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
     "date": "2026-12-16T12:55:28+00:00"
-   },
-   {
-    "title": "Rory McIlroy to design 2031 Ryder Cup golf course in Spain",
-    "date": "2026-12-16T12:53:55+00:00"
-   },
-   {
-    "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
-    "date": "2026-12-16T12:44:33+00:00"
    }
   ],
   "fox": [
