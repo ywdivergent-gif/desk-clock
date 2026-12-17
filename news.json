@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T08:03:10.368757+00:00",
+ "updated": "2026-12-17T08:08:10.459179+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+    "date": "2026-12-17T08:01:06+00:00"
+   },
+   {
     "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
     "date": "2026-12-17T07:49:22+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
     "date": "2026-12-17T01:22:57+00:00"
-   },
-   {
-    "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
-    "date": "2026-12-17T01:16:01+00:00"
    }
   ],
   "fox": [
