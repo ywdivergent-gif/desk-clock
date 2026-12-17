@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T08:48:10.840166+00:00",
+ "updated": "2026-12-17T08:53:10.374757+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "יותר משנתיים אחרי הרצח ביפו: הוסגר לישראל חשוד שנמלט למולדובה",
+    "date": "2026-12-17T08:46:20+00:00"
+   },
    {
     "title": "\"מסיים משמרת ואומר תודה שאני חי\": נהגי האוטובוס שהפכו למטרה בהתפרעויות הגזעניות",
     "date": "2026-12-17T07:29:59+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הצעות לממשלה החדשה",
     "date": "2026-12-17T05:33:49+00:00"
-   },
-   {
-    "title": "גם ב-2027 כל גדודי המילואים יופעלו. צה\"ל דורש: החזירו את שירות החובה ל-3 שנים",
-    "date": "2026-12-17T05:04:44+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "From the U.S. to the EU: India's trade deals stand to supercharge its exports, boost currency",
+    "date": "2026-12-17T08:42:43+00:00"
+   },
+   {
     "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
     "date": "2026-12-17T08:24:05+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
     "date": "2026-12-17T01:34:16+00:00"
-   },
-   {
-    "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
-    "date": "2026-12-17T01:22:57+00:00"
    }
   ],
   "fox": [
