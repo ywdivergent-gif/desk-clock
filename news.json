@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:53:31.074618+00:00",
+ "updated": "2026-12-17T20:58:31.661703+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+    "date": "2026-12-17T20:56:22+00:00"
+   },
+   {
+    "title": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
+    "date": "2026-12-17T20:37:04+00:00"
+   },
+   {
     "title": "Dow surges 1,000 points, S&P 500 gains 3% as tech rally accelerates: Live updates",
     "date": "2026-12-17T20:27:47+00:00"
    },
@@ -123,10 +131,6 @@
     "date": "2026-12-17T19:40:59+00:00"
    },
    {
-    "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-    "date": "2026-12-17T19:32:41+00:00"
-   },
-   {
     "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
     "date": "2026-12-17T19:27:45+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
     "date": "2026-12-17T18:54:19+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Wolfspeed, Nvidia, Moderna, Micron, Bloom Energy & more",
-    "date": "2026-12-17T18:21:51+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Best Sportsbook Promos for Chargers vs 49ers as You Can Claim $2000+ in Bonus Bets on TNF",
+    "date": "2026-12-17T20:52:54+00:00"
+   },
+   {
+    "title": "Heather Locklear says she would consider marrying Lorenzo Lamas after two failed marriages",
+    "date": "2026-12-17T20:50:11+00:00"
+   },
    {
     "title": "Taylor Swift partying with Chiefs WAGs has suburban moms on edge & which sports franchise won't kill you?",
     "date": "2026-12-17T20:45:49+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Jimmy Kimmel sarcastically thanks Donald Trump amid contract renewal, says 'credit where credit is due'",
     "date": "2026-12-17T19:31:59+00:00"
-   },
-   {
-    "title": "Olympic hockey hero reportedly dating model Kaia Gerber, viral duck hunt proposal & situationship gone wrong",
-    "date": "2026-12-17T19:23:50+00:00"
-   },
-   {
-    "title": "LISTEN: Arkansas socialite’s husband calls 911 about missing wife before being charged with murder",
-    "date": "2026-12-17T19:20:25+00:00"
    }
   ]
  }
