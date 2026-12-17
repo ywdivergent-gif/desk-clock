@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:13:18.959114+00:00",
+ "updated": "2026-12-17T11:18:18.744224+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures climb as S&P 500 fights to hold 2026 gains: Live updates",
-    "date": "2026-12-17T11:12:18+00:00"
+    "date": "2026-12-17T11:16:41+00:00"
    },
    {
     "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Former Texas congresswoman offers candid take on immigration after video of singing detainees goes viral",
+    "date": "2026-12-17T11:02:08+00:00"
+   },
+   {
     "title": "Waffle House's mandatory 20% takeout fee sparks backlash, debate over restaurant surcharges",
     "date": "2026-12-17T11:00:38+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Visitors can now carry firearms inside public areas of National Park Service buildings",
     "date": "2026-12-17T05:55:35+00:00"
-   },
-   {
-    "title": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
-    "date": "2026-12-17T05:25:34+00:00"
    }
   ]
  }
