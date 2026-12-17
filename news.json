@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T00:38:00.462198+00:00",
+ "updated": "2026-12-17T00:43:00.427337+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גם ב-2027: כל גדודי המילואים יופעלו",
+    "date": "2026-12-17T00:42:06+00:00"
+   },
    {
     "title": "\"הניסיון להכניע את התקשורת החופשית - נכשל\": בוטל חוק השידורים של קרעי",
     "date": "2026-12-17T00:12:26+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "היזם הישראלי ששוחרר מהכלא תובע 428 מיליון דולר מקפריסין: \"פעלה נגד עסקיו\"",
     "date": "2026-12-16T18:39:51+00:00"
-   },
-   {
-    "title": "לראשונה תחת ממשלת איזנקוט: אושרו כ-3,104 יחידות דיור בהתנחלויות",
-    "date": "2026-12-16T18:23:32+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Beloved California ER nurse, 28, killed by suspected drunken driver during Hawaii family visit: police",
+    "date": "2026-12-17T00:35:10+00:00"
+   },
+   {
     "title": "6 thoughtful gifts under $30 you can still buy in time for Christmas",
     "date": "2026-12-17T00:16:42+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "BetMGM Bonus Code FOXNEWS Covers Your First NBA Bet up to $1500 Tonight, Celtics-Wizards, Lakers-Timberwolves",
     "date": "2026-12-16T23:10:44+00:00"
-   },
-   {
-    "title": "Former Tennessee government employee reaches settlement with state after firing over Charlie Kirk posts",
-    "date": "2026-12-16T23:09:54+00:00"
    }
   ]
  }
