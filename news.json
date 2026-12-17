@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:38:18.931830+00:00",
+ "updated": "2026-12-17T10:43:18.842804+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+    "date": "2026-12-17T10:30:01+00:00"
+   },
+   {
     "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
     "date": "2026-12-17T10:21:24+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
     "date": "2026-12-17T01:39:29+00:00"
-   },
-   {
-    "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-    "date": "2026-12-17T01:34:16+00:00"
    }
   ],
   "fox": [
