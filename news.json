@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T13:23:19.157250+00:00",
+ "updated": "2026-12-17T13:28:18.981214+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הסכם \"משטרת עזה\", באישור ישראל: מאות פלסטינים יישלחו לאימונים במצרים",
+    "date": "2026-12-17T13:25:13+00:00"
+   },
    {
     "title": "\"איפה חנה איזנקוט מסתפרת?\", \"אשכנזים לא יישנו\": ההסתה מאחורי המהומות",
     "date": "2026-12-17T13:20:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אחרי ההסגרה לישראל: ערן חייא נאשם בשני ניסיונות לחסל את אלי מוסלי",
     "date": "2026-12-17T09:43:26+00:00"
-   },
-   {
-    "title": "בעלת פעוטון מואשמת בעשרות מקרי התעללות: \"חיבקה - ואז הכתה ללא סיבה\"",
-    "date": "2026-12-17T09:38:16+00:00"
    }
   ],
   "ynetnews": [
@@ -103,24 +103,28 @@
   ],
   "cnbc": [
    {
+    "title": "European Central Bank follows Fed with interest rate hike",
+    "date": "2026-12-17T13:27:49+00:00"
+   },
+   {
+    "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+    "date": "2026-12-17T13:27:23+00:00"
+   },
+   {
+    "title": "Lutnick testimony live updates: Megaspeed delay, chip sales timelines being probed",
+    "date": "2026-12-17T13:25:43+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
+    "date": "2026-12-17T13:25:29+00:00"
+   },
+   {
     "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
     "date": "2026-12-17T13:22:18+00:00"
    },
    {
-    "title": "European Central Bank follows Fed with interest rate hike",
-    "date": "2026-12-17T13:18:27+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
-    "date": "2026-12-17T13:17:34+00:00"
-   },
-   {
     "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
     "date": "2026-12-17T13:11:58+00:00"
-   },
-   {
-    "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
-    "date": "2026-12-17T13:08:06+00:00"
    },
    {
     "title": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector",
@@ -145,13 +149,13 @@
    {
     "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
     "date": "2026-12-17T12:17:23+00:00"
-   },
-   {
-    "title": "This solar stock has struggled in 2026, but is on the verge of a comeback, Morgan Stanley says",
-    "date": "2026-12-17T12:01:45+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "WHAT DO YOU THINK? Amazon-Mamdani fight pits socialism against capitalism",
+    "date": "2026-12-17T13:27:29+00:00"
+   },
    {
     "title": "The supplies countries are telling residents to stock up on amid concerns over digital outages",
     "date": "2026-12-17T13:11:22+00:00"
@@ -165,11 +169,11 @@
     "date": "2026-12-17T13:00:58+00:00"
    },
    {
-    "title": "Suspicious odor plus glued zipper lead TSA to remarkable 28-pound discovery",
+    "title": "‘Frisco King’ star Samuel L Jackson says seeing open-carry guns in Texas brought back one childhood memory",
     "date": "2026-12-17T13:00:37+00:00"
    },
    {
-    "title": "‘Frisco King’ star Samuel L. Jackson says seeing open-carry guns in Texas brought back one childhood memory",
+    "title": "Suspicious odor plus glued zipper lead TSA to remarkable 28-pound discovery",
     "date": "2026-12-17T13:00:37+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Amazon warns it will move delivery operations if Mamdani-backed bill becomes law and more top headlines",
     "date": "2026-12-17T12:29:49+00:00"
-   },
-   {
-    "title": "OutKick's Craig Carton weighs in on Kallie Keeler, transgender wrestling issue: 'How come there's no boycott?'",
-    "date": "2026-12-17T12:07:49+00:00"
    }
   ]
  }
