@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T21:03:31.825080+00:00",
+ "updated": "2026-12-17T21:08:30.157031+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "תיעוד קשה לצפייה: פרצו לנגרייה - וירו למוות באב לעיני בנו",
+    "date": "2026-12-17T21:03:30+00:00"
+   },
    {
     "title": "מפלה לטראמפ בקונגרס: הווטו על חשיפת מסמכי אפשטיין בוטל",
     "date": "2026-12-17T20:32:33+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "לפיד ביקר באיחוד האמירויות: \"נחדש את פורום הנגב, נרחיב את ההסכמים\"",
     "date": "2026-12-17T16:53:08+00:00"
-   },
-   {
-    "title": "זמיר קרא ל\"חקיקת גיוס דחופה\", צה\"ל לא מתנגד לבחינת סדרי העדיפויות במעצר עריקים",
-    "date": "2026-12-17T16:52:05+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed",
+    "date": "2026-12-17T20:58:16+00:00"
+   },
+   {
     "title": "Best Sportsbook Promos for Chargers vs 49ers as You Can Claim $2000+ in Bonus Bets on TNF",
     "date": "2026-12-17T20:52:54+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Judge accidentally freed a hacker months before his plane vanished — now he's out of the US",
     "date": "2026-12-17T19:40:52+00:00"
-   },
-   {
-    "title": "Jimmy Kimmel sarcastically thanks Donald Trump amid contract renewal, says 'credit where credit is due'",
-    "date": "2026-12-17T19:31:59+00:00"
    }
   ]
  }
