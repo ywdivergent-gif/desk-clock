@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:58:31.782892+00:00",
+ "updated": "2026-12-17T18:03:31.752386+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Thursday: Nvidia, Moderna, Broadcom, Lennar, MillerKnoll & more",
-    "date": "2026-12-17T17:48:21+00:00"
+    "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+    "date": "2026-12-17T18:03:06+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves midday: Wolfspeed, Nvidia, Moderna, Micron, Bloom Energy & more",
+    "date": "2026-12-17T18:00:48+00:00"
    },
    {
     "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
@@ -145,13 +149,13 @@
    {
     "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
     "date": "2026-12-17T16:50:31+00:00"
-   },
-   {
-    "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-    "date": "2026-12-17T16:47:40+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Bucky Irving says he's 'not a football player no more,' denies having CTE as retirement speculation grows",
+    "date": "2026-12-17T17:53:54+00:00"
+   },
    {
     "title": "Week 15 Midweek Betting Report: The biggest line moves, public splits and injuries moving the market",
     "date": "2026-12-17T17:47:09+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "6 last-minute gifts for the holidays that feel intentional and thoughtful",
     "date": "2026-12-17T16:22:42+00:00"
-   },
-   {
-    "title": "Iran's push into Africa triggers stark US sanctions warning to 3 nations",
-    "date": "2026-12-17T16:18:16+00:00"
    }
   ]
  }
