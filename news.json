@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:13:31.539738+00:00",
+ "updated": "2026-12-17T18:18:31.519447+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,23 @@
   "cnbc": [
    {
     "title": "S&P 500 surges almost 3%, Nasdaq jumps nearly 4% as tech stock comeback gains steam: Live updates",
-    "date": "2026-12-17T18:09:43+00:00"
+    "date": "2026-12-17T18:16:31+00:00"
+   },
+   {
+    "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
+    "date": "2026-12-17T18:14:25+00:00"
+   },
+   {
+    "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+    "date": "2026-12-17T18:13:56+00:00"
    },
    {
     "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
     "date": "2026-12-17T18:03:06+00:00"
+   },
+   {
+    "title": "Sezzle's skeptics see a subprime lender. This holiday season could prove them wrong",
+    "date": "2026-12-17T18:02:03+00:00"
    },
    {
     "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
@@ -127,14 +139,6 @@
     "date": "2026-12-17T17:40:41+00:00"
    },
    {
-    "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-    "date": "2026-12-17T17:40:22+00:00"
-   },
-   {
-    "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-    "date": "2026-12-17T17:15:05+00:00"
-   },
-   {
     "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
     "date": "2026-12-17T17:13:25+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
     "date": "2026-12-17T17:08:07+00:00"
-   },
-   {
-    "title": "Nike is set to report earnings after the bell. Here's what to expect",
-    "date": "2026-12-17T17:00:01+00:00"
    }
   ],
   "fox": [
