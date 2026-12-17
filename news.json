@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T12:53:18.720785+00:00",
+ "updated": "2026-12-17T12:58:18.853558+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "צלמת ה\"פוסט\" שהותקפה ע\"י מתנחלים: \"המשטרה לא חוקרת, הדובר מסנן אותי\"",
+    "date": "2026-12-17T12:52:08+00:00"
+   },
    {
     "title": "אחרי הפרעות: היערכות שיא להפגנות וחסימות מהערב | כל המוקדים והאתגר של המשטרה",
     "date": "2026-12-17T12:23:09+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "טבילת האש במאר א-לאגו: איזנקוט ייפגש עם טראמפ - כשאיראן ועזה על הפרק",
     "date": "2026-12-17T09:30:54+00:00"
-   },
-   {
-    "title": "תגיע לקומה ה-14: הקאמבק של איילת שקד - והאתגרים שמחכים לה במשרד הביטחון",
-    "date": "2026-12-17T09:22:02+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "New York City Council votes on delivery bill Amazon has fought for months",
+    "date": "2026-12-17T12:54:45+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
     "date": "2026-12-17T12:51:58+00:00"
    },
@@ -123,10 +127,6 @@
     "date": "2026-12-17T12:48:02+00:00"
    },
    {
-    "title": "Nasdaq futures jump for a second day as tech stocks attempt late 2026 comeback: Live updates",
-    "date": "2026-12-17T12:37:06+00:00"
-   },
-   {
     "title": "Bank of England holds interest rates at 4%, against expectations",
     "date": "2026-12-17T12:34:42+00:00"
    },
@@ -143,15 +143,19 @@
     "date": "2026-12-17T12:00:01+00:00"
    },
    {
-    "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+    "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
     "date": "2026-12-17T12:00:01+00:00"
    },
    {
-    "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+    "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
     "date": "2026-12-17T12:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Rory McIlroy nearly aces Par 3 using his putter with mind-boggling shot during Golf Channel Games",
+    "date": "2026-12-17T12:56:40+00:00"
+   },
    {
     "title": "ASRA NOMANI: Alexis Wilkins, Chloe Cole fight back as foreign bots used to hijack women's minds",
     "date": "2026-12-17T12:50:16+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "John Harbaugh gets praise from Tom Coughlin, who tells Giants 'pick ourselves up off the floor'",
     "date": "2026-12-17T11:57:04+00:00"
-   },
-   {
-    "title": "Who are the Washington state girls on the front lines of the nation's next big Title IX battle?",
-    "date": "2026-12-17T11:45:42+00:00"
    }
   ]
  }
