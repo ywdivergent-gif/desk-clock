@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:03:18.920237+00:00",
+ "updated": "2026-12-17T12:08:18.724469+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial",
-    "date": "2026-12-17T11:58:29+00:00"
+    "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+    "date": "2026-12-17T12:05:07+00:00"
+   },
+   {
+    "title": "Bank of England holds interest rates at 4%, against expectations",
+    "date": "2026-12-17T12:03:40+00:00"
+   },
+   {
+    "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+    "date": "2026-12-17T12:03:27+00:00"
+   },
+   {
+    "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
+    "date": "2026-12-17T12:00:01+00:00"
    },
    {
     "title": "Nasdaq futures jump for a second day as tech stocks attempt late 2026 comeback: Live updates",
@@ -115,20 +127,12 @@
     "date": "2026-12-17T11:40:02+00:00"
    },
    {
-    "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-    "date": "2026-12-17T11:32:08+00:00"
-   },
-   {
     "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
     "date": "2026-12-17T11:08:12+00:00"
    },
    {
     "title": "New York City Council votes on delivery bill Amazon has fought for months",
     "date": "2026-12-17T11:00:01+00:00"
-   },
-   {
-    "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-    "date": "2026-12-17T10:57:12+00:00"
    },
    {
     "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
@@ -145,13 +149,13 @@
    {
     "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
     "date": "2026-12-17T08:01:06+00:00"
-   },
-   {
-    "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-    "date": "2026-12-17T07:29:23+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Beloved Christmas markets on high security alert amid terror fears",
+    "date": "2026-12-17T12:05:14+00:00"
+   },
    {
     "title": "Trump’s Labor Department is sending a clear message — hire American workers first",
     "date": "2026-12-17T12:00:55+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Lutnick faces Senate grilling over Nvidia chip exports: 'A full basket of excuses'",
     "date": "2026-12-17T11:00:27+00:00"
-   },
-   {
-    "title": "Army veteran who spin-kicked Boston subway assailant describes fighting off alleged Asian hate attack",
-    "date": "2026-12-17T10:49:39+00:00"
    }
   ]
  }
