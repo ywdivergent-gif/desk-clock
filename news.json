@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T14:53:19.052071+00:00",
+ "updated": "2026-12-17T14:58:18.920067+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אחרי הברכות החמות, בצרפת מזהירים: מודאגים מהבנייה בהתנחלויות, נשפוט לפי מעשים",
+    "date": "2026-12-17T14:53:23+00:00"
+   },
    {
     "title": "ועדת החקירה חייבת לספר גם את סיפור הקורבנות",
     "date": "2026-12-17T14:24:40+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בכניסה למלון המוכר באילת: רכב התנגש בחלון הזכוכית - וצנח על רכבים חונים | תיעוד",
     "date": "2026-12-17T11:52:15+00:00"
-   },
-   {
-    "title": "ניסיון רצח כפול בסכנין: האב נורה למוות, בנו במצב קשה",
-    "date": "2026-12-17T11:28:03+00:00"
    }
   ],
   "ynetnews": [
@@ -119,6 +119,10 @@
     "date": "2026-12-17T14:37:33+00:00"
    },
    {
+    "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+    "date": "2026-12-17T14:32:08+00:00"
+   },
+   {
     "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
     "date": "2026-12-17T14:30:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
     "date": "2026-12-17T13:53:21+00:00"
-   },
-   {
-    "title": "Here are Thursday's biggest analyst calls: Nvidia, SpaceX, Wells Fargo, Microsoft, Oracle, Cava, & more",
-    "date": "2026-12-17T13:28:36+00:00"
    }
   ],
   "fox": [
