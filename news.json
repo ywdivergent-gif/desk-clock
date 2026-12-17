@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T16:28:30.900806+00:00",
+ "updated": "2026-12-17T16:33:31.465356+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שיא חדש במלחמה: ההסלמה של איראן - והחשד ל\"מתקפת מסר\" חות'ית שהטביעה ספינה",
+    "date": "2026-12-17T16:26:54+00:00"
+   },
    {
     "title": "תשתית ענק של חמאס נחשפה: האישום נגד המחבל הבכיר - וההכנות ל\"יום פקודה\"",
     "date": "2026-12-17T15:58:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"איפה חנה איזנקוט מסתפרת?\", \"אשכנזים לא יישנו\": ההסתה מאחורי המהומות",
     "date": "2026-12-17T13:20:00+00:00"
-   },
-   {
-    "title": "צלמת ה\"פוסט\" שהותקפה ע\"י מתנחלים: \"המשטרה לא חוקרת, הדובר מסנן אותי\"",
-    "date": "2026-12-17T12:52:08+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "House votes to override Trump veto of Epstein files bill",
+    "date": "2026-12-17T16:32:44+00:00"
+   },
+   {
     "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
     "date": "2026-12-17T16:27:31+00:00"
    },
@@ -137,10 +141,6 @@
    {
     "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
     "date": "2026-12-17T16:02:48+00:00"
-   },
-   {
-    "title": "House votes to override Trump veto of Epstein files bill",
-    "date": "2026-12-17T15:55:22+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Nvidia, Moderna, Broadcom, Lennar, MillerKnoll & more",
