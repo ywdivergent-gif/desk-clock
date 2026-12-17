@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:28:18.981214+00:00",
+ "updated": "2026-12-17T13:33:19.214626+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
+    "date": "2026-12-17T13:32:44+00:00"
+   },
+   {
+    "title": "Lutnick testimony live updates: Megaspeed delay, chip sales timelines being probed",
+    "date": "2026-12-17T13:29:54+00:00"
+   },
+   {
+    "title": "Here are Thursday's biggest analyst calls: Nvidia, SpaceX, Wells Fargo, Microsoft, Oracle, Cava, & more",
+    "date": "2026-12-17T13:28:36+00:00"
+   },
+   {
     "title": "European Central Bank follows Fed with interest rate hike",
     "date": "2026-12-17T13:27:49+00:00"
    },
    {
     "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
     "date": "2026-12-17T13:27:23+00:00"
-   },
-   {
-    "title": "Lutnick testimony live updates: Megaspeed delay, chip sales timelines being probed",
-    "date": "2026-12-17T13:25:43+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
-    "date": "2026-12-17T13:25:29+00:00"
    },
    {
     "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
@@ -145,10 +149,6 @@
    {
     "title": "U.S. lawmakers overwhelmingly pass aviation safety bill prompted by fatal collision",
     "date": "2026-12-17T12:48:02+00:00"
-   },
-   {
-    "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-    "date": "2026-12-17T12:17:23+00:00"
    }
   ],
   "fox": [
@@ -169,11 +169,11 @@
     "date": "2026-12-17T13:00:58+00:00"
    },
    {
-    "title": "‘Frisco King’ star Samuel L Jackson says seeing open-carry guns in Texas brought back one childhood memory",
+    "title": "Suspicious odor plus glued zipper lead TSA to remarkable 28-pound discovery",
     "date": "2026-12-17T13:00:37+00:00"
    },
    {
-    "title": "Suspicious odor plus glued zipper lead TSA to remarkable 28-pound discovery",
+    "title": "‘Frisco King’ star Samuel L Jackson says seeing open-carry guns in Texas brought back one childhood memory",
     "date": "2026-12-17T13:00:37+00:00"
    },
    {
