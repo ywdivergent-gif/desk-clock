@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T10:58:18.806168+00:00",
+ "updated": "2026-12-17T11:03:19.056787+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הבכיר הסורי שמנהל את המו\"מ עם ישראל: \"יש הפרות כל יום - ההשלכות יגיעו לעולם כולו\"",
+    "date": "2026-12-17T10:54:59+00:00"
+   },
    {
     "title": "המסר של יעקב אשר לשני ה\"מורדים\" - ואזהרתו: \"זה יפגע בנו\"",
     "date": "2026-12-17T10:29:29+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אלוף הפיקוד הורה אחרי התקרית החמורה בסוריה: עוצר ירי ארטילרי ומרגמות",
     "date": "2026-12-17T06:24:37+00:00"
-   },
-   {
-    "title": "היסטוריה במשרד הביטחון: ליברמן מינה למנכ\"לית את איילת שקד",
-    "date": "2026-12-17T05:54:40+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "New York City Council votes on delivery bill Amazon has fought for months",
+    "date": "2026-12-17T11:00:01+00:00"
+   },
+   {
     "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
     "date": "2026-12-17T10:57:12+00:00"
    },
@@ -145,13 +149,21 @@
    {
     "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
     "date": "2026-12-17T03:40:41+00:00"
-   },
-   {
-    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-    "date": "2026-12-17T01:39:29+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Waffle House's mandatory 20% takeout fee sparks backlash, debate over restaurant surcharges",
+    "date": "2026-12-17T11:00:38+00:00"
+   },
+   {
+    "title": "Minnesota prosecutor who charged Border Patrol agent drew outrage over no-prison plea deals in murder cases",
+    "date": "2026-12-17T11:00:34+00:00"
+   },
+   {
+    "title": "Lutnick faces Senate grilling over Nvidia chip exports: 'A full basket of excuses'",
+    "date": "2026-12-17T11:00:27+00:00"
+   },
    {
     "title": "Army veteran who spin-kicked Boston subway assailant describes fighting off alleged Asian hate attack",
     "date": "2026-12-17T10:49:39+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
     "date": "2026-12-17T05:25:34+00:00"
-   },
-   {
-    "title": "DHS urges Georgia officials to honor ICE detainer for illegal immigrant accused of nursing home arson",
-    "date": "2026-12-17T05:11:34+00:00"
-   },
-   {
-    "title": "Florida Learjet plunged at more than 50,000 feet per minute before deadly crash: NTSB",
-    "date": "2026-12-17T05:03:04+00:00"
-   },
-   {
-    "title": "Damian Lillard suggests reports of new blood clot were premature: ‘I’ll speak for myself’",
-    "date": "2026-12-17T03:13:49+00:00"
    }
   ]
  }
