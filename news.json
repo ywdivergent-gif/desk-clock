@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:43:41.812080+00:00",
+ "updated": "2026-12-17T21:48:41.527267+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "NYC passes sweeping crackdown on Amazon contractors while outsourcing 150,000-student bus fleet",
+    "date": "2026-12-17T21:43:44+00:00"
+   },
+   {
     "title": "Retro kitchen gadget and other cool tools for cooks who already have everything",
     "date": "2026-12-17T21:28:50+00:00"
    },
@@ -161,7 +165,7 @@
     "date": "2026-12-17T21:25:02+00:00"
    },
    {
-    "title": "Amazon announces first ever sale for last-minute gifting — here are the early deals to shop now",
+    "title": "Amazon announces sale for last-minute gifting — here are the early deals to shop now",
     "date": "2026-12-17T21:24:11+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Celtics' Jordan Walsh blanks on Ella Langley, mega-celebrities in 'Name That Random Celebrity' competition",
     "date": "2026-12-17T21:00:12+00:00"
-   },
-   {
-    "title": "Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed",
-    "date": "2026-12-17T20:58:16+00:00"
    }
   ]
  }
