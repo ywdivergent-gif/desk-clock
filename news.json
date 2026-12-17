@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:38:41.988663+00:00",
+ "updated": "2026-12-17T23:43:41.541182+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-17T23:04:19+00:00"
    },
    {
-    "title": "המשטרה שוב איבדה שליטה: עימותים, עצורים ותקיפת עיתונאים וערבים",
+    "title": "אובדן שליטה: בירושלים, חיפה ובאר שבע תקפו ערבים, אבנים הושלכו על שוטרים",
     "date": "2026-12-17T22:59:33+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+    "date": "2026-12-17T23:38:20+00:00"
+   },
+   {
     "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
     "date": "2026-12-17T23:33:36+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
     "date": "2026-12-17T21:14:42+00:00"
-   },
-   {
-    "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-    "date": "2026-12-17T21:13:23+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "UConn's Dan Hurley and Geno Auriemma disagree over limiting international players in college sports",
+    "date": "2026-12-17T23:30:59+00:00"
+   },
+   {
+    "title": "WWE's Charlotte Flair shares where her 'focus' is with benchmark world title number seemingly in reach",
+    "date": "2026-12-17T23:30:41+00:00"
+   },
    {
     "title": "Here's the problem with Major League Baseball as league, MLBPA meet again during lockout",
     "date": "2026-12-17T23:23:50+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Troy Aikman, Joe Buck ESPN rift ‘saddens’ Cowboys legend",
     "date": "2026-12-17T22:24:57+00:00"
-   },
-   {
-    "title": "Israeli police blast protesters with water cannons as Netanyahu calls to 'bring down' government",
-    "date": "2026-12-17T22:21:46+00:00"
-   },
-   {
-    "title": "Top airline hikes its frequent flyer requirements in major program overhaul",
-    "date": "2026-12-17T22:20:12+00:00"
    }
   ]
  }
