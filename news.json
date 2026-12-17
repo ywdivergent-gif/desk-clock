@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:28:42.077072+00:00",
+ "updated": "2026-12-17T23:33:41.389719+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-    "date": "2026-12-17T23:21:06+00:00"
+    "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
+    "date": "2026-12-17T23:28:55+00:00"
    },
    {
-    "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
-    "date": "2026-12-17T23:20:04+00:00"
+    "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+    "date": "2026-12-17T23:21:06+00:00"
    },
    {
     "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Here's the problem with Major League Baseball as league, MLBPA meet again during lockout",
+    "date": "2026-12-17T23:23:50+00:00"
+   },
+   {
     "title": "Chris Simms and Mike Florio erupt in obscenity-laced argument on live NBC Sports broadcast",
     "date": "2026-12-17T23:09:20+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Top airline hikes its frequent flyer requirements in major program overhaul",
     "date": "2026-12-17T22:20:12+00:00"
-   },
-   {
-    "title": "TNA's Mila Moore opens up about being in The Dollhouse, highlights Knockouts legend's influence",
-    "date": "2026-12-17T22:16:57+00:00"
    }
   ]
  }
