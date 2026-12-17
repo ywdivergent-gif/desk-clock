@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:13:42.035259+00:00",
+ "updated": "2026-12-17T22:18:41.484372+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-17T22:01:00+00:00"
    },
    {
-    "title": "המשטרה שוב מאבדת שליטה: חסימות, עימותים, עצורים ותקיפת עיתונאים וערבים",
+    "title": "המשטרה שוב איבדה שליטה: עימותים, עצורים ותקיפת עיתונאים וערבים",
     "date": "2026-12-17T22:00:16+00:00"
    },
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+    "date": "2026-12-17T22:15:31+00:00"
+   },
+   {
     "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
     "date": "2026-12-17T22:01:34+00:00"
    },
    {
-    "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
-    "date": "2026-12-17T21:40:31+00:00"
+    "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+    "date": "2026-12-17T22:00:01+00:00"
    },
    {
-    "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-    "date": "2026-12-17T21:36:52+00:00"
+    "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+    "date": "2026-12-17T21:40:31+00:00"
    },
    {
     "title": "NYC Council passes delivery bill that targets Amazon’s package network",
@@ -145,10 +149,6 @@
    {
     "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
     "date": "2026-12-17T20:54:19+00:00"
-   },
-   {
-    "title": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
-    "date": "2026-12-17T20:37:04+00:00"
    }
   ],
   "fox": [
