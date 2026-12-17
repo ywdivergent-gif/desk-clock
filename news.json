@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:03:31.250682+00:00",
+ "updated": "2026-12-17T19:08:31.635659+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
+    "date": "2026-12-17T19:08:21+00:00"
+   },
+   {
+    "title": "Dow surges 900 points, S&P 500 gains almost 3% as tech rally accelerates: Live updates",
+    "date": "2026-12-17T19:06:41+00:00"
+   },
+   {
+    "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+    "date": "2026-12-17T19:03:51+00:00"
+   },
+   {
     "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
     "date": "2026-12-17T18:54:19+00:00"
    },
    {
     "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
     "date": "2026-12-17T18:51:56+00:00"
-   },
-   {
-    "title": "Dow surges more than 900 points, S&P 500 gains about 3% as tech rally accelerates: Live updates",
-    "date": "2026-12-17T18:42:41+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Wolfspeed, Nvidia, Moderna, Micron, Bloom Energy & more",
@@ -141,17 +149,13 @@
    {
     "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
     "date": "2026-12-17T17:44:46+00:00"
-   },
-   {
-    "title": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law",
-    "date": "2026-12-17T17:40:41+00:00"
-   },
-   {
-    "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-    "date": "2026-12-17T17:13:25+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "9-year-old dies after being found inside HVAC system in St. Louis elementary school",
+    "date": "2026-12-17T18:56:17+00:00"
+   },
    {
     "title": "Luka Doncic says 'You wouldn't say that s--- to my face' to T-Wolves fan who had just done exactly that",
     "date": "2026-12-17T18:45:19+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "JK Rowling, John Cleese mock UK proposal that could prosecute parents and kids under conversion therapy bill",
     "date": "2026-12-17T18:00:10+00:00"
-   },
-   {
-    "title": "NFL could move Monday night playoff game off of ESPN ahead of 2029 window; streamers loom",
-    "date": "2026-12-17T17:58:58+00:00"
    }
   ]
  }
