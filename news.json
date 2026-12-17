@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:58:31.739128+00:00",
+ "updated": "2026-12-17T17:03:31.061294+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-    "date": "2026-12-17T16:58:07+00:00"
+    "date": "2026-12-17T16:59:11+00:00"
    },
    {
     "title": "S&P 500 surges 2%, Nasdaq jumps 3% as tech stock comeback gains steam: Live updates",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Hikers erupt as national parks slash 2027 fee-free days, drop two major summer holidays",
+    "date": "2026-12-17T16:56:54+00:00"
+   },
+   {
+    "title": "A 300-pound lineman took a handoff in a Georgia state title game and nobody on defense stood a chance",
+    "date": "2026-12-17T16:55:15+00:00"
+   },
+   {
     "title": "Resort fees, valet parking and $28 wings: Las Vegas costs that visitors say go too far",
     "date": "2026-12-17T16:46:27+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Ilhan Omar home raid takes new legal turn that could give Americans a firsthand look",
     "date": "2026-12-17T15:47:58+00:00"
-   },
-   {
-    "title": "House votes to override Trump veto of Epstein files bill, sends measure to Senate",
-    "date": "2026-12-17T15:43:59+00:00"
-   },
-   {
-    "title": "WWE star Charlotte Flair looks unrecognizable in the ring as she dons superhero outfit for wrestling event",
-    "date": "2026-12-17T15:40:51+00:00"
    }
   ]
  }
