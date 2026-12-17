@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T19:43:31.057794+00:00",
+ "updated": "2026-12-17T19:48:31.396481+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "כתבת ynet הותקפה בהפגנה בבאר שבע ופונתה בסיוע שוטרים: \"בוגדת, עופי מפה\"",
+    "date": "2026-12-17T19:39:33+00:00"
+   },
    {
     "title": "אני חש פחד אמיתי",
     "date": "2026-12-17T18:00:17+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שיא חדש במלחמה: ההסלמה של איראן - והחשד ל\"מתקפת מסר\" חות'ית שהטביעה ספינה",
     "date": "2026-12-17T16:26:54+00:00"
-   },
-   {
-    "title": "תשתית ענק של חמאס נחשפה: האישום נגד המחבל הבכיר - וההכנות ל\"יום פקודה\"",
-    "date": "2026-12-17T15:58:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
+    "date": "2026-12-17T19:47:04+00:00"
+   },
+   {
     "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
     "date": "2026-12-17T19:40:59+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
     "date": "2026-12-17T19:27:45+00:00"
-   },
-   {
-    "title": "Oil prices surge nearly 4% as Iran escalates attacks on Middle East tankers",
-    "date": "2026-12-17T19:22:31+00:00"
    },
    {
     "title": "Nvidia options did something interesting during Lutnick's testimony",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Judge accidentally freed a hacker months before his plane vanished — now he's out of the US",
+    "date": "2026-12-17T19:40:52+00:00"
+   },
    {
     "title": "Jimmy Kimmel sarcastically thanks Donald Trump amid contract renewal, says 'credit where credit is due'",
     "date": "2026-12-17T19:31:59+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Luka Doncic says 'You wouldn't say that s--- to my face' to T-Wolves fan who had just done exactly that",
     "date": "2026-12-17T18:45:19+00:00"
-   },
-   {
-    "title": "Betr Promo Code FOXNEWS Unlocks $200 Bonus + 4 Free Picks for Chargers vs 49ers on TNF",
-    "date": "2026-12-17T18:34:52+00:00"
    }
   ]
  }
