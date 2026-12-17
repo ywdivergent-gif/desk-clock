@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:48:18.889969+00:00",
+ "updated": "2026-12-17T10:53:18.796240+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Army veteran who spin-kicked Boston subway assailant describes fighting off alleged Asian hate attack",
+    "date": "2026-12-17T10:49:39+00:00"
+   },
+   {
     "title": "Dobbs didn't just send abortion back to the states. It opened the door for Congress",
     "date": "2026-12-17T10:00:32+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Damian Lillard suggests reports of new blood clot were premature: ‘I’ll speak for myself’",
     "date": "2026-12-17T03:13:49+00:00"
-   },
-   {
-    "title": "Former Giants coach Tom Coughlin relives Super Bowl XLII upset and the Week 17 game that changed everything",
-    "date": "2026-12-17T02:52:13+00:00"
    }
   ]
  }
