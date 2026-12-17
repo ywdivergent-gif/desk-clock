@@ -1,14 +1,18 @@
 {
- "updated": "2026-12-17T23:03:41.603497+00:00",
+ "updated": "2026-12-17T23:08:41.430475+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "הסוף העצוב של נועה: \"צעקתי הכול, ובסוף הילדה שלי מתה. לא יכולתי להציל אותה לבד״",
-    "date": "2026-12-17T22:01:00+00:00"
+    "title": "כתבת ynet הותקפה בהפגנה בבאר שבע ופונתה בסיוע שוטרים: \"בוגדת, עופי מפה\"",
+    "date": "2026-12-17T23:04:19+00:00"
    },
    {
     "title": "המשטרה שוב איבדה שליטה: עימותים, עצורים ותקיפת עיתונאים וערבים",
-    "date": "2026-12-17T22:00:16+00:00"
+    "date": "2026-12-17T22:59:33+00:00"
+   },
+   {
+    "title": "הסוף העצוב של נועה: \"צעקתי הכול, ובסוף הילדה שלי מתה. לא יכולתי להציל אותה לבד״",
+    "date": "2026-12-17T22:01:00+00:00"
    },
    {
     "title": "תנו צ'אנס / רענן שקד",
@@ -44,10 +48,6 @@
    },
    {
     "title": "סינוואר פירט איך ישראל וקטאר הצילו את חמאס: \"עשרות אלפים הפגינו, היינו בסכנה אמיתית\"",
-    "date": "2026-12-17T22:00:00+00:00"
-   },
-   {
-    "title": "ברקת: \"נתניהו עומד בדרך שלנו. הוא לא דואג למדינה או לליכוד, אלא רק לעצמו\"",
     "date": "2026-12-17T22:00:00+00:00"
    }
   ],
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Fox News Poll: Voters see cyberattacks as greatest threat to US stability",
+    "date": "2026-12-17T23:00:05+00:00"
+   },
+   {
+    "title": "Fox News Poll: Voters say 2026 was a bad year for the country, yet many remain hopeful",
+    "date": "2026-12-17T23:00:02+00:00"
+   },
+   {
     "title": "Kamala Harris calls current minimum wage 'poverty wages,' urges Democrats to champion $25 hourly pay",
     "date": "2026-12-17T22:57:16+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Common sexual health problem linked to future cardiovascular risk, research finds",
     "date": "2026-12-17T22:00:47+00:00"
-   },
-   {
-    "title": "NY school district to pay mom $200K after secretly treating daughter as boy, attorney says",
-    "date": "2026-12-17T22:00:42+00:00"
-   },
-   {
-    "title": "Washington female wrestler fights court delay after SCOTUS denies protections from trans athletes",
-    "date": "2026-12-17T22:00:23+00:00"
    }
   ]
  }
