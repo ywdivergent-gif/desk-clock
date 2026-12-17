@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:18:19.066135+00:00",
+ "updated": "2026-12-17T15:23:18.938091+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+    "date": "2026-12-17T15:21:17+00:00"
+   },
+   {
     "title": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates",
     "date": "2026-12-17T15:16:35+00:00"
    },
@@ -115,12 +119,16 @@
     "date": "2026-12-17T15:09:51+00:00"
    },
    {
+    "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+    "date": "2026-12-17T15:08:21+00:00"
+   },
+   {
     "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
     "date": "2026-12-17T15:04:28+00:00"
    },
    {
-    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-    "date": "2026-12-17T15:02:48+00:00"
+    "title": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
+    "date": "2026-12-17T14:46:22+00:00"
    },
    {
     "title": "New York City Council votes on delivery bill Amazon has fought for months",
@@ -141,14 +149,6 @@
    {
     "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
     "date": "2026-12-17T14:25:44+00:00"
-   },
-   {
-    "title": "The VIP events topping the calendar for the ultra-wealthy in 2027",
-    "date": "2026-12-17T14:11:33+00:00"
-   },
-   {
-    "title": "Proptech funding falls in 2026, but construction is a clear winner",
-    "date": "2026-12-17T14:04:29+00:00"
    }
   ],
   "fox": [
