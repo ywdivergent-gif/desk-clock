@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:08:00.782308+00:00",
+ "updated": "2026-12-17T00:13:00.171004+00:00",
  "feeds": {
   "ynet": [
    {
@@ -111,6 +111,10 @@
     "date": "2026-12-16T23:48:39+00:00"
    },
    {
+    "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+    "date": "2026-12-16T23:45:38+00:00"
+   },
+   {
     "title": "Trump tells Reuters that he and Xi discussed AI guardrails",
     "date": "2026-12-16T23:20:43+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Justice Department breached as part of AI-powered hacking wave",
     "date": "2026-12-16T22:01:35+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Fervo Energy, Rocket Lab, Jabil, Ciena & more",
-    "date": "2026-12-16T21:49:36+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Paul Skenes clarifies his remarks about leaving Pittsburgh Pirates and reaching free agency",
+    "date": "2026-12-17T00:09:13+00:00"
+   },
    {
     "title": "NBA poised to expand to 32 teams with Las Vegas, Seattle franchises expected to be awarded franchises: report",
     "date": "2026-12-16T23:56:16+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Texas Tech could beat Miami and still lose, as CFP says playing QB Thomas Castellanos would trigger forfeit",
     "date": "2026-12-16T23:04:39+00:00"
-   },
-   {
-    "title": "Antonio Brown chimes in on Bucky Irving, willing to offer advice amid running back's retirement speculation",
-    "date": "2026-12-16T23:00:13+00:00"
    }
   ]
  }
