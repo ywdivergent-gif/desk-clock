@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:13:42.259974+00:00",
+ "updated": "2026-12-17T23:18:41.521780+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+    "date": "2026-12-17T23:15:50+00:00"
+   },
+   {
+    "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+    "date": "2026-12-17T23:15:12+00:00"
+   },
+   {
     "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
     "date": "2026-12-17T23:10:48+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
     "date": "2026-12-17T21:13:23+00:00"
-   },
-   {
-    "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-    "date": "2026-12-17T21:10:37+00:00"
-   },
-   {
-    "title": "Bonds could have a ‘sneakily good year’ in 2027. Where to invest now.",
-    "date": "2026-12-17T20:58:23+00:00"
    }
   ],
   "fox": [
