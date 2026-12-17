@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T00:13:00.171004+00:00",
+ "updated": "2026-12-17T00:18:00.500132+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"הניסיון להכניע את התקשורת החופשית - נכשל\": בוטל חוק השידורים של קרעי",
+    "date": "2026-12-17T00:12:26+00:00"
+   },
    {
     "title": "הפגז אמור היה לעבור מעל המוצב - והרג 4 חיילים: השאלות הקשות בתחקיר הרגיש",
     "date": "2026-12-16T22:13:23+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "לראשונה תחת ממשלת איזנקוט: אושרו כ-3,104 יחידות דיור בהתנחלויות",
     "date": "2026-12-16T18:23:32+00:00"
-   },
-   {
-    "title": "צעיר מתבצר במשך שעות בדירה בפ\"ת עם רימון: חבלנים וימ\"מ הוזעקו, הרחוב נסגר",
-    "date": "2026-12-16T17:33:47+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Senate passes bill banning Chinese automakers in U.S.",
-    "date": "2026-12-16T23:54:43+00:00"
+    "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+    "date": "2026-12-17T00:16:38+00:00"
    },
    {
     "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "6 thoughtful gifts under $30 you can still buy in time for Christmas",
+    "date": "2026-12-17T00:16:42+00:00"
+   },
+   {
     "title": "Paul Skenes clarifies his remarks about leaving Pittsburgh Pirates and reaching free agency",
     "date": "2026-12-17T00:09:13+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Former Tennessee government employee reaches settlement with state after firing over Charlie Kirk posts",
     "date": "2026-12-16T23:09:54+00:00"
-   },
-   {
-    "title": "Texas Tech could beat Miami and still lose, as CFP says playing QB Thomas Castellanos would trigger forfeit",
-    "date": "2026-12-16T23:04:39+00:00"
    }
   ]
  }
