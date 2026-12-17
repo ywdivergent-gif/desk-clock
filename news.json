@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:08:30.157031+00:00",
+ "updated": "2026-12-17T21:13:30.685667+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Micron beats on earnings as revenue more than quadruples",
+    "date": "2026-12-17T21:12:27+00:00"
+   },
+   {
+    "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+    "date": "2026-12-17T21:10:37+00:00"
+   },
+   {
     "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound: Live updates",
     "date": "2026-12-17T21:02:12+00:00"
    },
@@ -141,17 +149,29 @@
    {
     "title": "Nvidia options did something interesting during Lutnick's testimony",
     "date": "2026-12-17T19:19:18+00:00"
-   },
-   {
-    "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
-    "date": "2026-12-17T19:15:04+00:00"
-   },
-   {
-    "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-    "date": "2026-12-17T18:54:19+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "ParlayPlay Promo Code FOXNEWS: $100 Deposit Match + a Free Pick for Chargers vs 49ers, Thursday Night Football",
+    "date": "2026-12-17T21:01:47+00:00"
+   },
+   {
+    "title": "‘The View’ hosts debate viral clip of Michelle Obama talking about sex toys, some admit being uncomfortable",
+    "date": "2026-12-17T21:01:33+00:00"
+   },
+   {
+    "title": "NASCAR's Natalie Decker shares behind-the-scenes of best day of her life, the day she wore a checkered bikini",
+    "date": "2026-12-17T21:00:30+00:00"
+   },
+   {
+    "title": "Apple News ran 652 negative Trump headlines in 11 months with only 3.4% positive, study finds",
+    "date": "2026-12-17T21:00:23+00:00"
+   },
+   {
+    "title": "Celtics' Jordan Walsh blanks on Ella Langley, mega-celebrities in 'Name That Random Celebrity' competition",
+    "date": "2026-12-17T21:00:12+00:00"
+   },
    {
     "title": "Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed",
     "date": "2026-12-17T20:58:16+00:00"
@@ -179,26 +199,6 @@
    {
     "title": "What you pass down to your family could attract scammers",
     "date": "2026-12-17T20:30:37+00:00"
-   },
-   {
-    "title": "Families shouldn't pay for New York City's war on gas stoves, Montana AG warns Supreme Court",
-    "date": "2026-12-17T20:15:38+00:00"
-   },
-   {
-    "title": "How Travis Pastrana helped Brandon Semenuk become the rally champion who would eventually beat him",
-    "date": "2026-12-17T19:54:14+00:00"
-   },
-   {
-    "title": "Elle Duncan calls coaching Caitlin Clark a ‘thankless job’ and takes a shot at former colleagues",
-    "date": "2026-12-17T19:48:47+00:00"
-   },
-   {
-    "title": "Friend of Florida commissioner’s son relives fatal camping trip as lack of charges stirs controversy",
-    "date": "2026-12-17T19:45:57+00:00"
-   },
-   {
-    "title": "Judge accidentally freed a hacker months before his plane vanished — now he's out of the US",
-    "date": "2026-12-17T19:40:52+00:00"
    }
   ]
  }
