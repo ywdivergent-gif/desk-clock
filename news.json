@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17T11:38:18.900127+00:00",
+ "updated": "2026-12-17T11:43:19.147787+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "גבר נורה למוות בסכנין, בנו במצב קשה",
+    "title": "ניסיון רצח כפול בסכנין: האב נורה למוות, בנו במצב קשה",
     "date": "2026-12-17T11:28:03+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
+    "date": "2026-12-17T11:40:02+00:00"
+   },
+   {
     "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
     "date": "2026-12-17T11:32:08+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
     "date": "2026-12-17T11:08:12+00:00"
-   },
-   {
-    "title": "Milan-listed Stellantis shares fall nearly 5% as investors question turnaround strategy",
-    "date": "2026-12-17T11:05:28+00:00"
    },
    {
     "title": "New York City Council votes on delivery bill Amazon has fought for months",
