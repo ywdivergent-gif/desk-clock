@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T11:08:18.774235+00:00",
+ "updated": "2026-12-17T11:13:18.959114+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "התיק עובר לפרקליטות: הסתיימה חקירת הח\"כ ומנכ\"ל המפלגה שחשודים בתקיפת שוטרים",
+    "date": "2026-12-17T11:02:44+00:00"
+   },
    {
     "title": "הבכיר הסורי שמנהל את המו\"מ עם ישראל: \"יש הפרות כל יום - ההשלכות יגיעו לעולם כולו\"",
     "date": "2026-12-17T10:54:59+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בולען עצום נפער ברעננה, ראש העיר לתושבים: \"לא להשתמש במעלית\" | תיעוד",
     "date": "2026-12-17T06:44:45+00:00"
-   },
-   {
-    "title": "אלוף הפיקוד הורה אחרי התקרית החמורה בסוריה: עוצר ירי ארטילרי ומרגמות",
-    "date": "2026-12-17T06:24:37+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures climb as S&P 500 fights to hold 2026 gains: Live updates",
+    "date": "2026-12-17T11:12:18+00:00"
+   },
+   {
     "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
     "date": "2026-12-17T11:08:12+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
     "date": "2026-12-17T10:30:01+00:00"
-   },
-   {
-    "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
-    "date": "2026-12-17T10:21:24+00:00"
    },
    {
     "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
