@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:08:31.618807+00:00",
+ "updated": "2026-12-17T16:13:31.842130+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-    "date": "2026-12-17T16:07:44+00:00"
+    "date": "2026-12-17T16:10:43+00:00"
    },
    {
     "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "UK prime minister proposes abolishing centuries-old chamber of parliament",
+    "date": "2026-12-17T16:10:37+00:00"
+   },
+   {
     "title": "‘Baywatch’ star Hassie Harrison compares intense lifeguard training to Taylor Sheridan’s cowboy camp",
     "date": "2026-12-17T16:00:44+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Sophie Cunningham has one simple request from Santa Claus this Christmas season",
     "date": "2026-12-17T14:08:17+00:00"
-   },
-   {
-    "title": "HBO 'Harry Potter' series draws early criticism for blending real-world figures into wizard lore",
-    "date": "2026-12-17T13:56:46+00:00"
    }
   ]
  }
