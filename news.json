@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:58:10.169058+00:00",
+ "updated": "2026-12-17T05:03:10.942415+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Shaires CEO says AI could create a $100 trillion company within five years",
+    "date": "2026-12-17T05:00:01+00:00"
+   },
+   {
     "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
     "date": "2026-12-17T04:08:45+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
     "date": "2026-12-16T23:48:39+00:00"
-   },
-   {
-    "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
-    "date": "2026-12-16T23:45:38+00:00"
    }
   ],
   "fox": [
