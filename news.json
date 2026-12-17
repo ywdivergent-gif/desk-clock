@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:48:00.379639+00:00",
+ "updated": "2026-12-17T01:53:00.455865+00:00",
  "feeds": {
   "ynet": [
    {
@@ -127,6 +127,10 @@
     "date": "2026-12-17T00:52:38+00:00"
    },
    {
+    "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
+    "date": "2026-12-17T00:01:01+00:00"
+   },
+   {
     "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
     "date": "2026-12-16T23:48:39+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
     "date": "2026-12-16T23:14:02+00:00"
-   },
-   {
-    "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-    "date": "2026-12-16T23:11:24+00:00"
    }
   ],
   "fox": [
