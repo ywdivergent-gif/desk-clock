@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T08:53:10.374757+00:00",
+ "updated": "2026-12-17T08:58:10.084337+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בכירי הליכוד גינו באיחור ניכר: \"מי שמרים יד - פוגע בנו\" | התגובות לפרעות",
+    "date": "2026-12-17T08:51:35+00:00"
+   },
    {
     "title": "יותר משנתיים אחרי הרצח ביפו: הוסגר לישראל חשוד שנמלט למולדובה",
     "date": "2026-12-17T08:46:20+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "פניה המכוערות  של המחאה",
     "date": "2026-12-17T05:38:34+00:00"
-   },
-   {
-    "title": "הצעות לממשלה החדשה",
-    "date": "2026-12-17T05:33:49+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "From the U.S. to the EU: India's trade deals stand to supercharge its exports, boost currency",
-    "date": "2026-12-17T08:42:43+00:00"
+    "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
+    "date": "2026-12-17T08:56:23+00:00"
    },
    {
     "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
