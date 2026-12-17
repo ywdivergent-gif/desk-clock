@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:18:41.521780+00:00",
+ "updated": "2026-12-17T23:23:41.276919+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+    "date": "2026-12-17T23:21:06+00:00"
+   },
+   {
+    "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
+    "date": "2026-12-17T23:20:04+00:00"
+   },
+   {
     "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
     "date": "2026-12-17T23:15:50+00:00"
    },
    {
     "title": "FDA approves Novo's next-generation obesity injection, Glemway",
     "date": "2026-12-17T23:15:12+00:00"
-   },
-   {
-    "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
-    "date": "2026-12-17T23:10:48+00:00"
-   },
-   {
-    "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-    "date": "2026-12-17T23:02:24+00:00"
    },
    {
     "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Chris Simms and Mike Florio erupt in obscenity-laced argument on live NBC Sports broadcast",
+    "date": "2026-12-17T23:09:20+00:00"
+   },
    {
     "title": "Fox News Poll: Voters see cyberattacks as greatest threat to US stability",
     "date": "2026-12-17T23:00:05+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "TNA's Mila Moore opens up about being in The Dollhouse, highlights Knockouts legend's influence",
     "date": "2026-12-17T22:16:57+00:00"
-   },
-   {
-    "title": "Common sexual health problem linked to future cardiovascular risk, research finds",
-    "date": "2026-12-17T22:00:47+00:00"
    }
   ]
  }
