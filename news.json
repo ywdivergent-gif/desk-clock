@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:43:19.171575+00:00",
+ "updated": "2026-12-17T12:48:19.301467+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
+    "date": "2026-12-17T12:42:36+00:00"
+   },
+   {
     "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
     "date": "2026-12-17T12:37:13+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "These bank accounts pay up to 10% APY on smaller balances. Here’s how they work",
     "date": "2026-12-17T11:17:01+00:00"
-   },
-   {
-    "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
-    "date": "2026-12-17T11:08:12+00:00"
    }
   ],
   "fox": [
