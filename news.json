@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:28:10.649385+00:00",
+ "updated": "2026-12-17T05:33:10.201545+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
+    "date": "2026-12-17T05:25:34+00:00"
+   },
+   {
     "title": "DHS urges Georgia officials to honor ICE detainer for illegal immigrant accused of nursing home arson",
     "date": "2026-12-17T05:11:34+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "‘Narnia’ trailer ignites debate over Meryl Streep voicing the lion Aslan",
     "date": "2026-12-17T01:04:01+00:00"
-   },
-   {
-    "title": "Minnesota pastor refuses to back down after nearly a year of weekly anti-ICE harassment outside church",
-    "date": "2026-12-17T01:00:09+00:00"
    }
   ]
  }
