@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:18:31.519447+00:00",
+ "updated": "2026-12-17T18:23:31.402901+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Thursday: Wolfspeed, Nvidia, Moderna, Micron, Bloom Energy & more",
+    "date": "2026-12-17T18:21:51+00:00"
+   },
+   {
     "title": "S&P 500 surges almost 3%, Nasdaq jumps nearly 4% as tech stock comeback gains steam: Live updates",
     "date": "2026-12-17T18:16:31+00:00"
    },
@@ -127,10 +131,6 @@
     "date": "2026-12-17T18:01:52+00:00"
    },
    {
-    "title": "Stocks making the biggest moves midday: Wolfspeed, Nvidia, Moderna, Micron, Bloom Energy & more",
-    "date": "2026-12-17T18:00:48+00:00"
-   },
-   {
     "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
     "date": "2026-12-17T17:44:46+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Trump advocates for an Epstein Victims Bill of Rights after controversial veto",
+    "date": "2026-12-17T18:17:38+00:00"
+   },
+   {
+    "title": "Pope meets with Talarico, who said there are six sexes and compared Jesus to illegal immigrants",
+    "date": "2026-12-17T18:15:06+00:00"
+   },
    {
     "title": "Signal callers heading back to school is good news for fans of tradition, bad news for teams needing QBs",
     "date": "2026-12-17T18:07:25+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "British TV star Jeremy Clarkson rips Lewis Hamilton's social media-fueled politics: \"Like Greta Thunberg\"",
     "date": "2026-12-17T17:07:11+00:00"
-   },
-   {
-    "title": "Hikers erupt as national parks slash 2027 fee-free days, drop two major summer holidays",
-    "date": "2026-12-17T16:56:54+00:00"
-   },
-   {
-    "title": "A 300-pound lineman took a handoff in a Georgia state title game and nobody on defense stood a chance",
-    "date": "2026-12-17T16:55:15+00:00"
    }
   ]
  }
