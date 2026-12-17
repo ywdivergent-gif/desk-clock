@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:33:19.304392+00:00",
+ "updated": "2026-12-17T14:38:19.105541+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq jumps for a second day as tech stocks attempt late 2026 comeback: Live updates",
+    "date": "2026-12-17T14:38:09+00:00"
+   },
+   {
     "title": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates",
-    "date": "2026-12-17T14:32:36+00:00"
+    "date": "2026-12-17T14:37:44+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Thursday: Moderna, Broadcom, Lennar, MillerKnoll & more",
+    "date": "2026-12-17T14:37:33+00:00"
+   },
+   {
+    "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
+    "date": "2026-12-17T14:30:01+00:00"
    },
    {
     "title": "The VIP events topping the calendar for the ultra-wealthy in 2027",
@@ -115,20 +127,12 @@
     "date": "2026-12-17T14:09:02+00:00"
    },
    {
-    "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
-    "date": "2026-12-17T14:06:47+00:00"
-   },
-   {
     "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
     "date": "2026-12-17T14:04:01+00:00"
    },
    {
     "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
     "date": "2026-12-17T13:53:21+00:00"
-   },
-   {
-    "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-    "date": "2026-12-17T13:51:23+00:00"
    },
    {
     "title": "Here are Thursday's biggest analyst calls: Nvidia, SpaceX, Wells Fargo, Microsoft, Oracle, Cava, & more",
@@ -145,10 +149,6 @@
    {
     "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
     "date": "2026-12-17T13:11:58+00:00"
-   },
-   {
-    "title": "You can get Amex Platinum benefits for $0 as an authorized user. Here's what the $195 option adds",
-    "date": "2026-12-17T13:09:01+00:00"
    }
   ],
   "fox": [
