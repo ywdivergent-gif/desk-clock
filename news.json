@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:13:31.842130+00:00",
+ "updated": "2026-12-17T16:18:30.886639+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,28 @@
   ],
   "cnbc": [
    {
+    "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+    "date": "2026-12-17T16:17:21+00:00"
+   },
+   {
     "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-    "date": "2026-12-17T16:10:43+00:00"
+    "date": "2026-12-17T16:16:58+00:00"
+   },
+   {
+    "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+    "date": "2026-12-17T16:14:29+00:00"
+   },
+   {
+    "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+    "date": "2026-12-17T16:08:22+00:00"
+   },
+   {
+    "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
+    "date": "2026-12-17T16:04:38+00:00"
+   },
+   {
+    "title": "We're adding to our position in a consumer stock that's out of favor",
+    "date": "2026-12-17T16:04:24+00:00"
    },
    {
     "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
@@ -119,10 +139,6 @@
     "date": "2026-12-17T15:48:30+00:00"
    },
    {
-    "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
-    "date": "2026-12-17T15:40:36+00:00"
-   },
-   {
     "title": "S&P 500 surges 2%, Nasdaq jumps nearly 3% as tech stock comeback gains steam: Live updates",
     "date": "2026-12-17T15:39:03+00:00"
    },
@@ -133,25 +149,13 @@
    {
     "title": "JPMorgan says banks are trading like there’s a recession coming",
     "date": "2026-12-17T15:20:01+00:00"
-   },
-   {
-    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-    "date": "2026-12-17T15:09:51+00:00"
-   },
-   {
-    "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-    "date": "2026-12-17T15:08:21+00:00"
-   },
-   {
-    "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-    "date": "2026-12-17T15:04:28+00:00"
-   },
-   {
-    "title": "Chipotle’s removal of nonstick grill liners may be a tougher sell for other chains",
-    "date": "2026-12-17T14:46:22+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "New Asheville mayor skips Pledge of Allegiance, continuing her longstanding practice",
+    "date": "2026-12-17T16:17:20+00:00"
+   },
    {
     "title": "UK prime minister proposes abolishing centuries-old chamber of parliament",
     "date": "2026-12-17T16:10:37+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Hillary Clinton gives blunt 4-word answer when asked about joining 2028 Democratic ticket",
     "date": "2026-12-17T14:25:53+00:00"
-   },
-   {
-    "title": "Sophie Cunningham has one simple request from Santa Claus this Christmas season",
-    "date": "2026-12-17T14:08:17+00:00"
    }
   ]
  }
