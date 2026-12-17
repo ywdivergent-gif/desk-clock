@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T04:08:00.647610+00:00",
+ "updated": "2026-12-17T04:13:00.509863+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
+    "date": "2026-12-17T04:08:45+00:00"
+   },
+   {
     "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
     "date": "2026-12-17T03:52:12+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
     "date": "2026-12-16T23:45:38+00:00"
-   },
-   {
-    "title": "Trump tells Reuters that he and Xi discussed AI guardrails",
-    "date": "2026-12-16T23:20:43+00:00"
    }
   ],
   "fox": [
