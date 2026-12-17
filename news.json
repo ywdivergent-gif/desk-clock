@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T03:48:00.589230+00:00",
+ "updated": "2026-12-17T03:53:00.482724+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גשם עז בת\"א - לפני ההפוגה שבדרך: הנקודות האדומות במכ\"ם, והתחזית המלאה",
+    "date": "2026-12-17T03:50:08+00:00"
+   },
    {
     "title": "התקווה עדיין נושמת",
     "date": "2026-12-17T02:11:00+00:00"
@@ -41,10 +45,6 @@
    {
     "title": "לראשונה בעיר הבטוחה בישראל: רימון רסס הושלך לבניין מגורים | תיעוד ההרס",
     "date": "2026-12-16T19:43:54+00:00"
-   },
-   {
-    "title": "גשם עז בת\"א - לפני ההפוגה שבדרך: הנקודות האדומות במכ\"ם, והתחזית המלאה",
-    "date": "2026-12-16T18:55:51+00:00"
    },
    {
     "title": "גל הירש מסיים את תפקידו כמתאם השבויים והנעדרים",
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
-    "date": "2026-12-17T03:40:41+00:00"
+    "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+    "date": "2026-12-17T03:52:12+00:00"
    },
    {
-    "title": "Singapore non-oil exports growth plunges sharply in November, missing expectations by a wide margin",
-    "date": "2026-12-17T03:34:14+00:00"
+    "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+    "date": "2026-12-17T03:40:41+00:00"
    },
    {
     "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
