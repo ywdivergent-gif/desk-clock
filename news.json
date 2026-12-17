@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:18:31.279689+00:00",
+ "updated": "2026-12-17T19:23:31.476334+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Oil prices surge nearly 4% as Iran escalates attacks on Middle East tankers",
+    "date": "2026-12-17T19:22:31+00:00"
+   },
+   {
     "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
     "date": "2026-12-17T19:15:04+00:00"
    },
@@ -135,10 +139,6 @@
     "date": "2026-12-17T18:10:00+00:00"
    },
    {
-    "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-    "date": "2026-12-17T18:03:06+00:00"
-   },
-   {
     "title": "Sezzle's skeptics see a subprime lender. This holiday season could prove them wrong",
     "date": "2026-12-17T18:02:03+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Michigan's Abdul el-Sayed says he 'absolutely' supports reparations as past comments emerge on slavery",
+    "date": "2026-12-17T19:17:57+00:00"
+   },
+   {
+    "title": "16 people hospitalized after taking experimental weight-loss drug bought online, study finds",
+    "date": "2026-12-17T19:14:20+00:00"
+   },
    {
     "title": "The way the media talks about NFL quarterbacks is a hypocritical, illogical and racial mess  | BOBBY BURACK",
     "date": "2026-12-17T19:12:51+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "BetMGM Bonus Code FOXNEWS Covers Your First Chargers-49ers Bet up to $1500 on Thursday Night Football",
     "date": "2026-12-17T18:21:18+00:00"
-   },
-   {
-    "title": "San Francisco 49ers look to dominate the Los Angeles Chargers on Thursday Night Football",
-    "date": "2026-12-17T18:20:25+00:00"
-   },
-   {
-    "title": "Trump advocates for an Epstein Victims Bill of Rights after controversial veto",
-    "date": "2026-12-17T18:17:38+00:00"
    }
   ]
  }
