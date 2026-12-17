@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:33:33.092900+00:00",
+ "updated": "2026-12-17T17:38:31.693301+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 surges 2%, Nasdaq jumps 3% as tech stock comeback gains steam: Live updates",
+    "date": "2026-12-17T17:37:27+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Thursday: Nvidia, Moderna, Broadcom, Lennar, MillerKnoll & more",
     "date": "2026-12-17T17:32:18+00:00"
+   },
+   {
+    "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
+    "date": "2026-12-17T17:32:09+00:00"
    },
    {
     "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
@@ -117,10 +125,6 @@
    {
     "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
     "date": "2026-12-17T17:15:05+00:00"
-   },
-   {
-    "title": "S&P 500 surges 2%, Nasdaq jumps 3% as tech stock comeback gains steam: Live updates",
-    "date": "2026-12-17T17:14:53+00:00"
    },
    {
     "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
@@ -145,13 +149,13 @@
    {
     "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
     "date": "2026-12-17T16:47:40+00:00"
-   },
-   {
-    "title": "Josh Brown says this Best Stock is the perfect combination of secular growth and defensiveness",
-    "date": "2026-12-17T16:38:52+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Chicago Bears visit Buffalo Bills in potential Super Bowl preview with both teams at 11-2",
+    "date": "2026-12-17T17:31:32+00:00"
+   },
    {
     "title": "NBC restores Christopher Columbus mention in 'Frosty the Snowman' after censorship backlash",
     "date": "2026-12-17T17:24:06+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "UK prime minister proposes abolishing centuries-old chamber of parliament",
     "date": "2026-12-17T16:10:37+00:00"
-   },
-   {
-    "title": "‘Baywatch’ star Hassie Harrison compares intense lifeguard training to Taylor Sheridan’s cowboy camp",
-    "date": "2026-12-17T16:00:44+00:00"
    }
   ]
  }
