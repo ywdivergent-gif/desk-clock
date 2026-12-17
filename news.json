@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:53:18.796240+00:00",
+ "updated": "2026-12-17T10:58:18.806168+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
+    "date": "2026-12-17T10:57:12+00:00"
+   },
+   {
     "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
     "date": "2026-12-17T10:30:01+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
     "date": "2026-12-17T10:07:29+00:00"
-   },
-   {
-    "title": "Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China",
-    "date": "2026-12-17T10:00:01+00:00"
    },
    {
     "title": "Modi’s mega trade deals could turn India into a $2 trillion export powerhouse",
