@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:48:41.527267+00:00",
+ "updated": "2026-12-17T21:53:41.751038+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Fox News ‘Antisemitism Exposed’ Newsletter: Judge sues to pack heat at synagogue",
+    "date": "2026-12-17T21:46:13+00:00"
+   },
+   {
+    "title": "Ilhan Omar’s puzzling deflection turns tables on Trump admin when pressed on sealed docs case",
+    "date": "2026-12-17T21:45:24+00:00"
+   },
+   {
     "title": "NYC passes sweeping crackdown on Amazon contractors while outsourcing 150,000-student bus fleet",
     "date": "2026-12-17T21:43:44+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "NASCAR's Natalie Decker shares behind-the-scenes of best day of her life, the day she wore a checkered bikini",
     "date": "2026-12-17T21:00:30+00:00"
-   },
-   {
-    "title": "Apple News ran 652 negative Trump headlines in 11 months with only 3.4% positive, study finds",
-    "date": "2026-12-17T21:00:23+00:00"
-   },
-   {
-    "title": "Celtics' Jordan Walsh blanks on Ella Langley, mega-celebrities in 'Name That Random Celebrity' competition",
-    "date": "2026-12-17T21:00:12+00:00"
    }
   ]
  }
