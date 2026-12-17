@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:13:10.798336+00:00",
+ "updated": "2026-12-17T05:18:11.149101+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "DHS urges Georgia officials to honor ICE detainer for illegal immigrant accused of nursing home arson",
+    "date": "2026-12-17T05:11:34+00:00"
+   },
+   {
     "title": "Florida Learjet plunged at more than 50,000 feet per minute before deadly crash: NTSB",
     "date": "2026-12-17T05:03:04+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Minnesota pastor refuses to back down after nearly a year of weekly anti-ICE harassment outside church",
     "date": "2026-12-17T01:00:09+00:00"
-   },
-   {
-    "title": "Missouri’s $500K assistant coach to miss Indiana game after telling fans to ‘shut the f--- up’",
-    "date": "2026-12-17T00:42:12+00:00"
    }
   ]
  }
