@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:43:00.514867+00:00",
+ "updated": "2026-12-17T02:48:00.569903+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
+    "date": "2026-12-17T02:39:07+00:00"
+   },
+   {
     "title": "Kirk Cousins embraces chance to make NFL history with 18 starts, recalls Tom Brady’s advice",
     "date": "2026-12-17T02:13:03+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Paul Skenes clarifies his remarks about leaving Pittsburgh Pirates and reaching free agency",
     "date": "2026-12-17T00:09:13+00:00"
-   },
-   {
-    "title": "NBA poised to expand to 32 teams with Las Vegas, Seattle franchises expected to be awarded franchises: report",
-    "date": "2026-12-16T23:56:16+00:00"
    }
   ]
  }
