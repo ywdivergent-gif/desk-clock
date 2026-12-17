@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:58:41.603341+00:00",
+ "updated": "2026-12-17T23:03:41.603497+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+    "date": "2026-12-17T23:02:24+00:00"
+   },
+   {
     "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
     "date": "2026-12-17T22:55:07+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
     "date": "2026-12-17T22:08:18+00:00"
-   },
-   {
-    "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-    "date": "2026-12-17T22:01:34+00:00"
    },
    {
     "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Kamala Harris calls current minimum wage 'poverty wages,' urges Democrats to champion $25 hourly pay",
+    "date": "2026-12-17T22:57:16+00:00"
+   },
+   {
+    "title": "Greta Gerwig's past remarks calling 'God the Father' alienating resurface amid 'Narnia' casting backlash",
+    "date": "2026-12-17T22:56:24+00:00"
+   },
    {
     "title": "Alex Ovechkin takes himself out of consideration for what would be his final All-Star Game",
     "date": "2026-12-17T22:40:24+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Washington female wrestler fights court delay after SCOTUS denies protections from trans athletes",
     "date": "2026-12-17T22:00:23+00:00"
-   },
-   {
-    "title": "Human vs. ChatGPT NFL Week 15 betting picks: AI backs Denver as human calls Broncos’ 10-3 record ‘fraudulent’",
-    "date": "2026-12-17T21:57:38+00:00"
-   },
-   {
-    "title": "Prosecutors say 5 teens who allegedly beat homeless man to death filmed it for social media stunt",
-    "date": "2026-12-17T21:51:27+00:00"
    }
   ]
  }
