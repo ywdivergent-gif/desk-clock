@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:18:30.886639+00:00",
+ "updated": "2026-12-17T16:23:31.532537+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
+    "date": "2026-12-17T16:20:13+00:00"
+   },
+   {
+    "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
+    "date": "2026-12-17T16:18:27+00:00"
+   },
+   {
     "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
     "date": "2026-12-17T16:17:21+00:00"
    },
    {
-    "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-    "date": "2026-12-17T16:16:58+00:00"
-   },
-   {
     "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
     "date": "2026-12-17T16:14:29+00:00"
-   },
-   {
-    "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
-    "date": "2026-12-17T16:08:22+00:00"
    },
    {
     "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
@@ -153,7 +153,15 @@
   ],
   "fox": [
    {
-    "title": "New Asheville mayor skips Pledge of Allegiance, continuing her longstanding practice",
+    "title": "6 last-minute gifts for the holidays that feel intentional and thoughtful",
+    "date": "2026-12-17T16:22:42+00:00"
+   },
+   {
+    "title": "Iran's push into Africa triggers stark US sanctions warning to 3 nations",
+    "date": "2026-12-17T16:18:16+00:00"
+   },
+   {
+    "title": "New Asheville mayor skips Pledge of Allegiance, continuing her long-standing practice",
     "date": "2026-12-17T16:17:20+00:00"
    },
    {
@@ -191,14 +199,6 @@
    {
     "title": "Kamala Harris says she's 'actively' mulling a 2028 White House bid",
     "date": "2026-12-17T15:23:14+00:00"
-   },
-   {
-    "title": "NASCAR team boss floats the idea of getting Danica Patrick to do a one-off race in the Truck Series",
-    "date": "2026-12-17T14:43:02+00:00"
-   },
-   {
-    "title": "Hillary Clinton gives blunt 4-word answer when asked about joining 2028 Democratic ticket",
-    "date": "2026-12-17T14:25:53+00:00"
    }
   ]
  }
