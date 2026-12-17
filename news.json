@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:33:19.508047+00:00",
+ "updated": "2026-12-17T12:38:18.909763+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-    "date": "2026-12-17T12:33:02+00:00"
+    "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
+    "date": "2026-12-17T12:37:13+00:00"
    },
    {
-    "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
-    "date": "2026-12-17T12:32:39+00:00"
+    "title": "Nasdaq futures jump for a second day as tech stocks attempt late 2026 comeback: Live updates",
+    "date": "2026-12-17T12:37:06+00:00"
    },
    {
     "title": "Bank of England holds interest rates at 4%, against expectations",
-    "date": "2026-12-17T12:30:32+00:00"
+    "date": "2026-12-17T12:34:42+00:00"
+   },
+   {
+    "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+    "date": "2026-12-17T12:33:02+00:00"
    },
    {
     "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
@@ -135,10 +139,6 @@
     "date": "2026-12-17T12:00:01+00:00"
    },
    {
-    "title": "Nasdaq futures jump for a second day as tech stocks attempt late 2026 comeback: Live updates",
-    "date": "2026-12-17T11:58:14+00:00"
-   },
-   {
     "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
     "date": "2026-12-17T11:40:02+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "House approves short-term extension of federal government's special spy powers despite bipartisan pushback",
+    "date": "2026-12-17T12:34:33+00:00"
+   },
    {
     "title": "Amazon warns it will move delivery operations if Mamdani-backed bill becomes law and more top headlines",
     "date": "2026-12-17T12:29:49+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Former Texas congresswoman offers candid take on immigration after video of singing detainees goes viral",
     "date": "2026-12-17T11:02:08+00:00"
-   },
-   {
-    "title": "Waffle House's mandatory 20% takeout fee sparks backlash, debate over restaurant surcharges",
-    "date": "2026-12-17T11:00:38+00:00"
    }
   ]
  }
