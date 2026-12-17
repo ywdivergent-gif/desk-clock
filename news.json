@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:23:31.476334+00:00",
+ "updated": "2026-12-17T19:28:31.132444+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+    "date": "2026-12-17T19:27:45+00:00"
+   },
+   {
     "title": "Oil prices surge nearly 4% as Iran escalates attacks on Middle East tankers",
     "date": "2026-12-17T19:22:31+00:00"
+   },
+   {
+    "title": "Nvidia options did something interesting during Lutnick's testimony",
+    "date": "2026-12-17T19:19:18+00:00"
    },
    {
     "title": "Congress overrides Trump veto of Epstein files bill; Blanche says DOJ plans legal challenge",
@@ -121,10 +129,6 @@
    {
     "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
     "date": "2026-12-17T18:54:19+00:00"
-   },
-   {
-    "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-    "date": "2026-12-17T18:51:56+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Wolfspeed, Nvidia, Moderna, Micron, Bloom Energy & more",
@@ -145,13 +149,17 @@
    {
     "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
     "date": "2026-12-17T18:01:52+00:00"
-   },
-   {
-    "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
-    "date": "2026-12-17T17:44:46+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "LISTEN: Arkansas socialite’s husband calls 911 about missing wife before being charged with murder",
+    "date": "2026-12-17T19:20:25+00:00"
+   },
+   {
+    "title": "Fox News Channel announces beefed up weekend programming slate for 2027",
+    "date": "2026-12-17T19:19:21+00:00"
+   },
    {
     "title": "Michigan's Abdul el-Sayed says he 'absolutely' supports reparations as past comments emerge on slavery",
     "date": "2026-12-17T19:17:57+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "5 charged in massive 'cash-for-clearance' scheme that granted hundreds access to classified info",
     "date": "2026-12-17T18:23:34+00:00"
-   },
-   {
-    "title": "Drink-spiking robberies trigger US alert in popular hot spot: 'Be vigilant'",
-    "date": "2026-12-17T18:22:26+00:00"
-   },
-   {
-    "title": "BetMGM Bonus Code FOXNEWS Covers Your First Chargers-49ers Bet up to $1500 on Thursday Night Football",
-    "date": "2026-12-17T18:21:18+00:00"
    }
   ]
  }
