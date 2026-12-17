@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T12:18:18.848235+00:00",
+ "updated": "2026-12-17T12:23:18.969570+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "טלטלה בפיליפינים: הודחה סגנית הנשיא שאיימה להרוג אותו עם רוצח שכיר",
+    "date": "2026-12-17T12:16:21+00:00"
+   },
    {
     "title": "בכניסה למלון המוכר באילת: רכב התנגש בחלון הזכוכית - וצנח על רכבים חונים | תיעוד",
     "date": "2026-12-17T11:52:15+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "באיחור ניכר: נתניהו מגנה את האלימות בהתפרעויות - בלי לציין שהקורבנות ערבים",
     "date": "2026-12-17T08:51:35+00:00"
-   },
-   {
-    "title": "יותר משנתיים אחרי הרצח ביפו: הוסגר לישראל חשוד שנמלט למולדובה",
-    "date": "2026-12-17T08:46:20+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-    "date": "2026-12-17T12:17:23+00:00"
+    "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
+    "date": "2026-12-17T12:20:37+00:00"
    },
    {
-    "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
-    "date": "2026-12-17T12:14:39+00:00"
+    "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+    "date": "2026-12-17T12:17:23+00:00"
    },
    {
     "title": "Bank of England holds interest rates at 4%, against expectations",
@@ -119,11 +119,11 @@
     "date": "2026-12-17T12:03:27+00:00"
    },
    {
-    "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+    "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
     "date": "2026-12-17T12:00:01+00:00"
    },
    {
-    "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+    "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
     "date": "2026-12-17T12:00:01+00:00"
    },
    {
