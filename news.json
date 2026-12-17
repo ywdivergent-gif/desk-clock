@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T07:08:10.759759+00:00",
+ "updated": "2026-12-17T07:13:10.508422+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "פורעים הציתו מסגד, שרפו משאית - וריססו כתובות בכפר הפלסטיני. צה\"ל: \"פוגעים בישראל\"",
+    "date": "2026-12-17T07:04:49+00:00"
+   },
    {
     "title": "בולען עצום נפער ברעננה, ראש העיר לתושבים: \"לא להשתמש במעלית\" | תיעוד",
     "date": "2026-12-17T06:44:45+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "תקפו נהג, הקיפו אוטובוס, קראו \"מוות לערבים\": אלימות קשה ועצורים במחאות בצפון",
     "date": "2026-12-17T05:01:19+00:00"
-   },
-   {
-    "title": "גשם עז בת\"א - לפני ההפוגה שבדרך: הנקודות האדומות במכ\"ם, והתחזית המלאה",
-    "date": "2026-12-17T03:50:08+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-    "date": "2026-12-17T06:00:01+00:00"
+    "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
+    "date": "2026-12-17T07:09:37+00:00"
    },
    {
-    "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
-    "date": "2026-12-17T05:41:55+00:00"
+    "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+    "date": "2026-12-17T06:00:01+00:00"
    },
    {
     "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
