@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T07:28:10.610692+00:00",
+ "updated": "2026-12-17T07:33:10.180496+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
+    "date": "2026-12-17T07:29:23+00:00"
+   },
+   {
     "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
     "date": "2026-12-17T07:21:47+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
     "date": "2026-12-17T01:16:01+00:00"
-   },
-   {
-    "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
-    "date": "2026-12-17T01:14:18+00:00"
    }
   ],
   "fox": [
