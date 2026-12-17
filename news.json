@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T13:18:19.233064+00:00",
+ "updated": "2026-12-17T13:23:19.157250+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"איפה חנה איזנקוט מסתפרת?\", \"אשכנזים לא יישנו\": ההסתה מאחורי המהומות",
+    "date": "2026-12-17T13:20:00+00:00"
+   },
    {
     "title": "צלמת ה\"פוסט\" שהותקפה ע\"י מתנחלים: \"המשטרה לא חוקרת, הדובר מסנן אותי\"",
     "date": "2026-12-17T12:52:08+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בעלת פעוטון מואשמת בעשרות מקרי התעללות: \"חיבקה - ואז הכתה ללא סיבה\"",
     "date": "2026-12-17T09:38:16+00:00"
-   },
-   {
-    "title": "טבילת האש במאר א-לאגו: איזנקוט ייפגש עם טראמפ - כשאיראן ועזה על הפרק",
-    "date": "2026-12-17T09:30:54+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+    "date": "2026-12-17T13:22:18+00:00"
+   },
+   {
     "title": "European Central Bank follows Fed with interest rate hike",
-    "date": "2026-12-17T13:18:03+00:00"
+    "date": "2026-12-17T13:18:27+00:00"
    },
    {
     "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
@@ -119,16 +123,20 @@
     "date": "2026-12-17T13:08:06+00:00"
    },
    {
+    "title": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector",
+    "date": "2026-12-17T12:57:14+00:00"
+   },
+   {
+    "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
+    "date": "2026-12-17T12:55:01+00:00"
+   },
+   {
     "title": "New York City Council votes on delivery bill Amazon has fought for months",
     "date": "2026-12-17T12:54:45+00:00"
    },
    {
     "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
     "date": "2026-12-17T12:49:14+00:00"
-   },
-   {
-    "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
-    "date": "2026-12-17T12:48:31+00:00"
    },
    {
     "title": "U.S. lawmakers overwhelmingly pass aviation safety bill prompted by fatal collision",
@@ -141,14 +149,6 @@
    {
     "title": "This solar stock has struggled in 2026, but is on the verge of a comeback, Morgan Stanley says",
     "date": "2026-12-17T12:01:45+00:00"
-   },
-   {
-    "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
-    "date": "2026-12-17T12:00:01+00:00"
-   },
-   {
-    "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-    "date": "2026-12-17T12:00:01+00:00"
    }
   ],
   "fox": [
