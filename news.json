@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:58:10.555066+00:00",
+ "updated": "2026-12-17T10:03:10.878292+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+    "date": "2026-12-17T10:02:13+00:00"
+   },
+   {
     "title": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
     "date": "2026-12-17T09:54:49+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
     "date": "2026-12-17T07:29:23+00:00"
-   },
-   {
-    "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
-    "date": "2026-12-17T06:00:01+00:00"
    },
    {
     "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Dobbs didn't just send abortion back to the states. It opened the door for Congress",
+    "date": "2026-12-17T10:00:32+00:00"
+   },
+   {
+    "title": "5 holiday gifts for everyone left on your list",
+    "date": "2026-12-17T10:00:25+00:00"
+   },
    {
     "title": "Democrats want to kill the Cruz school choice credit. Trump must stop them",
     "date": "2026-12-17T09:50:54+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Former Giants coach Tom Coughlin relives Super Bowl XLII upset and the Week 17 game that changed everything",
     "date": "2026-12-17T02:52:13+00:00"
-   },
-   {
-    "title": "Kyiv slams Trump's Ukraine wartime election demands, dares 'dictator Putin' to go first",
-    "date": "2026-12-17T02:39:07+00:00"
-   },
-   {
-    "title": "Kirk Cousins embraces chance to make NFL history with 18 starts, recalls Tom Brady’s advice",
-    "date": "2026-12-17T02:13:03+00:00"
    }
   ]
  }
