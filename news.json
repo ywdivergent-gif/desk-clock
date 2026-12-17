@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T14:58:18.920067+00:00",
+ "updated": "2026-12-17T15:03:19.153158+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"הפצצה\" של ר\"מ בריטניה: בית הלורדים יבוטל אחרי 700 שנה",
+    "date": "2026-12-17T14:55:23+00:00"
+   },
    {
     "title": "אחרי הברכות החמות, בצרפת מזהירים: מודאגים מהבנייה בהתנחלויות, נשפוט לפי מעשים",
     "date": "2026-12-17T14:53:23+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "טלטלה בפיליפינים: הודחה סגנית הנשיא שאיימה להרוג אותו עם רוצח שכיר",
     "date": "2026-12-17T12:16:21+00:00"
-   },
-   {
-    "title": "בכניסה למלון המוכר באילת: רכב התנגש בחלון הזכוכית - וצנח על רכבים חונים | תיעוד",
-    "date": "2026-12-17T11:52:15+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates",
-    "date": "2026-12-17T14:51:22+00:00"
+    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+    "date": "2026-12-17T15:02:48+00:00"
    },
    {
-    "title": "Nasdaq jumps for a second day as tech stocks attempt late 2026 comeback: Live updates",
-    "date": "2026-12-17T14:42:34+00:00"
+    "title": "S&P 500 surges 2%, Nasdaq jumps nearly 3% as tech stock comeback gains steam: Live updates",
+    "date": "2026-12-17T15:02:47+00:00"
+   },
+   {
+    "title": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates",
+    "date": "2026-12-17T15:02:19+00:00"
    },
    {
     "title": "New York City Council votes on delivery bill Amazon has fought for months",
@@ -145,10 +149,6 @@
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
     "date": "2026-12-17T14:04:01+00:00"
-   },
-   {
-    "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-    "date": "2026-12-17T13:53:21+00:00"
    }
   ],
   "fox": [
