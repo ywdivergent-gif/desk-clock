@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:58:18.800564+00:00",
+ "updated": "2026-12-17T12:03:18.920237+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Moderna stock jumps 40% after individualized cancer vaccine with Merck shows promising signs in bladder cancer trial",
-    "date": "2026-12-17T11:54:01+00:00"
+    "date": "2026-12-17T11:58:29+00:00"
+   },
+   {
+    "title": "Nasdaq futures jump for a second day as tech stocks attempt late 2026 comeback: Live updates",
+    "date": "2026-12-17T11:58:14+00:00"
    },
    {
     "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
@@ -113,10 +117,6 @@
    {
     "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
     "date": "2026-12-17T11:32:08+00:00"
-   },
-   {
-    "title": "Stock futures climb as S&P 500 fights to hold 2026 gains: Live updates",
-    "date": "2026-12-17T11:27:01+00:00"
    },
    {
     "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
@@ -153,6 +153,26 @@
   ],
   "fox": [
    {
+    "title": "Trump’s Labor Department is sending a clear message — hire American workers first",
+    "date": "2026-12-17T12:00:55+00:00"
+   },
+   {
+    "title": "Early Alzheimer’s signs differ between men and women, new study finds",
+    "date": "2026-12-17T12:00:53+00:00"
+   },
+   {
+    "title": "Torn-open gifts, 30 stab wounds and missing gun offer key clues in Tennessee official’s homicide",
+    "date": "2026-12-17T12:00:35+00:00"
+   },
+   {
+    "title": "AmericaFest 2026 brings thousands to Phoenix as conservative movement confronts what comes next",
+    "date": "2026-12-17T12:00:20+00:00"
+   },
+   {
+    "title": "Lane Kiffin and the LSU Tigers might be the biggest beneficiaries of 2027 SEC schedule",
+    "date": "2026-12-17T11:59:55+00:00"
+   },
+   {
     "title": "John Harbaugh gets praise from Tom Coughlin, who tells Giants 'pick ourselves up off the floor'",
     "date": "2026-12-17T11:57:04+00:00"
    },
@@ -179,26 +199,6 @@
    {
     "title": "Army veteran who spin-kicked Boston subway assailant describes fighting off alleged Asian hate attack",
     "date": "2026-12-17T10:49:39+00:00"
-   },
-   {
-    "title": "Dobbs didn't just send abortion back to the states. It opened the door for Congress",
-    "date": "2026-12-17T10:00:32+00:00"
-   },
-   {
-    "title": "5 holiday gifts for everyone left on your list",
-    "date": "2026-12-17T10:00:25+00:00"
-   },
-   {
-    "title": "Democrats want to kill the Cruz school choice credit. Trump must stop them",
-    "date": "2026-12-17T09:50:54+00:00"
-   },
-   {
-    "title": "Medicare for All has no price tag and that should terrify every taxpayer",
-    "date": "2026-12-17T09:50:00+00:00"
-   },
-   {
-    "title": "Christmas toy demand rises nationwide as nearly century-old Colorado nonprofit helps families in need",
-    "date": "2026-12-17T09:03:39+00:00"
    }
   ]
  }
