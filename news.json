@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:08:31.415911+00:00",
+ "updated": "2026-12-17T18:13:31.539738+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "S&P 500 surges 2%, Nasdaq jumps 3% as tech stock comeback gains steam: Live updates",
-    "date": "2026-12-17T18:05:17+00:00"
+    "title": "S&P 500 surges almost 3%, Nasdaq jumps nearly 4% as tech stock comeback gains steam: Live updates",
+    "date": "2026-12-17T18:09:43+00:00"
    },
    {
     "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
@@ -153,7 +153,11 @@
   ],
   "fox": [
    {
-    "title": "JK Rowling, John Cleese, mock UK proposal that could prosecute parents and kids under conversion therapy bill",
+    "title": "Signal callers heading back to school is good news for fans of tradition, bad news for teams needing QBs",
+    "date": "2026-12-17T18:07:25+00:00"
+   },
+   {
+    "title": "JK Rowling, John Cleese mock UK proposal that could prosecute parents and kids under conversion therapy bill",
     "date": "2026-12-17T18:00:10+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "A 300-pound lineman took a handoff in a Georgia state title game and nobody on defense stood a chance",
     "date": "2026-12-17T16:55:15+00:00"
-   },
-   {
-    "title": "Resort fees, valet parking and $28 wings: Las Vegas costs that visitors say go too far",
-    "date": "2026-12-17T16:46:27+00:00"
    }
   ]
  }
