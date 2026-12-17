@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T14:13:18.924039+00:00",
+ "updated": "2026-12-17T14:18:18.927817+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עוד מכתב לשרת החינוך החדשה",
+    "date": "2026-12-17T14:12:42+00:00"
+   },
+   {
+    "title": "סמוטריץ' מאיים: נדיח שופטים שתמנה הממשלה",
+    "date": "2026-12-17T14:09:47+00:00"
+   },
    {
     "title": "הדרך לשיפור המזרח התיכון עוברת בנגב",
     "date": "2026-12-17T14:06:17+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "רום ברסלבסקי: \"עוזב את המדינה לתמיד. מלחמת האזרחים גמרה לי על הנפש\"",
     "date": "2026-12-17T11:19:08+00:00"
-   },
-   {
-    "title": "התיק עובר לפרקליטות: הסתיימה חקירת הח\"כ ומנכ\"ל המפלגה שחשודים בתקיפת שוטרים",
-    "date": "2026-12-17T11:02:44+00:00"
-   },
-   {
-    "title": "הבכיר הסורי שמנהל את המו\"מ עם ישראל: \"יש הפרות כל יום - ההשלכות יגיעו לעולם כולו\"",
-    "date": "2026-12-17T10:54:59+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Lutnick testimony live updates: Commerce secretary's Senate grilling begins",
-    "date": "2026-12-17T14:10:54+00:00"
+    "date": "2026-12-17T14:15:29+00:00"
+   },
+   {
+    "title": "The VIP events topping the calendar for the ultra-wealthy in 2027",
+    "date": "2026-12-17T14:11:33+00:00"
    },
    {
     "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
@@ -145,10 +149,6 @@
    {
     "title": "JPMorgan says Wells Fargo is the best bank to buy at a tough time for the sector",
     "date": "2026-12-17T12:57:14+00:00"
-   },
-   {
-    "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
-    "date": "2026-12-17T12:55:01+00:00"
    }
   ],
   "fox": [
