@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:53:19.280244+00:00",
+ "updated": "2026-12-17T13:58:18.871644+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+    "date": "2026-12-17T13:56:54+00:00"
+   },
+   {
     "title": "Lutnick testimony live updates: Megaspeed delay, chip sales timelines being probed",
-    "date": "2026-12-17T13:52:01+00:00"
+    "date": "2026-12-17T13:56:15+00:00"
+   },
+   {
+    "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+    "date": "2026-12-17T13:53:21+00:00"
    },
    {
     "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
     "date": "2026-12-17T13:51:23+00:00"
-   },
-   {
-    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-    "date": "2026-12-17T13:49:17+00:00"
    },
    {
     "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
@@ -145,13 +149,13 @@
    {
     "title": "New York City Council votes on delivery bill Amazon has fought for months",
     "date": "2026-12-17T12:54:45+00:00"
-   },
-   {
-    "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-    "date": "2026-12-17T12:49:14+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "HBO 'Harry Potter' series draws early criticism for blending real-world figures into wizard lore",
+    "date": "2026-12-17T13:56:46+00:00"
+   },
    {
     "title": "WHAT DO YOU THINK? Amazon-Mamdani fight pits socialism against capitalism",
     "date": "2026-12-17T13:27:29+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "House approves short-term extension of federal government's special spy powers despite bipartisan pushback",
     "date": "2026-12-17T12:34:33+00:00"
-   },
-   {
-    "title": "Amazon warns it will move delivery operations if Mamdani-backed bill becomes law and more top headlines",
-    "date": "2026-12-17T12:29:49+00:00"
    }
   ]
  }
