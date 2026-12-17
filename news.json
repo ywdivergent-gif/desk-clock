@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:38:31.896440+00:00",
+ "updated": "2026-12-17T16:43:31.278853+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-    "date": "2026-12-17T16:37:27+00:00"
+    "date": "2026-12-17T16:39:04+00:00"
+   },
+   {
+    "title": "Josh Brown says this Best Stock is the perfect combination of secular growth and defensiveness",
+    "date": "2026-12-17T16:38:52+00:00"
    },
    {
     "title": "House votes to override Trump veto of Epstein files bill",
@@ -145,13 +149,13 @@
    {
     "title": "Stocks making the biggest moves Thursday: Nvidia, Moderna, Broadcom, Lennar, MillerKnoll & more",
     "date": "2026-12-17T15:48:30+00:00"
-   },
-   {
-    "title": "S&P 500 surges 2%, Nasdaq jumps nearly 3% as tech stock comeback gains steam: Live updates",
-    "date": "2026-12-17T15:39:03+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Andrew Yang urges MS NOW viewers to get ‘really good’ Trump accounts",
+    "date": "2026-12-17T16:43:02+00:00"
+   },
    {
     "title": "6 last-minute gifts for the holidays that feel intentional and thoughtful",
     "date": "2026-12-17T16:22:42+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Top Trump official fired after months of clashes with Mike Waltz, vows to tell her story",
     "date": "2026-12-17T15:25:30+00:00"
-   },
-   {
-    "title": "Kamala Harris says she's 'actively' mulling a 2028 White House bid",
-    "date": "2026-12-17T15:23:14+00:00"
    }
   ]
  }
