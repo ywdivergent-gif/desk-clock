@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T18:03:31.752386+00:00",
+ "updated": "2026-12-17T18:08:31.415911+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אני חש פחד אמיתי",
+    "date": "2026-12-17T18:00:17+00:00"
+   },
    {
     "title": "המסר לבכיר חמאס בכלא, רגע לפני 7/10: \"דבר גדול עומד להתרחש\" | פרטים חדשים",
     "date": "2026-12-17T17:53:55+00:00"
@@ -33,10 +37,6 @@
    {
     "title": "זמיר קרא ל\"חקיקת גיוס דחופה\", צה\"ל לא מתנגד לבחינת סדרי העדיפויות במעצר עריקים",
     "date": "2026-12-17T16:52:05+00:00"
-   },
-   {
-    "title": "הבטיחו להבעיר את המדינה - המדורה כבר לוהטת",
-    "date": "2026-12-17T16:46:58+00:00"
    },
    {
     "title": "בדרך למעצרים מינהליים: ליברמן הנחה לפנות מאחזים - וביקש משב\"כ \"רשימה של מחוללי פשיעה לאומנית\"",
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 surges 2%, Nasdaq jumps 3% as tech stock comeback gains steam: Live updates",
+    "date": "2026-12-17T18:05:17+00:00"
+   },
+   {
     "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
     "date": "2026-12-17T18:03:06+00:00"
+   },
+   {
+    "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+    "date": "2026-12-17T18:01:52+00:00"
    },
    {
     "title": "Stocks making the biggest moves midday: Wolfspeed, Nvidia, Moderna, Micron, Bloom Energy & more",
@@ -113,10 +121,6 @@
    {
     "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
     "date": "2026-12-17T17:44:46+00:00"
-   },
-   {
-    "title": "S&P 500 surges 2%, Nasdaq jumps 3% as tech stock comeback gains steam: Live updates",
-    "date": "2026-12-17T17:41:39+00:00"
    },
    {
     "title": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law",
@@ -145,13 +149,17 @@
    {
     "title": "Nike is set to report earnings after the bell. Here's what to expect",
     "date": "2026-12-17T17:00:01+00:00"
-   },
-   {
-    "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
-    "date": "2026-12-17T16:50:31+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "JK Rowling, John Cleese, mock UK proposal that could prosecute parents and kids under conversion therapy bill",
+    "date": "2026-12-17T18:00:10+00:00"
+   },
+   {
+    "title": "NFL could move Monday night playoff game off of ESPN ahead of 2029 window; streamers loom",
+    "date": "2026-12-17T17:58:58+00:00"
+   },
    {
     "title": "Bucky Irving says he's 'not a football player no more,' denies having CTE as retirement speculation grows",
     "date": "2026-12-17T17:53:54+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Resort fees, valet parking and $28 wings: Las Vegas costs that visitors say go too far",
     "date": "2026-12-17T16:46:27+00:00"
-   },
-   {
-    "title": "Andrew Yang urges MS NOW viewers to get ‘really good’ Trump accounts",
-    "date": "2026-12-17T16:43:02+00:00"
-   },
-   {
-    "title": "6 last-minute gifts for the holidays that feel intentional and thoughtful",
-    "date": "2026-12-17T16:22:42+00:00"
    }
   ]
  }
