@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T15:38:19.922409+00:00",
+ "updated": "2026-12-17T15:43:19.130944+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ברקת: \"אם הליכודניקים היו יודעים מה נתניהו היה מוכן למכור כדי להישאר בשלטון, הם היו כועסים מאוד\"",
+    "date": "2026-12-17T15:36:27+00:00"
+   },
    {
     "title": "\"הפצצה\" של ר\"מ בריטניה: בית הלורדים יבוטל אחרי 700 שנה",
     "date": "2026-12-17T14:55:23+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אחרי הפרעות: היערכות שיא להפגנות וחסימות מהערב | כל המוקדים והאתגר של המשטרה",
     "date": "2026-12-17T12:23:09+00:00"
-   },
-   {
-    "title": "טלטלה בפיליפינים: הודחה סגנית הנשיא שאיימה להרוג אותו עם רוצח שכיר",
-    "date": "2026-12-17T12:16:21+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
+    "date": "2026-12-17T15:40:36+00:00"
+   },
+   {
     "title": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates",
-    "date": "2026-12-17T15:36:15+00:00"
+    "date": "2026-12-17T15:40:06+00:00"
    },
    {
     "title": "S&P 500 surges 2%, Nasdaq jumps nearly 3% as tech stock comeback gains steam: Live updates",
-    "date": "2026-12-17T15:35:43+00:00"
+    "date": "2026-12-17T15:39:03+00:00"
    },
    {
     "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
@@ -145,15 +149,15 @@
    {
     "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
     "date": "2026-12-17T14:32:08+00:00"
-   },
-   {
-    "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
-    "date": "2026-12-17T14:30:01+00:00"
    }
   ],
   "fox": [
    {
-    "title": "Top Trump official announces exit after months of clashes with Mike Waltz, vows to tell her story",
+    "title": "WWE star Charlotte Flair looks unrecognizable in the ring as she dons superhero outfit for wrestling event",
+    "date": "2026-12-17T15:40:51+00:00"
+   },
+   {
+    "title": "Top Trump official fired after months of clashes with Mike Waltz, vows to tell her story",
     "date": "2026-12-17T15:25:30+00:00"
    },
    {
@@ -194,10 +198,6 @@
    },
    {
     "title": "Suspicious odor plus glued zipper lead TSA to remarkable 28-pound discovery",
-    "date": "2026-12-17T13:00:37+00:00"
-   },
-   {
-    "title": "‘Frisco King’ star Samuel L Jackson says seeing open-carry guns in Texas brought back one childhood memory",
     "date": "2026-12-17T13:00:37+00:00"
    }
   ]
