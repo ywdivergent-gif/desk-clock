@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T16:33:31.465356+00:00",
+ "updated": "2026-12-17T16:38:31.896440+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בדרך למעצרים מינהליים: ליברמן הנחה לפנות מאחזים - וביקש משב\"כ \"רשימה של מחוללי פשיעה לאומנית\"",
+    "date": "2026-12-17T16:30:34+00:00"
+   },
    {
     "title": "שיא חדש במלחמה: ההסלמה של איראן - והחשד ל\"מתקפת מסר\" חות'ית שהטביעה ספינה",
     "date": "2026-12-17T16:26:54+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הסכם \"משטרת עזה\", באישור ישראל: מאות פלסטינים יישלחו לאימונים במצרים",
     "date": "2026-12-17T13:25:13+00:00"
-   },
-   {
-    "title": "\"איפה חנה איזנקוט מסתפרת?\", \"אשכנזים לא יישנו\": ההסתה מאחורי המהומות",
-    "date": "2026-12-17T13:20:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
+    "date": "2026-12-17T16:37:27+00:00"
+   },
+   {
     "title": "House votes to override Trump veto of Epstein files bill",
     "date": "2026-12-17T16:32:44+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
     "date": "2026-12-17T16:26:01+00:00"
-   },
-   {
-    "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-    "date": "2026-12-17T16:20:13+00:00"
    },
    {
     "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
