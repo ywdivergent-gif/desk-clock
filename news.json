@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T17:13:31.034846+00:00",
+ "updated": "2026-12-17T17:18:30.774892+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "באמצע הטיסה לת\"א: המטוס הסתובב חזרה, נחת שוב ברומא - והטייס הוחלף",
+    "date": "2026-12-17T17:13:58+00:00"
+   },
    {
     "title": "לפיד ביקר באיחוד האמירויות: \"נחדש את פורום הנגב, נרחיב את ההסכמים\"",
     "date": "2026-12-17T16:53:08+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "עוד מכתב לשרת החינוך החדשה",
     "date": "2026-12-17T14:12:42+00:00"
-   },
-   {
-    "title": "סמוטריץ' מאיים: נדיח שופטים שתמנה הממשלה",
-    "date": "2026-12-17T14:09:47+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "House votes to override Trump veto of Epstein files bill as DOJ plans to challenge law",
+    "date": "2026-12-17T17:16:21+00:00"
+   },
+   {
+    "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+    "date": "2026-12-17T17:15:05+00:00"
+   },
+   {
+    "title": "S&P 500 surges 2%, Nasdaq jumps 3% as tech stock comeback gains steam: Live updates",
+    "date": "2026-12-17T17:14:53+00:00"
+   },
+   {
     "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
     "date": "2026-12-17T17:13:25+00:00"
    },
    {
-    "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-    "date": "2026-12-17T17:11:43+00:00"
+    "title": "Only two Mag-7 stocks made JPMorgan’s top picks list. Nvidia wasn't one of them",
+    "date": "2026-12-17T17:09:26+00:00"
    },
    {
     "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
@@ -127,10 +139,6 @@
     "date": "2026-12-17T17:00:01+00:00"
    },
    {
-    "title": "S&P 500 surges 2%, Nasdaq jumps 3% as tech stock comeback gains steam: Live updates",
-    "date": "2026-12-17T16:56:47+00:00"
-   },
-   {
     "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
     "date": "2026-12-17T16:50:31+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Josh Brown says this Best Stock is the perfect combination of secular growth and defensiveness",
     "date": "2026-12-17T16:38:52+00:00"
-   },
-   {
-    "title": "House votes to override Trump veto of Epstein files bill",
-    "date": "2026-12-17T16:32:44+00:00"
-   },
-   {
-    "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-    "date": "2026-12-17T16:27:31+00:00"
    }
   ],
   "fox": [
