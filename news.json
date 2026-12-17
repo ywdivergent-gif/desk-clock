@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:28:31.132444+00:00",
+ "updated": "2026-12-17T19:33:32.081518+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
+    "date": "2026-12-17T19:32:41+00:00"
+   },
+   {
     "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
     "date": "2026-12-17T19:27:45+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Sezzle's skeptics see a subprime lender. This holiday season could prove them wrong",
     "date": "2026-12-17T18:02:03+00:00"
-   },
-   {
-    "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
-    "date": "2026-12-17T18:01:52+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Olympic hockey hero reportedly dating model Kaia Gerber, viral duck hunt proposal & situationship gone wrong",
+    "date": "2026-12-17T19:23:50+00:00"
+   },
    {
     "title": "LISTEN: Arkansas socialite’s husband calls 911 about missing wife before being charged with murder",
     "date": "2026-12-17T19:20:25+00:00"
@@ -161,7 +165,7 @@
     "date": "2026-12-17T19:19:21+00:00"
    },
    {
-    "title": "Michigan's Abdul el-Sayed says he 'absolutely' supports reparations as past comments emerge on slavery",
+    "title": "Michigan's Abdul El-Sayed says he 'absolutely' supports reparations as past comments emerge on slavery",
     "date": "2026-12-17T19:17:57+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Shaq recalls Hulk Hogan slamming Andre the Giant, pinch-me moment with WWE legends and AEW Revolution",
     "date": "2026-12-17T18:32:04+00:00"
-   },
-   {
-    "title": "5 charged in massive 'cash-for-clearance' scheme that granted hundreds access to classified info",
-    "date": "2026-12-17T18:23:34+00:00"
    }
   ]
  }
