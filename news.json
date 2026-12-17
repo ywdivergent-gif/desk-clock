@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:53:31.300861+00:00",
+ "updated": "2026-12-17T19:58:31.316500+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-    "date": "2026-12-17T19:53:03+00:00"
+    "title": "Dow surges 1,000 points, S&P 500 gains 3% as tech rally accelerates: Live updates",
+    "date": "2026-12-17T19:55:33+00:00"
    },
    {
-    "title": "Dow surges 900 points, S&P 500 gains almost 3% as tech rally accelerates: Live updates",
-    "date": "2026-12-17T19:52:27+00:00"
+    "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+    "date": "2026-12-17T19:53:03+00:00"
    },
    {
     "title": "Citi upgrades this dollar store on low-income spending improvement as wealthy take hit from stagnant market",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Elle Duncan calls coaching Caitlin Clark a ‘thankless job’ and takes a shot at former colleagues",
+    "date": "2026-12-17T19:48:47+00:00"
+   },
+   {
     "title": "Friend of Florida commissioner’s son relieves fatal camping trip as lack of charges stirs controversy",
     "date": "2026-12-17T19:45:57+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fish pics get a dating app redemption, more wild bass tournament cheating tales & a cougar carjacking",
     "date": "2026-12-17T19:02:56+00:00"
-   },
-   {
-    "title": "9-year-old dies after being found inside HVAC system in St. Louis elementary school",
-    "date": "2026-12-17T18:56:17+00:00"
    }
   ]
  }
