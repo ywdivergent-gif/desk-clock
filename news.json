@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:58:00.603620+00:00",
+ "updated": "2026-12-17T02:03:00.550090+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas",
+    "date": "2026-12-17T01:48:20+00:00"
+   },
+   {
     "title": "Kylie Kelce shocked by husband Jason Kelce’s Christmas gift for their girls: ‘You’re out of your mind’",
     "date": "2026-12-17T01:26:16+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Biden-era abortion pill rules under scrutiny as study finds pregnancy-loss death rate surged nearly 50%",
     "date": "2026-12-16T23:34:31+00:00"
-   },
-   {
-    "title": "Senators cross the aisle to end 'toothless discipline' for campus antisemitism",
-    "date": "2026-12-16T23:30:09+00:00"
    }
   ]
  }
