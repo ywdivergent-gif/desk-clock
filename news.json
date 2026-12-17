@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:33:30.872242+00:00",
+ "updated": "2026-12-17T18:38:31.469424+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Dow surges 1,000 points, S&P 500 gains 3% as tech rally accelerates: Live updates",
-    "date": "2026-12-17T18:32:17+00:00"
+    "date": "2026-12-17T18:37:18+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Wolfspeed, Nvidia, Moderna, Micron, Bloom Energy & more",
@@ -117,6 +117,10 @@
    {
     "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
     "date": "2026-12-17T18:13:56+00:00"
+   },
+   {
+    "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
+    "date": "2026-12-17T18:10:00+00:00"
    },
    {
     "title": "Congress passes bill banning Chinese vehicles in U.S., sends to Trump",
@@ -145,13 +149,13 @@
    {
     "title": "Only two Mag-7 stocks made JPMorgan’s top picks list. Nvidia wasn't one of them",
     "date": "2026-12-17T17:09:26+00:00"
-   },
-   {
-    "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
-    "date": "2026-12-17T17:08:07+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Shaq recalls Hulk Hogan slamming Andre the Giant, pinch-me moment with WWE legends and AEW Revolution",
+    "date": "2026-12-17T18:32:04+00:00"
+   },
    {
     "title": "5 charged in massive 'cash-for-clearance' scheme that granted hundreds access to classified info",
     "date": "2026-12-17T18:23:34+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Week 15 Midweek Betting Report: The biggest line moves, public splits and injuries moving the market",
     "date": "2026-12-17T17:47:09+00:00"
-   },
-   {
-    "title": "How technology can help you avoid overpaying for a new car",
-    "date": "2026-12-17T17:38:33+00:00"
    }
   ]
  }
