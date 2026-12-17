@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:53:41.751038+00:00",
+ "updated": "2026-12-17T21:58:41.945911+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+    "date": "2026-12-17T21:58:10+00:00"
+   },
+   {
     "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
     "date": "2026-12-17T21:36:52+00:00"
    },
    {
     "title": "NYC Council passes delivery bill that targets Amazon’s package network",
     "date": "2026-12-17T21:33:21+00:00"
-   },
-   {
-    "title": "Micron beats on earnings as revenue more than quadruples",
-    "date": "2026-12-17T21:29:23+00:00"
    },
    {
     "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Prosecutors say 5 teens who allegedly beat homeless man to death filmed it for social media stunt",
+    "date": "2026-12-17T21:51:27+00:00"
+   },
    {
     "title": "Fox News ‘Antisemitism Exposed’ Newsletter: Judge sues to pack heat at synagogue",
     "date": "2026-12-17T21:46:13+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "‘The View’ hosts debate viral clip of Michelle Obama talking about sex toys, some admit being uncomfortable",
     "date": "2026-12-17T21:01:33+00:00"
-   },
-   {
-    "title": "NASCAR's Natalie Decker shares behind-the-scenes of best day of her life, the day she wore a checkered bikini",
-    "date": "2026-12-17T21:00:30+00:00"
    }
   ]
  }
