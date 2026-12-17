@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T16:03:31.388023+00:00",
+ "updated": "2026-12-17T16:08:31.618807+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "תשתית ענק של חמאס נחשפה: האישום נגד המחבל הבכיר - וההכנות ל\"יום פקודה\"",
+    "date": "2026-12-17T15:58:00+00:00"
+   },
    {
     "title": "ברקת: \"אם הליכודניקים היו יודעים מה נתניהו היה מוכן למכור כדי להישאר בשלטון, הם היו כועסים מאוד\"",
     "date": "2026-12-17T15:36:27+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "צלמת ה\"פוסט\" שהותקפה ע\"י מתנחלים: \"המשטרה לא חוקרת, הדובר מסנן אותי\"",
     "date": "2026-12-17T12:52:08+00:00"
-   },
-   {
-    "title": "אחרי הפרעות: היערכות שיא להפגנות וחסימות מהערב | כל המוקדים והאתגר של המשטרה",
-    "date": "2026-12-17T12:23:09+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-    "date": "2026-12-17T16:02:48+00:00"
+    "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
+    "date": "2026-12-17T16:07:44+00:00"
    },
    {
-    "title": "Lutnick defends Commerce pace on restricting chip sales to Megaspeed: Live updates",
-    "date": "2026-12-17T16:02:15+00:00"
+    "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+    "date": "2026-12-17T16:02:48+00:00"
    },
    {
     "title": "House votes to override Trump veto of Epstein files bill",
