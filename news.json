@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T20:33:31.014624+00:00",
+ "updated": "2026-12-17T20:38:30.952022+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מפלה לטראמפ בקונגרס: הווטו על חשיפת מסמכי אפשטיין בוטל",
+    "date": "2026-12-17T20:32:33+00:00"
+   },
    {
     "title": "ערבים מתארים פחד מהפרעות, יהודי החליף את חבריו בעבודה \"כדי שלא ייקלעו ללינץ'\"",
     "date": "2026-12-17T20:11:11+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "זמיר קרא ל\"חקיקת גיוס דחופה\", צה\"ל לא מתנגד לבחינת סדרי העדיפויות במעצר עריקים",
     "date": "2026-12-17T16:52:05+00:00"
-   },
-   {
-    "title": "בדרך למעצרים מינהליים: ליברמן הנחה לפנות מאחזים - וביקש משב\"כ \"רשימה של מחוללי פשיעה לאומנית\"",
-    "date": "2026-12-17T16:30:34+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "What you pass down to your family could attract scammers",
+    "date": "2026-12-17T20:30:37+00:00"
+   },
+   {
     "title": "Families shouldn't pay for New York City's war on gas stoves, Montana AG warns Supreme Court",
     "date": "2026-12-17T20:15:38+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "16 people hospitalized after taking experimental weight loss drug bought online, study finds",
     "date": "2026-12-17T19:14:20+00:00"
-   },
-   {
-    "title": "The way the media talks about NFL quarterbacks is a hypocritical, illogical and racial mess  | BOBBY BURACK",
-    "date": "2026-12-17T19:12:51+00:00"
    }
   ]
  }
