@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:13:00.571435+00:00",
+ "updated": "2026-12-17T03:18:00.449674+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Singapore export growth plunges sharply in November, missing expectations by a wide margin",
+    "date": "2026-12-17T03:15:57+00:00"
+   },
+   {
     "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
     "date": "2026-12-17T02:09:37+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump tells Reuters that he and Xi discussed AI guardrails",
     "date": "2026-12-16T23:20:43+00:00"
-   },
-   {
-    "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-    "date": "2026-12-16T23:18:14+00:00"
    }
   ],
   "fox": [
