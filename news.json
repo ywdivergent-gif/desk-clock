@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T12:28:18.771197+00:00",
+ "updated": "2026-12-17T12:33:19.508047+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אחרי הפרעות: היערכות שיא להפגנות וחסימות מהערב | כל המוקדים והאתגר של המשטרה",
+    "date": "2026-12-17T12:23:09+00:00"
+   },
    {
     "title": "טלטלה בפיליפינים: הודחה סגנית הנשיא שאיימה להרוג אותו עם רוצח שכיר",
     "date": "2026-12-17T12:16:21+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "תגיע לקומה ה-14: הקאמבק של איילת שקד - והאתגרים שמחכים לה במשרד הביטחון",
     "date": "2026-12-17T09:22:02+00:00"
-   },
-   {
-    "title": "באיחור ניכר: נתניהו מגנה את האלימות בהתפרעויות - בלי לציין שהקורבנות ערבים",
-    "date": "2026-12-17T08:51:35+00:00"
    }
   ],
   "ynetnews": [
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+    "date": "2026-12-17T12:33:02+00:00"
+   },
+   {
     "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
-    "date": "2026-12-17T12:20:37+00:00"
+    "date": "2026-12-17T12:32:39+00:00"
+   },
+   {
+    "title": "Bank of England holds interest rates at 4%, against expectations",
+    "date": "2026-12-17T12:30:32+00:00"
    },
    {
     "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
     "date": "2026-12-17T12:17:23+00:00"
-   },
-   {
-    "title": "Bank of England holds interest rates at 4%, against expectations",
-    "date": "2026-12-17T12:09:59+00:00"
-   },
-   {
-    "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-    "date": "2026-12-17T12:03:27+00:00"
    },
    {
     "title": "This solar stock has struggled in 2026, but is on the verge of a comeback, Morgan Stanley says",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Amazon warns it will move delivery operations if Mamdani-backed bill becomes law and more top headlines",
+    "date": "2026-12-17T12:29:49+00:00"
+   },
    {
     "title": "OutKick's Craig Carton weighs in on Kallie Keeler, transgender wrestling issue: 'How come there's no boycott?'",
     "date": "2026-12-17T12:07:49+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Waffle House's mandatory 20% takeout fee sparks backlash, debate over restaurant surcharges",
     "date": "2026-12-17T11:00:38+00:00"
-   },
-   {
-    "title": "Minnesota prosecutor who charged Border Patrol agent drew outrage over no-prison plea deals in murder cases",
-    "date": "2026-12-17T11:00:34+00:00"
    }
   ]
  }
