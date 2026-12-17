@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:38:31.313716+00:00",
+ "updated": "2026-12-17T19:43:31.057794+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+    "date": "2026-12-17T19:40:59+00:00"
+   },
+   {
     "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
     "date": "2026-12-17T19:32:41+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
     "date": "2026-12-17T18:10:00+00:00"
-   },
-   {
-    "title": "Sezzle's skeptics see a subprime lender. This holiday season could prove them wrong",
-    "date": "2026-12-17T18:02:03+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Jimmy Kimmel sarcastically thanks Donald Trump amid contract renewal, says 'credit where credit is due'",
+    "date": "2026-12-17T19:31:59+00:00"
+   },
    {
     "title": "Olympic hockey hero reportedly dating model Kaia Gerber, viral duck hunt proposal & situationship gone wrong",
     "date": "2026-12-17T19:23:50+00:00"
@@ -169,7 +173,7 @@
     "date": "2026-12-17T19:17:57+00:00"
    },
    {
-    "title": "16 people hospitalized after taking experimental weight-loss drug bought online, study finds",
+    "title": "16 people hospitalized after taking experimental weight loss drug bought online, study finds",
     "date": "2026-12-17T19:14:20+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Betr Promo Code FOXNEWS Unlocks $200 Bonus + 4 Free Picks for Chargers vs 49ers on TNF",
     "date": "2026-12-17T18:34:52+00:00"
-   },
-   {
-    "title": "Shaq recalls Hulk Hogan slamming Andre the Giant, pinch-me moment with WWE legends and AEW Revolution",
-    "date": "2026-12-17T18:32:04+00:00"
    }
   ]
  }
