@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:43:19.130944+00:00",
+ "updated": "2026-12-17T15:48:19.260977+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Thursday: Moderna, Broadcom, Lennar, MillerKnoll & more",
+    "date": "2026-12-17T15:45:47+00:00"
+   },
+   {
     "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
     "date": "2026-12-17T15:40:36+00:00"
    },
@@ -143,15 +147,19 @@
     "date": "2026-12-17T14:39:23+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Thursday: Moderna, Broadcom, Lennar, MillerKnoll & more",
-    "date": "2026-12-17T14:37:33+00:00"
-   },
-   {
     "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
     "date": "2026-12-17T14:32:08+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Ilhan Omar home raid takes new legal turn that could give Americans a firsthand look",
+    "date": "2026-12-17T15:47:58+00:00"
+   },
+   {
+    "title": "House votes to override Trump veto of Epstein files bill, sends measure to Senate",
+    "date": "2026-12-17T15:43:59+00:00"
+   },
    {
     "title": "WWE star Charlotte Flair looks unrecognizable in the ring as she dons superhero outfit for wrestling event",
     "date": "2026-12-17T15:40:51+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Redskins logo is a 'respectful acknowledgment of the Native American community,' Commanders president says",
     "date": "2026-12-17T13:10:27+00:00"
-   },
-   {
-    "title": "California reparations organizations push property tax to fund direct cash payments to Black students",
-    "date": "2026-12-17T13:00:58+00:00"
-   },
-   {
-    "title": "Suspicious odor plus glued zipper lead TSA to remarkable 28-pound discovery",
-    "date": "2026-12-17T13:00:37+00:00"
    }
   ]
  }
