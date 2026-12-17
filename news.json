@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:08:00.475454+00:00",
+ "updated": "2026-12-17T02:13:00.474832+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+    "date": "2026-12-17T02:09:37+00:00"
+   },
+   {
     "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
     "date": "2026-12-17T01:39:29+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
     "date": "2026-12-16T23:18:14+00:00"
-   },
-   {
-    "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
-    "date": "2026-12-16T23:14:02+00:00"
    }
   ],
   "fox": [
