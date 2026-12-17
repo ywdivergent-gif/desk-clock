@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-17T21:13:30.685667+00:00",
+ "updated": "2026-12-17T21:18:30.179329+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "תיעוד קשה לצפייה: פרצו לנגרייה - וירו למוות באב לעיני בנו",
+    "title": "תיעוד קשה לצפייה מעיר שכבר אין בה חוק: פרצו לנגרייה - וירו למוות באב לעיני בנו",
     "date": "2026-12-17T21:03:30+00:00"
    },
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+    "date": "2026-12-17T21:17:03+00:00"
+   },
+   {
     "title": "Micron beats on earnings as revenue more than quadruples",
-    "date": "2026-12-17T21:12:27+00:00"
+    "date": "2026-12-17T21:15:37+00:00"
+   },
+   {
+    "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+    "date": "2026-12-17T21:13:23+00:00"
    },
    {
     "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
     "date": "2026-12-17T21:10:37+00:00"
-   },
-   {
-    "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound: Live updates",
-    "date": "2026-12-17T21:02:12+00:00"
    },
    {
     "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
@@ -145,13 +149,13 @@
    {
     "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
     "date": "2026-12-17T19:27:45+00:00"
-   },
-   {
-    "title": "Nvidia options did something interesting during Lutnick's testimony",
-    "date": "2026-12-17T19:19:18+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "900-year-old seeds show ancient melons tasted little like today's grocery store fruit",
+    "date": "2026-12-17T21:05:26+00:00"
+   },
    {
     "title": "ParlayPlay Promo Code FOXNEWS: $100 Deposit Match + a Free Pick for Chargers vs 49ers, Thursday Night Football",
     "date": "2026-12-17T21:01:47+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Federal judge facing antisemitic threats wants to carry a gun to synagogue — now he’s suing his county",
     "date": "2026-12-17T20:34:51+00:00"
-   },
-   {
-    "title": "What you pass down to your family could attract scammers",
-    "date": "2026-12-17T20:30:37+00:00"
    }
   ]
  }
