@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:58:41.945911+00:00",
+ "updated": "2026-12-17T22:03:41.566378+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-    "date": "2026-12-17T21:58:10+00:00"
+    "date": "2026-12-17T22:01:34+00:00"
+   },
+   {
+    "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
+    "date": "2026-12-17T21:40:31+00:00"
    },
    {
     "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
@@ -145,10 +149,6 @@
    {
     "title": "Cramer's Kimberly-Clark buy level — plus, Amazon's trillion-dollar ambitions",
     "date": "2026-12-17T20:37:04+00:00"
-   },
-   {
-    "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-    "date": "2026-12-17T19:53:03+00:00"
    }
   ],
   "fox": [
