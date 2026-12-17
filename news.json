@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:08:18.990643+00:00",
+ "updated": "2026-12-17T13:13:19.163647+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
-    "date": "2026-12-17T13:08:06+00:00"
+    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+    "date": "2026-12-17T13:11:58+00:00"
    },
    {
     "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
-    "date": "2026-12-17T13:03:32+00:00"
+    "date": "2026-12-17T13:09:09+00:00"
+   },
+   {
+    "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
+    "date": "2026-12-17T13:08:06+00:00"
    },
    {
     "title": "New York City Council votes on delivery bill Amazon has fought for months",
@@ -145,13 +149,17 @@
    {
     "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
     "date": "2026-12-17T12:00:01+00:00"
-   },
-   {
-    "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
-    "date": "2026-12-17T12:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "The supplies countries are telling residents to stock up on amid concerns over digital outages",
+    "date": "2026-12-17T13:11:22+00:00"
+   },
+   {
+    "title": "Redskins logo is a 'respectful acknowledgment of the Native American community,' Commanders president says",
+    "date": "2026-12-17T13:10:27+00:00"
+   },
    {
     "title": "California reparations organizations push property tax to fund direct cash payments to Black students",
     "date": "2026-12-17T13:00:58+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "OutKick's Craig Carton weighs in on Kallie Keeler, transgender wrestling issue: 'How come there's no boycott?'",
     "date": "2026-12-17T12:07:49+00:00"
-   },
-   {
-    "title": "Beloved Christmas markets on high security alert amid terror fears",
-    "date": "2026-12-17T12:05:14+00:00"
-   },
-   {
-    "title": "Trump’s Labor Department is sending a clear message — hire American workers first",
-    "date": "2026-12-17T12:00:55+00:00"
    }
   ]
  }
