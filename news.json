@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:53:41.287801+00:00",
+ "updated": "2026-12-17T23:58:41.606424+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-    "date": "2026-12-17T23:38:20+00:00"
+    "date": "2026-12-17T23:53:40+00:00"
+   },
+   {
+    "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
+    "date": "2026-12-17T23:53:32+00:00"
    },
    {
     "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
@@ -145,13 +149,13 @@
    {
     "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
     "date": "2026-12-17T21:15:30+00:00"
-   },
-   {
-    "title": "Cyberattacks disrupt unemployment claims and payments. Here’s where workers face delays",
-    "date": "2026-12-17T21:14:42+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Pentagon poised to send hundreds of US troops to Guantánamo Bay amid rising Cuba pressure",
+    "date": "2026-12-17T23:43:47+00:00"
+   },
    {
     "title": "UConn's Dan Hurley and Geno Auriemma disagree over limiting international players in college sports",
     "date": "2026-12-17T23:30:59+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Washington Post's response to mom worried about 'toxic masculinity' in sports is absurd",
     "date": "2026-12-17T22:27:28+00:00"
-   },
-   {
-    "title": "Troy Aikman, Joe Buck ESPN rift ‘saddens’ Cowboys legend",
-    "date": "2026-12-17T22:24:57+00:00"
    }
   ]
  }
