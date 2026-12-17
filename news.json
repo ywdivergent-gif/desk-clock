@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-17T16:53:31.535624+00:00",
+ "updated": "2026-12-17T16:58:31.739128+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לפיד ביקר באיחוד האמירויות: \"נחדש את פורום הנגב, נרחיב את ההסכמים\"",
+    "date": "2026-12-17T16:53:08+00:00"
+   },
+   {
+    "title": "הרמטכ\"ל קורא ל\"חקיקה דחופה ואפקטיבית\" לגיוס - ומדגיש: \"צורכי צה\"ל לא השתנו\"",
+    "date": "2026-12-17T16:52:05+00:00"
+   },
    {
     "title": "הבטיחו להבעיר את המדינה - המדורה כבר לוהטת",
     "date": "2026-12-17T16:46:58+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "סמוטריץ' מאיים: נדיח שופטים שתמנה הממשלה",
     "date": "2026-12-17T14:09:47+00:00"
-   },
-   {
-    "title": "הדרך לשיפור המזרח התיכון עוברת בנגב",
-    "date": "2026-12-17T14:06:17+00:00"
-   },
-   {
-    "title": "אקמול ושמו לפיד",
-    "date": "2026-12-17T14:01:03+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,19 @@
   "cnbc": [
    {
     "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-    "date": "2026-12-17T16:52:16+00:00"
+    "date": "2026-12-17T16:58:07+00:00"
+   },
+   {
+    "title": "S&P 500 surges 2%, Nasdaq jumps 3% as tech stock comeback gains steam: Live updates",
+    "date": "2026-12-17T16:56:47+00:00"
+   },
+   {
+    "title": "Trump fires Tammy Bruce as his deputy UN ambassador, official says, following turmoil",
+    "date": "2026-12-17T16:50:31+00:00"
+   },
+   {
+    "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
+    "date": "2026-12-17T16:47:41+00:00"
    },
    {
     "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
@@ -137,18 +149,6 @@
    {
     "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
     "date": "2026-12-17T16:17:21+00:00"
-   },
-   {
-    "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
-    "date": "2026-12-17T16:04:38+00:00"
-   },
-   {
-    "title": "We're adding to our position in a consumer stock that's out of favor",
-    "date": "2026-12-17T16:04:24+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Nvidia, Moderna, Broadcom, Lennar, MillerKnoll & more",
-    "date": "2026-12-17T15:48:30+00:00"
    }
   ],
   "fox": [
