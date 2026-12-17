@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:03:19.056787+00:00",
+ "updated": "2026-12-17T11:08:18.774235+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Principal CEO: Signs ‘AI was involved’ in cyberattack",
+    "date": "2026-12-17T11:08:12+00:00"
+   },
+   {
+    "title": "Milan-listed Stellantis shares fall nearly 5% as investors question turnaround strategy",
+    "date": "2026-12-17T11:05:28+00:00"
+   },
+   {
     "title": "New York City Council votes on delivery bill Amazon has fought for months",
     "date": "2026-12-17T11:00:01+00:00"
    },
@@ -117,10 +125,6 @@
    {
     "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
     "date": "2026-12-17T10:21:24+00:00"
-   },
-   {
-    "title": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
-    "date": "2026-12-17T10:12:39+00:00"
    },
    {
     "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
@@ -145,10 +149,6 @@
    {
     "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
     "date": "2026-12-17T03:52:12+00:00"
-   },
-   {
-    "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
-    "date": "2026-12-17T03:40:41+00:00"
    }
   ],
   "fox": [
