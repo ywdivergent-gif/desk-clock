@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:13:18.960188+00:00",
+ "updated": "2026-12-17T12:18:18.848235+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+    "date": "2026-12-17T12:17:23+00:00"
+   },
+   {
+    "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
+    "date": "2026-12-17T12:14:39+00:00"
+   },
+   {
     "title": "Bank of England holds interest rates at 4%, against expectations",
     "date": "2026-12-17T12:09:59+00:00"
    },
    {
-    "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
-    "date": "2026-12-17T12:05:07+00:00"
-   },
-   {
     "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
     "date": "2026-12-17T12:03:27+00:00"
-   },
-   {
-    "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
-    "date": "2026-12-17T12:00:01+00:00"
    },
    {
     "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
@@ -124,6 +124,10 @@
    },
    {
     "title": "Peterson: The Fed's $5 trillion-a-day payment system has never been hacked. AI is raising new fears",
+    "date": "2026-12-17T12:00:01+00:00"
+   },
+   {
+    "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
     "date": "2026-12-17T12:00:01+00:00"
    },
    {
@@ -145,10 +149,6 @@
    {
     "title": "New York City Council votes on delivery bill Amazon has fought for months",
     "date": "2026-12-17T11:00:01+00:00"
-   },
-   {
-    "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
-    "date": "2026-12-17T10:30:01+00:00"
    }
   ],
   "fox": [
