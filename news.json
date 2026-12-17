@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:03:10.643956+00:00",
+ "updated": "2026-12-17T06:08:10.380232+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+    "date": "2026-12-17T06:00:01+00:00"
+   },
+   {
     "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
     "date": "2026-12-17T05:07:40+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
     "date": "2026-12-17T00:52:38+00:00"
-   },
-   {
-    "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
-    "date": "2026-12-17T00:01:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Visitors can now carry firearms inside public areas of National Park Service buildings",
+    "date": "2026-12-17T05:55:35+00:00"
+   },
    {
     "title": "Trump vetoes Epstein files bill, calls legislation 'unconstitutional'",
     "date": "2026-12-17T05:25:34+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Trump’s Turkey F-35 deal faces years of delays; expert warns of Israel’s military edge",
     "date": "2026-12-17T01:07:48+00:00"
-   },
-   {
-    "title": "‘Narnia’ trailer ignites debate over Meryl Streep voicing the lion Aslan",
-    "date": "2026-12-17T01:04:01+00:00"
    }
   ]
  }
