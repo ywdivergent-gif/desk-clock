@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:23:31.532537+00:00",
+ "updated": "2026-12-17T16:28:30.900806+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
+    "date": "2026-12-17T16:27:31+00:00"
+   },
+   {
+    "title": "How to protect your money and data from AI threats — and prepare for outages",
+    "date": "2026-12-17T16:26:22+00:00"
+   },
+   {
+    "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+    "date": "2026-12-17T16:26:01+00:00"
+   },
+   {
     "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
     "date": "2026-12-17T16:20:13+00:00"
    },
@@ -113,10 +125,6 @@
    {
     "title": "Charles Schwab says Thinkorswim outage caused by suspicious activity found during cybersecurity review",
     "date": "2026-12-17T16:17:21+00:00"
-   },
-   {
-    "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-    "date": "2026-12-17T16:14:29+00:00"
    },
    {
     "title": "Oil prices surge 3% as Iran escalates attacks on Middle East tankers",
@@ -141,14 +149,6 @@
    {
     "title": "S&P 500 surges 2%, Nasdaq jumps nearly 3% as tech stock comeback gains steam: Live updates",
     "date": "2026-12-17T15:39:03+00:00"
-   },
-   {
-    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-    "date": "2026-12-17T15:30:43+00:00"
-   },
-   {
-    "title": "JPMorgan says banks are trading like there’s a recession coming",
-    "date": "2026-12-17T15:20:01+00:00"
    }
   ],
   "fox": [
