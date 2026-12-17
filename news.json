@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:48:10.939717+00:00",
+ "updated": "2026-12-17T09:53:10.230196+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Jeep maker Stellantis falls behind Renault in market cap as Chinese competition bites",
+    "date": "2026-12-17T09:47:40+00:00"
+   },
+   {
     "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
     "date": "2026-12-17T09:23:25+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
     "date": "2026-12-17T01:39:29+00:00"
-   },
-   {
-    "title": "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-    "date": "2026-12-17T01:34:16+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Democrats want to kill the Cruz school choice credit. Trump must stop them",
+    "date": "2026-12-17T09:50:54+00:00"
+   },
+   {
+    "title": "Medicare for All has no price tag and that should terrify every taxpayer",
+    "date": "2026-12-17T09:50:00+00:00"
+   },
    {
     "title": "Christmas toy demand rises nationwide as nearly century-old Colorado nonprofit helps families in need",
     "date": "2026-12-17T09:03:39+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Kirk Cousins embraces chance to make NFL history with 18 starts, recalls Tom Brady’s advice",
     "date": "2026-12-17T02:13:03+00:00"
-   },
-   {
-    "title": "Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas",
-    "date": "2026-12-17T01:48:20+00:00"
-   },
-   {
-    "title": "Kylie Kelce shocked by husband Jason Kelce’s Christmas gift for their girls: ‘You’re out of your mind’",
-    "date": "2026-12-17T01:26:16+00:00"
    }
   ]
  }
