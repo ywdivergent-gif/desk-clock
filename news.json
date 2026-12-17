@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T12:48:19.301467+00:00",
+ "updated": "2026-12-17T12:53:18.720785+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,23 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
-    "date": "2026-12-17T12:42:36+00:00"
+    "date": "2026-12-17T12:51:58+00:00"
    },
    {
     "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
-    "date": "2026-12-17T12:37:13+00:00"
+    "date": "2026-12-17T12:51:12+00:00"
+   },
+   {
+    "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+    "date": "2026-12-17T12:49:14+00:00"
+   },
+   {
+    "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+    "date": "2026-12-17T12:48:31+00:00"
+   },
+   {
+    "title": "U.S. lawmakers overwhelmingly pass aviation safety bill prompted by fatal collision",
+    "date": "2026-12-17T12:48:02+00:00"
    },
    {
     "title": "Nasdaq futures jump for a second day as tech stocks attempt late 2026 comeback: Live updates",
@@ -117,10 +129,6 @@
    {
     "title": "Bank of England holds interest rates at 4%, against expectations",
     "date": "2026-12-17T12:34:42+00:00"
-   },
-   {
-    "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
-    "date": "2026-12-17T12:33:02+00:00"
    },
    {
     "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
@@ -135,23 +143,19 @@
     "date": "2026-12-17T12:00:01+00:00"
    },
    {
-    "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-    "date": "2026-12-17T12:00:01+00:00"
-   },
-   {
     "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
     "date": "2026-12-17T12:00:01+00:00"
    },
    {
-    "title": "Stellantis hits fresh low as China competition bites, investors question turnaround plan",
-    "date": "2026-12-17T11:40:02+00:00"
-   },
-   {
-    "title": "These bank accounts pay up to 10% APY on smaller balances. Here’s how they work",
-    "date": "2026-12-17T11:17:01+00:00"
+    "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+    "date": "2026-12-17T12:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "ASRA NOMANI: Alexis Wilkins, Chloe Cole fight back as foreign bots used to hijack women's minds",
+    "date": "2026-12-17T12:50:16+00:00"
+   },
    {
     "title": "House approves short-term extension of federal government's special spy powers despite bipartisan pushback",
     "date": "2026-12-17T12:34:33+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Who are the Washington state girls on the front lines of the nation's next big Title IX battle?",
     "date": "2026-12-17T11:45:42+00:00"
-   },
-   {
-    "title": "Former Texas congresswoman offers candid take on immigration after video of singing detainees goes viral",
-    "date": "2026-12-17T11:02:08+00:00"
    }
   ]
  }
