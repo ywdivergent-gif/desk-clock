@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:08:41.430475+00:00",
+ "updated": "2026-12-17T23:13:42.259974+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
+    "date": "2026-12-17T23:10:48+00:00"
+   },
+   {
     "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
     "date": "2026-12-17T23:02:24+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Bonds could have a ‘sneakily good year’ in 2027. Where to invest now.",
     "date": "2026-12-17T20:58:23+00:00"
-   },
-   {
-    "title": "Anthropic's Daniela Amodei becomes the richest self-made woman in America",
-    "date": "2026-12-17T20:56:22+00:00"
    }
   ],
   "fox": [
