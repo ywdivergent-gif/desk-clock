@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T19:48:31.396481+00:00",
+ "updated": "2026-12-17T19:53:31.300861+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"אסור שתהיה חסינות\": הביקורת בעקבות תקרית הפגז - והבכיר הנפאלי שיגיע לארץ",
+    "date": "2026-12-17T19:49:17+00:00"
+   },
    {
     "title": "כתבת ynet הותקפה בהפגנה בבאר שבע ופונתה בסיוע שוטרים: \"בוגדת, עופי מפה\"",
     "date": "2026-12-17T19:39:33+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בדרך למעצרים מינהליים: ליברמן הנחה לפנות מאחזים - וביקש משב\"כ \"רשימה של מחוללי פשיעה לאומנית\"",
     "date": "2026-12-17T16:30:34+00:00"
-   },
-   {
-    "title": "שיא חדש במלחמה: ההסלמה של איראן - והחשד ל\"מתקפת מסר\" חות'ית שהטביעה ספינה",
-    "date": "2026-12-17T16:26:54+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+    "date": "2026-12-17T19:53:03+00:00"
+   },
+   {
+    "title": "Dow surges 900 points, S&P 500 gains almost 3% as tech rally accelerates: Live updates",
+    "date": "2026-12-17T19:52:27+00:00"
+   },
+   {
+    "title": "Citi upgrades this dollar store on low-income spending improvement as wealthy take hit from stagnant market",
+    "date": "2026-12-17T19:50:13+00:00"
+   },
+   {
     "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
     "date": "2026-12-17T19:47:04+00:00"
    },
@@ -127,10 +139,6 @@
     "date": "2026-12-17T19:15:04+00:00"
    },
    {
-    "title": "Dow surges 900 points, S&P 500 gains almost 3% as tech rally accelerates: Live updates",
-    "date": "2026-12-17T19:06:41+00:00"
-   },
-   {
     "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
     "date": "2026-12-17T19:03:51+00:00"
    },
@@ -141,17 +149,13 @@
    {
     "title": "Stocks making the biggest moves Thursday: Wolfspeed, Nvidia, Moderna, Micron, Bloom Energy & more",
     "date": "2026-12-17T18:21:51+00:00"
-   },
-   {
-    "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
-    "date": "2026-12-17T18:13:56+00:00"
-   },
-   {
-    "title": "Volkswagen to build new Audi vehicle at EV startup Scout Motors' U.S. plant",
-    "date": "2026-12-17T18:10:00+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Friend of Florida commissioner’s son relieves fatal camping trip as lack of charges stirs controversy",
+    "date": "2026-12-17T19:45:57+00:00"
+   },
    {
     "title": "Judge accidentally freed a hacker months before his plane vanished — now he's out of the US",
     "date": "2026-12-17T19:40:52+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "9-year-old dies after being found inside HVAC system in St. Louis elementary school",
     "date": "2026-12-17T18:56:17+00:00"
-   },
-   {
-    "title": "Luka Doncic says 'You wouldn't say that s--- to my face' to T-Wolves fan who had just done exactly that",
-    "date": "2026-12-17T18:45:19+00:00"
    }
   ]
  }
