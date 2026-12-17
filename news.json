@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:08:31.812905+00:00",
+ "updated": "2026-12-17T17:13:31.034846+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
+    "date": "2026-12-17T17:13:25+00:00"
+   },
+   {
+    "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
+    "date": "2026-12-17T17:11:43+00:00"
+   },
+   {
+    "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
+    "date": "2026-12-17T17:08:40+00:00"
+   },
+   {
     "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
     "date": "2026-12-17T17:08:07+00:00"
    },
@@ -113,10 +125,6 @@
    {
     "title": "Nike is set to report earnings after the bell. Here's what to expect",
     "date": "2026-12-17T17:00:01+00:00"
-   },
-   {
-    "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-    "date": "2026-12-17T16:59:11+00:00"
    },
    {
     "title": "S&P 500 surges 2%, Nasdaq jumps 3% as tech stock comeback gains steam: Live updates",
@@ -141,17 +149,17 @@
    {
     "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
     "date": "2026-12-17T16:27:31+00:00"
-   },
-   {
-    "title": "How to protect your money and data from AI threats — and prepare for outages",
-    "date": "2026-12-17T16:26:22+00:00"
-   },
-   {
-    "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
-    "date": "2026-12-17T16:26:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Senate Democrats block Dalilah Law aimed at revoking illegal immigrant CDLs",
+    "date": "2026-12-17T17:07:32+00:00"
+   },
+   {
+    "title": "British TV star Jeremy Clarkson rips Lewis Hamilton's social media-fueled politics: \"Like Greta Thunberg\"",
+    "date": "2026-12-17T17:07:11+00:00"
+   },
    {
     "title": "Hikers erupt as national parks slash 2027 fee-free days, drop two major summer holidays",
     "date": "2026-12-17T16:56:54+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Beth Holloway describes the moment she knew Natalee 'was with God' during Aruba search",
     "date": "2026-12-17T15:59:38+00:00"
-   },
-   {
-    "title": "FOX News Media Spotlight Awards recognize team members who went above and beyond in 2026",
-    "date": "2026-12-17T15:52:46+00:00"
-   },
-   {
-    "title": "Ilhan Omar home raid takes new legal turn that could give Americans a firsthand look",
-    "date": "2026-12-17T15:47:58+00:00"
    }
   ]
  }
