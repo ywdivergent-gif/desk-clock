@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:08:19.195380+00:00",
+ "updated": "2026-12-17T15:13:19.196307+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 surges 2%, Nasdaq jumps 3% as tech stock comeback gains steam: Live updates",
+    "date": "2026-12-17T15:11:52+00:00"
+   },
+   {
     "title": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates",
-    "date": "2026-12-17T15:05:54+00:00"
+    "date": "2026-12-17T15:10:47+00:00"
+   },
+   {
+    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+    "date": "2026-12-17T15:09:51+00:00"
    },
    {
     "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
@@ -113,10 +121,6 @@
    {
     "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
     "date": "2026-12-17T15:02:48+00:00"
-   },
-   {
-    "title": "S&P 500 surges 2%, Nasdaq jumps nearly 3% as tech stock comeback gains steam: Live updates",
-    "date": "2026-12-17T15:02:47+00:00"
    },
    {
     "title": "New York City Council votes on delivery bill Amazon has fought for months",
@@ -141,10 +145,6 @@
    {
     "title": "The VIP events topping the calendar for the ultra-wealthy in 2027",
     "date": "2026-12-17T14:11:33+00:00"
-   },
-   {
-    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-    "date": "2026-12-17T14:09:02+00:00"
    },
    {
     "title": "Proptech funding falls in 2026, but construction is a clear winner",
