@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:48:31.648070+00:00",
+ "updated": "2026-12-17T18:53:31.348836+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+    "date": "2026-12-17T18:51:56+00:00"
+   },
+   {
+    "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
+    "date": "2026-12-17T18:49:10+00:00"
+   },
+   {
     "title": "Dow surges more than 900 points, S&P 500 gains about 3% as tech rally accelerates: Live updates",
     "date": "2026-12-17T18:42:41+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Wolfspeed, Nvidia, Moderna, Micron, Bloom Energy & more",
     "date": "2026-12-17T18:21:51+00:00"
-   },
-   {
-    "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-    "date": "2026-12-17T18:14:25+00:00"
    },
    {
     "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
@@ -145,13 +149,13 @@
    {
     "title": "Airport terminals are more beautiful than ever, but delays and congestion continue to plague air travel",
     "date": "2026-12-17T17:13:25+00:00"
-   },
-   {
-    "title": "Only two Mag-7 stocks made JPMorgan’s top picks list. Nvidia wasn't one of them",
-    "date": "2026-12-17T17:09:26+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Luka Doncic says 'You wouldn't say that s--- to my face' to T-Wolves fan who had just done exactly that",
+    "date": "2026-12-17T18:45:19+00:00"
+   },
    {
     "title": "Betr Promo Code FOXNEWS Unlocks $200 Bonus + 4 Free Picks for Chargers vs 49ers on TNF",
     "date": "2026-12-17T18:34:52+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "NFL could move Monday night playoff game off of ESPN ahead of 2029 window; streamers loom",
     "date": "2026-12-17T17:58:58+00:00"
-   },
-   {
-    "title": "Bucky Irving says he's 'not a football player no more,' denies having CTE as retirement speculation grows",
-    "date": "2026-12-17T17:53:54+00:00"
    }
   ]
  }
