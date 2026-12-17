@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:23:18.938091+00:00",
+ "updated": "2026-12-17T15:28:18.913173+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates",
+    "date": "2026-12-17T15:26:32+00:00"
+   },
+   {
     "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
     "date": "2026-12-17T15:21:17+00:00"
    },
    {
-    "title": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates",
-    "date": "2026-12-17T15:16:35+00:00"
+    "title": "JPMorgan says banks are trading like there’s a recession coming",
+    "date": "2026-12-17T15:20:01+00:00"
    },
    {
     "title": "S&P 500 surges 2%, Nasdaq jumps 3% as tech stock comeback gains steam: Live updates",
@@ -145,13 +149,17 @@
    {
     "title": "JPMorgan's bankers for the ultra rich are getting a small army of AI agents",
     "date": "2026-12-17T14:30:01+00:00"
-   },
-   {
-    "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
-    "date": "2026-12-17T14:25:44+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Top Trump official announces exit after months of clashes with Mike Waltz, vows to tell her story",
+    "date": "2026-12-17T15:25:30+00:00"
+   },
+   {
+    "title": "Kamala Harris says she's 'actively' mulling a 2028 White House bid",
+    "date": "2026-12-17T15:23:14+00:00"
+   },
    {
     "title": "NASCAR team boss floats the idea of getting Danica Patrick to do a one-off race in the Truck Series",
     "date": "2026-12-17T14:43:02+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "‘Frisco King’ star Samuel L Jackson says seeing open-carry guns in Texas brought back one childhood memory",
     "date": "2026-12-17T13:00:37+00:00"
-   },
-   {
-    "title": "EXCLUSIVE: Trump HUD chief takes aim at federal funding restrictions on faith-based charities",
-    "date": "2026-12-17T13:00:13+00:00"
-   },
-   {
-    "title": "House overwhelmingly sends aviation safety bill to Trump's desk, with 9 lawmakers voting no",
-    "date": "2026-12-17T12:58:11+00:00"
    }
   ]
  }
