@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T05:03:10.942415+00:00",
+ "updated": "2026-12-17T05:08:10.514066+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "תקפו נהג, הקיפו אוטובוס, קראו \"מוות לערבים\": אלימות קשה ועצורים במחאות בצפון",
+    "date": "2026-12-17T05:01:19+00:00"
+   },
    {
     "title": "גשם עז בת\"א - לפני ההפוגה שבדרך: הנקודות האדומות במכ\"ם, והתחזית המלאה",
     "date": "2026-12-17T03:50:08+00:00"
@@ -15,16 +19,12 @@
     "date": "2026-12-17T00:42:06+00:00"
    },
    {
-    "title": "\"הניסיון להכניע את התקשורת החופשית - נכשל\": בוטל חוק השידורים של קרעי",
+    "title": "\"הניסיון להכניע את התקשורת החופשית - נכשל\": גם המהפכה של קרעי בוטלה",
     "date": "2026-12-17T00:12:26+00:00"
    },
    {
     "title": "הפגז אמור היה לעבור מעל המוצב - והרג 4 חיילים: השאלות הקשות בתחקיר הרגיש",
     "date": "2026-12-16T22:13:23+00:00"
-   },
-   {
-    "title": "תקפו נהג, הקיפו אוטובוס, קראו \"מוות לערבים\": אלימות קשה ועצורים במחאות בצפון",
-    "date": "2026-12-16T22:12:57+00:00"
    },
    {
     "title": "ההחלטה השוויונית, ומבחן בג\"ץ: הפתרון שנבחן למעצרי העריקים",
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+    "date": "2026-12-17T05:07:40+00:00"
+   },
+   {
     "title": "Shaires CEO says AI could create a $100 trillion company within five years",
     "date": "2026-12-17T05:00:01+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Europe’s major central banks poised to follow the Fed with year-end rate hikes",
     "date": "2026-12-17T00:01:01+00:00"
-   },
-   {
-    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-    "date": "2026-12-16T23:48:39+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Florida Learjet plunged at more than 50,000 feet per minute before deadly crash: NTSB",
+    "date": "2026-12-17T05:03:04+00:00"
+   },
    {
     "title": "Damian Lillard suggests reports of new blood clot were premature: ‘I’ll speak for myself’",
     "date": "2026-12-17T03:13:49+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Missouri’s $500K assistant coach to miss Indiana game after telling fans to ‘shut the f--- up’",
     "date": "2026-12-17T00:42:12+00:00"
-   },
-   {
-    "title": "Beloved California ER nurse, 28, killed by suspected drunken driver during Hawaii family visit: police",
-    "date": "2026-12-17T00:35:10+00:00"
    }
   ]
  }
