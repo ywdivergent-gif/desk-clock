@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:38:31.469424+00:00",
+ "updated": "2026-12-17T18:43:31.131423+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Dow surges 1,000 points, S&P 500 gains 3% as tech rally accelerates: Live updates",
-    "date": "2026-12-17T18:37:18+00:00"
+    "title": "Dow surges more than 900 points, S&P 500 gains about 3% as tech rally accelerates: Live updates",
+    "date": "2026-12-17T18:42:41+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Wolfspeed, Nvidia, Moderna, Micron, Bloom Energy & more",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Betr Promo Code FOXNEWS Unlocks $200 Bonus + 4 Free Picks for Chargers vs 49ers on TNF",
+    "date": "2026-12-17T18:34:52+00:00"
+   },
+   {
     "title": "Shaq recalls Hulk Hogan slamming Andre the Giant, pinch-me moment with WWE legends and AEW Revolution",
     "date": "2026-12-17T18:32:04+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Bucky Irving says he's 'not a football player no more,' denies having CTE as retirement speculation grows",
     "date": "2026-12-17T17:53:54+00:00"
-   },
-   {
-    "title": "Week 15 Midweek Betting Report: The biggest line moves, public splits and injuries moving the market",
-    "date": "2026-12-17T17:47:09+00:00"
    }
   ]
  }
