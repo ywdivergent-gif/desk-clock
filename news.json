@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T13:13:19.163647+00:00",
+ "updated": "2026-12-17T13:18:19.233064+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-    "date": "2026-12-17T13:11:58+00:00"
+    "title": "European Central Bank follows Fed with interest rate hike",
+    "date": "2026-12-17T13:18:03+00:00"
    },
    {
     "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
-    "date": "2026-12-17T13:09:09+00:00"
+    "date": "2026-12-17T13:17:34+00:00"
+   },
+   {
+    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+    "date": "2026-12-17T13:11:58+00:00"
    },
    {
     "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
@@ -129,10 +133,6 @@
    {
     "title": "U.S. lawmakers overwhelmingly pass aviation safety bill prompted by fatal collision",
     "date": "2026-12-17T12:48:02+00:00"
-   },
-   {
-    "title": "Bank of England holds interest rates at 4%, against expectations",
-    "date": "2026-12-17T12:34:42+00:00"
    },
    {
     "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
