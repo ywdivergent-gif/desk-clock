@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-17T16:48:30.776970+00:00",
+ "updated": "2026-12-17T16:53:31.535624+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הבטיחו להבעיר את המדינה - המדורה כבר לוהטת",
+    "date": "2026-12-17T16:46:58+00:00"
+   },
    {
     "title": "בדרך למעצרים מינהליים: ליברמן הנחה לפנות מאחזים - וביקש משב\"כ \"רשימה של מחוללי פשיעה לאומנית\"",
     "date": "2026-12-17T16:30:34+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אקמול ושמו לפיד",
     "date": "2026-12-17T14:01:03+00:00"
-   },
-   {
-    "title": "הסכם \"משטרת עזה\", באישור ישראל: מאות פלסטינים יישלחו לאימונים במצרים",
-    "date": "2026-12-17T13:25:13+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-    "date": "2026-12-17T16:47:40+00:00"
+    "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
+    "date": "2026-12-17T16:52:16+00:00"
    },
    {
-    "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
-    "date": "2026-12-17T16:39:04+00:00"
+    "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+    "date": "2026-12-17T16:47:40+00:00"
    },
    {
     "title": "Josh Brown says this Best Stock is the perfect combination of secular growth and defensiveness",
