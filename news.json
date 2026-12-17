@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:18:00.510418+00:00",
+ "updated": "2026-12-17T02:23:00.400493+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Kirk Cousins embraces chance to make NFL history with 18 starts, recalls Tom Brady’s advice",
+    "date": "2026-12-17T02:13:03+00:00"
+   },
+   {
     "title": "Mamdani-backed delivery bill up for vote sparks Amazon warning of 5,000 lost jobs days before Christmas",
     "date": "2026-12-17T01:48:20+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NBA poised to expand to 32 teams with Las Vegas, Seattle franchises expected to be awarded franchises: report",
     "date": "2026-12-16T23:56:16+00:00"
-   },
-   {
-    "title": "Biden-era abortion pill rules under scrutiny as study finds pregnancy-loss death rate surged nearly 50%",
-    "date": "2026-12-16T23:34:31+00:00"
    }
   ]
  }
