@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:48:00.384659+00:00",
+ "updated": "2026-12-17T00:53:00.594118+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-    "date": "2026-12-17T00:16:38+00:00"
+    "date": "2026-12-17T00:52:38+00:00"
+   },
+   {
+    "title": "Inside India newsletter: Trump wants a Boeing boom in India. Its airlines may not be ready",
+    "date": "2026-12-17T00:47:18+00:00"
    },
    {
     "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
@@ -145,13 +149,13 @@
    {
     "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
     "date": "2026-12-16T22:11:21+00:00"
-   },
-   {
-    "title": "Justice Department breached as part of AI-powered hacking wave",
-    "date": "2026-12-16T22:01:35+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Missouri’s $500K assistant coach to miss Indiana game after telling fans to ‘shut the f--- up’",
+    "date": "2026-12-17T00:42:12+00:00"
+   },
    {
     "title": "Beloved California ER nurse, 28, killed by suspected drunken driver during Hawaii family visit: police",
     "date": "2026-12-17T00:35:10+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Huckabee meets new Israeli PM Eisenkot ahead of high-stakes Mar-a-Lago talks with Trump",
     "date": "2026-12-16T23:14:34+00:00"
-   },
-   {
-    "title": "BetMGM Bonus Code FOXNEWS Covers Your First NBA Bet up to $1500 Tonight, Celtics-Wizards, Lakers-Timberwolves",
-    "date": "2026-12-16T23:10:44+00:00"
    }
   ]
  }
