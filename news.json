@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:43:31.080199+00:00",
+ "updated": "2026-12-17T17:48:31.519944+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
+    "date": "2026-12-17T17:44:46+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Thursday: Nvidia, Moderna, Broadcom, Lennar, MillerKnoll & more",
     "date": "2026-12-17T17:43:01+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
     "date": "2026-12-17T17:40:22+00:00"
-   },
-   {
-    "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
-    "date": "2026-12-17T17:32:09+00:00"
    },
    {
     "title": "OpenAI eyes retail investors in new job posting ahead of expected IPO",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "How technology can help you avoid overpaying for a new car",
+    "date": "2026-12-17T17:38:33+00:00"
+   },
    {
     "title": "Chicago Bears visit Buffalo Bills in potential Super Bowl preview with both teams at 11-2",
     "date": "2026-12-17T17:31:32+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "New Asheville mayor skips Pledge of Allegiance, continuing her long-standing practice",
     "date": "2026-12-17T16:17:20+00:00"
-   },
-   {
-    "title": "UK prime minister proposes abolishing centuries-old chamber of parliament",
-    "date": "2026-12-17T16:10:37+00:00"
    }
   ]
  }
