@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:38:19.105541+00:00",
+ "updated": "2026-12-17T14:43:19.023669+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Nasdaq jumps for a second day as tech stocks attempt late 2026 comeback: Live updates",
-    "date": "2026-12-17T14:38:09+00:00"
+    "date": "2026-12-17T14:42:34+00:00"
+   },
+   {
+    "title": "New York City Council votes on delivery bill Amazon has fought for months",
+    "date": "2026-12-17T14:39:23+00:00"
    },
    {
     "title": "Lutnick says he expects Alice Huang to be indicted ‘very soon’: Live updates",
@@ -119,12 +123,20 @@
     "date": "2026-12-17T14:30:01+00:00"
    },
    {
+    "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says",
+    "date": "2026-12-17T14:25:44+00:00"
+   },
+   {
     "title": "The VIP events topping the calendar for the ultra-wealthy in 2027",
     "date": "2026-12-17T14:11:33+00:00"
    },
    {
     "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
     "date": "2026-12-17T14:09:02+00:00"
+   },
+   {
+    "title": "Proptech funding falls in 2026, but construction is a clear winner",
+    "date": "2026-12-17T14:04:29+00:00"
    },
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
@@ -137,18 +149,6 @@
    {
     "title": "Here are Thursday's biggest analyst calls: Nvidia, SpaceX, Wells Fargo, Microsoft, Oracle, Cava, & more",
     "date": "2026-12-17T13:28:36+00:00"
-   },
-   {
-    "title": "Trump vetoes Epstein files bill ahead of midnight deadline, House plans override vote",
-    "date": "2026-12-17T13:27:23+00:00"
-   },
-   {
-    "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
-    "date": "2026-12-17T13:22:18+00:00"
-   },
-   {
-    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-    "date": "2026-12-17T13:11:58+00:00"
    }
   ],
   "fox": [
