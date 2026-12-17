@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T01:38:00.813602+00:00",
+ "updated": "2026-12-17T01:43:00.497678+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+    "date": "2026-12-17T01:39:29+00:00"
+   },
+   {
     "title": "Kalshi traders give nearly 50% odds that bitcoin hits $25,000 before $100,000",
     "date": "2026-12-17T01:16:01+00:00"
    },
@@ -137,10 +141,6 @@
    {
     "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
     "date": "2026-12-16T23:11:24+00:00"
-   },
-   {
-    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-    "date": "2026-12-16T23:10:02+00:00"
    },
    {
     "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
