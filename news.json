@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:33:30.564841+00:00",
+ "updated": "2026-12-17T21:38:30.052095+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+    "date": "2026-12-17T21:36:52+00:00"
+   },
+   {
     "title": "NYC Council passes delivery bill that targets Amazon’s package network",
     "date": "2026-12-17T21:33:21+00:00"
    },
    {
     "title": "Micron beats on earnings as revenue more than quadruples",
     "date": "2026-12-17T21:29:23+00:00"
-   },
-   {
-    "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-    "date": "2026-12-17T21:23:56+00:00"
    },
    {
     "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Retro kitchen gadget and other cool tools for cooks who already have everything",
+    "date": "2026-12-17T21:28:50+00:00"
+   },
+   {
+    "title": "49ers vs. Chargers Picks and Props: Finding Value on TNF",
+    "date": "2026-12-17T21:25:02+00:00"
+   },
+   {
+    "title": "Amazon announces first ever sale for last-minute gifting — here are the early deals to shop now",
+    "date": "2026-12-17T21:24:11+00:00"
+   },
+   {
     "title": "Bengals star Ja'Marr Chase stole his sister's car as a 9-year-old and went on the most incredible joyride",
     "date": "2026-12-17T21:22:56+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Russia loads nuclear-capable ICBM into silo as Kremlin warns Kaliningrad troops deployed",
     "date": "2026-12-17T20:58:16+00:00"
-   },
-   {
-    "title": "Best Sportsbook Promos for Chargers vs 49ers as You Can Claim $2000+ in Bonus Bets on TNF",
-    "date": "2026-12-17T20:52:54+00:00"
-   },
-   {
-    "title": "Heather Locklear says she would consider marrying Lorenzo Lamas after two failed marriages",
-    "date": "2026-12-17T20:50:11+00:00"
-   },
-   {
-    "title": "Taylor Swift partying with Chiefs WAGs has suburban moms on edge & which sports franchise won't kill you?",
-    "date": "2026-12-17T20:45:49+00:00"
    }
   ]
  }
