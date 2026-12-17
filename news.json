@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:03:19.188411+00:00",
+ "updated": "2026-12-17T14:08:18.827781+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
-    "date": "2026-12-17T14:03:04+00:00"
+    "title": "Lutnick testimony live updates: Commerce secretary's Senate grilling begins",
+    "date": "2026-12-17T14:07:31+00:00"
    },
    {
-    "title": "Lutnick testimony live updates: Commerce secretary's Senate grilling begins",
-    "date": "2026-12-17T14:02:59+00:00"
+    "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
+    "date": "2026-12-17T14:06:47+00:00"
+   },
+   {
+    "title": "European Central Bank follows Fed with rate hike after surprise UK hold",
+    "date": "2026-12-17T14:04:37+00:00"
+   },
+   {
+    "title": "Jim Cramer's top 10 things to watch in the stock market Thursday",
+    "date": "2026-12-17T14:04:01+00:00"
    },
    {
     "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
@@ -117,10 +125,6 @@
    {
     "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
     "date": "2026-12-17T13:51:23+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
-    "date": "2026-12-17T13:43:55+00:00"
    },
    {
     "title": "Here are Thursday's biggest analyst calls: Nvidia, SpaceX, Wells Fargo, Microsoft, Oracle, Cava, & more",
@@ -145,10 +149,6 @@
    {
     "title": "'Dunesday' pits Disney against Warner Bros. on Hollywood's highly anticipated opening weekend",
     "date": "2026-12-17T12:55:01+00:00"
-   },
-   {
-    "title": "New York City Council votes on delivery bill Amazon has fought for months",
-    "date": "2026-12-17T12:54:45+00:00"
    }
   ],
   "fox": [
