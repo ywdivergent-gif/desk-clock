@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T21:23:30.644008+00:00",
+ "updated": "2026-12-17T21:28:29.919458+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
+    "date": "2026-12-17T21:23:56+00:00"
+   },
+   {
     "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-    "date": "2026-12-17T21:23:15+00:00"
+    "date": "2026-12-17T21:23:28+00:00"
    },
    {
     "title": "Micron beats on earnings as revenue more than quadruples",
     "date": "2026-12-17T21:22:37+00:00"
    },
    {
-    "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-    "date": "2026-12-17T21:22:12+00:00"
+    "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+    "date": "2026-12-17T21:15:30+00:00"
    },
    {
     "title": "Stellantis stock rebounds as automaker ‘firmly denies’ plans for a capital raise",
@@ -145,10 +149,6 @@
    {
     "title": "Oil prices surge 4% as Iran escalates attacks on Middle East tankers",
     "date": "2026-12-17T19:47:04+00:00"
-   },
-   {
-    "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-    "date": "2026-12-17T19:40:59+00:00"
    }
   ],
   "fox": [
