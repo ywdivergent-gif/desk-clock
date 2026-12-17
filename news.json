@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T16:43:31.278853+00:00",
+ "updated": "2026-12-17T16:48:30.776970+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
+    "date": "2026-12-17T16:47:40+00:00"
+   },
+   {
     "title": "Lutnick defends Commerce's pace on restricting chip sales to Megaspeed: Live updates",
     "date": "2026-12-17T16:39:04+00:00"
    },
@@ -143,15 +147,15 @@
     "date": "2026-12-17T16:04:24+00:00"
    },
    {
-    "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-    "date": "2026-12-17T16:02:48+00:00"
-   },
-   {
     "title": "Stocks making the biggest moves Thursday: Nvidia, Moderna, Broadcom, Lennar, MillerKnoll & more",
     "date": "2026-12-17T15:48:30+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Resort fees, valet parking and $28 wings: Las Vegas costs that visitors say go too far",
+    "date": "2026-12-17T16:46:27+00:00"
+   },
    {
     "title": "Andrew Yang urges MS NOW viewers to get ‘really good’ Trump accounts",
     "date": "2026-12-17T16:43:02+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "WWE star Charlotte Flair looks unrecognizable in the ring as she dons superhero outfit for wrestling event",
     "date": "2026-12-17T15:40:51+00:00"
-   },
-   {
-    "title": "Top Trump official fired after months of clashes with Mike Waltz, vows to tell her story",
-    "date": "2026-12-17T15:25:30+00:00"
    }
   ]
  }
