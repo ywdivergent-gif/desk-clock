@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:24:22.868696+00:00",
+ "updated": "2026-12-18T13:29:22.799227+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+    "date": "2026-12-18T13:24:32+00:00"
+   },
+   {
+    "title": "Nvidia is making AI cloud providers police their customers’ customer, documents show",
+    "date": "2026-12-18T13:21:41+00:00"
+   },
+   {
     "title": "Luigi Mangione due for sentencing in health insurance CEO killing case",
     "date": "2026-12-18T13:20:13+00:00"
    },
@@ -139,16 +147,8 @@
     "date": "2026-12-18T12:00:01+00:00"
    },
    {
-    "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
-    "date": "2026-12-18T12:00:01+00:00"
-   },
-   {
     "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
     "date": "2026-12-18T11:51:24+00:00"
-   },
-   {
-    "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
-    "date": "2026-12-18T10:34:01+00:00"
    }
   ],
   "fox": [
