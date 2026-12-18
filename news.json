@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:24:50.420879+00:00",
+ "updated": "2026-12-18T18:29:50.693343+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-    "date": "2026-12-18T18:21:49+00:00"
+    "date": "2026-12-18T18:25:00+00:00"
    },
    {
     "title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Man arrested after allegedly kicking ICE officer then fleeing in attack caught on camera",
+    "date": "2026-12-18T18:18:41+00:00"
+   },
+   {
+    "title": "Anti-ICE protesters project image of federal agent hanging on Los Angeles detention center",
+    "date": "2026-12-18T18:18:24+00:00"
+   },
+   {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 in FanCash for Indiana-BYU",
     "date": "2026-12-18T18:02:08+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Inside Knoxville’s CFP frenzy as Tennessee and Iowa take their vicious social media feud into Neyland Stadium",
     "date": "2026-12-18T16:59:05+00:00"
-   },
-   {
-    "title": "Man acquitted in late LSU student’s alleged rape, found guilty of video voyeurism",
-    "date": "2026-12-18T16:48:37+00:00"
-   },
-   {
-    "title": "Deadly anthrax outbreak in coastal area kills 5, sickens 23 after dangerous meal",
-    "date": "2026-12-18T16:22:00+00:00"
    }
   ]
  }
