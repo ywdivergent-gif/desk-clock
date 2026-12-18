@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T19:14:50.493966+00:00",
+ "updated": "2026-12-18T19:19:50.405862+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גולן מנסה למזער נזקים, בשיחה עם נציב שב\"ס: \"אין לי כוונה לתת הנחה למישהו\"",
+    "date": "2026-12-18T19:12:19+00:00"
+   },
    {
     "title": "באוצר וגם בקריה: הנשים ששברו כל תקרת זכוכית - ומובילות מהפך בצמרת",
     "date": "2026-12-18T18:32:12+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אין ח\"כים שמותר למשטרה להרביץ להם",
     "date": "2026-12-18T14:30:38+00:00"
-   },
-   {
-    "title": "אני מפחדת מהשנאה שלכם, ולא בפעם הראשונה",
-    "date": "2026-12-18T14:22:21+00:00"
    }
   ],
   "ynetnews": [
@@ -181,6 +181,10 @@
     "date": "2026-12-18T18:18:24+00:00"
    },
    {
+    "title": "Missouri Judge Grants Temporary Restraining Order For Tigers' Mark Mitchell",
+    "date": "2026-12-18T18:05:41+00:00"
+   },
+   {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 in FanCash for Indiana-BYU",
     "date": "2026-12-18T18:02:08+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Updated next NFL coach fired odds: Shane Steichen leads a crowded hot seat heading into Week 15",
     "date": "2026-12-18T17:40:09+00:00"
-   },
-   {
-    "title": "Trump, Congress and Supreme Court justices forced to sell stocks under sweeping bipartisan proposal",
-    "date": "2026-12-18T17:27:44+00:00"
    }
   ]
  }
