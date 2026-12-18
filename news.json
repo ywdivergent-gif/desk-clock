@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:04:22.853666+00:00",
+ "updated": "2026-12-18T10:09:22.924253+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
+    "date": "2026-12-18T10:01:37+00:00"
+   },
+   {
     "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
     "date": "2026-12-18T09:54:53+00:00"
    },
@@ -143,15 +147,27 @@
     "date": "2026-12-17T23:33:36+00:00"
    },
    {
-    "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
-    "date": "2026-12-17T23:15:50+00:00"
-   },
-   {
     "title": "FDA approves Novo's next-generation obesity injection, Glemway",
     "date": "2026-12-17T23:15:12+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Small towns don’t need rescuing. They need Washington to leave them alone",
+    "date": "2026-12-18T10:00:43+00:00"
+   },
+   {
+    "title": "Another big gun battle lands at the Supreme Court. This time it’s a fight over magazines",
+    "date": "2026-12-18T10:00:12+00:00"
+   },
+   {
+    "title": "Republicans erupt after farm bill leaves out ban on Chinese farmland purchases",
+    "date": "2026-12-18T10:00:07+00:00"
+   },
+   {
+    "title": "AOC and the Democrats’ ‘tax the rich’ push threatens your American Dream",
+    "date": "2026-12-18T10:00:05+00:00"
+   },
    {
     "title": "Elizabeth Holmes seeks to overturn fraud conviction, claims prosecutors suppressed millions of files",
     "date": "2026-12-18T08:17:01+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "Ex-NFL player resigns from high school football coaching job after arrest in prostitution sting: report",
     "date": "2026-12-18T02:23:27+00:00"
-   },
-   {
-    "title": "Erika Kirk puts GOP on notice at AmFest with stark warning for 2028 hopefuls",
-    "date": "2026-12-18T02:21:21+00:00"
-   },
-   {
-    "title": "'Narnia' director Greta Gerwig touts Meryl Streep's 'astonishing' voice performance as male lion Aslan",
-    "date": "2026-12-18T02:05:35+00:00"
-   },
-   {
-    "title": "Schiff, Cruz spar over resolution to honor WNBA's Valkyries championship win: 'Partisan mud fight'",
-    "date": "2026-12-18T01:49:53+00:00"
-   },
-   {
-    "title": "Mamdani visits Brooklyn tattoo shop as New Yorkers receive free sanitation-themed tattoos",
-    "date": "2026-12-18T01:38:52+00:00"
    }
   ]
  }
