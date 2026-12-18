@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:03:41.327107+00:00",
+ "updated": "2026-12-18T01:08:41.742447+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Lukashenko threatens to fire Russian Oreshnik missile within hours of US envoys' Belarus exit",
+    "date": "2026-12-18T00:57:37+00:00"
+   },
+   {
     "title": "San Francisco launches new initiative after cash handout programs gain momentum nationwide",
     "date": "2026-12-18T00:49:10+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fox News Poll: Voters say 2026 was a bad year for the country, yet many remain hopeful",
     "date": "2026-12-17T23:00:02+00:00"
-   },
-   {
-    "title": "Kamala Harris calls current minimum wage 'poverty wages,' urges Democrats to champion $25 hourly pay",
-    "date": "2026-12-17T22:57:16+00:00"
    }
   ]
  }
