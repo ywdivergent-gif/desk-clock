@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:19:50.405862+00:00",
+ "updated": "2026-12-18T19:24:51.016924+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Google launches Gemini Helium AI model that can cut coding costs",
+    "date": "2026-12-18T19:20:57+00:00"
+   },
+   {
     "title": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead",
     "date": "2026-12-18T19:03:54+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
     "date": "2026-12-18T17:11:02+00:00"
-   },
-   {
-    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-    "date": "2026-12-18T17:02:45+00:00"
    }
   ],
   "fox": [
