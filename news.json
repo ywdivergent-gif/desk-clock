@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:48:41.565892+00:00",
+ "updated": "2026-12-18T01:53:41.611965+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+    "date": "2026-12-18T01:48:52+00:00"
+   },
+   {
     "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
     "date": "2026-12-18T01:39:40+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "NYC Council passes delivery bill that targets Amazon’s package network",
     "date": "2026-12-17T21:33:21+00:00"
-   },
-   {
-    "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
-    "date": "2026-12-17T21:15:30+00:00"
    }
   ],
   "fox": [
