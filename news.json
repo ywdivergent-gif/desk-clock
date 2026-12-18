@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:09:50.655480+00:00",
+ "updated": "2026-12-18T15:14:50.546503+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Dow rises for a third day as stocks head for winning week: Live updates",
+    "date": "2026-12-18T15:14:26+00:00"
+   },
+   {
+    "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+    "date": "2026-12-18T15:14:20+00:00"
+   },
+   {
     "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
     "date": "2026-12-18T15:08:54+00:00"
    },
@@ -117,10 +125,6 @@
    {
     "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
     "date": "2026-12-18T15:00:53+00:00"
-   },
-   {
-    "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-    "date": "2026-12-18T14:55:40+00:00"
    },
    {
     "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
@@ -145,10 +149,6 @@
    {
     "title": "Inside Wealth: Family offices butt heads as they try to boost headcount",
     "date": "2026-12-18T14:21:08+00:00"
-   },
-   {
-    "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-    "date": "2026-12-18T14:05:45+00:00"
    }
   ],
   "fox": [
