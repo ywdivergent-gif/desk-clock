@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T21:00:08.054951+00:00",
+ "updated": "2026-12-18T21:05:05.976767+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מנהריה ועד ב\"ש: מפת האלימות במהומות וההתפרעויות הגזעניות - והעדויות",
+    "date": "2026-12-18T20:58:11+00:00"
+   },
    {
     "title": "הוועדה המסדרת",
     "date": "2026-12-18T20:55:52+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "האמריקנים שוקלים: פירוק אונר\"א - כתשורה לאיזנקוט",
     "date": "2026-12-18T17:24:06+00:00"
-   },
-   {
-    "title": "9 שנים אחרי, שוטרת צעירה חשפה את האמת על הרצח והאונס של רינת",
-    "date": "2026-12-18T16:55:10+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
-    "date": "2026-12-18T20:57:35+00:00"
+    "title": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead",
+    "date": "2026-12-18T21:04:43+00:00"
+   },
+   {
+    "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound: Live updates",
+    "date": "2026-12-18T21:03:11+00:00"
    },
    {
     "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
@@ -129,10 +133,6 @@
    {
     "title": "Luigi Mangione's lawyer urges judge to spare him life sentence for insurance CEO killing",
     "date": "2026-12-18T19:51:40+00:00"
-   },
-   {
-    "title": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead",
-    "date": "2026-12-18T19:44:39+00:00"
    },
    {
     "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
