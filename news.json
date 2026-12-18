@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:59:22.981304+00:00",
+ "updated": "2026-12-18T14:04:23.396338+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
-    "date": "2026-12-18T13:49:13+00:00"
+    "title": "Stocks making the biggest moves premarket: Nike, Micron, Progress Software & more",
+    "date": "2026-12-18T14:00:03+00:00"
    },
    {
-    "title": "Stocks making the biggest moves premarket: Nike, Micron, Progress Software & more",
-    "date": "2026-12-18T13:48:19+00:00"
+    "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+    "date": "2026-12-18T13:49:13+00:00"
    },
    {
     "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
@@ -117,6 +117,10 @@
    {
     "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
     "date": "2026-12-18T13:39:23+00:00"
+   },
+   {
+    "title": "This used car stock is heading for even more gains after outperforming in 2026, two analysts say",
+    "date": "2026-12-18T13:36:14+00:00"
    },
    {
     "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
@@ -145,13 +149,13 @@
    {
     "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
     "date": "2026-12-18T12:41:17+00:00"
-   },
-   {
-    "title": "How managers can coach their teams as AI changes the job",
-    "date": "2026-12-18T12:36:59+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Joy Behar to scale back 'The View' appearances as physical therapy for fall continues",
+    "date": "2026-12-18T13:54:55+00:00"
+   },
    {
     "title": "An angel on Earth and a simple vitamin pull a baby back from death",
     "date": "2026-12-18T13:50:40+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Firing John Harbaugh might have backfired on the Baltimore Ravens as Giants move closer to playoffs",
     "date": "2026-12-18T11:56:39+00:00"
-   },
-   {
-    "title": "A'ja Wilson gets it right when asked if it irks her to hear Caitlin Clark called the face of the WNBA",
-    "date": "2026-12-18T11:49:51+00:00"
    }
   ]
  }
