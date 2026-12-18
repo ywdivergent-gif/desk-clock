@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:39:23.855946+00:00",
+ "updated": "2026-12-18T13:44:22.933509+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+    "date": "2026-12-18T13:41:33+00:00"
+   },
+   {
+    "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+    "date": "2026-12-18T13:39:23+00:00"
+   },
+   {
     "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
     "date": "2026-12-18T13:24:32+00:00"
    },
@@ -119,12 +127,16 @@
     "date": "2026-12-18T13:17:38+00:00"
    },
    {
-    "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-    "date": "2026-12-18T12:56:43+00:00"
+    "title": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
+    "date": "2026-12-18T13:15:02+00:00"
    },
    {
-    "title": "Darden Restaurants’ sales rise 6% as Olive Garden bounces back",
-    "date": "2026-12-18T12:55:10+00:00"
+    "title": "Here are Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more",
+    "date": "2026-12-18T13:09:17+00:00"
+   },
+   {
+    "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "date": "2026-12-18T12:56:43+00:00"
    },
    {
     "title": "Earn 4% with this CD and take your money out whenever you want",
@@ -137,18 +149,6 @@
    {
     "title": "How managers can coach their teams as AI changes the job",
     "date": "2026-12-18T12:36:59+00:00"
-   },
-   {
-    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-    "date": "2026-12-18T12:10:24+00:00"
-   },
-   {
-    "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-    "date": "2026-12-18T12:00:01+00:00"
-   },
-   {
-    "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
-    "date": "2026-12-18T11:51:24+00:00"
    }
   ],
   "fox": [
