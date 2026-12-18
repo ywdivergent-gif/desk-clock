@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:54:22.741565+00:00",
+ "updated": "2026-12-18T11:59:23.057118+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
+    "date": "2026-12-18T11:54:59+00:00"
+   },
+   {
     "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
     "date": "2026-12-18T11:51:24+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
     "date": "2026-12-18T10:34:01+00:00"
-   },
-   {
-    "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
-    "date": "2026-12-18T09:40:17+00:00"
    },
    {
     "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "A'ja Wilson gets it right when asked if it irks her to hear Caitlin Clark called the face of the WNBA",
+    "date": "2026-12-18T11:49:51+00:00"
+   },
    {
     "title": "Rising NXT star Kendal Grey reflects on her rapid rise in the company, never thought WWE was ever achievable",
     "date": "2026-12-18T11:35:18+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "AOC and the Democrats’ ‘tax the rich’ push threatens your American Dream",
     "date": "2026-12-18T10:00:05+00:00"
-   },
-   {
-    "title": "Elizabeth Holmes seeks to overturn fraud conviction, claims prosecutors suppressed millions of files",
-    "date": "2026-12-18T08:17:01+00:00"
    }
   ]
  }
