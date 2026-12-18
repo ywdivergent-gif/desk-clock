@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:54:50.398876+00:00",
+ "updated": "2026-12-18T19:59:52.324972+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. making 'significant oversight changes' after aviation telecom outage",
+    "date": "2026-12-18T19:58:06+00:00"
+   },
+   {
     "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
     "date": "2026-12-18T19:54:20+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
     "date": "2026-12-18T18:25:00+00:00"
-   },
-   {
-    "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
-    "date": "2026-12-18T18:15:23+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Browns vs Giants betting preview favors the under as both offenses struggle to put up points",
+    "date": "2026-12-18T19:47:55+00:00"
+   },
    {
     "title": "Cory Booker's 'through the night' Senate speech fizzles out after 2 hours, delaying farm bill he supports",
     "date": "2026-12-18T19:39:19+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 in FanCash for Indiana-BYU",
     "date": "2026-12-18T18:02:08+00:00"
-   },
-   {
-    "title": "Betr Promo Code: Enter Code FOXNEWS to get $200 Bonus + 4x Free Picks for Indiana vs BYU",
-    "date": "2026-12-18T17:49:43+00:00"
    }
   ]
  }
