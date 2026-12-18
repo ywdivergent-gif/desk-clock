@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T18:04:50.465456+00:00",
+ "updated": "2026-12-18T18:09:50.664077+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מועצת הביטחון אישרה את ההחלטה שתאפשר ליוניפי\"ל להמשיך לפעול בלבנון",
+    "date": "2026-12-18T18:01:51+00:00"
+   },
    {
     "title": "מרקיזנו יישאר בארץ: ההחלטה של איזנקוט לקראת הפגישה עם טראמפ",
     "date": "2026-12-18T17:55:33+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט: יש ניסיונות להבעיר את הרחובות, זה מסוכן. לא נעמוד חסרי מעש",
     "date": "2026-12-18T13:49:23+00:00"
-   },
-   {
-    "title": "ברקת: \"נתניהו עומד בדרך שלנו. הוא לא דואג למדינה או לליכוד, אלא רק לעצמו\"",
-    "date": "2026-12-18T13:42:12+00:00"
    }
   ],
   "ynetnews": [
@@ -104,11 +104,11 @@
   "cnbc": [
    {
     "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-    "date": "2026-12-18T18:03:43+00:00"
+    "date": "2026-12-18T18:09:17+00:00"
    },
    {
-    "title": "Stocks making the biggest moves midday: Fortinet, Carnival, Darden Restaurants, Nike, Micron & more",
-    "date": "2026-12-18T18:03:29+00:00"
+    "title": "Stocks making the biggest moves Friday: Fortinet, Carnival, Darden Restaurants, Nike, Micron & more",
+    "date": "2026-12-18T18:07:50+00:00"
    },
    {
     "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
