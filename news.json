@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:28:54.143830+00:00",
+ "updated": "2026-12-18T05:33:53.857591+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "49ers roll past Chargers, strengthen grip on NFC's top playoff seed",
+    "date": "2026-12-18T05:20:35+00:00"
+   },
+   {
     "title": "Courtroom miracle: Thomas Castellanos wins TRO to start for Texas Tech against Miami in CFP",
     "date": "2026-12-18T03:36:53+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Instagram star linked to Bucky Irving addresses rumor she's pregnant with his baby",
     "date": "2026-12-18T01:00:31+00:00"
-   },
-   {
-    "title": "Lukashenko threatens to fire Russian Oreshnik missile within hours of US envoys' Belarus exit",
-    "date": "2026-12-18T00:57:37+00:00"
    }
   ]
  }
