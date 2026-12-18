@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:09:50.385790+00:00",
+ "updated": "2026-12-18T16:14:50.581375+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "4 holiday scams you need to warn your family about",
+    "date": "2026-12-18T16:09:28+00:00"
+   },
+   {
     "title": "‘Spy Kids’ star Alexa PenaVega ditched Hollywood’s ‘Hunger Games’ bubble for life ‘in the woods’",
     "date": "2026-12-18T16:00:35+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Sophie Cunningham & Caitlin Clark get into an Instagram content battle that mesmerizes fans",
     "date": "2026-12-18T14:41:42+00:00"
-   },
-   {
-    "title": "Powerful House committee refers GOP lawmaker to DOJ over alleged campaign finance violations",
-    "date": "2026-12-18T14:41:41+00:00"
    }
   ]
  }
