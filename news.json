@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T11:09:22.879700+00:00",
+ "updated": "2026-12-18T11:14:22.971678+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Fox News Digital's News Quiz: December 18, 2026",
+    "date": "2026-12-18T11:00:49+00:00"
+   },
+   {
+    "title": "Iconic imported brew beats out longtime American classics for No. 1 spot",
+    "date": "2026-12-18T11:00:22+00:00"
+   },
+   {
+    "title": "MICHAEL RUIZ: Luigi Mangione's bid for mercy invites scrutiny over his life before killing",
+    "date": "2026-12-18T11:00:03+00:00"
+   },
+   {
     "title": "Amazon's drone delivery service offers relief to last-minute shoppers in select areas",
     "date": "2026-12-18T10:33:40+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "49ers roll past Chargers, strengthen grip on NFC's top playoff seed",
     "date": "2026-12-18T05:20:35+00:00"
-   },
-   {
-    "title": "Courtroom miracle: Thomas Castellanos wins TRO to start for Texas Tech against Miami in CFP",
-    "date": "2026-12-18T03:36:53+00:00"
-   },
-   {
-    "title": "EXCLUSIVE: Report details assaults, death threats against conservative students on US college campuses",
-    "date": "2026-12-18T02:44:20+00:00"
-   },
-   {
-    "title": "Washington ramps up high-level planning for possible military operation in Cuba: report",
-    "date": "2026-12-18T02:34:54+00:00"
    }
   ]
  }
