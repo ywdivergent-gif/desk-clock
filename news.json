@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:04:50.625103+00:00",
+ "updated": "2026-12-18T17:09:50.461152+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+    "date": "2026-12-18T17:06:33+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
     "date": "2026-12-18T17:03:07+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Family offices butt heads as they try to boost headcount",
     "date": "2026-12-18T15:54:28+00:00"
-   },
-   {
-    "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
-    "date": "2026-12-18T15:41:19+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Inside Knoxville’s CFP frenzy as Tennessee and Iowa take their vicious social media feud into Neyland Stadium",
+    "date": "2026-12-18T16:59:05+00:00"
+   },
    {
     "title": "Man acquitted in late LSU student’s alleged rape, found guilty of video voyeurism",
     "date": "2026-12-18T16:48:37+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "DeSantis flamed after weighing in on Trump’s Epstein files veto",
     "date": "2026-12-18T15:58:56+00:00"
-   },
-   {
-    "title": "First Amendment on the chopping block in California’s war on pro-life groups",
-    "date": "2026-12-18T15:52:43+00:00"
    }
   ]
  }
