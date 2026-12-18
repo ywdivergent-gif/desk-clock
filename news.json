@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:58:41.330977+00:00",
+ "updated": "2026-12-18T02:03:41.923672+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Schiff, Cruz spar over resolution to honor WNBA's Valkyries championship win: 'Partisan mud fight'",
+    "date": "2026-12-18T01:49:53+00:00"
+   },
+   {
     "title": "Mamdani visits Brooklyn tattoo shop as New Yorkers receive free sanitation-themed tattoos",
     "date": "2026-12-18T01:38:52+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "UConn's Dan Hurley and Geno Auriemma disagree over limiting international players in college sports",
     "date": "2026-12-17T23:30:59+00:00"
-   },
-   {
-    "title": "WWE's Charlotte Flair shares where her 'focus' is with benchmark world title number seemingly in reach",
-    "date": "2026-12-17T23:30:41+00:00"
    }
   ]
  }
