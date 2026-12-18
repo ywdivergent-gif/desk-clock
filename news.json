@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-18T14:44:23.073861+00:00",
+ "updated": "2026-12-18T14:49:23.129015+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שמעתם איילת שקד אז קפצתם. למה?",
+    "date": "2026-12-18T14:36:38+00:00"
+   },
    {
     "title": "אין ח\"כים שמותר למשטרה להרביץ להם",
     "date": "2026-12-18T14:30:38+00:00"
    },
    {
-    "title": "אני מפחדת מהשנאה שלהם, ולא בפעם הראשונה",
+    "title": "אני מפחדת מהשנאה שלכם, ולא בפעם הראשונה",
     "date": "2026-12-18T14:22:21+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "הלך לעולמו השר לשעבר יאיר צבן",
     "date": "2026-12-18T09:25:40+00:00"
-   },
-   {
-    "title": "הסוף העצוב של נועה: \"צעקתי הכול, ובסוף הילדה שלי מתה. לא יכולתי להציל אותה לבד״",
-    "date": "2026-12-18T09:04:03+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+    "date": "2026-12-18T14:48:16+00:00"
+   },
+   {
     "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
     "date": "2026-12-18T14:43:00+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
     "date": "2026-12-18T14:32:46+00:00"
-   },
-   {
-    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-    "date": "2026-12-18T14:32:22+00:00"
    },
    {
     "title": "Inside Wealth: Family offices butt heads as they try to boost headcount",
