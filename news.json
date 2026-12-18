@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:23:41.593292+00:00",
+ "updated": "2026-12-18T02:28:41.693005+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
+    "date": "2026-12-18T02:27:51+00:00"
+   },
+   {
     "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
     "date": "2026-12-18T01:48:52+00:00"
    },
    {
     "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
     "date": "2026-12-18T01:39:40+00:00"
-   },
-   {
-    "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
-    "date": "2026-12-18T00:00:10+00:00"
    },
    {
     "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "'Narnia' director Greta Gerwig touts Meryl Streep's 'astonishing' voice performance as male lion Aslan",
+    "date": "2026-12-18T02:05:35+00:00"
+   },
    {
     "title": "Schiff, Cruz spar over resolution to honor WNBA's Valkyries championship win: 'Partisan mud fight'",
     "date": "2026-12-18T01:49:53+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Pentagon poised to send hundreds of US troops to Guantánamo Bay amid rising Cuba pressure",
     "date": "2026-12-17T23:43:47+00:00"
-   },
-   {
-    "title": "UConn's Dan Hurley and Geno Auriemma disagree over limiting international players in college sports",
-    "date": "2026-12-17T23:30:59+00:00"
    }
   ]
  }
