@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T16:19:50.488986+00:00",
+ "updated": "2026-12-18T16:24:50.897688+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "החייל הנפאלי שנהרג - ולא זכה לראות את בנו: \"נשלח למשימת שלום, ואיבד את חייו\"",
+    "date": "2026-12-18T16:16:12+00:00"
+   },
    {
     "title": "ההזדמנות של איזנקוט במאר א-לאגו - והמבצע להוצאת האורניום שבוטל ברגע האחרון",
     "date": "2026-12-18T16:12:09+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איילון צפוי להיחסם שוב, נתניהו יגיע לאזור ההפגנה. איזנקוט: \"אלימות התפשטה בחברה\"",
     "date": "2026-12-18T12:22:46+00:00"
-   },
-   {
-    "title": "איזנקוט לראשי הרשויות בעוטף: \"לא רואה את היערכות צה\"ל בעזה מסתיימת בטווח הנראה לעין\"",
-    "date": "2026-12-18T12:07:41+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Constellation Energy is more than an AI power play. Why I'm buying the stock",
+    "date": "2026-12-18T16:23:08+00:00"
+   },
+   {
+    "title": "Luigi Mangione due for sentencing in health insurance CEO killing case",
+    "date": "2026-12-18T16:21:06+00:00"
+   },
+   {
     "title": "Google launches Gemini Helium AI model that can cut coding costs",
     "date": "2026-12-18T16:02:11+00:00"
    },
@@ -141,17 +149,21 @@
    {
     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
     "date": "2026-12-18T15:02:49+00:00"
-   },
-   {
-    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
-    "date": "2026-12-18T14:48:16+00:00"
-   },
-   {
-    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-    "date": "2026-12-18T14:43:00+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "BetMGM Bonus Code FOXNEWS: Your First Indiana vs BYU Bet is Covered up to $1500",
+    "date": "2026-12-18T16:19:47+00:00"
+   },
+   {
+    "title": "Arizona head coach Tommy Lloyd rants about 'Protect College Sports Act,' calling it 'an act of discrimination'",
+    "date": "2026-12-18T16:18:46+00:00"
+   },
+   {
+    "title": "Doug Gottlieb loses his mind on refs in what might be the craziest college basketball game of the season",
+    "date": "2026-12-18T16:18:00+00:00"
+   },
    {
     "title": "Conservative icon Dennis Prager delivers staunch defense of Israel at Turning Point USA's AmericaFest",
     "date": "2026-12-18T16:14:23+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "SOUND OFF! What's your favorite holiday movie of all time and why?",
     "date": "2026-12-18T15:30:58+00:00"
-   },
-   {
-    "title": "Hunter Root releases 'Racin' to the Grave' and country music fans are calling it 'absolutely fire'",
-    "date": "2026-12-18T15:24:56+00:00"
-   },
-   {
-    "title": "Cincinnati vs Alabama bowl game preview as both teams face key absences and coaching changes",
-    "date": "2026-12-18T15:23:24+00:00"
-   },
-   {
-    "title": "Ruthless Exclusive: Linda McMahon launches national survey on school staff misconduct",
-    "date": "2026-12-18T15:00:08+00:00"
    }
   ]
  }
