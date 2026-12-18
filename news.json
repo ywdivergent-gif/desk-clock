@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T04:58:53.897231+00:00",
+ "updated": "2026-12-18T05:03:54.229212+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "How managers can coach their teams as AI changes the job",
+    "date": "2026-12-18T05:01:01+00:00"
+   },
+   {
+    "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
+    "date": "2026-12-18T05:00:52+00:00"
+   },
+   {
     "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
     "date": "2026-12-18T03:58:03+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
     "date": "2026-12-17T22:15:31+00:00"
-   },
-   {
-    "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
-    "date": "2026-12-17T21:40:31+00:00"
-   },
-   {
-    "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-    "date": "2026-12-17T21:33:21+00:00"
    }
   ],
   "fox": [
