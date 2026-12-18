@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T13:54:23.069935+00:00",
+ "updated": "2026-12-18T13:59:22.981304+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איזנקוט: יש ניסיונות להבעיר את הרחובות, זה מסוכן",
+    "date": "2026-12-18T13:49:23+00:00"
+   },
    {
     "title": "ברקת: \"נתניהו עומד בדרך שלנו. הוא לא דואג למדינה או לליכוד, אלא רק לעצמו\"",
     "date": "2026-12-18T13:42:12+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שב\"כ מעורב בחקירה: מטען הושלך מחוץ לבית משפחה ערבית בחדרה",
     "date": "2026-12-18T08:11:04+00:00"
-   },
-   {
-    "title": "\"חושש שיבטלו גם אותו\": העימות הנדיר בין מלך בריטניה לראש הממשלה",
-    "date": "2026-12-18T07:38:46+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "An angel on Earth and a simple vitamin pull a baby back from death",
+    "date": "2026-12-18T13:50:40+00:00"
+   },
+   {
     "title": "Soap star faces 27 charges including rape and torture after domestic violence investigation",
     "date": "2026-12-18T13:04:14+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "A'ja Wilson gets it right when asked if it irks her to hear Caitlin Clark called the face of the WNBA",
     "date": "2026-12-18T11:49:51+00:00"
-   },
-   {
-    "title": "Rising NXT star Kendal Grey reflects on her rapid rise in the company, never thought WWE was ever achievable",
-    "date": "2026-12-18T11:35:18+00:00"
    }
   ]
  }
