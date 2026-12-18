@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:04:50.430969+00:00",
+ "updated": "2026-12-18T15:09:50.655480+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+    "date": "2026-12-18T15:08:54+00:00"
+   },
+   {
+    "title": "Bank of America says market buy signal triggered, but just for a short-term bounce",
+    "date": "2026-12-18T15:06:00+00:00"
+   },
+   {
+    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+    "date": "2026-12-18T15:02:49+00:00"
+   },
+   {
     "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
     "date": "2026-12-18T15:00:53+00:00"
    },
@@ -137,18 +149,6 @@
    {
     "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
     "date": "2026-12-18T14:05:45+00:00"
-   },
-   {
-    "title": "Our top 10 things to watch in the stock market Friday",
-    "date": "2026-12-18T14:02:18+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves premarket: Nike, Micron, Progress Software & more",
-    "date": "2026-12-18T14:00:03+00:00"
-   },
-   {
-    "title": "This used car stock is heading for even more gains after outperforming in 2026, two analysts say",
-    "date": "2026-12-18T13:36:14+00:00"
    }
   ],
   "fox": [
