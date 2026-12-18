@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T14:39:23.095810+00:00",
+ "updated": "2026-12-18T14:44:23.073861+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אין ח\"כים שמותר למשטרה להרביץ להם",
+    "date": "2026-12-18T14:30:38+00:00"
+   },
    {
     "title": "אני מפחדת מהשנאה שלהם, ולא בפעם הראשונה",
     "date": "2026-12-18T14:22:21+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הסוף העצוב של נועה: \"צעקתי הכול, ובסוף הילדה שלי מתה. לא יכולתי להציל אותה לבד״",
     "date": "2026-12-18T09:04:03+00:00"
-   },
-   {
-    "title": "\"לא למעשי ייאוש\": קריאת רבני הציונות הדתית נגד אלימות בהפגנות",
-    "date": "2026-12-18T08:27:18+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+    "date": "2026-12-18T14:43:00+00:00"
+   },
+   {
+    "title": "CNBC Sport: Inside the intensive training NFL players endure — for second careers in broadcasting",
+    "date": "2026-12-18T14:38:46+00:00"
+   },
+   {
     "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
     "date": "2026-12-18T14:32:46+00:00"
    },
@@ -113,10 +121,6 @@
    {
     "title": "Inside Wealth: Family offices butt heads as they try to boost headcount",
     "date": "2026-12-18T14:21:08+00:00"
-   },
-   {
-    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-    "date": "2026-12-18T14:16:33+00:00"
    },
    {
     "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
@@ -145,10 +149,6 @@
    {
     "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
     "date": "2026-12-18T13:24:32+00:00"
-   },
-   {
-    "title": "Luigi Mangione due for sentencing in health insurance CEO killing case",
-    "date": "2026-12-18T13:20:13+00:00"
    }
   ],
   "fox": [
