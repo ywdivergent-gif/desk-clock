@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:09:50.461152+00:00",
+ "updated": "2026-12-18T17:14:50.653056+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-    "date": "2026-12-18T17:06:33+00:00"
+    "date": "2026-12-18T17:11:02+00:00"
+   },
+   {
+    "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+    "date": "2026-12-18T17:09:50+00:00"
    },
    {
     "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
@@ -145,10 +149,6 @@
    {
     "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
     "date": "2026-12-18T15:57:44+00:00"
-   },
-   {
-    "title": "Family offices butt heads as they try to boost headcount",
-    "date": "2026-12-18T15:54:28+00:00"
    }
   ],
   "fox": [
