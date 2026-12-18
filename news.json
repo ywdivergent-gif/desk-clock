@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T16:14:50.581375+00:00",
+ "updated": "2026-12-18T16:19:50.488986+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ההזדמנות של איזנקוט במאר א-לאגו - והמבצע להוצאת האורניום שבוטל ברגע האחרון",
+    "date": "2026-12-18T16:12:09+00:00"
+   },
    {
     "title": "קטאר חוגגת היום. הגיע הזמן להוריד לה את המסכה",
     "date": "2026-12-18T15:00:16+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט לראשי הרשויות בעוטף: \"לא רואה את היערכות צה\"ל בעזה מסתיימת בטווח הנראה לעין\"",
     "date": "2026-12-18T12:07:41+00:00"
-   },
-   {
-    "title": "\"משטר טרור\": שני צעירים הואשמו באונס סדרתי של ילד במשך שנים",
-    "date": "2026-12-18T10:37:05+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Conservative icon Dennis Prager delivers staunch defense of Israel at Turning Point USA's AmericaFest",
+    "date": "2026-12-18T16:14:23+00:00"
+   },
+   {
+    "title": "Kevin McCarthy warns Democrat-led Congress that restricting AI development hands China the next century",
+    "date": "2026-12-18T16:13:52+00:00"
+   },
+   {
     "title": "4 holiday scams you need to warn your family about",
     "date": "2026-12-18T16:09:28+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Ruthless Exclusive: Linda McMahon launches national survey on school staff misconduct",
     "date": "2026-12-18T15:00:08+00:00"
-   },
-   {
-    "title": "Get your batteries ready for Christmas morning with these battery chargers",
-    "date": "2026-12-18T14:57:45+00:00"
-   },
-   {
-    "title": "Sophie Cunningham & Caitlin Clark get into an Instagram content battle that mesmerizes fans",
-    "date": "2026-12-18T14:41:42+00:00"
    }
   ]
  }
