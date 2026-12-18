@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T00:03:41.450423+00:00",
+ "updated": "2026-12-18T00:08:41.799535+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "התפרעויות אלימות בירושלים: חרדים הציתו תחנות רכבת קלה והפכו מכונית",
+    "date": "2026-12-17T23:59:27+00:00"
+   },
    {
     "title": "כתבת ynet הותקפה בהפגנה בבאר שבע ופונתה בסיוע שוטרים: \"בוגדת, עופי מפה\"",
     "date": "2026-12-17T23:04:19+00:00"
@@ -44,10 +48,6 @@
    },
    {
     "title": "\"נתניהו מנסה לחולל מלחמת אזרחים שתחזיר אותו לשלטון\"",
-    "date": "2026-12-17T22:00:00+00:00"
-   },
-   {
-    "title": "סינוואר פירט איך ישראל וקטאר הצילו את חמאס: \"עשרות אלפים הפגינו, היינו בסכנה אמיתית\"",
     "date": "2026-12-17T22:00:00+00:00"
    }
   ],
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
+    "date": "2026-12-18T00:07:39+00:00"
+   },
+   {
     "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
     "date": "2026-12-18T00:00:10+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
     "date": "2026-12-17T23:33:36+00:00"
-   },
-   {
-    "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
-    "date": "2026-12-17T23:28:55+00:00"
    },
    {
     "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
