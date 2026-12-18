@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:19:50.478823+00:00",
+ "updated": "2026-12-18T20:24:50.512916+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "'PFT Live' host Mike Florio explains profanity-filled argument with co-host Chris Simms on NBC Sports",
+    "date": "2026-12-18T20:17:14+00:00"
+   },
+   {
+    "title": "Chicago officials fast-track push to erase Andrew Jackson’s name from park, cut public comment time in half",
+    "date": "2026-12-18T20:12:53+00:00"
+   },
+   {
     "title": "Popular cruise line cracks down on dinner no-shows with sky-high fees",
     "date": "2026-12-18T20:05:15+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Man arrested after allegedly kicking ICE officer then fleeing in attack caught on camera",
     "date": "2026-12-18T18:18:41+00:00"
-   },
-   {
-    "title": "Anti-ICE protesters project image of federal agent hanging on Los Angeles detention center",
-    "date": "2026-12-18T18:18:24+00:00"
-   },
-   {
-    "title": "Missouri Judge Grants Temporary Restraining Order For Tigers' Mark Mitchell",
-    "date": "2026-12-18T18:05:41+00:00"
    }
   ]
  }
