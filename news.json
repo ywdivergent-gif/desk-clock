@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:59:22.932700+00:00",
+ "updated": "2026-12-18T10:04:22.853666+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "date": "2026-12-18T09:54:53+00:00"
+   },
+   {
     "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
     "date": "2026-12-18T09:40:17+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "How managers can coach their teams as AI changes the job",
     "date": "2026-12-18T05:01:01+00:00"
-   },
-   {
-    "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
-    "date": "2026-12-18T05:00:52+00:00"
    },
    {
     "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
