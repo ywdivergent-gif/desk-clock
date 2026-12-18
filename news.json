@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:18:54.154164+00:00",
+ "updated": "2026-12-18T06:23:54.098218+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
+    "date": "2026-12-18T06:19:28+00:00"
+   },
+   {
     "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
     "date": "2026-12-18T06:00:02+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
     "date": "2026-12-17T23:15:50+00:00"
-   },
-   {
-    "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-    "date": "2026-12-17T23:15:12+00:00"
    }
   ],
   "fox": [
