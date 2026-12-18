@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:34:50.448844+00:00",
+ "updated": "2026-12-18T16:39:50.432772+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Google launches Gemini Helium AI model that can cut coding costs",
+    "date": "2026-12-18T16:35:38+00:00"
+   },
+   {
     "title": "Bank stocks get another upgrade after record losing streak makes them cheap",
     "date": "2026-12-18T16:28:51+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Senate passes farm bill, sending bipartisan legislation to Trump's desk",
     "date": "2026-12-18T16:11:14+00:00"
-   },
-   {
-    "title": "Google launches Gemini Helium AI model that can cut coding costs",
-    "date": "2026-12-18T16:02:11+00:00"
    },
    {
     "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
