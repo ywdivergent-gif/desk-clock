@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T14:59:50.676951+00:00",
+ "updated": "2026-12-18T15:04:50.430969+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "קטאר חוגגת היום. הגיע הזמן להוריד לה את המסכה",
+    "date": "2026-12-18T15:00:16+00:00"
+   },
    {
     "title": "שמעתם איילת שקד אז קפצתם. למה?",
     "date": "2026-12-18T14:36:38+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"משטר טרור\": שני צעירים הואשמו באונס סדרתי של ילד במשך שנים",
     "date": "2026-12-18T10:37:05+00:00"
-   },
-   {
-    "title": "הלך לעולמו השר לשעבר יאיר צבן",
-    "date": "2026-12-18T09:25:40+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
+    "date": "2026-12-18T15:00:53+00:00"
+   },
+   {
     "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
     "date": "2026-12-18T14:55:40+00:00"
    },
@@ -143,15 +147,19 @@
     "date": "2026-12-18T14:00:03+00:00"
    },
    {
-    "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand",
-    "date": "2026-12-18T13:39:23+00:00"
-   },
-   {
     "title": "This used car stock is heading for even more gains after outperforming in 2026, two analysts say",
     "date": "2026-12-18T13:36:14+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Ruthless Exclusive: Linda McMahon launches national survey on school staff misconduct",
+    "date": "2026-12-18T15:00:08+00:00"
+   },
+   {
+    "title": "Get your batteries ready for Christmas morning with these battery chargers",
+    "date": "2026-12-18T14:57:45+00:00"
+   },
    {
     "title": "Sophie Cunningham & Caitlin Clark get into an Instagram content battle that mesmerizes fans",
     "date": "2026-12-18T14:41:42+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Joy Behar to scale back 'The View' appearances as physical therapy for fall continues",
     "date": "2026-12-18T13:54:55+00:00"
-   },
-   {
-    "title": "An angel on Earth and a simple vitamin pull a baby back from death",
-    "date": "2026-12-18T13:50:40+00:00"
-   },
-   {
-    "title": "Soap star faces 27 charges including rape and torture after domestic violence investigation",
-    "date": "2026-12-18T13:04:14+00:00"
    }
   ]
  }
