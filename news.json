@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:54:50.689292+00:00",
+ "updated": "2026-12-18T18:59:50.497041+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Bank stocks show signs off life after a bruising sell-off. What happened — and what's next",
+    "date": "2026-12-18T18:57:20+00:00"
+   },
+   {
     "title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
-    "date": "2026-12-18T18:54:23+00:00"
+    "date": "2026-12-18T18:56:56+00:00"
+   },
+   {
+    "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+    "date": "2026-12-18T18:55:03+00:00"
    },
    {
     "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
@@ -135,20 +143,12 @@
     "date": "2026-12-18T17:50:23+00:00"
    },
    {
-    "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-    "date": "2026-12-18T17:37:18+00:00"
-   },
-   {
     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
     "date": "2026-12-18T17:11:02+00:00"
    },
    {
     "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
     "date": "2026-12-18T17:02:45+00:00"
-   },
-   {
-    "title": "We're buying again in a market still oversold even after Thursday's incredible rally",
-    "date": "2026-12-18T16:59:15+00:00"
    }
   ],
   "fox": [
