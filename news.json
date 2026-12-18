@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T14:19:23.036253+00:00",
+ "updated": "2026-12-18T14:24:23.058920+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ב-7/10 לא פחדתי כמו שאני מפחדת מהשנאה שלהם",
+    "date": "2026-12-18T14:17:01+00:00"
+   },
    {
     "title": "איזנקוט: יש ניסיונות להבעיר את הרחובות, זה מסוכן. לא נעמוד חסרי מעש",
     "date": "2026-12-18T13:49:23+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"לא למעשי ייאוש\": קריאת רבני הציונות הדתית נגד אלימות בהפגנות",
     "date": "2026-12-18T08:27:18+00:00"
-   },
-   {
-    "title": "שב\"כ מעורב בחקירה: מטען הושלך מחוץ לבית משפחה ערבית בחדרה",
-    "date": "2026-12-18T08:11:04+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Inside Wealth: Family offices butt heads as they try to boost headcount",
+    "date": "2026-12-18T14:21:08+00:00"
+   },
+   {
     "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
     "date": "2026-12-18T14:16:33+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
     "date": "2026-12-18T13:15:02+00:00"
-   },
-   {
-    "title": "Here are Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more",
-    "date": "2026-12-18T13:09:17+00:00"
    }
   ],
   "fox": [
