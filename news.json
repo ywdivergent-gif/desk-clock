@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:39:23.029603+00:00",
+ "updated": "2026-12-18T12:44:22.950073+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
+    "date": "2026-12-18T12:41:17+00:00"
+   },
+   {
     "title": "How managers can coach their teams as AI changes the job",
     "date": "2026-12-18T12:36:59+00:00"
    },
@@ -139,10 +143,6 @@
     "date": "2026-12-18T03:58:03+00:00"
    },
    {
-    "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
-    "date": "2026-12-18T01:48:52+00:00"
-   },
-   {
     "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
     "date": "2026-12-17T23:53:32+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "The Rock schools podcast hosts on the art of bleeding in a WWE ring: 'Red meant green'",
+    "date": "2026-12-18T12:36:03+00:00"
+   },
    {
     "title": "RAF wrestler Bo Nickal clarifies potential interest in making WWE jump",
     "date": "2026-12-18T12:03:34+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Fox News Digital's News Quiz: December 18, 2026",
     "date": "2026-12-18T11:00:49+00:00"
-   },
-   {
-    "title": "Iconic imported brew beats out longtime American classics for No. 1 spot",
-    "date": "2026-12-18T11:00:22+00:00"
    }
   ]
  }
