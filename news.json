@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:24:50.383264+00:00",
+ "updated": "2026-12-18T17:29:50.507100+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "DHS failed to review 740+ flagged Afghans from Biden program; one parolee had a terrorism record: IG",
+    "date": "2026-12-18T17:17:26+00:00"
+   },
+   {
     "title": "Richard Allen’s Delphi murders convictions tossed in killings of teen girls",
     "date": "2026-12-18T17:14:24+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Conservative icon Dennis Prager delivers staunch defense of Israel at Turning Point USA's AmericaFest",
     "date": "2026-12-18T16:14:23+00:00"
-   },
-   {
-    "title": "Kevin McCarthy warns Democrat-led Congress that restricting AI development hands China the next century",
-    "date": "2026-12-18T16:13:52+00:00"
    }
   ]
  }
