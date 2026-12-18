@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:54:22.754114+00:00",
+ "updated": "2026-12-18T12:59:22.848779+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "date": "2026-12-18T12:56:43+00:00"
+   },
+   {
     "title": "Darden Restaurants’ sales rise 6% as Olive Garden bounces back",
-    "date": "2026-12-18T12:53:28+00:00"
+    "date": "2026-12-18T12:55:10+00:00"
    },
    {
     "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
@@ -129,10 +133,6 @@
    {
     "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
     "date": "2026-12-18T11:51:24+00:00"
-   },
-   {
-    "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-    "date": "2026-12-18T11:36:18+00:00"
    },
    {
     "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
