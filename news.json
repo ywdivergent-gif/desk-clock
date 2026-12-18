@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:25:06.511558+00:00",
+ "updated": "2026-12-18T21:30:06.223197+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
+    "date": "2026-12-18T21:28:48+00:00"
+   },
+   {
     "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound: Live updates",
-    "date": "2026-12-18T21:24:25+00:00"
+    "date": "2026-12-18T21:27:53+00:00"
+   },
+   {
+    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+    "date": "2026-12-18T21:27:34+00:00"
+   },
+   {
+    "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+    "date": "2026-12-18T21:26:06+00:00"
    },
    {
     "title": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead",
     "date": "2026-12-18T21:04:43+00:00"
-   },
-   {
-    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-    "date": "2026-12-18T20:27:28+00:00"
    },
    {
     "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
@@ -135,20 +143,12 @@
     "date": "2026-12-18T19:54:20+00:00"
    },
    {
-    "title": "Luigi Mangione's lawyer urges judge to spare him life sentence for insurance CEO killing",
-    "date": "2026-12-18T19:51:40+00:00"
-   },
-   {
     "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
     "date": "2026-12-18T19:31:31+00:00"
    },
    {
     "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
     "date": "2026-12-18T19:25:48+00:00"
-   },
-   {
-    "title": "Google launches Gemini Helium AI model that can cut coding costs",
-    "date": "2026-12-18T19:20:57+00:00"
    }
   ],
   "fox": [
