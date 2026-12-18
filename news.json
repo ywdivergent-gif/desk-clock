@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:30:06.223197+00:00",
+ "updated": "2026-12-18T21:35:06.214111+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
-    "date": "2026-12-18T21:28:48+00:00"
+    "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound: Live updates",
+    "date": "2026-12-18T21:34:32+00:00"
    },
    {
-    "title": "Dow gains 600 points, Nasdaq rises almost 2% to cap three-day rebound: Live updates",
-    "date": "2026-12-18T21:27:53+00:00"
+    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
+    "date": "2026-12-18T21:28:48+00:00"
    },
    {
     "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
@@ -121,10 +121,6 @@
    {
     "title": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead",
     "date": "2026-12-18T21:04:43+00:00"
-   },
-   {
-    "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
-    "date": "2026-12-18T20:06:55+00:00"
    },
    {
     "title": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
@@ -149,9 +145,17 @@
    {
     "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
     "date": "2026-12-18T19:25:48+00:00"
+   },
+   {
+    "title": "Google launches Gemini Helium AI model that can cut coding costs",
+    "date": "2026-12-18T19:20:57+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "7 last-minute tech gifts your family and friends will be excited to unwrap",
+    "date": "2026-12-18T21:25:22+00:00"
+   },
    {
     "title": "WNBA celebrates partnership with foundation that backed transgender athletes in girls' sports",
     "date": "2026-12-18T21:16:49+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Chicago officials fast-track push to erase Andrew Jackson’s name from park, cut public comment time in half",
     "date": "2026-12-18T20:12:53+00:00"
-   },
-   {
-    "title": "Popular cruise line cracks down on dinner no-shows with sky-high fees",
-    "date": "2026-12-18T20:05:15+00:00"
    }
   ]
  }
