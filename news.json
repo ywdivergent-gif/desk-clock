@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T03:53:54.181246+00:00",
+ "updated": "2026-12-18T03:58:55.391897+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "350 עדויות, אלף עמודים: ועדת החקירה קבעה - לא היה כשל מודיעיני בפיגוע בסידני",
+    "date": "2026-12-18T03:54:10+00:00"
+   },
    {
     "title": "ממשלת 1974 או ממשלת 1984?",
     "date": "2026-12-18T03:37:00+00:00"
@@ -44,10 +48,6 @@
    },
    {
     "title": "תנו צ'אנס / רענן שקד",
-    "date": "2026-12-17T22:00:00+00:00"
-   },
-   {
-    "title": "תהיו של כולם / חנוך דאום",
     "date": "2026-12-17T22:00:00+00:00"
    }
   ],
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-    "date": "2026-12-18T03:26:30+00:00"
+    "date": "2026-12-18T03:58:03+00:00"
    },
    {
     "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
