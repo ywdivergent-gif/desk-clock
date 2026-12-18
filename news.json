@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:04:50.609599+00:00",
+ "updated": "2026-12-18T16:09:50.385790+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Google launches Gemini Helium AI model that can cut coding costs",
+    "date": "2026-12-18T16:02:11+00:00"
+   },
+   {
     "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
     "date": "2026-12-18T15:57:44+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
     "date": "2026-12-18T14:43:00+00:00"
-   },
-   {
-    "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
-    "date": "2026-12-18T14:32:46+00:00"
    }
   ],
   "fox": [
