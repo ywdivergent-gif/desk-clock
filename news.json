@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:09:50.664077+00:00",
+ "updated": "2026-12-18T18:14:50.500409+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
+    "date": "2026-12-18T18:12:29+00:00"
+   },
+   {
+    "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+    "date": "2026-12-18T18:12:23+00:00"
+   },
+   {
     "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-    "date": "2026-12-18T18:09:17+00:00"
+    "date": "2026-12-18T18:09:50+00:00"
    },
    {
     "title": "Stocks making the biggest moves Friday: Fortinet, Carnival, Darden Restaurants, Nike, Micron & more",
@@ -117,10 +125,6 @@
    {
     "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
     "date": "2026-12-18T17:37:18+00:00"
-   },
-   {
-    "title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
-    "date": "2026-12-18T17:11:18+00:00"
    },
    {
     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
@@ -145,13 +149,13 @@
    {
     "title": "Bank stocks get another upgrade after record losing streak makes them cheap",
     "date": "2026-12-18T16:28:51+00:00"
-   },
-   {
-    "title": "Constellation Energy is more than an AI power play. Why I'm buying the stock",
-    "date": "2026-12-18T16:23:08+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 in FanCash for Indiana-BYU",
+    "date": "2026-12-18T18:02:08+00:00"
+   },
    {
     "title": "Betr Promo Code: Enter Code FOXNEWS to get $200 Bonus + 4x Free Picks for Indiana vs BYU",
     "date": "2026-12-18T17:49:43+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Deadly anthrax outbreak in coastal area kills 5, sickens 23 after dangerous meal",
     "date": "2026-12-18T16:22:00+00:00"
-   },
-   {
-    "title": "Newsom asks court for fill-in justices in last-ditch bid to clear nearly 400 from death row",
-    "date": "2026-12-18T16:21:43+00:00"
    }
   ]
  }
