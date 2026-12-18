@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T12:09:22.951865+00:00",
+ "updated": "2026-12-18T12:14:22.881216+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איזנקוט לראשי הרשויות בעוטף עזה: מחויב לפירוז הרצועה וחמאס ולתוכנית טראמפ",
+    "date": "2026-12-18T12:07:41+00:00"
+   },
    {
     "title": "איילון צפוי להיחסם שוב: \"הפעם נתניהו יגיע לקפלן, יש סידורי אבטחה מחמירים\"",
     "date": "2026-12-18T10:51:12+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"תסתכלי על זה צעד צעד\": שיא של 15 שנה לנשים בקורס טיס - ונתוני ההצלחה",
     "date": "2026-12-18T07:03:17+00:00"
-   },
-   {
-    "title": "התיעודים מהמחאות האלימות, ותשובות המשטרה | אלו התמונות שהופצו בעולם",
-    "date": "2026-12-18T06:12:43+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-    "date": "2026-12-18T12:00:01+00:00"
+    "date": "2026-12-18T12:10:24+00:00"
    },
    {
     "title": "Airlines bet on the rich like never before to fuel profits for years to come",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "RAF wrestler Bo Nickal clarifies potential interest in making WWE jump",
+    "date": "2026-12-18T12:03:34+00:00"
+   },
+   {
     "title": "Aaron Donald admits NFL comeback hasn't gone as planned amid Rams' uneven season: 'Not what I expected'",
     "date": "2026-12-18T12:01:07+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "MICHAEL RUIZ: Luigi Mangione's bid for mercy invites scrutiny over his life before killing",
     "date": "2026-12-18T11:00:03+00:00"
-   },
-   {
-    "title": "Amazon's drone delivery service offers relief to last-minute shoppers in select areas",
-    "date": "2026-12-18T10:33:40+00:00"
    }
   ]
  }
