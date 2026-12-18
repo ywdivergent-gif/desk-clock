@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:54:50.278138+00:00",
+ "updated": "2026-12-18T17:59:50.636122+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+    "date": "2026-12-18T17:59:27+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
-    "date": "2026-12-18T17:50:40+00:00"
+    "date": "2026-12-18T17:59:09+00:00"
    },
    {
     "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
@@ -115,12 +119,12 @@
     "date": "2026-12-18T17:37:18+00:00"
    },
    {
-    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-    "date": "2026-12-18T17:11:02+00:00"
+    "title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
+    "date": "2026-12-18T17:11:18+00:00"
    },
    {
-    "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-    "date": "2026-12-18T17:09:50+00:00"
+    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
+    "date": "2026-12-18T17:11:02+00:00"
    },
    {
     "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
@@ -145,10 +149,6 @@
    {
     "title": "Constellation Energy is more than an AI power play. Why I'm buying the stock",
     "date": "2026-12-18T16:23:08+00:00"
-   },
-   {
-    "title": "Luigi Mangione due for sentencing in health insurance CEO killing case",
-    "date": "2026-12-18T16:21:06+00:00"
    }
   ],
   "fox": [
