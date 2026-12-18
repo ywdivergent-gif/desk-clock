@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:39:50.445348+00:00",
+ "updated": "2026-12-18T17:44:50.525157+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,15 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
-    "date": "2026-12-18T17:36:41+00:00"
+    "date": "2026-12-18T17:43:07+00:00"
+   },
+   {
+    "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
+    "date": "2026-12-18T17:37:18+00:00"
+   },
+   {
+    "title": "‘Avengers: Doomsday’ is getting rough reviews. Here’s why it's not hurting opening weekend",
+    "date": "2026-12-18T17:34:21+00:00"
    },
    {
     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
@@ -141,14 +149,6 @@
    {
     "title": "Luigi Mangione due for sentencing in health insurance CEO killing case",
     "date": "2026-12-18T16:21:06+00:00"
-   },
-   {
-    "title": "Senate passes farm bill, sending bipartisan legislation to Trump's desk",
-    "date": "2026-12-18T16:11:14+00:00"
-   },
-   {
-    "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-    "date": "2026-12-18T15:57:44+00:00"
    }
   ],
   "fox": [
