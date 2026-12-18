@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:04:22.973685+00:00",
+ "updated": "2026-12-18T12:09:22.951865+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,6 +107,14 @@
     "date": "2026-12-18T12:00:01+00:00"
    },
    {
+    "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+    "date": "2026-12-18T12:00:01+00:00"
+   },
+   {
+    "title": "What’s next for Nvidia after Lutnick’s grilling in Congress",
+    "date": "2026-12-18T12:00:01+00:00"
+   },
+   {
     "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
     "date": "2026-12-18T11:51:24+00:00"
    },
@@ -127,12 +135,12 @@
     "date": "2026-12-18T05:01:01+00:00"
    },
    {
-    "title": "Schwab begins restoring Thinkorswim access after two-day outage, but cause remains unclear",
-    "date": "2026-12-18T05:00:52+00:00"
-   },
-   {
     "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
     "date": "2026-12-18T03:58:03+00:00"
+   },
+   {
+    "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
+    "date": "2026-12-18T01:48:52+00:00"
    },
    {
     "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
@@ -141,17 +149,25 @@
    {
     "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
     "date": "2026-12-17T23:33:36+00:00"
-   },
-   {
-    "title": "Jim Cramer says now is the time to scoop up shares of Amazon. Here's why",
-    "date": "2026-12-17T23:27:26+00:00"
-   },
-   {
-    "title": "FDA approves Novo's next-generation obesity injection, Glemway",
-    "date": "2026-12-17T23:15:12+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Aaron Donald admits NFL comeback hasn't gone as planned amid Rams' uneven season: 'Not what I expected'",
+    "date": "2026-12-18T12:01:07+00:00"
+   },
+   {
+    "title": "'The Vow’ couple Jace and Sierra nearly blew six-month secret engagement at Dairy Queen drive-thru",
+    "date": "2026-12-18T12:00:38+00:00"
+   },
+   {
+    "title": "New governors should power forward together with one goal in mind – more energy",
+    "date": "2026-12-18T12:00:19+00:00"
+   },
+   {
+    "title": "Firing John Harbaugh might have backfired on the Baltimore Ravens as Giants move closer to playoffs",
+    "date": "2026-12-18T11:56:39+00:00"
+   },
    {
     "title": "A'ja Wilson gets it right when asked if it irks her to hear Caitlin Clark called the face of the WNBA",
     "date": "2026-12-18T11:49:51+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "Amazon's drone delivery service offers relief to last-minute shoppers in select areas",
     "date": "2026-12-18T10:33:40+00:00"
-   },
-   {
-    "title": "Small towns don’t need rescuing. They need Washington to leave them alone",
-    "date": "2026-12-18T10:00:43+00:00"
-   },
-   {
-    "title": "Another big gun battle lands at the Supreme Court. This time it’s a fight over magazines",
-    "date": "2026-12-18T10:00:12+00:00"
-   },
-   {
-    "title": "Republicans erupt after farm bill leaves out ban on Chinese farmland purchases",
-    "date": "2026-12-18T10:00:07+00:00"
-   },
-   {
-    "title": "AOC and the Democrats’ ‘tax the rich’ push threatens your American Dream",
-    "date": "2026-12-18T10:00:05+00:00"
    }
   ]
  }
