@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:24:50.897688+00:00",
+ "updated": "2026-12-18T16:29:50.507027+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Bank stocks get another upgrade after record losing streak makes them cheap",
+    "date": "2026-12-18T16:28:51+00:00"
+   },
+   {
     "title": "Constellation Energy is more than an AI power play. Why I'm buying the stock",
     "date": "2026-12-18T16:23:08+00:00"
    },
    {
     "title": "Luigi Mangione due for sentencing in health insurance CEO killing case",
     "date": "2026-12-18T16:21:06+00:00"
+   },
+   {
+    "title": "Senate passes farm bill, sending bipartisan legislation to Trump's desk",
+    "date": "2026-12-18T16:11:14+00:00"
    },
    {
     "title": "Google launches Gemini Helium AI model that can cut coding costs",
@@ -141,17 +149,17 @@
    {
     "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
     "date": "2026-12-18T15:08:54+00:00"
-   },
-   {
-    "title": "Bank of America says market buy signal triggered, but just for a short-term bounce",
-    "date": "2026-12-18T15:06:00+00:00"
-   },
-   {
-    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-    "date": "2026-12-18T15:02:49+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Deadly anthrax outbreak in coastal area kills 5, sickens 23 after dangerous meal",
+    "date": "2026-12-18T16:22:00+00:00"
+   },
+   {
+    "title": "Newsom asks court for fill-in justices in last-ditch bid to clear nearly 400 from death row",
+    "date": "2026-12-18T16:21:43+00:00"
+   },
    {
     "title": "BetMGM Bonus Code FOXNEWS: Your First Indiana vs BYU Bet is Covered up to $1500",
     "date": "2026-12-18T16:19:47+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "ICE arrests illegal alien accused of attacking girl under 13 after 'sanctuary politicians' ignored detainers",
     "date": "2026-12-18T15:49:59+00:00"
-   },
-   {
-    "title": "Sophie Cunningham gets brutally honest about Fever coach Stephanie White after recent firing",
-    "date": "2026-12-18T15:34:54+00:00"
-   },
-   {
-    "title": "SOUND OFF! What's your favorite holiday movie of all time and why?",
-    "date": "2026-12-18T15:30:58+00:00"
    }
   ]
  }
