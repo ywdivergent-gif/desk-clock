@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:19:50.521581+00:00",
+ "updated": "2026-12-18T15:24:50.404870+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+    "date": "2026-12-18T15:21:21+00:00"
+   },
+   {
     "title": "Dow rises for a third day as stocks head for winning week: Live updates",
     "date": "2026-12-18T15:18:55+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Copper price forecast for 2027: Can the metals market's fading AI trade rally?",
     "date": "2026-12-18T14:32:46+00:00"
-   },
-   {
-    "title": "Inside Wealth: Family offices butt heads as they try to boost headcount",
-    "date": "2026-12-18T14:21:08+00:00"
    }
   ],
   "fox": [
