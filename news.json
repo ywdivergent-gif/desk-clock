@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:39:50.470277+00:00",
+ "updated": "2026-12-18T19:44:50.478074+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead",
+    "date": "2026-12-18T19:44:39+00:00"
+   },
+   {
     "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
     "date": "2026-12-18T19:31:31+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Google launches Gemini Helium AI model that can cut coding costs",
     "date": "2026-12-18T19:20:57+00:00"
-   },
-   {
-    "title": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead",
-    "date": "2026-12-18T19:03:54+00:00"
    },
    {
     "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
