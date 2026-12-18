@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:54:50.928474+00:00",
+ "updated": "2026-12-18T15:59:50.380558+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+    "date": "2026-12-18T15:57:44+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
+    "date": "2026-12-18T15:56:41+00:00"
+   },
+   {
     "title": "Family offices butt heads as they try to boost headcount",
     "date": "2026-12-18T15:54:28+00:00"
    },
    {
     "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
     "date": "2026-12-18T15:41:19+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
-    "date": "2026-12-18T15:35:05+00:00"
    },
    {
     "title": "Airlines bet on the rich like never before to fuel profits for years to come",
@@ -135,10 +139,6 @@
     "date": "2026-12-18T15:02:49+00:00"
    },
    {
-    "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
-    "date": "2026-12-18T14:54:36+00:00"
-   },
-   {
     "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
     "date": "2026-12-18T14:48:16+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "First Amendment on the chopping block in California’s war on pro-life groups",
+    "date": "2026-12-18T15:52:43+00:00"
+   },
    {
     "title": "ICE arrests illegal alien accused of attacking girl under 13 after 'sanctuary politicians' ignored detainers",
     "date": "2026-12-18T15:49:59+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "‘Torture is the norm’: Freed Ukrainian POWs reveal horrors endured behind Russian prison walls",
     "date": "2026-12-18T14:28:07+00:00"
-   },
-   {
-    "title": "PHOTOS: California Dem accused of barging into jail restroom to film ICE",
-    "date": "2026-12-18T14:27:09+00:00"
    }
   ]
  }
