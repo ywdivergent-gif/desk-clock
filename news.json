@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T06:13:54.166039+00:00",
+ "updated": "2026-12-18T06:18:54.154164+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "רמזור ביד, מחסומים לערבים, הצתות ברכבת: התיעודים - ותשובות המשטרה",
+    "date": "2026-12-18T06:12:43+00:00"
+   },
    {
     "title": "שובל נראה בשמי ישראל ושכנותיה: בוצע ניסוי במערכת הנעה רקטית",
     "date": "2026-12-18T04:43:34+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "התפרעויות אלימות בי-ם: חרדים הציתו תחנות רכבת קלה והפכו מכונית | תיעוד",
     "date": "2026-12-17T23:59:27+00:00"
-   },
-   {
-    "title": "כתבת ynet הותקפה בהפגנה בבאר שבע ופונתה בסיוע שוטרים: \"בוגדת, עופי מפה\"",
-    "date": "2026-12-17T23:04:19+00:00"
    }
   ],
   "ynetnews": [
@@ -119,6 +119,10 @@
     "date": "2026-12-18T03:58:03+00:00"
    },
    {
+    "title": "ExxonMobil invests $14.5 billion in Papua New Guinea as the country eyes Asian energy market",
+    "date": "2026-12-18T02:24:58+00:00"
+   },
+   {
     "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
     "date": "2026-12-18T01:48:52+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "FDA approves Novo's next-generation obesity injection, Glemway",
     "date": "2026-12-17T23:15:12+00:00"
-   },
-   {
-    "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
-    "date": "2026-12-17T22:55:07+00:00"
    }
   ],
   "fox": [
