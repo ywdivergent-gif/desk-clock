@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:49:50.386146+00:00",
+ "updated": "2026-12-18T17:54:50.278138+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,15 +104,15 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
-    "date": "2026-12-18T17:43:07+00:00"
+    "date": "2026-12-18T17:50:40+00:00"
+   },
+   {
+    "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
+    "date": "2026-12-18T17:50:23+00:00"
    },
    {
     "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
     "date": "2026-12-18T17:37:18+00:00"
-   },
-   {
-    "title": "‘Avengers: Doomsday’ is getting rough reviews. Here’s why it's not hurting opening weekend",
-    "date": "2026-12-18T17:34:21+00:00"
    },
    {
     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Betr Promo Code: Enter Code FOXNEWS to get $200 Bonus + 4x Free Picks for Indiana vs BYU",
+    "date": "2026-12-18T17:49:43+00:00"
+   },
    {
     "title": "Fox News AI Newsletter: Residents told to stock up on key supplies",
     "date": "2026-12-18T17:40:17+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Newsom asks court for fill-in justices in last-ditch bid to clear nearly 400 from death row",
     "date": "2026-12-18T16:21:43+00:00"
-   },
-   {
-    "title": "BetMGM Bonus Code FOXNEWS: Your First Indiana vs BYU Bet is Covered up to $1500",
-    "date": "2026-12-18T16:19:47+00:00"
    }
   ]
  }
