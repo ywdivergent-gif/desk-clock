@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:53:54.103241+00:00",
+ "updated": "2026-12-18T08:58:53.832833+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
-    "date": "2026-12-18T08:28:39+00:00"
+    "date": "2026-12-18T08:57:45+00:00"
    },
    {
     "title": "CD sales are surging — here's why Gen Z are driving a physical music revival",
@@ -143,12 +143,12 @@
     "date": "2026-12-17T23:33:36+00:00"
    },
    {
-    "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-    "date": "2026-12-17T23:21:06+00:00"
-   },
-   {
     "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
     "date": "2026-12-17T23:15:50+00:00"
+   },
+   {
+    "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+    "date": "2026-12-17T23:15:12+00:00"
    }
   ],
   "fox": [
