@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T16:59:50.445028+00:00",
+ "updated": "2026-12-18T17:04:50.625103+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-    "date": "2026-12-18T16:57:46+00:00"
+    "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
+    "date": "2026-12-18T17:03:07+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
-    "date": "2026-12-18T16:46:15+00:00"
+    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+    "date": "2026-12-18T17:02:45+00:00"
+   },
+   {
+    "title": "We're buying again in a market still oversold even after Thursday's incredible rally",
+    "date": "2026-12-18T16:59:15+00:00"
+   },
+   {
+    "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "date": "2026-12-18T16:57:46+00:00"
    },
    {
     "title": "Google launches Gemini Helium AI model that can cut coding costs",
@@ -141,14 +149,6 @@
    {
     "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
     "date": "2026-12-18T15:41:19+00:00"
-   },
-   {
-    "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-    "date": "2026-12-18T15:21:21+00:00"
-   },
-   {
-    "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
-    "date": "2026-12-18T15:15:23+00:00"
    }
   ],
   "fox": [
