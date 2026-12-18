@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:59:52.324972+00:00",
+ "updated": "2026-12-18T20:04:50.504773+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
+    "date": "2026-12-18T20:01:52+00:00"
+   },
+   {
+    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+    "date": "2026-12-18T19:58:58+00:00"
+   },
+   {
     "title": "U.S. making 'significant oversight changes' after aviation telecom outage",
     "date": "2026-12-18T19:58:06+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
     "date": "2026-12-18T18:38:32+00:00"
-   },
-   {
-    "title": "Five market surprises JPMorgan Asset Management says could happen in 2027",
-    "date": "2026-12-18T18:25:54+00:00"
-   },
-   {
-    "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-    "date": "2026-12-18T18:25:00+00:00"
    }
   ],
   "fox": [
