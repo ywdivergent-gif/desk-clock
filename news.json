@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T22:20:06.155594+00:00",
+ "updated": "2026-12-18T22:25:06.007800+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+    "date": "2026-12-18T22:22:48+00:00"
+   },
+   {
     "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
     "date": "2026-12-18T22:13:40+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
     "date": "2026-12-18T19:54:20+00:00"
-   },
-   {
-    "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
-    "date": "2026-12-18T19:31:31+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Freaking out about your team's schedule before the transfer portal even opens feels a little silly",
+    "date": "2026-12-18T22:16:39+00:00"
+   },
    {
     "title": "Potential 2028 Dem compares ICE-involved shootings to Iran regime slaughter of protesters",
     "date": "2026-12-18T21:49:39+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "The chewed-up, World War I battlefield-looking turf certainly stole the show at the Boca Raton Bowl",
     "date": "2026-12-18T20:28:53+00:00"
-   },
-   {
-    "title": "AP deletes post about Mangione that said killing Thompson galvanized anger toward healthcare industry",
-    "date": "2026-12-18T20:18:23+00:00"
    }
   ]
  }
