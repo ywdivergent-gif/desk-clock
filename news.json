@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T13:04:22.848837+00:00",
+ "updated": "2026-12-18T13:09:22.887192+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הרמטכ\"ל הרחיב את האיסור: עוצר ירי ארטילרי ומרגמות שלא נגד אויב - בכל הגזרות",
+    "date": "2026-12-18T13:04:18+00:00"
+   },
    {
     "title": "איילון צפוי להיחסם שוב, נתניהו יגיע לאזור ההפגנה. איזנקוט: \"אלימות התפשטה בחברה\"",
     "date": "2026-12-18T12:22:46+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"חתרן, לא ליכודניק\": המתקפה על ברקת - ומי שסימנו מקורביו כיוזם הדחתו",
     "date": "2026-12-18T07:33:53+00:00"
-   },
-   {
-    "title": "\"תסתכלי על זה צעד צעד\": שיא של 15 שנה לנשים בקורס טיס - ונתוני ההצלחה",
-    "date": "2026-12-18T07:03:17+00:00"
    }
   ],
   "ynetnews": [
@@ -115,6 +115,10 @@
     "date": "2026-12-18T12:55:10+00:00"
    },
    {
+    "title": "Earn 4% with this CD and take your money out whenever you want",
+    "date": "2026-12-18T12:45:01+00:00"
+   },
+   {
     "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
     "date": "2026-12-18T12:41:17+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
     "date": "2026-12-18T06:19:28+00:00"
-   },
-   {
-    "title": "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
-    "date": "2026-12-18T03:58:03+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Top doctor shares 8 secrets to living longer that most patients never hear at a routine visit",
+    "date": "2026-12-18T13:00:02+00:00"
+   },
    {
     "title": "Luigi Mangione faces federal sentencing in the fatal shooting of UnitedHealthcare CEO and more top headlines",
     "date": "2026-12-18T12:42:01+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "California Democrat AG Rob Bonta sues school district for policy barring males from girls' sports",
     "date": "2026-12-18T11:35:13+00:00"
-   },
-   {
-    "title": "Michael Irvin weighs in on Texas Tech's QB controversy before CFP game against Miami: 'Rules are the rules'",
-    "date": "2026-12-18T11:24:59+00:00"
    }
   ]
  }
