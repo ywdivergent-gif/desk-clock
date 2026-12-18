@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T16:54:50.467499+00:00",
+ "updated": "2026-12-18T16:59:50.445028+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "9 שנים אחרי, שוטרת צעירה חשפה את האמת על הרצח והאונס של רינת",
+    "date": "2026-12-18T16:55:10+00:00"
+   },
    {
     "title": "החייל הנפאלי שנהרג - ולא זכה לראות את בנו: \"נשלח למשימת שלום, ואיבד את חייו\"",
     "date": "2026-12-18T16:16:12+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הרמטכ\"ל הרחיב את האיסור: עוצר ירי ארטילרי ומרגמות שלא נגד אויב - בכל הגזרות",
     "date": "2026-12-18T13:04:18+00:00"
-   },
-   {
-    "title": "איילון צפוי להיחסם שוב, נתניהו יגיע לאזור ההפגנה. איזנקוט: \"אלימות התפשטה בחברה\"",
-    "date": "2026-12-18T12:22:46+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "date": "2026-12-18T16:57:46+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
     "date": "2026-12-18T16:46:15+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
     "date": "2026-12-18T15:15:23+00:00"
-   },
-   {
-    "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
-    "date": "2026-12-18T15:08:54+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Man acquitted in late LSU student’s alleged rape, found guilty of video voyeurism",
+    "date": "2026-12-18T16:48:37+00:00"
+   },
    {
     "title": "Deadly anthrax outbreak in coastal area kills 5, sickens 23 after dangerous meal",
     "date": "2026-12-18T16:22:00+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "First Amendment on the chopping block in California’s war on pro-life groups",
     "date": "2026-12-18T15:52:43+00:00"
-   },
-   {
-    "title": "ICE arrests illegal alien accused of attacking girl under 13 after 'sanctuary politicians' ignored detainers",
-    "date": "2026-12-18T15:49:59+00:00"
    }
   ]
  }
