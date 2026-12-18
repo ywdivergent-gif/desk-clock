@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T02:48:41.504768+00:00",
+ "updated": "2026-12-18T02:53:41.373290+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מנפלאות השפה העברית",
+    "date": "2026-12-18T02:44:00+00:00"
+   },
+   {
+    "title": "תפיסת הביטחון של ישראל ל-2026",
+    "date": "2026-12-18T02:44:00+00:00"
+   },
    {
     "title": "ח\"כ יונתן שלו, חמישה דברים שאתה צריך לטפל בהם",
     "date": "2026-12-18T01:58:00+00:00"
@@ -40,14 +48,6 @@
    },
    {
     "title": "משימה בלתי אפשרית: ניסינו להגיע ממקום למקום בתחבורה ציבורית. זה נגמר בפקקים, עצבים וצפצופים",
-    "date": "2026-12-17T22:00:00+00:00"
-   },
-   {
-    "title": "ה\"תכלית\" של איזנקוט: מכון המחקר שמשרטט את מדיניות הממשלה",
-    "date": "2026-12-17T22:00:00+00:00"
-   },
-   {
-    "title": "האמריקאים מבינים שהם חייבים לחבק את רה\"מ הטרי. לחבק חזק",
     "date": "2026-12-17T22:00:00+00:00"
    }
   ],
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "EXCLUSIVE: Report details assaults, death threats against conservative students on US college campuses",
+    "date": "2026-12-18T02:44:20+00:00"
+   },
+   {
+    "title": "Washington ramps up high-level planning for possible military operation in Cuba: report",
+    "date": "2026-12-18T02:34:54+00:00"
+   },
+   {
     "title": "Ex-NFL player resigns from high school football coaching job after arrest in prostitution sting: report",
     "date": "2026-12-18T02:23:27+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "San Francisco launches new initiative after cash handout programs gain momentum nationwide",
     "date": "2026-12-18T00:49:10+00:00"
-   },
-   {
-    "title": "Former CIA officer shares NYC subway safety playbook after fatal attack on Brooklyn chef Jacky Liang",
-    "date": "2026-12-18T00:33:24+00:00"
-   },
-   {
-    "title": "103-year-old Pennsylvania hunter took down a black bear and whitetail buck this season while hunting solo",
-    "date": "2026-12-18T00:22:19+00:00"
    }
   ]
  }
