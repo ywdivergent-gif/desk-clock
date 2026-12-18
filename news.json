@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T00:53:41.548705+00:00",
+ "updated": "2026-12-18T00:58:41.782359+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "San Francisco launches new initiative after cash handout programs gain momentum nationwide",
+    "date": "2026-12-18T00:49:10+00:00"
+   },
+   {
     "title": "Former CIA officer shares NYC subway safety playbook after fatal attack on Brooklyn chef Jacky Liang",
     "date": "2026-12-18T00:33:24+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Kamala Harris calls current minimum wage 'poverty wages,' urges Democrats to champion $25 hourly pay",
     "date": "2026-12-17T22:57:16+00:00"
-   },
-   {
-    "title": "Greta Gerwig's past remarks calling 'God the Father' alienating resurface amid 'Narnia' casting backlash",
-    "date": "2026-12-17T22:56:24+00:00"
    }
   ]
  }
