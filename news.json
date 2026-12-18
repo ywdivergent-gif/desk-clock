@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T08:28:54.023477+00:00",
+ "updated": "2026-12-18T08:33:54.081550+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"לא למעשי ייאוש\": קריאת רבני הציונות הדתית נגד אלימות בהפגנות",
+    "date": "2026-12-18T08:27:18+00:00"
+   },
    {
     "title": "שב\"כ מעורב בחקירה: מטען הושלך מחוץ לבית משפחה ערבית בחדרה",
     "date": "2026-12-18T08:11:04+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ממשלת 1974 או ממשלת 1984?",
     "date": "2026-12-18T03:37:00+00:00"
-   },
-   {
-    "title": "תחזית מזג האוויר: הפוגה בגשמים - והתחממות הדרגתית לאורך סוף השבוע",
-    "date": "2026-12-18T03:22:57+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Elizabeth Holmes seeks to overturn fraud conviction, claims prosecutors suppressed millions of files",
+    "date": "2026-12-18T08:17:01+00:00"
+   },
+   {
     "title": "Christmas break in New York's public school system sparks backlash from frustrated parents and teachers",
     "date": "2026-12-18T07:21:10+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Mamdani visits Brooklyn tattoo shop as New Yorkers receive free sanitation-themed tattoos",
     "date": "2026-12-18T01:38:52+00:00"
-   },
-   {
-    "title": "‘Beverly Hills, 90210’ star Michael Durrell dead at 87",
-    "date": "2026-12-18T01:27:04+00:00"
    }
   ]
  }
