@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T13:44:22.933509+00:00",
+ "updated": "2026-12-18T13:49:23.003181+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ברקת: \"נתניהו עומד בדרך שלנו. הוא לא דואג למדינה או לליכוד, אלא רק לעצמו\"",
+    "date": "2026-12-18T13:42:12+00:00"
+   },
    {
     "title": "גם צוללות גרעיניות על הפרק: יפן נערכת למלחמה ממושכת",
     "date": "2026-12-18T13:30:54+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"חושש שיבטלו גם אותו\": העימות הנדיר בין מלך בריטניה לראש הממשלה",
     "date": "2026-12-18T07:38:46+00:00"
-   },
-   {
-    "title": "סון הר-מלך הוטחה בהפגנה לקרקע ושברה את ידה: \"השוטר דחף אותי באלימות בוטה\" | תיעוד",
-    "date": "2026-12-18T07:36:45+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+    "date": "2026-12-18T13:49:13+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves premarket: Nike, Micron, Progress Software & more",
+    "date": "2026-12-18T13:48:19+00:00"
+   },
+   {
     "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
     "date": "2026-12-18T13:41:33+00:00"
    },
@@ -115,16 +123,8 @@
     "date": "2026-12-18T13:24:32+00:00"
    },
    {
-    "title": "Nvidia is making AI cloud providers police their customers’ customer, documents show",
-    "date": "2026-12-18T13:21:41+00:00"
-   },
-   {
     "title": "Luigi Mangione due for sentencing in health insurance CEO killing case",
     "date": "2026-12-18T13:20:13+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves premarket: Nike, Micron, Progress Software & more",
-    "date": "2026-12-18T13:17:38+00:00"
    },
    {
     "title": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
