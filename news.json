@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:24:50.512916+00:00",
+ "updated": "2026-12-18T20:29:50.637201+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
+    "date": "2026-12-18T20:27:28+00:00"
+   },
+   {
     "title": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
     "date": "2026-12-18T20:01:52+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
     "date": "2026-12-18T18:56:56+00:00"
-   },
-   {
-    "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-    "date": "2026-12-18T18:38:32+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "AP deletes post about Mangione that said killing Thompson galvanized anger toward health care industry",
+    "date": "2026-12-18T20:18:23+00:00"
+   },
    {
     "title": "'PFT Live' host Mike Florio explains profanity-filled argument with co-host Chris Simms on NBC Sports",
     "date": "2026-12-18T20:17:14+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Christina Haack’s sunny bikini photo sparks heated debate over California cost of living",
     "date": "2026-12-18T18:24:53+00:00"
-   },
-   {
-    "title": "Man arrested after allegedly kicking ICE officer then fleeing in attack caught on camera",
-    "date": "2026-12-18T18:18:41+00:00"
    }
   ]
  }
