@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T18:34:50.392237+00:00",
+ "updated": "2026-12-18T18:39:50.562245+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "באוצר וגם בקריה: הנשים ששברו כל תקרת זכוכית - ומובילות מהפך בצמרת",
+    "date": "2026-12-18T18:32:12+00:00"
+   },
    {
     "title": "מועצת הביטחון אישרה את ההחלטה שתאפשר ליוניפי\"ל להמשיך לפעול בלבנון",
     "date": "2026-12-18T18:01:51+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אני מפחדת מהשנאה שלכם, ולא בפעם הראשונה",
     "date": "2026-12-18T14:22:21+00:00"
-   },
-   {
-    "title": "איזנקוט: יש ניסיונות להבעיר את הרחובות, זה מסוכן. לא נעמוד חסרי מעש",
-    "date": "2026-12-18T13:49:23+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+    "date": "2026-12-18T18:38:32+00:00"
+   },
+   {
     "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
     "date": "2026-12-18T18:25:00+00:00"
    },
    {
     "title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
     "date": "2026-12-18T18:12:29+00:00"
-   },
-   {
-    "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-    "date": "2026-12-18T18:09:50+00:00"
    },
    {
     "title": "Stocks making the biggest moves Friday: Fortinet, Carnival, Darden Restaurants, Nike, Micron & more",
