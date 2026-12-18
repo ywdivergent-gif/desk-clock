@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T14:34:23.082295+00:00",
+ "updated": "2026-12-18T14:39:23.095810+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,6 +107,10 @@
     "date": "2026-12-18T14:32:46+00:00"
    },
    {
+    "title": "New York Fed President Williams says AI-driven inflation likely will require higher interest rates",
+    "date": "2026-12-18T14:32:22+00:00"
+   },
+   {
     "title": "Inside Wealth: Family offices butt heads as they try to boost headcount",
     "date": "2026-12-18T14:21:08+00:00"
    },
@@ -145,13 +149,21 @@
    {
     "title": "Luigi Mangione due for sentencing in health insurance CEO killing case",
     "date": "2026-12-18T13:20:13+00:00"
-   },
-   {
-    "title": "Private equity has eyed 401(k)s for years. A new Labor Department rule may help ease access",
-    "date": "2026-12-18T13:15:02+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Biden-era Air Force college policy required DEI in faculty hiring: Pentagon report",
+    "date": "2026-12-18T14:30:23+00:00"
+   },
+   {
+    "title": "‘Torture is the norm’: Freed Ukrainian POWs reveal horrors endured behind Russian prison walls",
+    "date": "2026-12-18T14:28:07+00:00"
+   },
+   {
+    "title": "PHOTOS: California Dem accused of barging into jail restroom to film ICE",
+    "date": "2026-12-18T14:27:09+00:00"
+   },
    {
     "title": "Christmas markets are a security ‘fortress,’ attendees can’t help fear for safety: European Parliament member",
     "date": "2026-12-18T14:06:50+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Top doctor shares 8 secrets to living longer that most patients never hear at a routine visit",
     "date": "2026-12-18T13:00:02+00:00"
-   },
-   {
-    "title": "Luigi Mangione faces federal sentencing in the fatal shooting of UnitedHealthcare CEO and more top headlines",
-    "date": "2026-12-18T12:42:01+00:00"
-   },
-   {
-    "title": "The Rock schools podcast hosts on the art of bleeding in a WWE ring: 'Red meant green'",
-    "date": "2026-12-18T12:36:03+00:00"
-   },
-   {
-    "title": "RAF wrestler Bo Nickal clarifies potential interest in making WWE jump",
-    "date": "2026-12-18T12:03:34+00:00"
    }
   ]
  }
