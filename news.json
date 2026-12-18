@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:29:50.844273+00:00",
+ "updated": "2026-12-18T19:34:50.541830+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+    "date": "2026-12-18T19:31:31+00:00"
+   },
+   {
+    "title": "Amazon signs deal with rival Zipline to boost drone deliveries",
+    "date": "2026-12-18T19:25:48+00:00"
+   },
+   {
     "title": "Google launches Gemini Helium AI model that can cut coding costs",
     "date": "2026-12-18T19:20:57+00:00"
    },
@@ -113,10 +121,6 @@
    {
     "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
     "date": "2026-12-18T19:01:45+00:00"
-   },
-   {
-    "title": "Bank stocks show signs of life after a bruising sell-off. What happened — and what's next",
-    "date": "2026-12-18T19:01:28+00:00"
    },
    {
     "title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
@@ -145,10 +149,6 @@
    {
     "title": "Critics panned ‘Avengers: Doomsday.’ The real test comes after opening weekend",
     "date": "2026-12-18T17:50:23+00:00"
-   },
-   {
-    "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
-    "date": "2026-12-18T17:11:02+00:00"
    }
   ],
   "fox": [
