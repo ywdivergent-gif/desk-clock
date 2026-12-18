@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:10:06.113063+00:00",
+ "updated": "2026-12-18T21:15:06.198277+00:00",
  "feeds": {
   "ynet": [
    {
@@ -115,6 +115,10 @@
     "date": "2026-12-18T20:27:28+00:00"
    },
    {
+    "title": "Oil gains more than 5% this week as Iranian tanker attacks spread beyond Strait of Hormuz",
+    "date": "2026-12-18T20:06:55+00:00"
+   },
+   {
     "title": "Anthropic gains ground in corporate America as AI giant prepares to join Nasdaq-100",
     "date": "2026-12-18T20:01:52+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Google launches Gemini Helium AI model that can cut coding costs",
     "date": "2026-12-18T19:20:57+00:00"
-   },
-   {
-    "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-    "date": "2026-12-18T19:01:45+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Country singer and lifelong hunter Shane Profitt explains why his music 'all starts in the woods'",
+    "date": "2026-12-18T21:06:37+00:00"
+   },
    {
     "title": "Ella Langley admits she was terrified of speaking about Jesus in country music industry",
     "date": "2026-12-18T20:54:08+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Cory Booker's 'through the night' Senate speech fizzles out after 2 hours, delaying farm bill he supports",
     "date": "2026-12-18T19:39:19+00:00"
-   },
-   {
-    "title": "Seattle chef warns against opening businesses in city after 12 break-ins, patio fire caught on camera",
-    "date": "2026-12-18T19:31:12+00:00"
    }
   ]
  }
