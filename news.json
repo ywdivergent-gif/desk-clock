@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:34:50.453575+00:00",
+ "updated": "2026-12-18T15:39:50.620289+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Family offices butt heads as they try to boost headcount",
+    "date": "2026-12-18T15:38:13+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
+    "date": "2026-12-18T15:35:05+00:00"
+   },
+   {
     "title": "Airlines bet on the rich like never before to fuel profits for years to come",
     "date": "2026-12-18T15:21:21+00:00"
    },
@@ -141,17 +149,13 @@
    {
     "title": "CNBC Sport: Inside the intensive training NFL players endure — for second careers in broadcasting",
     "date": "2026-12-18T14:38:46+00:00"
-   },
-   {
-    "title": "Inside Wealth: Family offices butt heads as they try to boost headcount",
-    "date": "2026-12-18T14:21:08+00:00"
-   },
-   {
-    "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
-    "date": "2026-12-18T14:05:45+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Sophie Cunningham gets brutally honest about Fever coach Stephanie White after recent firing",
+    "date": "2026-12-18T15:34:54+00:00"
+   },
    {
     "title": "SOUND OFF! What's your favorite holiday movie of all time and why?",
     "date": "2026-12-18T15:30:58+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Christmas markets are a security ‘fortress,’ attendees can’t help fear for safety: European Parliament member",
     "date": "2026-12-18T14:06:50+00:00"
-   },
-   {
-    "title": "Viral video shows deer sprinting and clearing a fence as the ones in back crash right into it",
-    "date": "2026-12-18T14:03:20+00:00"
    }
   ]
  }
