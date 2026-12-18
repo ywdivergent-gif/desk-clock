@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:43:41.464288+00:00",
+ "updated": "2026-12-18T01:48:41.565892+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Mamdani visits Brooklyn tattoo shop as New Yorkers receive free sanitation-themed tattoos",
+    "date": "2026-12-18T01:38:52+00:00"
+   },
+   {
     "title": "‘Beverly Hills, 90210’ star Michael Durrell dead at 87",
     "date": "2026-12-18T01:27:04+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "WWE's Charlotte Flair shares where her 'focus' is with benchmark world title number seemingly in reach",
     "date": "2026-12-17T23:30:41+00:00"
-   },
-   {
-    "title": "Here's the problem with Major League Baseball as league, MLBPA meet again during lockout",
-    "date": "2026-12-17T23:23:50+00:00"
    }
   ]
  }
