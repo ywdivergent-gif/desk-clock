@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T17:14:50.653056+00:00",
+ "updated": "2026-12-18T17:19:50.794142+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
+    "date": "2026-12-18T17:19:30+00:00"
+   },
+   {
     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
     "date": "2026-12-18T17:11:02+00:00"
    },
    {
     "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
     "date": "2026-12-18T17:09:50+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
-    "date": "2026-12-18T17:03:07+00:00"
    },
    {
     "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Best Sportsbook Promos for Indiana vs BYU: Claim $2000 in Bonuses Ahead of the College Football Playoff Opener",
+    "date": "2026-12-18T17:09:08+00:00"
+   },
    {
     "title": "Inside Knoxville’s CFP frenzy as Tennessee and Iowa take their vicious social media feud into Neyland Stadium",
     "date": "2026-12-18T16:59:05+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "‘Spy Kids’ star Alexa PenaVega ditched Hollywood’s ‘Hunger Games’ bubble for life ‘in the woods’",
     "date": "2026-12-18T16:00:35+00:00"
-   },
-   {
-    "title": "DeSantis flamed after weighing in on Trump’s Epstein files veto",
-    "date": "2026-12-18T15:58:56+00:00"
    }
   ]
  }
