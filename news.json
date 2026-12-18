@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-18T20:55:07.636279+00:00",
+ "updated": "2026-12-18T21:00:08.054951+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הוועדה המסדרת",
+    "date": "2026-12-18T20:55:52+00:00"
+   },
+   {
+    "title": "מוסר נפול: כנראה שזו הכוונה ב\"שינוי\"",
+    "date": "2026-12-18T20:54:30+00:00"
+   },
    {
     "title": "זמיר לא עובד אצלכם",
     "date": "2026-12-18T20:50:11+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "9 שנים אחרי, שוטרת צעירה חשפה את האמת על הרצח והאונס של רינת",
     "date": "2026-12-18T16:55:10+00:00"
-   },
-   {
-    "title": "החייל הנפאלי שנהרג - ולא זכה לראות את בנו: \"נשלח למשימת שלום, ואיבד את חייו\"",
-    "date": "2026-12-18T16:16:12+00:00"
-   },
-   {
-    "title": "ההזדמנות של איזנקוט במאר א-לאגו - והמבצע להוצאת האורניום שבוטל ברגע האחרון",
-    "date": "2026-12-18T16:12:09+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
+    "date": "2026-12-18T20:57:35+00:00"
+   },
+   {
     "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
     "date": "2026-12-18T20:27:28+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
     "date": "2026-12-18T19:01:45+00:00"
-   },
-   {
-    "title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
-    "date": "2026-12-18T18:56:56+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Ella Langley admits she was terrified of speaking about Jesus in country music industry",
+    "date": "2026-12-18T20:54:08+00:00"
+   },
    {
     "title": "David Letterman says he would never work for Skydance's David Ellison, calls his staff 'suck-ups'",
     "date": "2026-12-18T20:40:17+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Seattle chef warns against opening businesses in city after 12 break-ins, patio fire caught on camera",
     "date": "2026-12-18T19:31:12+00:00"
-   },
-   {
-    "title": "Simple diet shift before cancer surgery may improve patients’ outcomes",
-    "date": "2026-12-18T19:04:51+00:00"
    }
   ]
  }
