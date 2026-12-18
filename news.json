@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:39:50.562245+00:00",
+ "updated": "2026-12-18T18:44:51.167178+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,12 +107,20 @@
     "date": "2026-12-18T18:38:32+00:00"
    },
    {
+    "title": "Five market surprises JPMorgan Asset Management says could happen in 2027",
+    "date": "2026-12-18T18:25:54+00:00"
+   },
+   {
     "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
     "date": "2026-12-18T18:25:00+00:00"
    },
    {
     "title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
     "date": "2026-12-18T18:12:29+00:00"
+   },
+   {
+    "title": "Apple is showing early signs of a longer-term comeback. What the charts say",
+    "date": "2026-12-18T18:08:35+00:00"
    },
    {
     "title": "Stocks making the biggest moves Friday: Fortinet, Carnival, Darden Restaurants, Nike, Micron & more",
@@ -141,14 +149,6 @@
    {
     "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
     "date": "2026-12-18T16:57:46+00:00"
-   },
-   {
-    "title": "Google launches Gemini Helium AI model that can cut coding costs",
-    "date": "2026-12-18T16:35:38+00:00"
-   },
-   {
-    "title": "Bank stocks get another upgrade after record losing streak makes them cheap",
-    "date": "2026-12-18T16:28:51+00:00"
    }
   ],
   "fox": [
