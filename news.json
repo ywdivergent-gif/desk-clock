@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:23:54.098218+00:00",
+ "updated": "2026-12-18T06:28:53.932406+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
+    "date": "2026-12-18T06:26:44+00:00"
+   },
+   {
     "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
     "date": "2026-12-18T06:19:28+00:00"
    },
@@ -129,10 +133,6 @@
    {
     "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and how we feel about it",
     "date": "2026-12-18T01:48:52+00:00"
-   },
-   {
-    "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
-    "date": "2026-12-18T01:39:40+00:00"
    },
    {
     "title": "Friday's big stock stories: What’s likely to move the market in the next trading session",
