@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:34:50.541830+00:00",
+ "updated": "2026-12-18T19:39:50.470277+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Seattle chef warns against opening businesses in city after 12 break-ins, patio fire caught on camera",
+    "date": "2026-12-18T19:31:12+00:00"
+   },
+   {
     "title": "Simple diet shift before cancer surgery may improve patients’ outcomes",
     "date": "2026-12-18T19:04:51+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fox News AI Newsletter: Residents told to stock up on key supplies",
     "date": "2026-12-18T17:40:17+00:00"
-   },
-   {
-    "title": "Updated next NFL coach fired odds: Shane Steichen leads a crowded hot seat heading into Week 15",
-    "date": "2026-12-18T17:40:09+00:00"
    }
   ]
  }
