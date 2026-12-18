@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T18:49:50.410333+00:00",
+ "updated": "2026-12-18T18:54:50.689292+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
+    "date": "2026-12-18T18:54:23+00:00"
+   },
+   {
     "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
     "date": "2026-12-18T18:38:32+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Bank stocks appear to be pricing in a recession, setting up a potentially lucrative trade",
     "date": "2026-12-18T18:15:23+00:00"
-   },
-   {
-    "title": "Nasdaq jumps 1% as market comeback continues for a third day: Live updates",
-    "date": "2026-12-18T18:12:29+00:00"
    },
    {
     "title": "Apple is showing early signs of a longer-term comeback. What the charts say",
