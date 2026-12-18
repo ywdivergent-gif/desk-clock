@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T13:19:22.947082+00:00",
+ "updated": "2026-12-18T13:24:22.868696+00:00",
  "feeds": {
   "ynet": [
    {
@@ -19,7 +19,7 @@
     "date": "2026-12-18T10:37:05+00:00"
    },
    {
-    "title": "שוטרים הוצבו מחוץ למסגד אחרי המטען בחדרה: \"הם היו עם ציציות, זה מאוד חריג\"",
+    "title": "נעצר חשוד בהשלכת המטען בחדרה, המשטרה: הרקע - סכסוך פלילי שקדם לאירוע",
     "date": "2026-12-18T10:07:49+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Luigi Mangione due for sentencing in health insurance CEO killing case",
+    "date": "2026-12-18T13:20:13+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves premarket: Nike, Micron, Progress Software & more",
     "date": "2026-12-18T13:17:38+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Elizabeth Holmes asks to be freed from prison in new challenge to Theranos conviction",
     "date": "2026-12-18T10:34:01+00:00"
-   },
-   {
-    "title": "Why South Korea’s central bank is staring at a potential strike for the first time in 76 years",
-    "date": "2026-12-18T06:19:28+00:00"
    }
   ],
   "fox": [
