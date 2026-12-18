@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T10:39:23.061455+00:00",
+ "updated": "2026-12-18T10:44:22.794961+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"משטר טרור\": שני צעירים הואשמו באונס סדרתי של ילד במשך שנים",
+    "date": "2026-12-18T10:37:05+00:00"
+   },
    {
     "title": "שוטרים הוצבו מחוץ למסגד אחרי המטען בחדרה: \"הם היו עם ציציות, זה מאוד חריג\"",
     "date": "2026-12-18T10:07:49+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שובל נראה בשמי ישראל ושכנותיה: בוצע ניסוי במערכת הנעה רקטית",
     "date": "2026-12-18T04:43:34+00:00"
-   },
-   {
-    "title": "ספר לימוד בארה\"ב טען: הסיבה ל-7/10 - \"נקמה\", הר הבית ב\"ירושלים הפלסטינית\"",
-    "date": "2026-12-18T04:34:25+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Amazon's drone delivery service offers relief to last-minute shoppers in select areas",
+    "date": "2026-12-18T10:33:40+00:00"
+   },
+   {
     "title": "Small towns don’t need rescuing. They need Washington to leave them alone",
     "date": "2026-12-18T10:00:43+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Washington ramps up high-level planning for possible military operation in Cuba: report",
     "date": "2026-12-18T02:34:54+00:00"
-   },
-   {
-    "title": "Ex-NFL player resigns from high school football coaching job after arrest in prostitution sting: report",
-    "date": "2026-12-18T02:23:27+00:00"
    }
   ]
  }
