@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-18T17:29:50.507100+00:00",
+ "updated": "2026-12-18T17:34:50.590653+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "האמריקנים שוקלים: פירוק אונר\"א - כתשורה לאיזנקוט",
+    "date": "2026-12-18T17:24:06+00:00"
+   },
    {
     "title": "9 שנים אחרי, שוטרת צעירה חשפה את האמת על הרצח והאונס של רינת",
     "date": "2026-12-18T16:55:10+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נעצר חשוד בהשלכת המטען בחדרה, המשטרה: הרקע - סכסוך פלילי שקדם לאירוע",
     "date": "2026-12-18T13:24:47+00:00"
-   },
-   {
-    "title": "הרמטכ\"ל הרחיב את האיסור: עוצר ירי ארטילרי ומרגמות שלא נגד אויב - בכל הגזרות",
-    "date": "2026-12-18T13:04:18+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
-    "date": "2026-12-18T17:19:30+00:00"
+    "date": "2026-12-18T17:31:49+00:00"
    },
    {
     "title": "The Fed is rethinking how it signals interest rates. What could replace the ‘dot plot’?",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump, Congress and Supreme Court justices forced to sell stocks under sweeping bipartisan proposal",
+    "date": "2026-12-18T17:27:44+00:00"
+   },
+   {
     "title": "DHS failed to review 740+ flagged Afghans from Biden program; one parolee had a terrorism record: IG",
     "date": "2026-12-18T17:17:26+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Doug Gottlieb loses his mind on refs in what might be the craziest college basketball game of the season",
     "date": "2026-12-18T16:18:00+00:00"
-   },
-   {
-    "title": "Conservative icon Dennis Prager delivers staunch defense of Israel at Turning Point USA's AmericaFest",
-    "date": "2026-12-18T16:14:23+00:00"
    }
   ]
  }
