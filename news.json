@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-19T05:00:20.645566+00:00",
+ "updated": "2026-12-19T05:05:20.707182+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "התרעה חריגה ביו\"ש: תושבים הונחו לא לצאת מהיישובים, כוחות רבים באזור",
+    "date": "2026-12-19T04:57:49+00:00"
+   },
    {
     "title": "הגשמים מאחורינו: הטמפרטורות עולות בהדרגה | התחזית המלאה",
     "date": "2026-12-19T03:05:58+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "גולן מנסה למזער נזקים, בשיחה עם נציב שב\"ס: \"אין לי כוונה לתת הנחה למישהו\"",
     "date": "2026-12-18T19:12:19+00:00"
-   },
-   {
-    "title": "באוצר וגם בקריה: הנשים ששברו כל תקרת זכוכית - ומובילות מהפך בצמרת",
-    "date": "2026-12-18T18:32:12+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
+    "date": "2026-12-19T04:56:30+00:00"
+   },
+   {
     "title": "BYU fans storm field after wild back-and-forth win over Indiana seals first CFP victory in program history",
     "date": "2026-12-19T04:53:06+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case?",
     "date": "2026-12-19T01:13:29+00:00"
-   },
-   {
-    "title": "Arby's manager accused of spitting on customer's food, allegedly giving her herpes, argues saliva isn't poison",
-    "date": "2026-12-19T00:56:32+00:00"
    }
   ]
  }
