@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-19T02:40:21.051925+00:00",
+ "updated": "2026-12-19T02:45:21.106083+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "35 שנות מאסר ל\"רוצח החתיך\" שטלטל את ארה\"ב",
+    "date": "2026-12-19T02:39:33+00:00"
+   },
    {
     "title": "יתרונו של השחקן החדש בשולחן המשא ומתן",
     "date": "2026-12-19T02:33:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מועצת הביטחון אישרה את ההחלטה שתאפשר ליוניפי\"ל להמשיך לפעול בלבנון",
     "date": "2026-12-18T18:01:51+00:00"
-   },
-   {
-    "title": "מרקיזנו יוחלף לפני הביקור - ויישאר בארץ: החלטת איזנקוט לקראת הנסיעה לטראמפ",
-    "date": "2026-12-18T17:55:33+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Fanatics Sportsbook Promo Code FOXNEWS: $1000 in FanCash When You Bet on Boise State vs Texas",
+    "date": "2026-12-19T02:36:05+00:00"
+   },
+   {
     "title": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
     "date": "2026-12-19T02:01:31+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Los Angeles Rams head coach Sean McVay shuts down retirement rumors amid disappointing season",
     "date": "2026-12-18T23:50:22+00:00"
-   },
-   {
-    "title": "Thousands of Somalis accused of failing to ‘integrate into American society’ face removal under Rubio order",
-    "date": "2026-12-18T23:31:11+00:00"
    }
   ]
  }
