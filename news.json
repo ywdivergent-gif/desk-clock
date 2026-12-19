@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-19T16:40:51.651170+00:00",
+ "updated": "2026-12-19T16:45:50.797518+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "אלף שוטרים יאבטחו, החשש: ההפגנה בת\"א תצא משליטה | אלה המוקדים שייחסמו",
-    "date": "2026-12-19T16:19:57+00:00"
+    "title": "אלף שוטרים יאבטחו, החשש: ההפגנה בת\"א תצא משליטה | אלה המוקדים שנחסמו",
+    "date": "2026-12-19T16:37:13+00:00"
    },
    {
     "title": "שביתה ביו\"ש ו\"הפגנת חירום\" בעקבות ההתרעה החריגה: \"הכתובת על הקיר!\"",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Test your pop culture: From Hollywood to the Heartland",
+    "date": "2026-12-19T16:30:40+00:00"
+   },
+   {
     "title": "Playboy's surprising embrace of marriage signals its own philosophy is 'admitting defeat,' sociologist says",
     "date": "2026-12-19T16:00:25+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash When Betting on Iowa vs Tennessee",
     "date": "2026-12-19T14:37:12+00:00"
-   },
-   {
-    "title": "Best Sportsbook Promos for Eagles vs Seahawks, Bears vs Bills Ahead of Saturday NFL Doubleheader",
-    "date": "2026-12-19T14:36:12+00:00"
    }
   ]
  }
