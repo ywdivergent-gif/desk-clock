@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:00:33.063622+00:00",
+ "updated": "2026-12-19T13:05:33.278695+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+    "date": "2026-12-19T13:00:01+00:00"
+   },
+   {
+    "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+    "date": "2026-12-19T13:00:01+00:00"
+   },
+   {
     "title": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
     "date": "2026-12-19T12:20:21+00:00"
    },
@@ -141,17 +149,13 @@
    {
     "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
     "date": "2026-12-18T23:14:06+00:00"
-   },
-   {
-    "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-    "date": "2026-12-18T22:43:03+00:00"
-   },
-   {
-    "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-    "date": "2026-12-18T22:13:40+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "NFL legend Michael Irvin says Josh Allen has dethroned Patrick Mahomes as best player in the league",
+    "date": "2026-12-19T12:51:20+00:00"
+   },
    {
     "title": "Morgan Wallen, Ashton Kutcher and Peyton Manning turn ugly Tennessee-Iowa feud into $450,000 for sick children",
     "date": "2026-12-19T12:40:10+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "How MLB's lockout could deal 'catastrophic' fallout beyond the baseball field: 'We're irrelevant'",
     "date": "2026-12-19T10:00:51+00:00"
-   },
-   {
-    "title": "WATCH: Inside ICE’s hunt for criminal illegal aliens as agents bust child predator freed by DC suburb",
-    "date": "2026-12-19T09:00:58+00:00"
    }
   ]
  }
