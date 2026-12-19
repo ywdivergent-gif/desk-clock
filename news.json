@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-19T14:05:50.662229+00:00",
+ "updated": "2026-12-19T14:10:50.599586+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "סינוואר פירט איך ישראל וקטאר הצילו את חמאס: \"עשרות אלפים הפגינו, היינו בסכנה אמיתית\"",
+    "date": "2026-12-19T14:03:14+00:00"
+   },
    {
     "title": "התוכנית של ארה\"ב נגד איראן הצליחה. ואז טהרן שינתה אסטרטגיה",
     "date": "2026-12-19T13:18:40+00:00"
@@ -27,7 +31,7 @@
     "date": "2026-12-19T08:02:34+00:00"
    },
    {
-    "title": "הן נעלמו כמעט לחלוטין מהכבישים, אבל המצוקה של הנוסעים בדרך להביא אותן לקאמבק",
+    "title": "התגעגעתם? הקאמבק של המוניות הצהובות",
     "date": "2026-12-19T07:09:45+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "מוסר נפול: כנראה שזו הכוונה ב\"שינוי\"",
     "date": "2026-12-19T06:17:11+00:00"
-   },
-   {
-    "title": "הוועדה המסדרת",
-    "date": "2026-12-19T06:17:06+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "The real cost of being a creator? Comedian, influencer gets candid with the answer",
+    "date": "2026-12-19T14:00:23+00:00"
+   },
+   {
+    "title": "Trump scores deal with 5th-largest US trade partner to stop sharp price spikes in 2027",
+    "date": "2026-12-19T14:00:01+00:00"
+   },
+   {
     "title": "Sophie Cunningham doubts Fever could score against an NBA team, and her honesty should be applauded",
     "date": "2026-12-19T13:53:40+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "When the lights go out: How Finland trains its citizens to survive days without power",
     "date": "2026-12-19T13:00:17+00:00"
-   },
-   {
-    "title": "Ohio ‘house of horrors’: How 16 ‘almost feral’ kids were kept hidden in plain sight for years",
-    "date": "2026-12-19T13:00:16+00:00"
-   },
-   {
-    "title": "Trump wanted FISA dead — now his admin is trying last-ditch effort to resuscitate it",
-    "date": "2026-12-19T13:00:07+00:00"
    }
   ]
  }
