@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:10:33.105251+00:00",
+ "updated": "2026-12-19T11:15:33.538027+00:00",
  "feeds": {
   "ynet": [
    {
@@ -111,6 +111,10 @@
     "date": "2026-12-19T09:46:52+00:00"
    },
    {
+    "title": "Anthropic expands Claude safeguards on AI research",
+    "date": "2026-12-19T07:32:09+00:00"
+   },
+   {
     "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
     "date": "2026-12-19T06:00:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
     "date": "2026-12-18T21:38:05+00:00"
-   },
-   {
-    "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-    "date": "2026-12-18T21:27:34+00:00"
    }
   ],
   "fox": [
