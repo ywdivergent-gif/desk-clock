@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:11:04.468506+00:00",
+ "updated": "2026-12-19T23:16:04.335882+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Georiga manhunt underway after murder suspect flees hospital while in police custody",
+    "date": "2026-12-19T23:08:29+00:00"
+   },
+   {
     "title": "Iowa walks into Tennessee's house, silences 100,000 fans and leaves with a Kirk Ferentz CFP masterpiece",
     "date": "2026-12-19T22:50:49+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Chevy Chase backs out of 'National Lampoon's Christmas Vacation' screening due to health concerns",
     "date": "2026-12-19T21:16:45+00:00"
-   },
-   {
-    "title": "Ella Langley misses HomeGoods and grocery store runs since becoming famous",
-    "date": "2026-12-19T21:00:31+00:00"
    }
   ]
  }
