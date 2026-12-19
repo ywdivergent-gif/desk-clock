@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:00:06.485948+00:00",
+ "updated": "2026-12-19T00:05:06.227407+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Los Angeles Rams head coach Sean McVay shuts down retirement rumors amid disappointing season",
+    "date": "2026-12-18T23:50:22+00:00"
+   },
+   {
     "title": "Thousands of Somalis accused of failing to ‘integrate into American society’ face removal under Rubio order",
     "date": "2026-12-18T23:31:11+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Freaking out about your team's schedule before the transfer portal even opens feels a little silly",
     "date": "2026-12-18T22:16:39+00:00"
-   },
-   {
-    "title": "Potential 2028 Dem compares ICE-involved shootings to Iran regime slaughter of protesters",
-    "date": "2026-12-18T21:49:39+00:00"
    }
   ]
  }
