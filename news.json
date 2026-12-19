@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:30:50.591677+00:00",
+ "updated": "2026-12-19T14:35:50.627755+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+    "date": "2026-12-19T14:30:01+00:00"
+   },
+   {
     "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
     "date": "2026-12-19T14:17:14+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
     "date": "2026-12-19T06:00:01+00:00"
-   },
-   {
-    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-    "date": "2026-12-19T04:28:46+00:00"
    }
   ],
   "fox": [
