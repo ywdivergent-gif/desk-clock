@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:50:33.050606+00:00",
+ "updated": "2026-12-19T12:55:32.983774+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-19T12:08:24+00:00"
    },
    {
-    "title": "ההתרעה ביו\"ש צומצה לאזור מוגדר – ופעילות הכוחות נמשכת",
+    "title": "ההתרעה ביו\"ש צומצמה לאזור ממוקד: \"אם הייתה כוונה לפגע, ככל הנראה שיבשנו אותה\"",
     "date": "2026-12-19T10:48:26+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Morgan Wallen, Ashton Kutcher and Peyton Manning turn ugly Tennessee-Iowa feud into $450,000 for sick children",
+    "date": "2026-12-19T12:40:10+00:00"
+   },
+   {
     "title": "Star Wars-inspired 'LUKE Arm' with nerve interface lets amputee feel his wife's hand",
     "date": "2026-12-19T12:05:24+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "WATCH: Inside ICE’s hunt for criminal illegal aliens as agents bust child predator freed by DC suburb",
     "date": "2026-12-19T09:00:58+00:00"
-   },
-   {
-    "title": "Amazon just launched a sale on last-minute gifts, and everything arrives by Christmas",
-    "date": "2026-12-19T09:00:52+00:00"
    }
   ]
  }
