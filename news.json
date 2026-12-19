@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:20:05.937515+00:00",
+ "updated": "2026-12-19T01:25:06.073961+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case?",
+    "date": "2026-12-19T01:13:29+00:00"
+   },
+   {
     "title": "Arby's manager accused of spitting in customer's food, allegedly giving her herpes, argues saliva isn't poison",
     "date": "2026-12-19T00:56:32+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "San Jose Sharks face fallout from head-scratching visit by controversial rapper Tekashi 6ix9ine",
     "date": "2026-12-18T22:40:15+00:00"
-   },
-   {
-    "title": "How to Bet on the First Round of the College Football Playoff: Picks and Promos for CFP Round 1",
-    "date": "2026-12-18T22:37:48+00:00"
    }
   ]
  }
