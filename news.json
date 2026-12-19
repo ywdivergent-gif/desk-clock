@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:45:20.680368+00:00",
+ "updated": "2026-12-19T06:50:20.434989+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Federal judge rebukes DOJ prosecutors over handling of Comey grand jury decision",
+    "date": "2026-12-19T06:36:04+00:00"
+   },
+   {
     "title": "Trump threatens to pull US troops from South Korea over trade and military costs",
     "date": "2026-12-19T04:56:30+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ohio State may have opted out of bowl season, but some of their fans still showed up to the Gasparilla Bowl",
     "date": "2026-12-19T01:22:13+00:00"
-   },
-   {
-    "title": "Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case?",
-    "date": "2026-12-19T01:13:29+00:00"
    }
   ]
  }
