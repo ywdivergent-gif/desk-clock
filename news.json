@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:25:50.733666+00:00",
+ "updated": "2026-12-19T14:30:50.591677+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
+    "date": "2026-12-19T14:17:14+00:00"
+   },
+   {
     "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
     "date": "2026-12-19T13:37:15+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
     "date": "2026-12-19T04:28:46+00:00"
-   },
-   {
-    "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
-    "date": "2026-12-19T00:10:18+00:00"
    }
   ],
   "fox": [
