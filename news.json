@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:20:33.033455+00:00",
+ "updated": "2026-12-19T12:25:33.049251+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
+    "date": "2026-12-19T12:20:21+00:00"
+   },
+   {
     "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
     "date": "2026-12-19T12:00:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
     "date": "2026-12-18T22:13:40+00:00"
-   },
-   {
-    "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
-    "date": "2026-12-18T21:47:27+00:00"
    }
   ],
   "fox": [
