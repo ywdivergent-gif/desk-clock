@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:05:33.070473+00:00",
+ "updated": "2026-12-19T10:10:32.850816+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "How MLB's lockout could deal 'catastrophic' fallout beyond the baseball field: 'We're irrelevant'",
+    "date": "2026-12-19T10:00:51+00:00"
+   },
+   {
     "title": "WATCH: Inside ICE’s hunt for criminal illegal aliens as agents bust child predator freed by DC suburb",
     "date": "2026-12-19T09:00:58+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Alabama holds off Cincinnati to cap College Football Playoff-less season with Gasparilla Bowl win",
     "date": "2026-12-19T01:40:09+00:00"
-   },
-   {
-    "title": "Man who sold gun to Old Dominion University ROTC terror shooter sentenced after prior crime scene sales",
-    "date": "2026-12-19T01:35:13+00:00"
    }
   ]
  }
