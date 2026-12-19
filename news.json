@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:10:50.812051+00:00",
+ "updated": "2026-12-19T19:15:50.960599+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Colorado mom disappeared on hike – nearly 20 years later, pastor’s dream helped solve mountain mystery",
+    "date": "2026-12-19T19:00:04+00:00"
+   },
+   {
+    "title": "Jennifer Beals slept in a New York park before landing her 'Flashdance' breakout role",
+    "date": "2026-12-19T19:00:03+00:00"
+   },
+   {
     "title": "Built from Scratch: How a farmers market booth grew into an 8-figure all-natural seasonings brand",
     "date": "2026-12-19T18:56:58+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Sleep doctors weigh in on whether people actually need more rest in the winter",
     "date": "2026-12-19T17:58:03+00:00"
-   },
-   {
-    "title": "Romanian president blames Russia for Black Sea drone strikes, warns of wider war against Europe",
-    "date": "2026-12-19T17:54:06+00:00"
-   },
-   {
-    "title": "Georgia high school football state championship ends in chaos after goal line stand and massive brawl",
-    "date": "2026-12-19T17:46:02+00:00"
    }
   ]
  }
