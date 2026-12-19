@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:35:50.627755+00:00",
+ "updated": "2026-12-19T14:40:50.677463+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "MLB is ditching Pride-themed uniforms and caps — and there's nothing homophobic about it: Matt Calkins",
+    "date": "2026-12-19T14:32:41+00:00"
+   },
+   {
     "title": "The real cost of being a creator? Comedian, influencer gets candid with the answer",
     "date": "2026-12-19T14:00:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "‘Zero A.D.’ proves Hollywood missed the ‘hungry audience’ for Mel Gibson-style faith epics: expert",
     "date": "2026-12-19T13:00:18+00:00"
-   },
-   {
-    "title": "When the lights go out: How Finland trains its citizens to survive days without power",
-    "date": "2026-12-19T13:00:17+00:00"
    }
   ]
  }
