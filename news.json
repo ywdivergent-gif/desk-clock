@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:40:33.247484+00:00",
+ "updated": "2026-12-19T13:45:33.109304+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
+    "date": "2026-12-19T13:37:15+00:00"
+   },
+   {
     "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
     "date": "2026-12-19T13:00:01+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
     "date": "2026-12-18T23:42:32+00:00"
-   },
-   {
-    "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-    "date": "2026-12-18T23:14:06+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Food and snacks beat almost everything else on Christmas wish lists this year",
+    "date": "2026-12-19T13:33:51+00:00"
+   },
+   {
+    "title": "Castellanos cleared: What the NCAA's failed appeal means for Texas Tech-Miami bettors",
+    "date": "2026-12-19T13:31:03+00:00"
+   },
    {
     "title": "K-pop superstars BTS mourn slain NYC chef as outrage over subway beating goes global",
     "date": "2026-12-19T13:20:40+00:00"
@@ -181,24 +189,16 @@
     "date": "2026-12-19T13:00:16+00:00"
    },
    {
-    "title": "Thousands of Army trainees head home for the holidays in annual wellness tradition",
+    "title": "Trump wanted FISA dead — now his admin is trying last-ditch effort to resuscitate it",
     "date": "2026-12-19T13:00:07+00:00"
    },
    {
-    "title": "Trump wanted FISA dead — now his admin is trying last-ditch effort to resuscitate it",
+    "title": "Thousands of Army trainees head home for the holidays in annual wellness tradition",
     "date": "2026-12-19T13:00:07+00:00"
    },
    {
     "title": "Super Bowl champion urges support for Bucky Irving after Buccaneers star's concerning social media posts",
     "date": "2026-12-19T12:59:02+00:00"
-   },
-   {
-    "title": "NFL legend Michael Irvin says Josh Allen has dethroned Patrick Mahomes as best player in the league",
-    "date": "2026-12-19T12:51:20+00:00"
-   },
-   {
-    "title": "Morgan Wallen, Ashton Kutcher and Peyton Manning turn ugly Tennessee-Iowa feud into $450,000 for sick children",
-    "date": "2026-12-19T12:40:10+00:00"
    }
   ]
  }
