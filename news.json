@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:25:20.539684+00:00",
+ "updated": "2026-12-19T06:30:20.823237+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
+    "date": "2026-12-19T06:00:01+00:00"
+   },
+   {
     "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
     "date": "2026-12-19T04:28:46+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
     "date": "2026-12-18T19:58:58+00:00"
-   },
-   {
-    "title": "U.S. making 'significant oversight changes' after aviation telecom outage",
-    "date": "2026-12-18T19:58:06+00:00"
    }
   ],
   "fox": [
