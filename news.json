@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-19T20:31:04.151038+00:00",
+ "updated": "2026-12-19T20:36:04.536873+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "סון הר מלך נשאלה אם תקרא למפגינים לא לתקוף נהגים ערבים - ונטשה את הריאיון",
+    "date": "2026-12-19T20:26:46+00:00"
+   },
    {
     "title": "\"השמיעו אמירות גזעניות\": נערים תקפו בהרצליה נהג אוטובוס שפונה לבי\"ח, שניים נעצרו",
     "date": "2026-12-19T20:00:18+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "חשש ממהומות הערב בת\"א, התרעה חריגה ביו\"ש, ישראל וארה\"ב בדרך לעסקת ענק | כותרות השבת",
     "date": "2026-12-19T15:17:00+00:00"
-   },
-   {
-    "title": "סינוואר פירט איך ישראל וקטאר הצילו את חמאס: \"עשרות אלפים הפגינו, היינו בסכנה אמיתית\"",
-    "date": "2026-12-19T14:03:14+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Lily Collins reportedly ditches 'Emily in Paris' event after learning JD Vance would attend",
+    "date": "2026-12-19T20:20:51+00:00"
+   },
+   {
     "title": "Vance challenges AmericaFest heckler to take the stage: ‘Get your a-- on up here’",
     "date": "2026-12-19T20:01:36+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fathers of murdered Californians criticize Newsom over 'offensive' last-minute push to clear death row",
     "date": "2026-12-19T18:43:23+00:00"
-   },
-   {
-    "title": "Sweden's immigration U-turn yields results after decades of open-door policies",
-    "date": "2026-12-19T18:41:02+00:00"
    }
   ]
  }
