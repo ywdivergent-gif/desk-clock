@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:05:33.409865+00:00",
+ "updated": "2026-12-19T11:10:33.105251+00:00",
  "feeds": {
   "ynet": [
    {
@@ -119,6 +119,10 @@
     "date": "2026-12-19T04:28:46+00:00"
    },
    {
+    "title": "Trump says he wants Fed's Cook out, as Hassett prepares report",
+    "date": "2026-12-19T00:10:18+00:00"
+   },
+   {
     "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
     "date": "2026-12-18T23:42:32+00:00"
    },
@@ -145,13 +149,21 @@
    {
     "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
     "date": "2026-12-18T21:27:34+00:00"
-   },
-   {
-    "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-    "date": "2026-12-18T21:26:06+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "NYC hospital allegedly prescribed drugs to 46 pregnant women without informed consent, state finds",
+    "date": "2026-12-19T11:00:05+00:00"
+   },
+   {
+    "title": "MICHAEL RUIZ: Slain CEO's brother delivers rebuke that makes killer Luigi Mangione scrap his sentencing speech",
+    "date": "2026-12-19T11:00:01+00:00"
+   },
+   {
+    "title": "Christmas wasn't just a pagan holiday cover-up, ancient evidence indicates",
+    "date": "2026-12-19T11:00:00+00:00"
+   },
    {
     "title": "How MLB's lockout could deal 'catastrophic' fallout beyond the baseball field: 'We're irrelevant'",
     "date": "2026-12-19T10:00:51+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS: $1000 in FanCash When You Bet on Boise State vs Texas",
     "date": "2026-12-19T02:36:05+00:00"
-   },
-   {
-    "title": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
-    "date": "2026-12-19T02:01:31+00:00"
-   },
-   {
-    "title": "Trump administration ramps up pressure on Cuban regime with new round of sanctions",
-    "date": "2026-12-19T01:41:23+00:00"
-   },
-   {
-    "title": "Alabama holds off Cincinnati to cap College Football Playoff-less season with Gasparilla Bowl win",
-    "date": "2026-12-19T01:40:09+00:00"
    }
   ]
  }
