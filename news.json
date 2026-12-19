@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T14:55:50.729948+00:00",
+ "updated": "2026-12-19T15:00:51.167034+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+    "date": "2026-12-19T14:59:19+00:00"
+   },
+   {
     "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
     "date": "2026-12-19T14:30:01+00:00"
    },
@@ -137,10 +141,6 @@
    {
     "title": "Trump presses South Korea on trade gap, troop costs at summit",
     "date": "2026-12-19T10:50:35+00:00"
-   },
-   {
-    "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-    "date": "2026-12-19T09:46:52+00:00"
    },
    {
     "title": "Anthropic expands Claude safeguards on AI research",
