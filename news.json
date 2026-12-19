@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:25:06.073961+00:00",
+ "updated": "2026-12-19T01:30:06.636041+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Ohio State may have opted out of bowl season, but some of their fans still showed up to the Gasparilla Bowl",
+    "date": "2026-12-19T01:22:13+00:00"
+   },
+   {
     "title": "Who is the Brooklyn judge who released a 15-year-old suspect in the Jacky Liang murder case?",
     "date": "2026-12-19T01:13:29+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Clinique's universally flattering lipstick is down to $17 today",
     "date": "2026-12-18T22:41:50+00:00"
-   },
-   {
-    "title": "San Jose Sharks face fallout from head-scratching visit by controversial rapper Tekashi 6ix9ine",
-    "date": "2026-12-18T22:40:15+00:00"
    }
   ]
  }
