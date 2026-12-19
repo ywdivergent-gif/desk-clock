@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T13:30:32.969107+00:00",
+ "updated": "2026-12-19T13:35:33.013791+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "K-pop superstars BTS mourn slain NYC chef as outrage over subway beating goes global",
+    "date": "2026-12-19T13:20:40+00:00"
+   },
+   {
     "title": "CFP first round Saturday best bets: Three games, three plays",
     "date": "2026-12-19T13:17:25+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Morgan Wallen, Ashton Kutcher and Peyton Manning turn ugly Tennessee-Iowa feud into $450,000 for sick children",
     "date": "2026-12-19T12:40:10+00:00"
-   },
-   {
-    "title": "Star Wars-inspired 'LUKE Arm' with nerve interface lets amputee feel his wife's hand",
-    "date": "2026-12-19T12:05:24+00:00"
    }
   ]
  }
