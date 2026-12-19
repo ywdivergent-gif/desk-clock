@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T04:55:20.926612+00:00",
+ "updated": "2026-12-19T05:00:20.645566+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "BYU fans storm field after wild back-and-forth win over Indiana seals first CFP victory in program history",
+    "date": "2026-12-19T04:53:06+00:00"
+   },
+   {
     "title": "Roberto Martínez poised to become US men's national team coach after Mauricio Pochettino's departure: reports",
     "date": "2026-12-19T03:38:04+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Arby's manager accused of spitting on customer's food, allegedly giving her herpes, argues saliva isn't poison",
     "date": "2026-12-19T00:56:32+00:00"
-   },
-   {
-    "title": "Fox News True Crime Newsletter: Luigi Mangione sentence, Natalee Holloway killing, Delphi murders",
-    "date": "2026-12-19T00:55:07+00:00"
    }
   ]
  }
