@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-19T15:20:50.597681+00:00",
+ "updated": "2026-12-19T15:25:50.782895+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "חשש ממהומות הערב בת\"א, התרעה חריגה ביו\"ש, ישראל וארה\"ב בדרך לעסקת ענק | כותרות השבת",
+    "date": "2026-12-19T15:17:00+00:00"
+   },
    {
     "title": "סינוואר פירט איך ישראל וקטאר הצילו את חמאס: \"עשרות אלפים הפגינו, היינו בסכנה אמיתית\"",
     "date": "2026-12-19T14:03:14+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "זמיר לא עובד אצלכם",
     "date": "2026-12-19T06:17:16+00:00"
-   },
-   {
-    "title": "מוסר נפול: כנראה שזו הכוונה ב\"שינוי\"",
-    "date": "2026-12-19T06:17:11+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Want thicker hair and glowing skin without a doctor's visit? These devices do it",
+    "date": "2026-12-19T15:10:06+00:00"
+   },
+   {
     "title": "Genie Bouchard looks back at the Sydney Sweeney Novig ad backlash—and leaves the door open for her own",
     "date": "2026-12-19T15:08:27+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "The real cost of being a creator? Comedian, influencer gets candid with the answer",
     "date": "2026-12-19T14:00:23+00:00"
-   },
-   {
-    "title": "Trump scores deal with 5th-largest US trade partner to stop sharp price spikes in 2027",
-    "date": "2026-12-19T14:00:01+00:00"
    }
   ]
  }
