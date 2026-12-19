@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:50:32.990580+00:00",
+ "updated": "2026-12-19T09:55:33.076490+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
+    "date": "2026-12-19T09:46:52+00:00"
+   },
+   {
     "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
     "date": "2026-12-19T06:00:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead",
     "date": "2026-12-18T21:04:43+00:00"
-   },
-   {
-    "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
-    "date": "2026-12-18T19:58:58+00:00"
    }
   ],
   "fox": [
