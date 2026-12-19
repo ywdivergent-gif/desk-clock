@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T03:00:21.016758+00:00",
+ "updated": "2026-12-19T03:05:21.255830+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response",
+    "date": "2026-12-19T02:49:19+00:00"
+   },
+   {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS: $1000 in FanCash When You Bet on Boise State vs Texas",
     "date": "2026-12-19T02:36:05+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Minnesota Legislature drops Easter from official calendar while keeping Eid, Passover breaks",
     "date": "2026-12-19T00:15:34+00:00"
-   },
-   {
-    "title": "Los Angeles Rams head coach Sean McVay shuts down retirement rumors amid disappointing season",
-    "date": "2026-12-18T23:50:22+00:00"
    }
   ]
  }
