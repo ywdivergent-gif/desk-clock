@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:31:04.313449+00:00",
+ "updated": "2026-12-19T21:36:04.388499+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "FBI Director Kash Patel vows crackdown on violent NYC subway offenders, urges cities to call Trump for help",
+    "date": "2026-12-19T21:24:26+00:00"
+   },
+   {
+    "title": "Iowa Hawkeyes shock Tennessee Volunteers with win in drama-filled College Football Playoff thriller",
+    "date": "2026-12-19T21:21:34+00:00"
+   },
+   {
     "title": "Chevy Chase backs out of 'National Lampoon's Christmas Vacation' screening due to health concerns",
     "date": "2026-12-19T21:16:45+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Built from Scratch: How a farmers market booth grew into an 8-figure all-natural seasonings brand",
     "date": "2026-12-19T18:56:58+00:00"
-   },
-   {
-    "title": "Rosie O'Donnell moves back to US, says she may not have to look further for home after fleeing Trump",
-    "date": "2026-12-19T18:56:39+00:00"
-   },
-   {
-    "title": "National Guard member injured in DC Metro fight amid calls for mass transit safety; 5 juveniles arrested",
-    "date": "2026-12-19T18:48:39+00:00"
    }
   ]
  }
