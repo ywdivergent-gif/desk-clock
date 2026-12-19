@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:01:04.264472+00:00",
+ "updated": "2026-12-19T23:06:04.452355+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+    "date": "2026-12-19T23:05:22+00:00"
+   },
+   {
     "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
     "date": "2026-12-19T21:56:50+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
     "date": "2026-12-19T12:20:21+00:00"
-   },
-   {
-    "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-    "date": "2026-12-19T12:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Iowa walks into Tennessee's house, silences 100,000 fans and leaves with a Kirk Ferentz CFP masterpiece",
+    "date": "2026-12-19T22:50:49+00:00"
+   },
    {
     "title": "Denis Villeneuve says Robert Pattinson will be a 'rock star' James Bond with 'inner darkness'",
     "date": "2026-12-19T22:40:36+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Ella Langley misses HomeGoods and grocery store runs since becoming famous",
     "date": "2026-12-19T21:00:31+00:00"
-   },
-   {
-    "title": "Lily Collins reportedly ditches 'Emily in Paris' event after learning JD Vance would attend",
-    "date": "2026-12-19T20:20:51+00:00"
    }
   ]
  }
