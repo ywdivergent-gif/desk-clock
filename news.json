@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:26:04.529256+00:00",
+ "updated": "2026-12-19T21:31:04.313449+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Chevy Chase backs out of 'National Lampoon's Christmas Vacation' screening due to health concerns",
+    "date": "2026-12-19T21:16:45+00:00"
+   },
+   {
     "title": "Ella Langley misses HomeGoods and grocery store runs since becoming famous",
     "date": "2026-12-19T21:00:31+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "National Guard member injured in DC Metro fight amid calls for mass transit safety; 5 juveniles arrested",
     "date": "2026-12-19T18:48:39+00:00"
-   },
-   {
-    "title": "Chiefs offensive coordinator rebukes Travis Kelce for sideline outburst, shares how Kelce addressed issue",
-    "date": "2026-12-19T18:44:45+00:00"
    }
   ]
  }
