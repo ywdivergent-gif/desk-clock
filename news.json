@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-19T16:10:50.842299+00:00",
+ "updated": "2026-12-19T16:15:50.896043+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שביתה ביו\"ש ו\"הפגנת חירום\" בעקבות ההתרעה החריגה: \"הכתובת על הקיר!\"",
+    "date": "2026-12-19T16:06:48+00:00"
+   },
    {
     "title": "נהגים ערבים הותקפו, קו שבת בת\"א הושבת: \"ההסתה מחלחלת לכל מקום\"",
     "date": "2026-12-19T15:21:57+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "התגעגעתם? הקאמבק של המוניות הצהובות",
     "date": "2026-12-19T07:09:45+00:00"
-   },
-   {
-    "title": "גופת גבר נפלטה מהים סמוך לקיבוץ החותרים בחוף הכרמל",
-    "date": "2026-12-19T06:34:02+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Playboy's surprising embrace of marriage signals its own philosophy is 'admitting defeat,' sociologist says",
+    "date": "2026-12-19T16:00:25+00:00"
+   },
+   {
+    "title": "Gaps at top cybersecurity agency could leave US gov systems exposed, watchdog warns amid wave of hacks",
+    "date": "2026-12-19T16:00:22+00:00"
+   },
+   {
+    "title": "‘Santa Claus Is Comin’ to Town’ voice actor led secret double life working for feds: son",
+    "date": "2026-12-19T16:00:02+00:00"
+   },
+   {
     "title": "Politicians raise alarm as Minnesota omits the word 'Easter' but keeps 'Eid' in session break list: 'Wake up'",
     "date": "2026-12-19T15:32:24+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Best Sportsbook Promos for Eagles vs Seahawks, Bears vs Bills Ahead of Saturday NFL Doubleheader",
     "date": "2026-12-19T14:36:12+00:00"
-   },
-   {
-    "title": "Best Sportsbook Promos for Iowa vs Tennessee, Boise State vs Texas and Miami vs Texas Tech, Claim $2000 in Bon",
-    "date": "2026-12-19T14:35:42+00:00"
-   },
-   {
-    "title": "BetMGM Bonus Code FOXNEWS Unlocks $1500 First Bet Cover for Eagles-Seahawks, Bears vs Bills",
-    "date": "2026-12-19T14:35:27+00:00"
-   },
-   {
-    "title": "BetMGM Bonus Code FOXNEWS: Cover Your First Iowa vs Tennessee, Boise State vs Texas Bet up to $1500",
-    "date": "2026-12-19T14:34:53+00:00"
    }
   ]
  }
