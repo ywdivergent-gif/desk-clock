@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:00:51.311129+00:00",
+ "updated": "2026-12-19T17:05:50.649670+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "That harmless-looking alert could be a sign of identity theft",
+    "date": "2026-12-19T16:52:33+00:00"
+   },
+   {
     "title": "Hawley secures FDA concession on abortion pill challenges, backs year-end health bill",
     "date": "2026-12-19T16:42:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Former server claims restaurant forced staff to surrender tips in viral video",
     "date": "2026-12-19T15:00:53+00:00"
-   },
-   {
-    "title": "Christiane Amanpour suggests democracy was saved thanks to the midterm elections",
-    "date": "2026-12-19T15:00:37+00:00"
    }
   ]
  }
