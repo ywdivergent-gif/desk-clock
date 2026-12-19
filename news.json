@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T02:05:06.265765+00:00",
+ "updated": "2026-12-19T02:10:06.034269+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "US soldier convicted of wire fraud after winning $400K on Polymarket bets on Maduro's ouster",
+    "date": "2026-12-19T02:01:31+00:00"
+   },
+   {
     "title": "Trump administration ramps up pressure on Cuban regime with new round of sanctions",
     "date": "2026-12-19T01:41:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Thousands of Somalis accused of failing to ‘integrate into American society’ face removal under Rubio order",
     "date": "2026-12-18T23:31:11+00:00"
-   },
-   {
-    "title": "Bucky Irving won't play in Week 15, Buccaneers cite running back's 'safety and well-being' as top priority",
-    "date": "2026-12-18T23:17:02+00:00"
    }
   ]
  }
