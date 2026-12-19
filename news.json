@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:20:50.718311+00:00",
+ "updated": "2026-12-19T18:25:50.658107+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+    "date": "2026-12-19T18:19:58+00:00"
+   },
+   {
     "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
     "date": "2026-12-19T15:30:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump presses South Korea on trade gap, troop costs at summit",
     "date": "2026-12-19T10:50:35+00:00"
-   },
-   {
-    "title": "Anthropic expands Claude safeguards on AI research",
-    "date": "2026-12-19T07:32:09+00:00"
    }
   ],
   "fox": [
