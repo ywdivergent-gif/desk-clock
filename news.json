@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T11:55:32.971073+00:00",
+ "updated": "2026-12-19T12:00:32.993013+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
+    "date": "2026-12-19T12:00:01+00:00"
+   },
+   {
     "title": "Trump presses South Korea on trade gap, troop costs at summit",
     "date": "2026-12-19T10:50:35+00:00"
    },
@@ -145,16 +149,16 @@
    {
     "title": "Lawsuit seeks to undo Trump name change of Lake Ontario to 'Lake America'",
     "date": "2026-12-18T21:47:27+00:00"
-   },
-   {
-    "title": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
-    "date": "2026-12-18T21:38:05+00:00"
    }
   ],
   "fox": [
    {
     "title": "Left turns on itself, slamming progressive ‘Bloc’ over Jeffries reversal and branding Mamdani ‘Zionist tool’",
     "date": "2026-12-19T11:30:43+00:00"
+   },
+   {
+    "title": "Desperate Cubans look to Trump to topple communist regime as US military pressure grows",
+    "date": "2026-12-19T11:30:21+00:00"
    },
    {
     "title": "NYC hospital allegedly prescribed drugs to 46 pregnant women without informed consent, state finds",
@@ -195,10 +199,6 @@
    {
     "title": "Roberto Martínez poised to become US men's national team coach after Mauricio Pochettino's departure: reports",
     "date": "2026-12-19T03:38:04+00:00"
-   },
-   {
-    "title": "Michigan deputies shot in standoff after welfare check; gunman killed after hours-long police response",
-    "date": "2026-12-19T02:49:19+00:00"
    }
   ]
  }
