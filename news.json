@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T12:15:33.465335+00:00",
+ "updated": "2026-12-19T12:20:33.033455+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Star Wars-inspired 'LUKE Arm' with nerve interface lets amputee feel his wife's hand",
+    "date": "2026-12-19T12:05:24+00:00"
+   },
+   {
     "title": "Missing hacker’s plane found in Canada as he reportedly escapes to Russia after judge’s mistake",
     "date": "2026-12-19T12:00:48+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Amazon just launched a sale on last-minute gifts, and everything arrives by Christmas",
     "date": "2026-12-19T09:00:52+00:00"
-   },
-   {
-    "title": "Federal judge rebukes DOJ prosecutors over handling of Comey grand jury decision",
-    "date": "2026-12-19T06:36:04+00:00"
    }
   ]
  }
