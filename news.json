@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:11:04.225691+00:00",
+ "updated": "2026-12-19T22:16:04.443793+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Meet the Jewish comedians who are fighting antisemitism with apolitical 'joy'",
+    "date": "2026-12-19T22:00:13+00:00"
+   },
+   {
     "title": "Quadruple amputee cornhole pro charged with murder now facing even more charges",
     "date": "2026-12-19T21:55:30+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Former NY Mets infielder Mike Phillips, a buddy of Keith Hernandez, passes away at 76",
     "date": "2026-12-19T19:15:10+00:00"
-   },
-   {
-    "title": "Colorado mom disappeared on hike – nearly 20 years later, pastor’s dream helped solve mountain mystery",
-    "date": "2026-12-19T19:00:04+00:00"
    }
   ]
  }
