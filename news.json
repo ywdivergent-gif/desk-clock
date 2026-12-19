@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-19T10:55:33.072702+00:00",
+ "updated": "2026-12-19T11:00:33.404878+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ההתרעה ביו\"ש לא הייתה ממוקדת – אך בצה\"ל לא לקחו סיכון כחלק מלקחי 7/10",
+    "date": "2026-12-19T10:48:26+00:00"
+   },
    {
     "title": "לראשונה בהיסטוריה: יותר מהגרים עזבו את ארה\"ב, מאשר הגיעו | כל הנתונים והסיבות",
     "date": "2026-12-19T09:18:45+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "יתרונו של השחקן החדש בשולחן המשא ומתן",
     "date": "2026-12-19T06:13:42+00:00"
-   },
-   {
-    "title": "טראמפ מקדם עסקת נשק עם ישראל ב-7 מיליארד דולר, תוך עקיפת הקונגרס | דיווח",
-    "date": "2026-12-19T05:25:21+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump presses South Korea on trade gap, troop costs at summit",
+    "date": "2026-12-19T10:50:35+00:00"
+   },
+   {
     "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
     "date": "2026-12-19T09:46:52+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
     "date": "2026-12-18T21:26:06+00:00"
-   },
-   {
-    "title": "Stocks’ big rebound fuels cautious hopes for Santa Claus rally in the week ahead",
-    "date": "2026-12-18T21:04:43+00:00"
    }
   ],
   "fox": [
