@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:46:05.076451+00:00",
+ "updated": "2026-12-19T21:51:04.267630+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Police officer wounded in shooting near US Air Force Academy in Colorado Springs; suspected gunman dead",
+    "date": "2026-12-19T21:40:06+00:00"
+   },
+   {
     "title": "FBI Director Kash Patel vows crackdown on violent NYC subway offenders, urges cities to call Trump for help",
     "date": "2026-12-19T21:24:26+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Jennifer Beals slept in a New York park before landing her 'Flashdance' breakout role",
     "date": "2026-12-19T19:00:03+00:00"
-   },
-   {
-    "title": "Built from Scratch: How a farmers market booth grew into an 8-figure all-natural seasonings brand",
-    "date": "2026-12-19T18:56:58+00:00"
    }
   ]
  }
