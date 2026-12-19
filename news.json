@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:05:50.851681+00:00",
+ "updated": "2026-12-19T19:10:50.812051+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Built from Scratch: How a farmers market booth grew into an 8-figure all-natural seasonings brand",
+    "date": "2026-12-19T18:56:58+00:00"
+   },
+   {
+    "title": "Rosie O'Donnell moves back to US, says she may not have to look further for home after fleeing Trump",
+    "date": "2026-12-19T18:56:39+00:00"
+   },
+   {
     "title": "National Guard member injured in DC Metro fight amid calls for mass transit safety; 5 juveniles arrested",
     "date": "2026-12-19T18:48:39+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Georgia high school football state championship ends in chaos after goal line stand and massive brawl",
     "date": "2026-12-19T17:46:02+00:00"
-   },
-   {
-    "title": "Charlie Sheen eyes escape from California over rampant crime and soaring taxes",
-    "date": "2026-12-19T17:40:56+00:00"
-   },
-   {
-    "title": "BYU socials put together a ruthless Google-themed takedown of Cignetti and Indiana after Cougars' CFP win",
-    "date": "2026-12-19T17:35:36+00:00"
    }
   ]
  }
