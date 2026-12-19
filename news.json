@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:45:50.748127+00:00",
+ "updated": "2026-12-19T17:50:50.870561+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "BYU socials put together a ruthless Google-themed takedown of Cignetti and Indiana after Cougars' CFP win",
+    "date": "2026-12-19T17:35:36+00:00"
+   },
+   {
     "title": "That harmless-looking alert could be a sign of identity theft",
     "date": "2026-12-19T16:52:33+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "US intelligence completes 2026 midterm assessment, sends classified report to Trump",
     "date": "2026-12-19T15:05:18+00:00"
-   },
-   {
-    "title": "Former server claims restaurant forced staff to surrender tips in viral video",
-    "date": "2026-12-19T15:00:53+00:00"
    }
   ]
  }
