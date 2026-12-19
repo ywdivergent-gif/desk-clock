@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:06:04.749451+00:00",
+ "updated": "2026-12-19T22:11:04.225691+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Quadruple amputee cornhole pro charged with murder now facing even more charges",
+    "date": "2026-12-19T21:55:30+00:00"
+   },
+   {
     "title": "Police officer wounded in shooting near US Air Force Academy in Colorado Springs; suspected gunman dead",
     "date": "2026-12-19T21:40:06+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Colorado mom disappeared on hike – nearly 20 years later, pastor’s dream helped solve mountain mystery",
     "date": "2026-12-19T19:00:04+00:00"
-   },
-   {
-    "title": "Jennifer Beals slept in a New York park before landing her 'Flashdance' breakout role",
-    "date": "2026-12-19T19:00:03+00:00"
    }
   ]
  }
