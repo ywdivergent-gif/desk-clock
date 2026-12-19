@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:31:04.264912+00:00",
+ "updated": "2026-12-19T23:36:04.325526+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "7 holiday gifts for sports fans who already have enough jerseys",
+    "date": "2026-12-19T23:22:33+00:00"
+   },
+   {
     "title": "Georgia manhunt underway after murder suspect flees hospital while in police custody",
     "date": "2026-12-19T23:08:29+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Iowa Hawkeyes shock Tennessee Volunteers with win in drama-filled College Football Playoff thriller",
     "date": "2026-12-19T21:21:34+00:00"
-   },
-   {
-    "title": "Chevy Chase backs out of 'National Lampoon's Christmas Vacation' screening due to health concerns",
-    "date": "2026-12-19T21:16:45+00:00"
    }
   ]
  }
