@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:47:03.955247+00:00",
+ "updated": "2026-12-20T19:52:02.927075+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Martin Scorsese's 'The Saints' returns with new episodes on St Christopher and St Paul",
+    "date": "2026-12-20T19:37:42+00:00"
+   },
+   {
     "title": "One simple weekly habit could cut dementia risk by up to 67%, study finds",
     "date": "2026-12-20T19:08:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Nicole Saphier confirmed as US surgeon general after Republicans race to clear Trump picks",
     "date": "2026-12-20T17:21:08+00:00"
-   },
-   {
-    "title": "Louisiana Gov Jeff Landry proves the haters wrong by cleaning his own ducks on camera",
-    "date": "2026-12-20T17:03:58+00:00"
    }
   ]
  }
