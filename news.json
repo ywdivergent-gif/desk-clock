@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T17:01:52.473258+00:00",
+ "updated": "2026-12-20T17:06:51.645545+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Former pastor to the stars admits he ‘lied to God’ and ‘lied to myself’ while preaching during affair",
+    "date": "2026-12-20T17:00:48+00:00"
+   },
+   {
     "title": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
     "date": "2026-12-20T16:23:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Stanley Cup champion goaltender, who led Blackhawks on incredible run in 2010, dead at 43",
     "date": "2026-12-20T15:46:52+00:00"
-   },
-   {
-    "title": "New robot could deliver your dinner without delivery fees",
-    "date": "2026-12-20T15:23:38+00:00"
    }
   ]
  }
