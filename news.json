@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:12:02.761574+00:00",
+ "updated": "2026-12-20T23:17:03.060675+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Three NFL head coaches on the hot seat turn the heat higher with a day of brutal and inexplicable losses",
+    "date": "2026-12-20T23:03:48+00:00"
+   },
+   {
+    "title": "Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning",
+    "date": "2026-12-20T23:02:03+00:00"
+   },
+   {
     "title": "Four arrests mark sharp turn in probe of Florida commissioner’s son shot dead inside tent while camping",
     "date": "2026-12-20T22:35:32+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "John Harbaugh goes from saint to sinner with a profane sideline outburst following a questionable penalty",
     "date": "2026-12-20T19:48:54+00:00"
-   },
-   {
-    "title": "Martin Scorsese's 'The Saints' returns with new episodes on St Christopher and St Paul",
-    "date": "2026-12-20T19:37:42+00:00"
-   },
-   {
-    "title": "One simple weekly habit could cut dementia risk by up to 67%, study finds",
-    "date": "2026-12-20T19:08:23+00:00"
    }
   ]
  }
