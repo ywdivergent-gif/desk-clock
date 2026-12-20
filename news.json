@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-20T19:07:02.688441+00:00",
+ "updated": "2026-12-20T19:12:02.689675+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המתקפה החריגה של מלניה טראמפ - אל מול טענת \"הסוד המביך\" במסמכי אפשטיין",
+    "date": "2026-12-20T19:02:29+00:00"
+   },
    {
     "title": "עץ הוצת מחוץ לבית של גולן, קריאות קשות בהסתה לרציחתו: \"נאצי, שטן, פולסא דנורא\"",
     "date": "2026-12-20T18:21:26+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מפקד המשטרה בשטח: \"מנענו אסון המוני בירידה לאיילון. לא זוכר אלימות כזו שנים\"",
     "date": "2026-12-20T16:01:29+00:00"
-   },
-   {
-    "title": "העימות החריג בין אנשי מד\"א לאיחוד הצלה - והדחיפה לרצפה: \"אתה דפוק?\" | תיעוד",
-    "date": "2026-12-20T15:20:14+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "'Home Alone' sequel with Macaulay Culkin in the works: Where the original cast is now",
+    "date": "2026-12-20T19:00:00+00:00"
+   },
+   {
     "title": "MJF captures AEW world title for 4th time, Jon Moxley delivers pointed promo at Worlds End",
     "date": "2026-12-20T18:45:01+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Former pastor to the stars admits he ‘lied to God’ and ‘lied to myself’ while preaching during affair",
     "date": "2026-12-20T17:00:48+00:00"
-   },
-   {
-    "title": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
-    "date": "2026-12-20T16:23:23+00:00"
    }
   ]
  }
