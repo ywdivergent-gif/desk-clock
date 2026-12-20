@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-20T18:16:51.561036+00:00",
+ "updated": "2026-12-20T18:21:51.852368+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "דממה בישראל אחרי החיסול באיראן, ראש הבסיג': \"חיסול מדענים לא יעצור אותנו\"",
+    "date": "2026-12-20T18:16:25+00:00"
+   },
    {
     "title": "התנאי של ליברמן לקידום תוכנית טראמפ בעזה",
     "date": "2026-12-20T18:02:39+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שר החוץ הצרפתי מתח ביקורת על ישראל, לפיד: \"הרווחתם את הזכות שנקשיב לכם\"",
     "date": "2026-12-20T14:24:49+00:00"
-   },
-   {
-    "title": "שוטר אחד על 50 מפגינים: נחיתות הכוחות מול המפגינים, והחשש מההמשך",
-    "date": "2026-12-20T14:10:10+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "date": "2026-12-20T18:19:02+00:00"
+   },
+   {
+    "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+    "date": "2026-12-20T18:18:29+00:00"
+   },
+   {
     "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
     "date": "2026-12-20T17:39:54+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
     "date": "2026-12-20T12:45:45+00:00"
-   },
-   {
-    "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
-    "date": "2026-12-20T12:33:47+00:00"
-   },
-   {
-    "title": "New Berkshire buys push its Delta stake above 10%",
-    "date": "2026-12-20T12:30:21+00:00"
    }
   ],
   "fox": [
