@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-20T20:02:02.758244+00:00",
+ "updated": "2026-12-20T20:07:02.941533+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הפיצוץ המסתורי ליד טהרן: אם המדען הזה אכן נהרג, זו פגיעה קשה בפרויקט הטילים האיראני",
+    "date": "2026-12-20T20:01:42+00:00"
+   },
    {
     "title": "פלסטינים הציתו מבנה במאחז בשומרון, יהודים העלו באש מבנים בכפר שלהם",
     "date": "2026-12-20T19:56:12+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "צו הפסקה מנהלי למרכז העולמי של חסידי גור בירושלים",
     "date": "2026-12-20T16:51:33+00:00"
-   },
-   {
-    "title": "היחיד שיכול לעצור את הקריסה הוא הרמטכ\"ל",
-    "date": "2026-12-20T16:37:24+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Anthropic to block Claude from being used to pretrain new AI models",
-    "date": "2026-12-20T19:30:58+00:00"
+    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+    "date": "2026-12-20T20:06:14+00:00"
    },
    {
-    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-    "date": "2026-12-20T19:06:43+00:00"
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "date": "2026-12-20T19:30:58+00:00"
    },
    {
     "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
