@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:26:39.581034+00:00",
+ "updated": "2026-12-20T12:31:39.532059+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "New Berkshire buys push its Delta stake above 10%",
+    "date": "2026-12-20T12:30:21+00:00"
+   },
+   {
     "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
     "date": "2026-12-20T11:55:04+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
     "date": "2026-12-19T13:37:15+00:00"
-   },
-   {
-    "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-    "date": "2026-12-19T13:10:02+00:00"
    }
   ],
   "fox": [
