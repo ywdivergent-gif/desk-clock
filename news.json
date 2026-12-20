@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T16:31:51.682577+00:00",
+ "updated": "2026-12-20T16:36:51.672541+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump faces new lawsuit over the renaming of Lake Ontario to 'Lake America'",
+    "date": "2026-12-20T16:23:23+00:00"
+   },
+   {
     "title": "Rubio calls Cuba a 'failed state,' says Trump administration will push to 'accelerate' change",
     "date": "2026-12-20T16:21:09+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "New robot could deliver your dinner without delivery fees",
     "date": "2026-12-20T15:23:38+00:00"
-   },
-   {
-    "title": "Former Playboy model Karissa Shannon leaves Hollywood spotlight for sobriety, motherhood in Michigan",
-    "date": "2026-12-20T15:00:35+00:00"
    }
   ]
  }
