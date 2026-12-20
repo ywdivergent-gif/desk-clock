@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:36:19.376441+00:00",
+ "updated": "2026-12-20T02:41:19.414290+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "PETA wants NORAD to give Rudolph the boot, replace Santa's reindeer with electric sleigh",
+    "date": "2026-12-20T02:32:57+00:00"
+   },
+   {
     "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
     "date": "2026-12-20T01:56:42+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "7 holiday gifts for sports fans who already have enough jerseys",
     "date": "2026-12-19T23:22:33+00:00"
-   },
-   {
-    "title": "Georgia manhunt underway after murder suspect flees hospital while in police custody",
-    "date": "2026-12-19T23:08:29+00:00"
    }
   ]
  }
