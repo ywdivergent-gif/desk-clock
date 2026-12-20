@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T18:41:51.792502+00:00",
+ "updated": "2026-12-20T18:47:04.027577+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "קמפיין ההסתה החריף נגד גולן: \"נאצי, שטן, פולסא דנורא\"; גם הרב לנדו על הכוונת",
+    "title": "עץ הוצת מחוץ לבית של גולן, קריאות קשות בהסתה לרציחתו: \"נאצי, שטן, פולסא דנורא\"",
     "date": "2026-12-20T18:21:26+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+    "date": "2026-12-20T18:45:41+00:00"
+   },
+   {
     "title": "Anthropic to block Claude from being used to pretrain new AI models",
     "date": "2026-12-20T18:19:02+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
     "date": "2026-12-20T13:04:02+00:00"
-   },
-   {
-    "title": "Running shoes are booming. Wall Street isn't sold",
-    "date": "2026-12-20T13:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Timothée Chalamet drops F-bomb on 'Saturday Night Live' in unscripted plea for AI guardrails",
+    "date": "2026-12-20T18:32:18+00:00"
+   },
    {
     "title": "Bears defensive back suffers concussion on questionable interception that left NFL legend JJ Watt baffled",
     "date": "2026-12-20T17:54:39+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Rubio calls Cuba a 'failed state,' says Trump administration will push to 'accelerate' change",
     "date": "2026-12-20T16:21:09+00:00"
-   },
-   {
-    "title": "Betr Promo Code FOXNEWS: Claim a 50% Deposit Match up to $100 + a Mystery Free Entry for NFL Week 15",
-    "date": "2026-12-20T16:17:27+00:00"
    }
   ]
  }
