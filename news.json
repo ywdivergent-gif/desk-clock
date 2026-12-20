@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T07:31:39.677605+00:00",
+ "updated": "2026-12-20T07:36:39.480192+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
+    "date": "2026-12-20T07:21:33+00:00"
+   },
+   {
     "title": "Miami Hurricanes overcome controversial calls to pull off dramatic CFP win over Texas Tech",
     "date": "2026-12-20T05:50:09+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Seahawks rally for critical win to remain in playoff position, officially eliminate Eagles from contention",
     "date": "2026-12-20T01:33:02+00:00"
-   },
-   {
-    "title": "Heather Locklear says she hid in a closet to avoid being caught lying to Tom Cruise",
-    "date": "2026-12-20T01:09:22+00:00"
    }
   ]
  }
