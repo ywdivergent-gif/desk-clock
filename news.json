@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T15:31:51.573272+00:00",
+ "updated": "2026-12-20T15:36:51.717805+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "העימות החריג בין אנשי מד\"א ואיחוד הצלה - והנפילה לרצפה: \"אתה דפוק?\" | תיעוד",
+    "title": "העימות החריג בין אנשי מד\"א לאיחוד הצלה - והנפילה לרצפה: \"אתה דפוק?\" | תיעוד",
     "date": "2026-12-20T15:20:14+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
+    "date": "2026-12-20T15:30:27+00:00"
+   },
+   {
     "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
     "date": "2026-12-20T14:30:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
     "date": "2026-12-20T11:55:04+00:00"
-   },
-   {
-    "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
-    "date": "2026-12-20T11:29:37+00:00"
    }
   ],
   "fox": [
