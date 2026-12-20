@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T02:51:19.508884+00:00",
+ "updated": "2026-12-20T02:56:19.264214+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Chicago Cubs player Matt Shaw declares ‘Jesus has already won’ at TPUSA’s AmericaFest",
+    "date": "2026-12-20T02:47:44+00:00"
+   },
+   {
     "title": "PETA wants NORAD to give Rudolph the boot, replace Santa's reindeer with electric sleigh",
     "date": "2026-12-20T02:32:57+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Florida man arrested over alleged online mass-attack threats after AK-style rifle seized: police",
     "date": "2026-12-19T23:46:36+00:00"
-   },
-   {
-    "title": "7 holiday gifts for sports fans who already have enough jerseys",
-    "date": "2026-12-19T23:22:33+00:00"
    }
   ]
  }
