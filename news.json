@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:56:52.053164+00:00",
+ "updated": "2026-12-20T16:01:52.745198+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Stanley Cup champion goaltender, who led Blackhawks on incredible run in 2010, dead at 43",
+    "date": "2026-12-20T15:46:52+00:00"
+   },
+   {
     "title": "New robot could deliver your dinner without delivery fees",
     "date": "2026-12-20T15:23:38+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NYC anti-bullying official under investigation after post praising antisemitic vandalism",
     "date": "2026-12-20T13:39:30+00:00"
-   },
-   {
-    "title": "US kills four alleged narcoterrorists in strike on boat spotted on Caribbean trafficking route",
-    "date": "2026-12-20T13:14:56+00:00"
    }
   ]
  }
