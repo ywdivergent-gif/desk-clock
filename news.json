@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:37:02.812792+00:00",
+ "updated": "2026-12-20T23:42:02.942358+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
-    "date": "2026-12-20T23:21:35+00:00"
+    "date": "2026-12-20T23:38:17+00:00"
    },
    {
     "title": "SpaceX aborts Starship test flight due to fuel leak",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Debbie Dingell warns Gavin Newsom's California record won't impress voters ahead of possible 2028 launch",
+    "date": "2026-12-20T23:24:49+00:00"
+   },
+   {
+    "title": "Turning Point USA responds after Vance heckled at AmericaFest, strips 19 adults of hotel rooms",
+    "date": "2026-12-20T23:24:18+00:00"
+   },
+   {
     "title": "Three NFL head coaches on the hot seat turn the heat higher with a day of brutal and inexplicable losses",
     "date": "2026-12-20T23:03:48+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Klobuchar says Minnesota ICE resistance will be one of the ‘top civil rights movements of our century’",
     "date": "2026-12-20T20:19:18+00:00"
-   },
-   {
-    "title": "Miami Hurricanes receiver Cooper Barkate went viral exchanging looks on sideline with female staffer",
-    "date": "2026-12-20T20:08:06+00:00"
-   },
-   {
-    "title": "John Harbaugh goes from saint to sinner with a profane sideline outburst following a questionable penalty",
-    "date": "2026-12-20T19:48:54+00:00"
    }
   ]
  }
