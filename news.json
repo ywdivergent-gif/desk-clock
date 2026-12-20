@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:56:19.541463+00:00",
+ "updated": "2026-12-20T02:01:19.320025+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
+    "date": "2026-12-20T01:48:46+00:00"
+   },
+   {
     "title": "Seahawks rally for critical win to remain in playoff position, officially eliminate Eagles from contention",
     "date": "2026-12-20T01:33:02+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Iowa walks into Tennessee's house, silences 100,000 fans and leaves with a Kirk Ferentz CFP masterpiece",
     "date": "2026-12-19T22:50:49+00:00"
-   },
-   {
-    "title": "Denis Villeneuve says Robert Pattinson will be a 'rock star' James Bond with 'inner darkness'",
-    "date": "2026-12-19T22:40:36+00:00"
    }
   ]
  }
