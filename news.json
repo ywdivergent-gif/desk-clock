@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-20T08:01:39.494839+00:00",
+ "updated": "2026-12-20T08:06:39.525456+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "איזנקוט: \"הכול שקרים כדי להדליק את ההמון\"; גולן: \"אינתיפאדת נתניהו\"",
+    "title": "איזנקוט: \"הכול שקרים כדי להדליק את ההמון\"; גולן תקף: \"זו אינתיפאדת נתניהו\"",
     "date": "2026-12-20T07:49:30+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+    "date": "2026-12-20T07:59:03+00:00"
+   },
+   {
     "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
     "date": "2026-12-19T23:05:22+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
     "date": "2026-12-19T13:00:01+00:00"
-   },
-   {
-    "title": "Senate will probe how Trump took U.S. to war in Iran, senior lawmaker says",
-    "date": "2026-12-19T12:20:21+00:00"
    }
   ],
   "fox": [
