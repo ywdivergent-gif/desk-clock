@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-20T05:51:19.226102+00:00",
+ "updated": "2026-12-20T05:56:19.350072+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נהגים ערבים הותקפו בת\"א ובכרכור: \"הציגו תמונה של בן גביר - ואמרו 'נהרוג אותך'\"",
+    "date": "2026-12-20T05:50:47+00:00"
+   },
    {
     "title": "ההצלחה והסערה: \"חוק הגטו\" של דנמרק",
     "date": "2026-12-20T05:31:25+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "גרעין של הזדמנות: ההסכם עם סעודיה חוזר לשולחן",
     "date": "2026-12-20T04:46:51+00:00"
-   },
-   {
-    "title": "אחרי הגשמים: שבוע של יובש, התחממות ורוחות חזקות | התחזית המלאה",
-    "date": "2026-12-20T04:42:41+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Miami Hurricanes overcome controversial calls to pull off dramatic CFP win over Texas Tech",
+    "date": "2026-12-20T05:50:09+00:00"
+   },
+   {
     "title": "Bills take down Bears in potential Super Bowl preview, become first team in AFC to clinch playoff spot",
     "date": "2026-12-20T05:10:17+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Heather Locklear says she hid in a closet to avoid being caught lying to Tom Cruise",
     "date": "2026-12-20T01:09:22+00:00"
-   },
-   {
-    "title": "Arch Manning throws 3 TD passes as Texas rolls past Boise State 44-18 in CFP opening round",
-    "date": "2026-12-20T00:52:02+00:00"
    }
   ]
  }
