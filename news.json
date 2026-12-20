@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:27:02.808855+00:00",
+ "updated": "2026-12-20T20:32:02.909875+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "SpaceX prepares to launch new test flight of Starship, largest rocket ever flown",
+    "date": "2026-12-20T20:24:42+00:00"
+   },
+   {
     "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
     "date": "2026-12-20T20:06:14+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Airlines bet on the rich like never before to fuel profits for years to come",
     "date": "2026-12-20T13:08:38+00:00"
-   },
-   {
-    "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
-    "date": "2026-12-20T13:04:02+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "NFL referee pleads with Panthers fans to hold their boos in hysterical moment before halftime vs Bengals",
+    "date": "2026-12-20T20:21:12+00:00"
+   },
+   {
+    "title": "Klobuchar says Minnesota ICE resistance will be one of the ‘top civil rights movements of our century’",
+    "date": "2026-12-20T20:19:18+00:00"
+   },
    {
     "title": "Miami Hurricanes receiver Cooper Barkate went viral exchanging looks on sideline with female staffer",
     "date": "2026-12-20T20:08:06+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Cooper Flagg trolls Mavericks fans amid chants to check back into game with hilarious move on bench",
     "date": "2026-12-20T17:46:27+00:00"
-   },
-   {
-    "title": "Costco's prepared foods ranked best to worst — and dead last is an oily comfort-food flop",
-    "date": "2026-12-20T17:34:52+00:00"
-   },
-   {
-    "title": "Brandi Glanville Reveals the Origin of Facial Health Issues",
-    "date": "2026-12-20T17:31:54+00:00"
    }
   ]
  }
