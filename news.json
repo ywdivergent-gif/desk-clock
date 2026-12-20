@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:42:02.942358+00:00",
+ "updated": "2026-12-20T23:47:04.298889+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Mamdani’s anti-rich push backfires as wealthy cash in on NYC home sales",
+    "date": "2026-12-20T23:32:12+00:00"
+   },
+   {
     "title": "Debbie Dingell warns Gavin Newsom's California record won't impress voters ahead of possible 2028 launch",
     "date": "2026-12-20T23:24:49+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NFL referee pleads with Panthers fans to hold their boos in hysterical moment before halftime vs Bengals",
     "date": "2026-12-20T20:21:12+00:00"
-   },
-   {
-    "title": "Klobuchar says Minnesota ICE resistance will be one of the ‘top civil rights movements of our century’",
-    "date": "2026-12-20T20:19:18+00:00"
    }
   ]
  }
