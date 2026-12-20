@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:02:03.068547+00:00",
+ "updated": "2026-12-20T19:07:02.688441+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+    "date": "2026-12-20T19:06:43+00:00"
+   },
+   {
     "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
     "date": "2026-12-20T18:45:41+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
     "date": "2026-12-20T18:18:29+00:00"
-   },
-   {
-    "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
-    "date": "2026-12-20T17:39:54+00:00"
    },
    {
     "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
