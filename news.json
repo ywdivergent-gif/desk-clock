@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-20T13:01:52.259961+00:00",
+ "updated": "2026-12-20T13:06:51.877615+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "דיווח דרמטי באיראן: \"מומחה בכיר\" חוסל בפיצוץ רכב ליד טהרן",
+    "title": "הארכת השירות הפכה מ\"צביעות\" ל\"הזדמנות\" | ציטוטי איזנקוט וליברמן, אז והיום",
+    "date": "2026-12-20T12:59:28+00:00"
+   },
+   {
+    "title": "דיווח דרמטי באיראן: \"מומחה בכיר\" חוסל בפיצוץ מכונית תופת ליד טהרן",
     "date": "2026-12-20T12:46:08+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "\"התנפלה עליי ונשכה בעוצמה\": שלושה נפצעו מתקיפת זאבה בקיבוץ בגליל",
     "date": "2026-12-20T09:22:03+00:00"
-   },
-   {
-    "title": "\"תל אביב בוערת, למען נתניהו\": סיקור המחאה האלימה בעולם הערבי",
-    "date": "2026-12-20T08:54:41+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,22 @@
   ],
   "cnbc": [
    {
+    "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
+    "date": "2026-12-20T13:04:02+00:00"
+   },
+   {
+    "title": "Running shoes are booming. Wall Street isn't sold",
+    "date": "2026-12-20T13:00:01+00:00"
+   },
+   {
+    "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
+    "date": "2026-12-20T13:00:01+00:00"
+   },
+   {
+    "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+    "date": "2026-12-20T12:45:45+00:00"
+   },
+   {
     "title": "Middle East oil pipeline expansions will reduce dependence on Strait of Hormuz in 2027",
     "date": "2026-12-20T12:33:47+00:00"
    },
@@ -133,25 +149,25 @@
    {
     "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
     "date": "2026-12-19T18:19:58+00:00"
-   },
-   {
-    "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
-    "date": "2026-12-19T15:30:01+00:00"
-   },
-   {
-    "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-    "date": "2026-12-19T14:59:19+00:00"
-   },
-   {
-    "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
-    "date": "2026-12-19T14:30:01+00:00"
-   },
-   {
-    "title": "Buy these stocks that have more room to run in 2027 and beyond, Bank of America says",
-    "date": "2026-12-19T13:37:15+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "'New Age Moses' pastor accused of blowing $2 million in church funds on cars, trips and beachfront luxury",
+    "date": "2026-12-20T14:00:04+00:00"
+   },
+   {
+    "title": "USC prof who called looting 'perhaps justified' tapped to advise LA's new city attorney on public safety",
+    "date": "2026-12-20T13:00:28+00:00"
+   },
+   {
+    "title": "What a Nigerian baby with 23 names taught me about the name we celebrate at Christmas",
+    "date": "2026-12-20T13:00:14+00:00"
+   },
+   {
+    "title": "5 warning signs of cognitive decline to watch for when visiting aging parents this holiday season",
+    "date": "2026-12-20T13:00:00+00:00"
+   },
    {
     "title": "Eagles quarterback Joe Milton knocked out of game and perhaps rest of season after questionable tackle",
     "date": "2026-12-20T12:50:56+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "Border Patrol agent’s murder case tests where deadly force crosses the line into criminal conduct",
     "date": "2026-12-20T12:00:04+00:00"
-   },
-   {
-    "title": "Huckabee predicts ‘fruitful’ Trump-Eisenkot ties, touts US-Israel alliance, highlights Holy Land Christians",
-    "date": "2026-12-20T11:59:56+00:00"
-   },
-   {
-    "title": "Major online travel agency warns holiday travelers of third-party breach exposing passport, ID data",
-    "date": "2026-12-20T11:30:29+00:00"
-   },
-   {
-    "title": "Spencer Pratt wages war on 'commies' in barnburner speech at Turning Point USA's AmericaFest",
-    "date": "2026-12-20T11:17:57+00:00"
-   },
-   {
-    "title": "How fire saved eight 5,000-year-old bread loaves from rotting away",
-    "date": "2026-12-20T11:00:29+00:00"
    }
   ]
  }
