@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:06:39.530877+00:00",
+ "updated": "2026-12-20T11:11:39.553462+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "How fire saved eight 5,000-year-old bread loaves from rotting away",
+    "date": "2026-12-20T11:00:29+00:00"
+   },
+   {
+    "title": "Spouses face criminal charges for allegedly secretly tracking their partners with GPS devices",
+    "date": "2026-12-20T11:00:19+00:00"
+   },
+   {
     "title": "Senate's overnight scramble ends with historic Pentagon setback and last-minute wins for Trump",
     "date": "2026-12-20T10:00:36+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Brandon Tatum rips 'little weirdos,' 'woke right' in fiery AmericaFest speech amid conservative infighting",
     "date": "2026-12-20T03:19:41+00:00"
-   },
-   {
-    "title": "Milwaukee Bucks slapped with major sanctions for cap circumvention with Gary Trent Jr deal",
-    "date": "2026-12-20T03:00:16+00:00"
-   },
-   {
-    "title": "Tulsi Gabbard says Biden-era air marshals tracked her without a warrant 'because of my politics'",
-    "date": "2026-12-20T02:56:48+00:00"
    }
   ]
  }
