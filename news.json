@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T10:06:39.616700+00:00",
+ "updated": "2026-12-20T10:11:39.547484+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Trump GOP critic eyes 2028 run with call for return to Reagan conservatism",
+    "date": "2026-12-20T10:00:03+00:00"
+   },
+   {
+    "title": "American Culture Quiz: Test yourself on retro revivals and holiday history",
+    "date": "2026-12-20T10:00:02+00:00"
+   },
+   {
+    "title": "5 analog gifts to get kids off screens this Christmas",
+    "date": "2026-12-20T10:00:00+00:00"
+   },
+   {
     "title": "The bill Washington couldn't kill: Senate passes Protect College Sports Act, awaits Trump's signature",
     "date": "2026-12-20T07:21:33+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "PETA wants NORAD to give Rudolph the boot, replace Santa's reindeer with electric sleigh",
     "date": "2026-12-20T02:32:57+00:00"
-   },
-   {
-    "title": "Violent clashes rock Tel Aviv as thousands rally against Israel's new government",
-    "date": "2026-12-20T01:56:42+00:00"
-   },
-   {
-    "title": "France arrests hundreds of protesters as 70,000 officers deployed to manage pre-Christmas unrest",
-    "date": "2026-12-20T01:48:46+00:00"
-   },
-   {
-    "title": "Seahawks rally for critical win to remain in playoff position, officially eliminate Eagles from contention",
-    "date": "2026-12-20T01:33:02+00:00"
    }
   ]
  }
