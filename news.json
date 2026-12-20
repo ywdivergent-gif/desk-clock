@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-20T11:41:39.538863+00:00",
+ "updated": "2026-12-20T11:46:39.466144+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "חיזבאללה בהפגנת ענק בלב ביירות, תומכיו דרכו על דגל ישראל וצעקו: \"רה\"מ ציוני!\" | ישיר",
+    "date": "2026-12-20T11:43:09+00:00"
+   },
    {
     "title": "מתי נפסיק לספור מסיימות קורס טיס",
     "date": "2026-12-20T11:34:45+00:00"
@@ -21,10 +25,6 @@
    {
     "title": "ההתפרעויות שזלגו לרחובות ת\"א: \"בן אדם עמד בתוך המרפסת שלי ותלש דגל גאווה\"",
     "date": "2026-12-20T10:53:03+00:00"
-   },
-   {
-    "title": "חיזבאללה בהפגנת ענק בלב ביירות, תומכיו דרכו על דגל ישראל וצעקו: \"רה\"מ ציוני!\" | ישיר",
-    "date": "2026-12-20T09:55:10+00:00"
    },
    {
     "title": "האופוזיציה קיבלה 5 ועדות בכנסת; החלוקה המלאה וטענות הליכוד: \"רומסים אותנו\"",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Major online travel agency warns holiday travelers of third-party breach exposing passport, ID data",
+    "date": "2026-12-20T11:30:29+00:00"
+   },
+   {
     "title": "Spencer Pratt wages war on 'commies' in barnburner speech at Turning Point USA's AmericaFest",
     "date": "2026-12-20T11:17:57+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Bills take down Bears in potential Super Bowl preview, become first team in AFC to clinch playoff spot",
     "date": "2026-12-20T05:10:17+00:00"
-   },
-   {
-    "title": "Minnesota lawmakers restore Easter to legislative calendar after widespread backlash",
-    "date": "2026-12-20T05:09:47+00:00"
    }
   ]
  }
