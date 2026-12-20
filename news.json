@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:01:52.261877+00:00",
+ "updated": "2026-12-20T14:06:51.733238+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
+    "date": "2026-12-20T14:00:01+00:00"
+   },
+   {
     "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
     "date": "2026-12-20T13:26:34+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Senate blocks defense policy bill; approves FISA renewal",
     "date": "2026-12-20T10:56:34+00:00"
-   },
-   {
-    "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-    "date": "2026-12-20T07:59:03+00:00"
    }
   ],
   "fox": [
