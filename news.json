@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-20T21:27:02.566534+00:00",
+ "updated": "2026-12-20T21:32:02.652575+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הזדמנות לעצב מציאות אזורית שונה",
+    "date": "2026-12-20T21:25:00+00:00"
+   },
    {
     "title": "התדרוכים של ממשלת הוד מלכותו - נגד מלך בריטניה: \"אין סימפטיה למונרך לא-נבחר\"",
     "date": "2026-12-20T20:53:40+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מטפל סיעודי נאשם: התעלל בקשיש דמנטי על כיסא גלגלים ושבר את לסתו",
     "date": "2026-12-20T17:41:37+00:00"
-   },
-   {
-    "title": "מארגני המחאה שהבעירה את תל אביב: \"הלבה רותחת, האלימות - אירועי שוליים\"",
-    "date": "2026-12-20T17:38:02+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "SpaceX aborts test flight of Starship, largest rocket ever flown",
-    "date": "2026-12-20T21:03:41+00:00"
+    "date": "2026-12-20T21:30:01+00:00"
    },
    {
     "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Iowa's win over Tennessee is the latest final straw for Paul Finebaum's SEC-ESPN's marketing campaign",
+    "date": "2026-12-20T21:25:23+00:00"
+   },
+   {
+    "title": "Jenny McCarthy says she 'almost died' after wellness supplement caused severe reaction",
+    "date": "2026-12-20T21:25:14+00:00"
+   },
+   {
     "title": "Titans' Carnell Tate misses out on chance at NFL rookie record after suffering ankle injury against Colts",
     "date": "2026-12-20T20:50:59+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Timothée Chalamet drops F-bomb on 'Saturday Night Live' in unscripted plea for AI guardrails",
     "date": "2026-12-20T18:32:18+00:00"
-   },
-   {
-    "title": "Bears defensive back suffers concussion on questionable interception that left NFL legend JJ Watt baffled",
-    "date": "2026-12-20T17:54:39+00:00"
-   },
-   {
-    "title": "Senate extends surveillance power without new safeguards for Americans",
-    "date": "2026-12-20T17:46:44+00:00"
    }
   ]
  }
