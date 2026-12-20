@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T22:42:03.161055+00:00",
+ "updated": "2026-12-20T22:47:04.338436+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Four arrests mark sharp turn in probe of Florida commissioner’s son shot dead inside tent while camping",
+    "date": "2026-12-20T22:35:32+00:00"
+   },
+   {
     "title": "With ‘Protect College Sports Act’ set to pass in 2028, 2027 will be mad dash at last true ‘wild west’ season",
     "date": "2026-12-20T22:13:16+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "One simple weekly habit could cut dementia risk by up to 67%, study finds",
     "date": "2026-12-20T19:08:23+00:00"
-   },
-   {
-    "title": "'Home Alone' sequel with Macaulay Culkin in the works: Where the original cast is now",
-    "date": "2026-12-20T19:00:00+00:00"
    }
   ]
  }
