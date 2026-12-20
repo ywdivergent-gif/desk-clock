@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:02:02.586909+00:00",
+ "updated": "2026-12-20T23:07:02.858403+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures are little changed after Wall Street posts winning week: Live updates",
+    "date": "2026-12-20T23:06:24+00:00"
+   },
+   {
     "title": "SpaceX aborts Starship test flight due to fuel leak",
     "date": "2026-12-20T22:39:30+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
     "date": "2026-12-20T13:26:34+00:00"
-   },
-   {
-    "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-    "date": "2026-12-20T13:08:38+00:00"
    }
   ],
   "fox": [
