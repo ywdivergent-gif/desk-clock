@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T15:26:51.818364+00:00",
+ "updated": "2026-12-20T15:31:51.573272+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "New robot could deliver your dinner without delivery fees",
+    "date": "2026-12-20T15:23:38+00:00"
+   },
+   {
     "title": "Former Playboy model Karissa Shannon leaves Hollywood spotlight for sobriety, motherhood in Michigan",
     "date": "2026-12-20T15:00:35+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "US kills four alleged narcoterrorists in strike on boat spotted on Caribbean trafficking route",
     "date": "2026-12-20T13:14:56+00:00"
-   },
-   {
-    "title": "Kyren Williams believes Marcus Freeman has Notre Dame ready for CFP's Cotton Bowl quarterfinal",
-    "date": "2026-12-20T13:14:50+00:00"
    }
   ]
  }
