@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-20T12:01:39.596849+00:00",
+ "updated": "2026-12-20T12:06:39.472891+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "התנאים להצלחת המלחמה בפשיעה בחברה הערבית",
+    "date": "2026-12-20T12:00:29+00:00"
+   },
    {
     "title": "חיזבאללה בהפגנת ענק בלב ביירות, תומכיו דרכו על דגל ישראל וצעקו: \"רה\"מ ציוני!\" | ישיר",
     "date": "2026-12-20T11:43:09+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נתניהו הצליח לחבר קבוצות באמצעות סימון האויבים",
     "date": "2026-12-20T08:39:43+00:00"
-   },
-   {
-    "title": "בריונות, הטרדות והצקות: 13% מהתלמידים בישראל היו קורבן לאלימות | סכנה בכיתה",
-    "date": "2026-12-20T08:16:28+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Huckabee predicts ‘fruitful’ Trump-Eisenkot ties, touts US-Israel alliance, highlights Holy Land Christians",
+    "date": "2026-12-20T11:59:56+00:00"
+   },
+   {
     "title": "Major online travel agency warns holiday travelers of third-party breach exposing passport, ID data",
     "date": "2026-12-20T11:30:29+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Miami Hurricanes overcome controversial calls to pull off dramatic CFP win over Texas Tech",
     "date": "2026-12-20T05:50:09+00:00"
-   },
-   {
-    "title": "Bills take down Bears in potential Super Bowl preview, become first team in AFC to clinch playoff spot",
-    "date": "2026-12-20T05:10:17+00:00"
    }
   ]
  }
