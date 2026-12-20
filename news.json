@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:06:04.824675+00:00",
+ "updated": "2026-12-20T01:11:04.455259+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Heather Locklear says she hid in a closet to avoid being caught lying to Tom Cruise",
+    "date": "2026-12-20T01:09:22+00:00"
+   },
+   {
     "title": "Arch Manning throws 3 TD passes as Texas rolls past Boise State 44-18 in CFP opening round",
     "date": "2026-12-20T00:52:02+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "VP Vance honors Charlie Kirk's legacy at AmericaFest with hopeful message of restoring the American dream",
     "date": "2026-12-19T22:32:26+00:00"
-   },
-   {
-    "title": "Bills star James Cook on verge of setting NFL record for most consecutive games with touchdown",
-    "date": "2026-12-19T22:22:29+00:00"
    }
   ]
  }
