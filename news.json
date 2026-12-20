@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:27:04.915101+00:00",
+ "updated": "2026-12-20T19:32:02.631035+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "date": "2026-12-20T19:30:58+00:00"
+   },
+   {
     "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
     "date": "2026-12-20T19:06:43+00:00"
    },
    {
     "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
     "date": "2026-12-20T18:45:41+00:00"
-   },
-   {
-    "title": "Anthropic to block Claude from being used to pretrain new AI models",
-    "date": "2026-12-20T18:19:02+00:00"
    },
    {
     "title": "3 big things we're watching in the holiday-shortened trading week ahead",
