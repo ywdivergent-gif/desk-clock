@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-20T17:36:51.674470+00:00",
+ "updated": "2026-12-20T17:41:51.748162+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"מחנה סוחרי האדם\" בג'ונגל, ליד גן העדן לתיירים: \"עינויים והרעבה״ באיים בתאילנד",
+    "date": "2026-12-20T17:36:08+00:00"
+   },
    {
     "title": "צו הפסקה מנהלי למרכז העולמי של חסידי גור בירושלים",
     "date": "2026-12-20T16:51:33+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"היהדות - מעל החוק\": אלו חברי ועדת מתווה חוק הפטור",
     "date": "2026-12-20T12:19:00+00:00"
-   },
-   {
-    "title": "התנאים להצלחת המלחמה בפשיעה בחברה הערבית",
-    "date": "2026-12-20T12:00:29+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+    "date": "2026-12-20T17:39:54+00:00"
+   },
+   {
     "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
     "date": "2026-12-20T15:30:27+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "New Berkshire buys push its Delta stake above 10%",
     "date": "2026-12-20T12:30:21+00:00"
-   },
-   {
-    "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
-    "date": "2026-12-20T11:55:04+00:00"
    }
   ],
   "fox": [
