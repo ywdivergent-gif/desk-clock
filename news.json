@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T01:01:04.311593+00:00",
+ "updated": "2026-12-20T01:06:04.824675+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Arch Manning throws 3 TD passes as Texas rolls past Boise State 44-18 in CFP opening round",
+    "date": "2026-12-20T00:52:02+00:00"
+   },
+   {
     "title": "Three 'narco-terrorists' survive US military strike on suspected drug boat in rare rescue",
     "date": "2026-12-20T00:49:03+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Bills star James Cook on verge of setting NFL record for most consecutive games with touchdown",
     "date": "2026-12-19T22:22:29+00:00"
-   },
-   {
-    "title": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
-    "date": "2026-12-19T22:05:18+00:00"
    }
   ]
  }
