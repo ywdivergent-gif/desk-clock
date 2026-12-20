@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-20T19:57:02.695856+00:00",
+ "updated": "2026-12-20T20:02:02.758244+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "פלסטינים הציתו מבנה במאחז בשומרון, יהודים העלו באש מבנים בכפר שלהם",
+    "date": "2026-12-20T19:56:12+00:00"
+   },
    {
     "title": "שר החוץ הצרפתי ללפיד: אין בכוונתנו להמשיך בסנקציות על ישראל",
     "date": "2026-12-20T19:19:47+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "היחיד שיכול לעצור את הקריסה הוא הרמטכ\"ל",
     "date": "2026-12-20T16:37:24+00:00"
-   },
-   {
-    "title": "לשכת רה\"מ הכריזה על שורת מינויים: רונן מנליס יהיה ראש הסגל",
-    "date": "2026-12-20T16:31:53+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "John Harbaugh goes from saint to sinner with a profane sideline outburst following a questionable penalty",
+    "date": "2026-12-20T19:48:54+00:00"
+   },
+   {
     "title": "Martin Scorsese's 'The Saints' returns with new episodes on St Christopher and St Paul",
     "date": "2026-12-20T19:37:42+00:00"
    },
@@ -189,16 +193,12 @@
     "date": "2026-12-20T17:34:52+00:00"
    },
    {
+    "title": "Brandi Glanville Reveals the Origin of Facial Health Issues",
+    "date": "2026-12-20T17:31:54+00:00"
+   },
+   {
     "title": "Shocked truck driver says he didn’t get much sleep after seeing a Bigfoot in Michigan",
     "date": "2026-12-20T17:25:41+00:00"
-   },
-   {
-    "title": "Staunch Trump ally Mike Johnson reveals why he voted to override president’s Epstein veto",
-    "date": "2026-12-20T17:25:40+00:00"
-   },
-   {
-    "title": "Nicole Saphier confirmed as US surgeon general after Republicans race to clear Trump picks",
-    "date": "2026-12-20T17:21:08+00:00"
    }
   ]
  }
