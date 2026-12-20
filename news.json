@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:57:03.127829+00:00",
+ "updated": "2026-12-20T21:02:02.644828+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Titans' Carnell Tate misses out on chance at NFL rookie record after suffering ankle injury against Colts",
+    "date": "2026-12-20T20:50:59+00:00"
+   },
+   {
     "title": "NFL referee pleads with Panthers fans to hold their boos in hysterical moment before halftime vs Bengals",
     "date": "2026-12-20T20:21:12+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Senate extends surveillance power without new safeguards for Americans",
     "date": "2026-12-20T17:46:44+00:00"
-   },
-   {
-    "title": "Cooper Flagg trolls Mavericks fans amid chants to check back into game with hilarious move on bench",
-    "date": "2026-12-20T17:46:27+00:00"
    }
   ]
  }
