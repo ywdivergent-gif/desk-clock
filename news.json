@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:26:51.850701+00:00",
+ "updated": "2026-12-20T13:31:51.620076+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+    "date": "2026-12-20T13:26:34+00:00"
+   },
+   {
     "title": "Airlines bet on the rich like never before to fuel profits for years to come",
     "date": "2026-12-20T13:08:38+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
     "date": "2026-12-20T07:59:03+00:00"
-   },
-   {
-    "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-    "date": "2026-12-19T23:05:22+00:00"
    }
   ],
   "fox": [
