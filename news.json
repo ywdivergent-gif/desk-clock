@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T00:56:04.456805+00:00",
+ "updated": "2026-12-20T01:01:04.311593+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Three 'narco-terrorists' survive US military strike on suspected drug boat in rare rescue",
+    "date": "2026-12-20T00:49:03+00:00"
+   },
+   {
     "title": "Saquon Barkley ruled out of Eagles game with what appears to be a recurring injury for the star RB",
     "date": "2026-12-20T00:18:51+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Supreme Court lawyers up in secret standoff with Trump DOJ over Dobbs leak probe: report",
     "date": "2026-12-19T22:05:18+00:00"
-   },
-   {
-    "title": "Meet the Jewish comedians who are fighting antisemitism with apolitical 'joy'",
-    "date": "2026-12-19T22:00:13+00:00"
    }
   ]
  }
