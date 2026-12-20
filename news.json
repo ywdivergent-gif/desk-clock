@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T11:26:39.619850+00:00",
+ "updated": "2026-12-20T11:31:39.716788+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+    "date": "2026-12-20T11:29:37+00:00"
+   },
+   {
     "title": "Senate blocks defense policy bill; approves FISA renewal",
     "date": "2026-12-20T10:56:34+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
     "date": "2026-12-19T13:10:02+00:00"
-   },
-   {
-    "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
-    "date": "2026-12-19T13:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Spencer Pratt wages war on 'commies' in barnburner speech at Turning Point USA's AmericaFest",
+    "date": "2026-12-20T11:17:57+00:00"
+   },
    {
     "title": "How fire saved eight 5,000-year-old bread loaves from rotting away",
     "date": "2026-12-20T11:00:29+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Minnesota lawmakers restore Easter to legislative calendar after widespread backlash",
     "date": "2026-12-20T05:09:47+00:00"
-   },
-   {
-    "title": "Brandon Tatum rips 'little weirdos,' 'woke right' in fiery AmericaFest speech amid conservative infighting",
-    "date": "2026-12-20T03:19:41+00:00"
    }
   ]
  }
