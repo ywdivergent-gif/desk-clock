@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T13:06:51.877615+00:00",
+ "updated": "2026-12-20T13:11:51.596268+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+    "date": "2026-12-20T13:08:38+00:00"
+   },
+   {
     "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
     "date": "2026-12-20T13:04:02+00:00"
    },
@@ -145,16 +149,16 @@
    {
     "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
     "date": "2026-12-19T23:05:22+00:00"
-   },
-   {
-    "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
-    "date": "2026-12-19T18:19:58+00:00"
    }
   ],
   "fox": [
    {
     "title": "'New Age Moses' pastor accused of blowing $2 million in church funds on cars, trips and beachfront luxury",
     "date": "2026-12-20T14:00:04+00:00"
+   },
+   {
+    "title": "College Football Playoff delivers everything we love about this beautifully chaotic sport in one wild weekend",
+    "date": "2026-12-20T13:05:33+00:00"
    },
    {
     "title": "USC prof who called looting 'perhaps justified' tapped to advise LA's new city attorney on public safety",
@@ -195,10 +199,6 @@
    {
     "title": "Why the Minnesota Vikings can cover against the Detroit Lions on Sunday Night Football",
     "date": "2026-12-20T12:00:05+00:00"
-   },
-   {
-    "title": "Border Patrol agent’s murder case tests where deadly force crosses the line into criminal conduct",
-    "date": "2026-12-20T12:00:04+00:00"
    }
   ]
  }
