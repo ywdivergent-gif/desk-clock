@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-20T12:51:39.593016+00:00",
+ "updated": "2026-12-20T12:56:39.563038+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "כלי רכב התפוצצו ליד טהרן: \"זו התנקשות, שני מדענים מומחים נהרגו\"",
+    "title": "כלי רכב התפוצצו ליד טהרן: \"מומחה בכיר בחברת טכנולוגיה חוסל יחד עם הנהג\"",
     "date": "2026-12-20T12:46:08+00:00"
    },
    {
-    "title": "מפקד חיל האוויר לשעבר, והרב שגייס חרדים לחיל: אלו חברי ועדת מתווה חוק הפטור",
+    "title": "\"היהדות - מעל החוק\": אלו חברי ועדת מתווה חוק הפטור",
     "date": "2026-12-20T12:19:00+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Super Bowl champion tells Giants stars to stop arguing with the media: 'Not going to win'",
+    "date": "2026-12-20T12:43:17+00:00"
+   },
+   {
     "title": "Major energy company data breach exposes personal information",
     "date": "2026-12-20T12:38:08+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Spouses face criminal charges for allegedly secretly tracking their partners with GPS devices",
     "date": "2026-12-20T11:00:19+00:00"
-   },
-   {
-    "title": "Senate's overnight scramble ends with historic Pentagon setback and last-minute wins for Trump",
-    "date": "2026-12-20T10:00:36+00:00"
    }
   ]
  }
