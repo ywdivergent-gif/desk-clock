@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T21:57:02.959962+00:00",
+ "updated": "2026-12-20T22:02:02.811286+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Attorney to cancel Andrew Jackson leads group that gave $1M to Obama Presidential Center",
+    "date": "2026-12-20T21:55:45+00:00"
+   },
+   {
     "title": "Iowa's win over Tennessee is the latest final straw for Paul Finebaum's SEC-ESPN's marketing campaign",
     "date": "2026-12-20T21:25:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "MJF captures AEW world title for 4th time, Jon Moxley delivers pointed promo at Worlds End",
     "date": "2026-12-20T18:45:01+00:00"
-   },
-   {
-    "title": "Timothée Chalamet drops F-bomb on 'Saturday Night Live' in unscripted plea for AI guardrails",
-    "date": "2026-12-20T18:32:18+00:00"
    }
   ]
  }
