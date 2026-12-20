@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-20T03:01:19.430393+00:00",
+ "updated": "2026-12-20T03:06:19.533816+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המלחמה על סוכני הבינה המלאכותית",
+    "date": "2026-12-20T03:00:00+00:00"
+   },
    {
     "title": "נוסח הפטור מגיוס שיעלה להצבעה - וחוות הדעת החריפה של האוצר",
     "date": "2026-12-19T23:55:32+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ההתרעה החריגה ביו\"ש - מ\"מקור מאוד אמין\"; המתווה המורכב, והמסר שלא יצא",
     "date": "2026-12-19T18:06:22+00:00"
-   },
-   {
-    "title": "הלך לעולמו איש העסקים יעקוב אבו אל-קיעאן, שהורשע שמסר מידע לאיראן",
-    "date": "2026-12-19T17:05:53+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Milwaukee Bucks slapped with major sanctions for cap circumvention with Gary Trent Jr deal",
+    "date": "2026-12-20T03:00:16+00:00"
+   },
+   {
+    "title": "Tulsi Gabbard says Biden-era air marshals tracked her without a warrant 'because of my politics'",
+    "date": "2026-12-20T02:56:48+00:00"
+   },
+   {
     "title": "Chicago Cubs player Matt Shaw declares ‘Jesus has already won’ at TPUSA’s AmericaFest",
     "date": "2026-12-20T02:47:44+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Ski town slams parking offenders with steep fines: ‘Need to feel the pain’",
     "date": "2026-12-20T00:10:35+00:00"
-   },
-   {
-    "title": "Devin Haney vs Liam Paro Odds: How to Bet on the Fight and the Best Sportsbook Promos to Claim $2000+",
-    "date": "2026-12-19T23:56:51+00:00"
-   },
-   {
-    "title": "Florida man arrested over alleged online mass-attack threats after AK-style rifle seized: police",
-    "date": "2026-12-19T23:46:36+00:00"
    }
   ]
  }
