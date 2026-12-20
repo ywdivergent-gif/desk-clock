@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-20T22:22:02.973012+00:00",
+ "updated": "2026-12-20T22:27:02.715325+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מפגינים ניסו להגיע לבית של גולן והציתו אש; קריאות קשות בהסתה לרציחתו: \"לתלות בקפלן\"",
+    "date": "2026-12-20T22:18:21+00:00"
+   },
    {
     "title": "אם המדען הזה אכן נהרג, זו פגיעה קשה בפרויקט הטילים האיראני",
     "date": "2026-12-20T22:15:41+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מהומה בשומרון: יהודים שרפו בתים ומכוניות, פלסטינים חולצו מבית בוער",
     "date": "2026-12-20T19:56:12+00:00"
-   },
-   {
-    "title": "שר החוץ הצרפתי ללפיד: אין בכוונתנו להמשיך בסנקציות על ישראל",
-    "date": "2026-12-20T19:19:47+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "With ‘Protect College Sports Act’ set to pass in 2028, 2027 will be mad dash at last true ‘wild west’ season",
+    "date": "2026-12-20T22:13:16+00:00"
+   },
+   {
     "title": "Attorney to cancel Andrew Jackson leads group that gave $1M to Obama Presidential Center",
     "date": "2026-12-20T21:55:45+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "'Home Alone' sequel with Macaulay Culkin in the works: Where the original cast is now",
     "date": "2026-12-20T19:00:00+00:00"
-   },
-   {
-    "title": "MJF captures AEW world title for 4th time, Jon Moxley delivers pointed promo at Worlds End",
-    "date": "2026-12-20T18:45:01+00:00"
    }
   ]
  }
