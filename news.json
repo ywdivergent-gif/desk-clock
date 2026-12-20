@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-19T23:56:04.521390+00:00",
+ "updated": "2026-12-20T00:01:04.301247+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "פורעים יידו אבנים, צלם ynet נפגע בראשו ופונה לבית חולים: \"ההפגנה הכי אלימה שצילמתי\"",
+    "title": "פורעים יידו אבנים, צלם ynet נפגע בראשו ופונה לבית חולים: \"ההפגנה הכי אלימה שתיעדתי\"",
     "date": "2026-12-19T23:34:46+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Florida man arrested over alleged online mass-attack threats after AK-style rifle seized: police",
+    "date": "2026-12-19T23:46:36+00:00"
+   },
+   {
     "title": "7 holiday gifts for sports fans who already have enough jerseys",
     "date": "2026-12-19T23:22:33+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "FBI Director Kash Patel vows crackdown on violent NYC subway offenders, urges cities to call Trump for help",
     "date": "2026-12-19T21:24:26+00:00"
-   },
-   {
-    "title": "Iowa Hawkeyes shock Tennessee Volunteers with win in drama-filled College Football Playoff thriller",
-    "date": "2026-12-19T21:21:34+00:00"
    }
   ]
  }
