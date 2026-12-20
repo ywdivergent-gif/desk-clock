@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:41:39.617543+00:00",
+ "updated": "2026-12-20T12:46:39.552457+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Major energy company data breach exposes personal information",
+    "date": "2026-12-20T12:38:08+00:00"
+   },
+   {
+    "title": "Michael Irvin wants Bill Belichick as the Cowboys coach so badly he is willing to help pay for it",
+    "date": "2026-12-20T12:33:39+00:00"
+   },
+   {
     "title": "Kate Middleton calls the shots behind palace doors as Prince William rejects parents’ mistakes: experts",
     "date": "2026-12-20T12:00:47+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Senate's overnight scramble ends with historic Pentagon setback and last-minute wins for Trump",
     "date": "2026-12-20T10:00:36+00:00"
-   },
-   {
-    "title": "Immigrant business owner turns tables on his socialist councilman who sat for Pledge of Allegiance: 'Disgrace'",
-    "date": "2026-12-20T10:00:22+00:00"
-   },
-   {
-    "title": "Trump GOP critic eyes 2028 run with call for return to Reagan conservatism",
-    "date": "2026-12-20T10:00:03+00:00"
    }
   ]
  }
