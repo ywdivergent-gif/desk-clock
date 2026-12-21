@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-21T14:27:39.588757+00:00",
+ "updated": "2026-12-21T14:32:39.024347+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שני דיפלומטים סעודים אנסו בלונדון - ונמלטו מהמדינה: \"הנשים לא יזכו לצדק\"",
+    "date": "2026-12-21T14:23:10+00:00"
+   },
+   {
+    "title": "הממשלה אישרה פה אחד: ניצן אלון ימונה לראש המל\"ל",
+    "date": "2026-12-21T14:22:18+00:00"
+   },
+   {
+    "title": "כפסע מהכרזה על המדרג החמור ביותר: הדרמה בחפ\"ק המשטרה בת\"א",
+    "date": "2026-12-21T14:20:29+00:00"
+   },
    {
     "title": "ועדת מתווה חוק הפטור מגיוס פונה לציבור: \"ניתן להגיש הצעות - נבחן אותן\"",
     "date": "2026-12-21T14:17:54+00:00"
@@ -37,18 +49,6 @@
    {
     "title": "הגיעה למשטרה וחשפה התעללות: \"בעלי הכה אותי כי הזמנתי מהסופר בלי רשותו\"",
     "date": "2026-12-21T11:16:20+00:00"
-   },
-   {
-    "title": "חיזבאללה מבעיר את ביירות אך זה סימן לחולשה",
-    "date": "2026-12-21T11:15:47+00:00"
-   },
-   {
-    "title": "אסון בשפלה: גבר נהרג בפיצוץ בעסק לפירוטכניקה לסרטים",
-    "date": "2026-12-21T11:14:50+00:00"
-   },
-   {
-    "title": "המשטרה תילחם בעבריינים, המנהיגות תילחם בלגיטימציה הניתנת להם",
-    "date": "2026-12-21T11:11:11+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks jump to start holiday week as tech shares continue comeback: Live updates",
+    "date": "2026-12-21T14:32:01+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves premarket Monday: CoreWeave, Anthropic, Nike, Oracle & more",
     "date": "2026-12-21T14:26:12+00:00"
    },
    {
-    "title": "Stock futures climb on Monday, extending last week's 3-day Wall Street rally: Live updates",
-    "date": "2026-12-21T14:10:30+00:00"
+    "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+    "date": "2026-12-21T14:22:15+00:00"
    },
    {
     "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
@@ -143,12 +147,8 @@
     "date": "2026-12-21T13:29:02+00:00"
    },
    {
-    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-    "date": "2026-12-21T12:26:24+00:00"
-   },
-   {
-    "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
-    "date": "2026-12-21T10:29:41+00:00"
+    "title": "Senate passes Protect College Sports Act: Here's what to know",
+    "date": "2026-12-21T12:57:38+00:00"
    }
   ],
   "fox": [
