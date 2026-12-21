@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T13:42:39.636094+00:00",
+ "updated": "2026-12-21T13:47:39.610924+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "נתניהו טוען: \"היינו צריכים להיות היום אחרי תקיפה באיראן, איזנקוט וליברמן ביטלו אותה\"",
+    "title": "נתניהו טען שרה\"מ ביטל תקיפה באיראן. איזנקוט: \"הוא משקר כמו שהוא נושם\"",
     "date": "2026-12-21T13:10:34+00:00"
    },
    {
@@ -111,6 +111,10 @@
     "date": "2026-12-21T13:32:35+00:00"
    },
    {
+    "title": "Dollar store upgraded as wealthy consumers trade down with budgets tightening",
+    "date": "2026-12-21T13:29:02+00:00"
+   },
+   {
     "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
     "date": "2026-12-21T13:15:01+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
     "date": "2026-12-21T05:04:04+00:00"
-   },
-   {
-    "title": "Nvidia customer Megaspeed could face further action in Singapore",
-    "date": "2026-12-21T03:38:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Senate balks at some Trump nominees, confirming dozens of others",
+    "date": "2026-12-21T13:36:34+00:00"
+   },
    {
     "title": "Singer hit in the head with drone mid-performance at festival in India",
     "date": "2026-12-21T13:25:24+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Mamdani’s war on free enterprise will make New Yorkers pay through the nose",
     "date": "2026-12-21T12:00:47+00:00"
-   },
-   {
-    "title": "Worst health habits for people 55 and up, according to longevity experts",
-    "date": "2026-12-21T12:00:44+00:00"
    }
   ]
  }
