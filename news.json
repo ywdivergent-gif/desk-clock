@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:07:39.542956+00:00",
+ "updated": "2026-12-21T17:12:40.156129+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+    "date": "2026-12-21T17:09:46+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
     "date": "2026-12-21T17:05:32+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Capital One to buy Cars.com for about $993 million",
     "date": "2026-12-21T16:36:03+00:00"
-   },
-   {
-    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-    "date": "2026-12-21T16:34:10+00:00"
    },
    {
     "title": "We're buying more shares of our other 2 financial stocks",
