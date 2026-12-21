@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:47:52.089478+00:00",
+ "updated": "2026-12-21T20:52:51.914088+00:00",
  "feeds": {
   "ynet": [
    {
@@ -15,7 +15,7 @@
     "date": "2026-12-21T19:23:57+00:00"
    },
    {
-    "title": "המומחה שלא חוסל באיראן בשיחה עם ynet: \"אני חי - ואין לי קשר לאירועים\"",
+    "title": "המומחה ש\"חוסל\" באיראן ל-ynet: \"אני חי, אין לי קשר לאירועים\"",
     "date": "2026-12-21T19:09:55+00:00"
    },
    {
@@ -107,8 +107,16 @@
     "date": "2026-12-21T20:35:34+00:00"
    },
    {
+    "title": "California sues DraftKings, accuses it of running illegal sports gambling platform",
+    "date": "2026-12-21T20:34:34+00:00"
+   },
+   {
     "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
     "date": "2026-12-21T20:32:30+00:00"
+   },
+   {
+    "title": "U.S. Olympian seeks $3.3 million, alleging wrongful prosecution in Reflecting Pool case",
+    "date": "2026-12-21T20:26:44+00:00"
    },
    {
     "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
@@ -141,14 +149,6 @@
    {
     "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
     "date": "2026-12-21T19:17:13+00:00"
-   },
-   {
-    "title": "This e-commerce software stock is emerging as an unlikely AI winner",
-    "date": "2026-12-21T19:12:51+00:00"
-   },
-   {
-    "title": "Santa vs. the death cross: Typical year-end strength colliding with bearish S&P 500 pattern",
-    "date": "2026-12-21T19:09:51+00:00"
    }
   ],
   "fox": [
