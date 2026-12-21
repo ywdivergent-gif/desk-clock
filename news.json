@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T19:37:52.005189+00:00",
+ "updated": "2026-12-21T19:42:52.340058+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "למרות שנערך למינוי, לפיד החליט: מיקי לוי לא יהיה השגריר בבריטניה",
+    "date": "2026-12-21T19:36:00+00:00"
+   },
    {
     "title": "דיווחים: ארה\"ב תקפה רכב בכביש מהיר בעיראק, לפחות שני איראנים חוסלו | תיעוד",
     "date": "2026-12-21T19:23:57+00:00"
@@ -11,7 +15,7 @@
     "date": "2026-12-21T19:09:55+00:00"
    },
    {
-    "title": "נתניהו טוען: \"הרמטכ\"ל עדכן את ליברמן שיש פקודה מוכנה שלי לתקיפה באיראן. יש מסמך ביטול כתוב\"",
+    "title": "נתניהו: ליברמן ביטל בכתב פקודה לתקיפה באיראן. שר הביטחון: \"בלתי חוקית בעליל\"",
     "date": "2026-12-21T18:59:47+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "\"צרחתי שהיד שלי תקועה בגדר, והשוטרים המשיכו למשוך\" | תיעוד",
     "date": "2026-12-21T17:36:01+00:00"
-   },
-   {
-    "title": "שרת האוצר חשפה: \"נפער בור תקציבי של מיליארדים בתקציב הביטחון, המשימה הראשונה - לתחקר\"",
-    "date": "2026-12-21T16:37:56+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Cowboys' lack of discipline 'absolutely atrocious,' former NFL head coach says",
+    "date": "2026-12-21T19:34:56+00:00"
+   },
+   {
+    "title": "Super Bowl champ dismisses Steelers' NFL-record streak: 'Let's not be proud of that'",
+    "date": "2026-12-21T19:33:56+00:00"
+   },
+   {
+    "title": "818 fake banking websites target more than 170 US banks",
+    "date": "2026-12-21T19:30:21+00:00"
+   },
+   {
     "title": "How to get popular Apple and Samsung phones for $0 upfront with T-Mobile's T-Mix plans",
     "date": "2026-12-21T19:28:52+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Sophie Cunningham asks a fair question: Why are no men among the reported WNBA commissioner candidates?",
     "date": "2026-12-21T18:08:15+00:00"
-   },
-   {
-    "title": "How an unsolved Washington problem could be adding thousands to your home payment",
-    "date": "2026-12-21T18:07:32+00:00"
-   },
-   {
-    "title": "Man in contact with Islamist network who visited Berlin Christmas market is arrested",
-    "date": "2026-12-21T18:07:29+00:00"
-   },
-   {
-    "title": "'Looksmaxxing' horror: Online guru 'Clavicular' denies alleged attack on teen",
-    "date": "2026-12-21T17:47:02+00:00"
    }
   ]
  }
