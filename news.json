@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T15:52:39.512951+00:00",
+ "updated": "2026-12-21T15:57:39.188960+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מלך מרוקו בפנייה אישית לאיזנקוט: \"מקווה שהשבעתך תסמן יום חדש ביחסים\"",
+    "date": "2026-12-21T15:48:46+00:00"
+   },
    {
     "title": "בת 8 נהרגה מפגיעת אוטובוס בבית שמש, אחותה התינוקת במצב בינוני",
     "date": "2026-12-21T15:02:59+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "יאיר גולן נגד נתניהו: \"הצגת המשטרה ככוח איראני - חציית קו אדום\"",
     "date": "2026-12-21T12:36:08+00:00"
-   },
-   {
-    "title": "ליברמן: הם מממשים את דברי שרה נתניהו - אם ביבי לא רה\"מ שהמדינה תישרף",
-    "date": "2026-12-21T12:16:34+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,15 @@
   "cnbc": [
    {
     "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-    "date": "2026-12-21T15:51:18+00:00"
+    "date": "2026-12-21T15:53:48+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
+    "date": "2026-12-21T15:53:08+00:00"
+   },
+   {
+    "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+    "date": "2026-12-21T15:52:37+00:00"
    },
    {
     "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
@@ -117,10 +125,6 @@
    {
     "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
     "date": "2026-12-21T15:09:00+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
-    "date": "2026-12-21T14:54:07+00:00"
    },
    {
     "title": "Kelly Evans: Cinemark showed money can be made in movies. Investor now sees potential in this stock",
@@ -137,10 +141,6 @@
    {
     "title": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
     "date": "2026-12-21T14:15:01+00:00"
-   },
-   {
-    "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-    "date": "2026-12-21T14:10:04+00:00"
    },
    {
     "title": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
