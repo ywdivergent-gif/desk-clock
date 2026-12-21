@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:47:52.340111+00:00",
+ "updated": "2026-12-21T18:52:51.996019+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Christmas tree indicator points to cautious consumer spending",
+    "date": "2026-12-21T18:50:52+00:00"
+   },
+   {
+    "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
+    "date": "2026-12-21T18:48:20+00:00"
+   },
+   {
     "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
     "date": "2026-12-21T18:45:08+00:00"
    },
@@ -111,12 +119,12 @@
     "date": "2026-12-21T18:37:32+00:00"
    },
    {
-    "title": "Santa vs. the death cross: Typical year-end strength colliding with bearish S&P 500 pattern",
-    "date": "2026-12-21T18:08:53+00:00"
+    "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+    "date": "2026-12-21T18:27:13+00:00"
    },
    {
-    "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
-    "date": "2026-12-21T18:01:42+00:00"
+    "title": "Santa vs. the death cross: Typical year-end strength colliding with bearish S&P 500 pattern",
+    "date": "2026-12-21T18:08:53+00:00"
    },
    {
     "title": "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
@@ -141,14 +149,6 @@
    {
     "title": "Some fast food stocks are attempting to break out. Josh Brown on how to trade them",
     "date": "2026-12-21T16:07:06+00:00"
-   },
-   {
-    "title": "How wealthy investors use stock-market volatility to save on taxes",
-    "date": "2026-12-21T16:05:52+00:00"
-   },
-   {
-    "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-    "date": "2026-12-21T16:02:38+00:00"
    }
   ],
   "fox": [
