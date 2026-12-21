@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:57:27.273712+00:00",
+ "updated": "2026-12-21T11:02:27.222521+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
+    "date": "2026-12-21T10:55:35+00:00"
+   },
+   {
     "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
     "date": "2026-12-21T10:29:41+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
     "date": "2026-12-20T19:28:31+00:00"
-   },
-   {
-    "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-    "date": "2026-12-20T18:45:41+00:00"
    }
   ],
   "fox": [
