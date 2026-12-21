@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:37:39.702378+00:00",
+ "updated": "2026-12-21T16:42:39.600326+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
+    "date": "2026-12-21T16:42:21+00:00"
+   },
+   {
+    "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
+    "date": "2026-12-21T16:40:37+00:00"
+   },
+   {
     "title": "Capital One to buy Cars.com for about $993 million",
     "date": "2026-12-21T16:36:03+00:00"
    },
    {
     "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
     "date": "2026-12-21T16:34:10+00:00"
-   },
-   {
-    "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
-    "date": "2026-12-21T16:32:14+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
-    "date": "2026-12-21T16:32:12+00:00"
    },
    {
     "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Idaho student massacre survivor scores legal victory in fight to keep face hidden in police video",
+    "date": "2026-12-21T16:32:11+00:00"
+   },
    {
     "title": "WWE star Jade Cargill sends direct warning to critics who come after her family",
     "date": "2026-12-21T16:24:58+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Baker Mayfield throws serious shade at Browns shortly after Bucs get eliminated from playoff contention",
     "date": "2026-12-21T13:44:21+00:00"
-   },
-   {
-    "title": "Rosie O'Donnell says she nearly choked to death on pizza crust before son Blake saved her",
-    "date": "2026-12-21T13:42:59+00:00"
    }
   ]
  }
