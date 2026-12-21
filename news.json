@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:22:39.959346+00:00",
+ "updated": "2026-12-21T12:27:39.000901+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+    "date": "2026-12-21T12:26:24+00:00"
+   },
+   {
+    "title": "Stock futures climb on Monday, extending last week's 3-day Wall Street rally: Live updates",
+    "date": "2026-12-21T12:11:43+00:00"
+   },
+   {
     "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
     "date": "2026-12-21T10:55:35+00:00"
-   },
-   {
-    "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
-    "date": "2026-12-21T10:29:41+00:00"
-   },
-   {
-    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-    "date": "2026-12-21T08:28:12+00:00"
    },
    {
     "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Olympic softball legend Leah O'Brien-Amico recalls teammates' anti-Christian bias, praying to Satan",
+    "date": "2026-12-21T12:16:09+00:00"
+   },
    {
     "title": "Indiana-BYU shows why Curt Cignetti was right to call out the CFP selection committee | Ian Miller",
     "date": "2026-12-21T12:09:45+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "No seat, no tip: Woman gets 'side eye' over $8 iced coffee, reigniting tipping debate",
     "date": "2026-12-21T11:00:28+00:00"
-   },
-   {
-    "title": "Repeat offender with 18 convictions freed without bail in blue state 16 days before alleged fatal rampage",
-    "date": "2026-12-21T11:00:16+00:00"
    }
   ]
  }
