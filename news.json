@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T18:32:52.147891+00:00",
+ "updated": "2026-12-21T18:37:52.163741+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+    "date": "2026-12-21T18:37:32+00:00"
+   },
+   {
     "title": "Santa vs. the death cross: Typical year-end strength colliding with bearish S&P 500 pattern",
     "date": "2026-12-21T18:08:53+00:00"
    },
@@ -111,12 +115,16 @@
     "date": "2026-12-21T18:01:42+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Monday: Anthropic, Viking Therapeutics, X-Energy, CoreWeave & more",
-    "date": "2026-12-21T17:34:35+00:00"
+    "title": "Timothée Chalamet draws praise from Democrats after his SNL call for AI guardrails",
+    "date": "2026-12-21T17:54:23+00:00"
    },
    {
-    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-    "date": "2026-12-21T17:09:46+00:00"
+    "title": "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
+    "date": "2026-12-21T17:51:04+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Monday: Anthropic, Viking Therapeutics, X-Energy, CoreWeave & more",
+    "date": "2026-12-21T17:34:35+00:00"
    },
    {
     "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
@@ -141,14 +149,6 @@
    {
     "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
     "date": "2026-12-21T16:02:38+00:00"
-   },
-   {
-    "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-    "date": "2026-12-21T15:53:48+00:00"
-   },
-   {
-    "title": "Minnesota Gov.-elect Klobuchar appoints Democratic US Rep. Kelly Morrison to replace her in Senate",
-    "date": "2026-12-21T15:27:36+00:00"
    }
   ],
   "fox": [
