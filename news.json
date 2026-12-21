@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:52:43.990152+00:00",
+ "updated": "2026-12-21T13:57:39.460126+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
+    "date": "2026-12-21T13:53:03+00:00"
+   },
+   {
     "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
     "date": "2026-12-21T13:45:01+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Dollar store upgraded as wealthy consumers trade down with budgets tightening",
     "date": "2026-12-21T13:29:02+00:00"
-   },
-   {
-    "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-    "date": "2026-12-21T13:15:01+00:00"
    },
    {
     "title": "How wealthy investors use stock-market volatility to save on taxes",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Baker Mayfield throws serious shade at Browns shortly after Bucs get eliminated from playoff contention",
+    "date": "2026-12-21T13:44:21+00:00"
+   },
    {
     "title": "Rosie O'Donnell says she nearly choked to death on pizza crust before son Blake saved her",
     "date": "2026-12-21T13:42:59+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "NFL Week 15 Sunday takeaways: How about more hype for the Panthers and a lot less for Shedeur Sanders?",
     "date": "2026-12-21T12:03:00+00:00"
-   },
-   {
-    "title": "Andrew has ‘nowhere to hide’ as unheard Virginia Giuffre recordings intensify Epstein storm: experts",
-    "date": "2026-12-21T12:00:52+00:00"
    }
   ]
  }
