@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T06:07:14.070591+00:00",
+ "updated": "2026-12-21T06:12:14.168042+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "זעם בצה\"ל על החלק במתווה הפטור: \"כבר יש מסלולים לחרדים, לא צריך עוד דיונים\"",
+    "date": "2026-12-21T06:08:36+00:00"
+   },
    {
     "title": "ה\"תכלית\" של איזנקוט: מכון המחקר שמשרטט את מדיניות הממשלה",
     "date": "2026-12-21T04:51:21+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "זו לא הפגנה, זה פורקן יצרים",
     "date": "2026-12-20T22:02:00+00:00"
-   },
-   {
-    "title": "אירוע חריג בנתב\"ג: פרץ את כל מעגלי האבטחה - והגיע עד לשער העלייה למטוס",
-    "date": "2026-12-20T21:55:13+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
+    "date": "2026-12-21T06:08:56+00:00"
+   },
+   {
     "title": "Investors are betting on a bond bounce in 2027. Here's why",
     "date": "2026-12-21T06:00:01+00:00"
    },
    {
     "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
     "date": "2026-12-21T05:04:04+00:00"
-   },
-   {
-    "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
-    "date": "2026-12-21T03:46:08+00:00"
    },
    {
     "title": "Nvidia customer Megaspeed could face further action in Singapore",
