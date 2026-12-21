@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:32:51.741688+00:00",
+ "updated": "2026-12-21T21:37:51.655811+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
+    "date": "2026-12-21T21:37:21+00:00"
+   },
+   {
     "title": "S&P 500 rises for a fourth session as tech stocks extend rally",
     "date": "2026-12-21T21:20:45+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Christmas tree indicator points to cautious consumer spending",
     "date": "2026-12-21T20:02:08+00:00"
-   },
-   {
-    "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-    "date": "2026-12-21T19:56:26+00:00"
    }
   ],
   "fox": [
