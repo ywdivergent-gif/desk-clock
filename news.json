@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:12:51.679888+00:00",
+ "updated": "2026-12-21T22:17:51.852135+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nike ends lifetime deal with Kevin Durant",
+    "date": "2026-12-21T22:08:34+00:00"
+   },
+   {
     "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
     "date": "2026-12-21T22:08:11+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
     "date": "2026-12-21T21:07:17+00:00"
-   },
-   {
-    "title": "Capital One to buy Cars.com for about $993 million",
-    "date": "2026-12-21T21:05:55+00:00"
    },
    {
     "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "DSA breaks with Mamdani for teaming with 'fascist' Trump to tackle subway crime, cites mass incarceration",
+    "date": "2026-12-21T22:09:13+00:00"
+   },
    {
     "title": "Iran’s regime under pressure as Bessent backs striking truckers amid Trump’s economic crackdown",
     "date": "2026-12-21T22:03:14+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "TIPPING POINT: Do you tip for counter service or only when seated at table?",
     "date": "2026-12-21T20:46:23+00:00"
-   },
-   {
-    "title": "Buffalo supermarket mass killer found guilty on all 27 federal counts, now faces death penalty",
-    "date": "2026-12-21T20:39:46+00:00"
    }
   ]
  }
