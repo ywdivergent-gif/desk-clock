@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T16:02:40.188607+00:00",
+ "updated": "2026-12-21T16:07:39.347679+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"פירוז בדיפלומטיה יוגבל בזמן\": הבטחות מועצת השלום לעזה, אחרי רצף הפגישות",
+    "date": "2026-12-21T15:58:44+00:00"
+   },
    {
     "title": "מלך מרוקו בפנייה אישית לאיזנקוט: \"מקווה שהשבעתך תסמן יום חדש ביחסים\"",
     "date": "2026-12-21T15:48:46+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מעריצים את הנאצים ודאעש: שני נערים תכננו פיגוע נגד מפלגת השמאל בצרפת",
     "date": "2026-12-21T12:37:15+00:00"
-   },
-   {
-    "title": "יאיר גולן נגד נתניהו: \"הצגת המשטרה ככוח איראני - חציית קו אדום\"",
-    "date": "2026-12-21T12:36:08+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "How wealthy investors use stock-market volatility to save on taxes",
+    "date": "2026-12-21T16:05:52+00:00"
+   },
+   {
+    "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+    "date": "2026-12-21T16:02:38+00:00"
+   },
+   {
+    "title": "Santa vs. the death cross: Typical year-end strength colliding with bearish S&P 500 pattern",
+    "date": "2026-12-21T15:58:49+00:00"
+   },
+   {
     "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
     "date": "2026-12-21T15:58:22+00:00"
    },
@@ -113,10 +125,6 @@
    {
     "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
     "date": "2026-12-21T15:53:08+00:00"
-   },
-   {
-    "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-    "date": "2026-12-21T15:52:37+00:00"
    },
    {
     "title": "Minnesota Gov.-elect Klobuchar appoints Democratic US Rep. Kelly Morrison to replace her in Senate",
@@ -141,14 +149,6 @@
    {
     "title": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
     "date": "2026-12-21T14:15:01+00:00"
-   },
-   {
-    "title": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
-    "date": "2026-12-21T14:06:43+00:00"
-   },
-   {
-    "title": "Treasury yields rise as holiday-shortened week begins",
-    "date": "2026-12-21T14:05:11+00:00"
    }
   ],
   "fox": [
