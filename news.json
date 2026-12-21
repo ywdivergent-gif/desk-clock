@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:12:40.156129+00:00",
+ "updated": "2026-12-21T17:17:39.572757+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-    "date": "2026-12-21T17:09:46+00:00"
+    "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
+    "date": "2026-12-21T17:15:14+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
-    "date": "2026-12-21T17:05:32+00:00"
+    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+    "date": "2026-12-21T17:09:46+00:00"
    },
    {
     "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "'Nobody Wants This' actress Feldshuh takes on Hollywood's anti-Israel rhetoric and 'three greatest myths'",
+    "date": "2026-12-21T17:07:17+00:00"
+   },
+   {
     "title": "Bill Maher says Donald Trump is 'f------ cool in person' during conversation with Nick Cannon",
     "date": "2026-12-21T16:56:20+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "USMNT appoint proven manager Roberto Martinez as head coach through the 2030 World Cup",
     "date": "2026-12-21T15:25:44+00:00"
-   },
-   {
-    "title": "NASCAR fans are angry because a driver threw on a checkered bikini and did her best Danica Patrick? Come on.",
-    "date": "2026-12-21T14:33:10+00:00"
    }
   ]
  }
