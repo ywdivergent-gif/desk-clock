@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:07:52.162927+00:00",
+ "updated": "2026-12-21T19:12:54.004439+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Santa vs. the death cross: Typical year-end strength colliding with bearish S&P 500 pattern",
+    "date": "2026-12-21T19:09:51+00:00"
+   },
+   {
     "title": "How wealthy investors use stock market volatility to save on taxes",
-    "date": "2026-12-21T19:05:02+00:00"
+    "date": "2026-12-21T19:09:18+00:00"
    },
    {
     "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
@@ -131,10 +135,6 @@
     "date": "2026-12-21T18:27:13+00:00"
    },
    {
-    "title": "Santa vs. the death cross: Typical year-end strength colliding with bearish S&P 500 pattern",
-    "date": "2026-12-21T18:08:53+00:00"
-   },
-   {
     "title": "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
     "date": "2026-12-21T17:51:04+00:00"
    },
@@ -153,7 +153,7 @@
   ],
   "fox": [
    {
-    "title": "Timothée Chalamet's Saturday Night Live call for AI safety sparks wave of supportive Democratic posts",
+    "title": "Timothée Chalamet's 'Saturday Night Live' call for AI safety sparks wave of supportive Democratic posts",
     "date": "2026-12-21T18:53:03+00:00"
    },
    {
