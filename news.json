@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T07:42:27.219840+00:00",
+ "updated": "2026-12-21T07:47:27.623838+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "תוגברה האבטחה על יאיר גולן: \"רמת האיום הנשקפת לו - הגבוהה ביותר\"",
+    "date": "2026-12-21T07:36:06+00:00"
+   },
    {
     "title": "תופתעו, הוועדה יכולה לחקור תוך שנה. אם תשתמש ב-AI",
     "date": "2026-12-21T07:08:53+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "דרושה ממשלה רחבה",
     "date": "2026-12-20T22:06:00+00:00"
-   },
-   {
-    "title": "הרב שרוצה אפרטהייד",
-    "date": "2026-12-20T22:04:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Treasury yields hold steady as holiday-shortened week begins",
+    "date": "2026-12-21T07:40:59+00:00"
+   },
+   {
     "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
     "date": "2026-12-21T07:22:50+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
     "date": "2026-12-20T20:06:14+00:00"
-   },
-   {
-    "title": "Anthropic to block Claude from being used to pretrain new AI models",
-    "date": "2026-12-20T19:30:58+00:00"
    }
   ],
   "fox": [
