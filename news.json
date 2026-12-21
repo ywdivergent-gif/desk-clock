@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:47:51.529982+00:00",
+ "updated": "2026-12-21T22:52:51.386975+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Illinois school district defied dad's request over daughter's name, told staff to ignore him: lawsuit",
+    "date": "2026-12-21T22:44:31+00:00"
+   },
+   {
     "title": "Nike terminates NBA Legend Kevin Durant's lifetime partnership in shocking move: report",
     "date": "2026-12-21T22:39:49+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Texas Tech Red Raiders managed two of the worst losses of the season to end their CFB Playoff run",
     "date": "2026-12-21T21:41:14+00:00"
-   },
-   {
-    "title": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
-    "date": "2026-12-21T21:35:01+00:00"
    }
   ]
  }
