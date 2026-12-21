@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T22:17:51.852135+00:00",
+ "updated": "2026-12-21T22:22:51.734046+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נסיעת מבחן: כל מה שצריך לדעת לקראת הפגישה הראשונה של איזנקוט וטראמפ",
+    "date": "2026-12-21T22:16:30+00:00"
+   },
    {
     "title": "הדיון ערב השבעת הממשלה, והפקודה שלא ניתנה: מאחורי סערת התקיפה באיראן",
     "date": "2026-12-21T21:39:10+00:00"
@@ -13,10 +17,6 @@
    {
     "title": "ראש מועצת יש\"ע החדש: \"יו\"ש היא רצועת ביטחון. נשמר את תנופת ההתיישבות\"",
     "date": "2026-12-21T21:15:28+00:00"
-   },
-   {
-    "title": "נסיעת מבחן: כל מה שצריך לדעת לקראת הפגישה הראשונה של איזנקוט וטראמפ",
-    "date": "2026-12-21T21:14:11+00:00"
    },
    {
     "title": "עשרות ילדים ונערים בהתפרעויות נגד הממשלה, המשטרה להורים: \"קחו אחריות\"",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Netanyahu warns Iran ‘buying time’ for WMDs as IRGC vows 'multifaceted' Hormuz operation",
+    "date": "2026-12-21T22:14:44+00:00"
+   },
+   {
+    "title": "Two tickets to the Eagles’ Christmas Eve game cost less than the Linc charges to park one car",
+    "date": "2026-12-21T22:12:51+00:00"
+   },
+   {
     "title": "DSA breaks with Mamdani for teaming with 'fascist' Trump to tackle subway crime, cites mass incarceration",
     "date": "2026-12-21T22:09:13+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Common, treatable condition often linked to death in Parkinson’s and dementia patients",
     "date": "2026-12-21T21:03:41+00:00"
-   },
-   {
-    "title": "Pastor in Wales goes viral as 'hot priest' after Christmas carol event post garners thousands of comments",
-    "date": "2026-12-21T20:55:11+00:00"
-   },
-   {
-    "title": "TIPPING POINT: Do you tip for counter service or only when seated at table?",
-    "date": "2026-12-21T20:46:23+00:00"
    }
   ]
  }
