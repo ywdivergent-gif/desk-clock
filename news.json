@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T06:17:27.367433+00:00",
+ "updated": "2026-12-21T06:22:27.478440+00:00",
  "feeds": {
   "ynet": [
    {
@@ -135,6 +135,10 @@
     "date": "2026-12-20T22:39:30+00:00"
    },
    {
+    "title": "Annual defense bill fails for first time in over six decades",
+    "date": "2026-12-20T20:07:09+00:00"
+   },
+   {
     "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
     "date": "2026-12-20T20:06:14+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
     "date": "2026-12-20T18:45:41+00:00"
-   },
-   {
-    "title": "3 big things we're watching in the holiday-shortened trading week ahead",
-    "date": "2026-12-20T18:18:35+00:00"
    }
   ],
   "fox": [
