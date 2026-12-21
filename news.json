@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:42:39.903145+00:00",
+ "updated": "2026-12-21T15:47:39.862478+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump brags that pro-impeachment Republicans and Thomas Massie are in 'Trump Graveyard'",
+    "date": "2026-12-21T15:38:27+00:00"
+   },
+   {
     "title": "Testing Early, Reducing Risk: Bringing New Space Technologies Closer to the Mission",
     "date": "2026-12-21T15:33:39+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "‘Ghostbusters’ actress says California government ‘not helping’ enough to combat Hollywood industry decline",
     "date": "2026-12-21T13:19:31+00:00"
-   },
-   {
-    "title": "Country music and deer hunting collide as singer HARDY lands a monster buck this season",
-    "date": "2026-12-21T13:11:37+00:00"
    }
   ]
  }
