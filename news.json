@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T21:37:51.655811+00:00",
+ "updated": "2026-12-21T21:42:51.655716+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הדיון ערב השבעת הממשלה, והפקודה שלא ניתנה: מאחורי סערת התקיפה באיראן",
+    "date": "2026-12-21T21:39:10+00:00"
+   },
    {
     "title": "הפרעות בבורין והתמונות הקשות: \"זה עלול היה להסתיים באסון כמו דוואבשה\"",
     "date": "2026-12-21T21:15:59+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מושכים את בלם החירום, ויורדים למסילה: תיעוד הכאוס ששיתק את הרכבות בת\"א",
     "date": "2026-12-21T18:07:48+00:00"
-   },
-   {
-    "title": "גולן בישיבת הממשלה: \"לעצור את הבנייה ההמונית ביו\"ש ואת ההריסות בחברה הערבית\"",
-    "date": "2026-12-21T17:54:18+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
+    "date": "2026-12-21T21:35:01+00:00"
+   },
+   {
     "title": "Cocky giant river otters taunt a jaguar lurking on the shore daring it to jump into the water",
     "date": "2026-12-21T21:18:14+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Gonzaga didn’t get a single AP vote, but one computer ranks the Zags ahead of three of the top five",
     "date": "2026-12-21T20:26:18+00:00"
-   },
-   {
-    "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
-    "date": "2026-12-21T20:25:51+00:00"
    }
   ]
  }
