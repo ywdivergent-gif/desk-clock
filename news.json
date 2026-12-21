@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T16:07:39.347679+00:00",
+ "updated": "2026-12-21T16:12:39.261125+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ראש ממשלת גרינלנד מודה: חששתי שטראמפ ישלח כוחות ללכוד אותי כמו את מדורו",
+    "date": "2026-12-21T16:03:41+00:00"
+   },
    {
     "title": "\"פירוז בדיפלומטיה יוגבל בזמן\": הבטחות מועצת השלום לעזה, אחרי רצף הפגישות",
     "date": "2026-12-21T15:58:44+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אלמוג כהן: \"מריח שהולך להיות ירי חי. זה ייגמר במלחמת אזרחים\"",
     "date": "2026-12-21T12:42:01+00:00"
-   },
-   {
-    "title": "מעריצים את הנאצים ודאעש: שני נערים תכננו פיגוע נגד מפלגת השמאל בצרפת",
-    "date": "2026-12-21T12:37:15+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Here's why Jim Cramer sees a buying opportunity as Micron shares slide",
+    "date": "2026-12-21T16:08:43+00:00"
+   },
+   {
+    "title": "Some fast food stocks are attempting to break out. Josh Brown on how to trade them",
+    "date": "2026-12-21T16:07:06+00:00"
+   },
+   {
     "title": "How wealthy investors use stock-market volatility to save on taxes",
     "date": "2026-12-21T16:05:52+00:00"
    },
@@ -135,20 +143,12 @@
     "date": "2026-12-21T15:09:00+00:00"
    },
    {
-    "title": "Kelly Evans: Cinemark showed money can be made in movies. Investor now sees potential in this stock",
-    "date": "2026-12-21T14:52:24+00:00"
-   },
-   {
     "title": "Capital One to buy Cars.com for about $993 million",
     "date": "2026-12-21T14:43:00+00:00"
    },
    {
     "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
     "date": "2026-12-21T14:37:49+00:00"
-   },
-   {
-    "title": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
-    "date": "2026-12-21T14:15:01+00:00"
    }
   ],
   "fox": [
