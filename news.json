@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:52:39.898257+00:00",
+ "updated": "2026-12-21T16:57:40.170469+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,11 @@
   "cnbc": [
    {
     "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
-    "date": "2026-12-21T16:46:46+00:00"
+    "date": "2026-12-21T16:55:44+00:00"
    },
    {
     "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
-    "date": "2026-12-21T16:42:21+00:00"
+    "date": "2026-12-21T16:53:00+00:00"
    },
    {
     "title": "Capital One to buy Cars.com for about $993 million",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Mom’s insanity verdict sparks Lindsay Clancy comparison from her defense lawyer",
+    "date": "2026-12-21T16:48:07+00:00"
+   },
+   {
     "title": "Idaho student massacre survivor scores legal victory in fight to keep face hidden in police video",
     "date": "2026-12-21T16:32:11+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Viral Reddit thread reveals what people are most confident will happen in the year 2027",
     "date": "2026-12-21T13:52:56+00:00"
-   },
-   {
-    "title": "Baker Mayfield throws serious shade at Browns shortly after Bucs get eliminated from playoff contention",
-    "date": "2026-12-21T13:44:21+00:00"
    }
   ]
  }
