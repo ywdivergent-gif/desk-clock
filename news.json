@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:17:39.189340+00:00",
+ "updated": "2026-12-21T16:22:39.764220+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
+    "date": "2026-12-21T16:19:07+00:00"
+   },
+   {
     "title": "Here's why Jim Cramer sees a buying opportunity as Micron shares slide",
     "date": "2026-12-21T16:08:43+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Santa vs. the death cross: Typical year-end strength colliding with bearish S&P 500 pattern",
     "date": "2026-12-21T15:58:49+00:00"
-   },
-   {
-    "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
-    "date": "2026-12-21T15:58:22+00:00"
    },
    {
     "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Treasury whistleblower payouts for busting fraudsters expected to begin this June",
+    "date": "2026-12-21T16:13:31+00:00"
+   },
    {
     "title": "Trump brags that pro-impeachment Republicans and Thomas Massie are in 'Trump Graveyard'",
     "date": "2026-12-21T15:38:27+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Singer hit in the head with drone mid-performance at festival in India",
     "date": "2026-12-21T13:25:24+00:00"
-   },
-   {
-    "title": "‘Ghostbusters’ actress says California government ‘not helping’ enough to combat Hollywood industry decline",
-    "date": "2026-12-21T13:19:31+00:00"
    }
   ]
  }
