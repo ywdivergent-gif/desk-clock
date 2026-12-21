@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:02:39.671930+00:00",
+ "updated": "2026-12-21T13:07:39.158933+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "How wealthy investors use stock-market volatility to save on taxes",
+    "date": "2026-12-21T13:00:01+00:00"
+   },
+   {
     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
     "date": "2026-12-21T12:26:24+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Annual defense bill fails for first time in over six decades",
     "date": "2026-12-20T20:07:09+00:00"
-   },
-   {
-    "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-    "date": "2026-12-20T18:45:41+00:00"
    }
   ],
   "fox": [
