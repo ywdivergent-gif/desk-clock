@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:32:51.926463+00:00",
+ "updated": "2026-12-21T20:37:52.057084+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
+    "date": "2026-12-21T20:35:34+00:00"
+   },
+   {
     "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
     "date": "2026-12-21T20:32:30+00:00"
    },
    {
-    "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
-    "date": "2026-12-21T20:12:31+00:00"
+    "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
+    "date": "2026-12-21T20:09:14+00:00"
    },
    {
     "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
@@ -145,13 +149,25 @@
    {
     "title": "Santa vs. the death cross: Typical year-end strength colliding with bearish S&P 500 pattern",
     "date": "2026-12-21T19:09:51+00:00"
-   },
-   {
-    "title": "How wealthy investors use stock market volatility to save on taxes",
-    "date": "2026-12-21T19:09:18+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "College football freshman carted out of bowl game on backboard, sparks classy gesture from opponent",
+    "date": "2026-12-21T20:28:25+00:00"
+   },
+   {
+    "title": "Gonzaga didn’t get a single AP vote, but one computer ranks the Zags ahead of three of the top five",
+    "date": "2026-12-21T20:26:18+00:00"
+   },
+   {
+    "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
+    "date": "2026-12-21T20:25:51+00:00"
+   },
+   {
+    "title": "Airport officials force mom to dump 200 ounces of breast milk: 'Never been more mad'",
+    "date": "2026-12-21T20:25:20+00:00"
+   },
    {
     "title": "JK Rowling says ‘99.99%’ of encounters with strangers are positive despite transgender backlash",
     "date": "2026-12-21T20:20:55+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "How to get popular Apple and Samsung phones for $0 upfront with T-Mobile's T-Mix plans",
     "date": "2026-12-21T19:28:52+00:00"
-   },
-   {
-    "title": "TJ Watt is wrong, his interview with ESPN's Laura Rutledge was on the record, by definition",
-    "date": "2026-12-21T19:25:43+00:00"
-   },
-   {
-    "title": "PGA Tour sees significant decrease in total prize money with fewer events on 2027 schedule",
-    "date": "2026-12-21T19:24:45+00:00"
-   },
-   {
-    "title": "Vance wins Turning Point USA AmericaFest 2028 straw poll, but another name surges since last year",
-    "date": "2026-12-21T19:18:52+00:00"
-   },
-   {
-    "title": "Hochul declares she's 'proud to endorse' AOC in New York Senate race",
-    "date": "2026-12-21T19:05:54+00:00"
    }
   ]
  }
