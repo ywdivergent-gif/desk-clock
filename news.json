@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T04:42:14.312041+00:00",
+ "updated": "2026-12-21T04:47:14.039092+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "תחזית מזג האוויר: עלייה קלה בטמפרטורות - לקראת התחממות נוספת",
+    "title": "הלילה הארוך בשנה היה קר, בהמשך השבוע - מהפך במזג האוויר | התחזית המלאה",
     "date": "2026-12-21T04:18:15+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Detroit Lions outlast Minnesota Vikings in battle to stay alive atop competitive NFC North",
+    "date": "2026-12-21T04:33:01+00:00"
+   },
+   {
     "title": "Dan Quinn belongs on the hot seat after Commanders blow another game they had no business losing",
     "date": "2026-12-21T03:43:57+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
     "date": "2026-12-21T00:35:48+00:00"
-   },
-   {
-    "title": "Fernando Mendoza's 'miracle' touchdown run should give Raiders fans faith in the team's future",
-    "date": "2026-12-21T00:26:48+00:00"
    }
   ]
  }
