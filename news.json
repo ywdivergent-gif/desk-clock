@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T10:17:27.404530+00:00",
+ "updated": "2026-12-21T10:22:27.315758+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לפיד הודיע: מאיר כהן - השגריר החדש במרוקו",
+    "date": "2026-12-21T10:15:30+00:00"
+   },
    {
     "title": "איזנקוט שוחח עם א-סיסי: \"אינטרס משותף בפירוק יכולות חמאס\"",
     "date": "2026-12-21T10:03:04+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ה\"תכלית\" של איזנקוט: מכון המחקר שמשרטט את מדיניות הממשלה",
     "date": "2026-12-21T04:51:21+00:00"
-   },
-   {
-    "title": "הלילה הארוך בשנה היה קר, בהמשך השבוע - מהפך במזג האוויר | התחזית המלאה",
-    "date": "2026-12-21T04:18:15+00:00"
    }
   ],
   "ynetnews": [
@@ -103,14 +103,6 @@
   ],
   "cnbc": [
    {
-    "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
-    "date": "2026-12-21T10:10:52+00:00"
-   },
-   {
-    "title": "Treasury yields hold steady as holiday-shortened week begins",
-    "date": "2026-12-21T08:41:15+00:00"
-   },
-   {
     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
     "date": "2026-12-21T08:28:12+00:00"
    },
@@ -149,6 +141,14 @@
    {
     "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
     "date": "2026-12-20T20:06:14+00:00"
+   },
+   {
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "date": "2026-12-20T19:30:58+00:00"
+   },
+   {
+    "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+    "date": "2026-12-20T18:45:41+00:00"
    }
   ],
   "fox": [
