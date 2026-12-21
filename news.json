@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T12:52:39.057079+00:00",
+ "updated": "2026-12-21T12:57:39.401011+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "אלמוג כהן על ההפגנות: \"אני מריח שהולך להיות ירי חי. זה ייגמר במלחמת אזרחים\"",
+    "title": "ההערכה של אלמוג כהן על ההפגנות: \"מריח שהולך להיות ירי חי. זה ייגמר במלחמת אזרחים\"",
     "date": "2026-12-21T12:42:01+00:00"
    },
    {
@@ -115,6 +115,14 @@
     "date": "2026-12-21T10:55:35+00:00"
    },
    {
+    "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+    "date": "2026-12-21T10:29:41+00:00"
+   },
+   {
+    "title": "Treasury yields hold steady as holiday-shortened week begins",
+    "date": "2026-12-21T08:41:15+00:00"
+   },
+   {
     "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
     "date": "2026-12-21T07:22:50+00:00"
    },
@@ -139,19 +147,15 @@
     "date": "2026-12-20T20:07:09+00:00"
    },
    {
-    "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
-    "date": "2026-12-20T20:06:14+00:00"
-   },
-   {
-    "title": "Anthropic to block Claude from being used to pretrain new AI models",
-    "date": "2026-12-20T19:30:58+00:00"
-   },
-   {
     "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
     "date": "2026-12-20T18:45:41+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "All Packers linebacker Ty'Ron Hopper wants for Christmas is his two front teeth",
+    "date": "2026-12-21T12:47:53+00:00"
+   },
    {
     "title": "Olympic softball legend Leah O'Brien-Amico recalls teammates' anti-Christian bias, praying to Satan",
     "date": "2026-12-21T12:16:09+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "ASRA NOMANI: How Anthropic sparked a backlash 'topple their empire' by cuffing Claude customers",
     "date": "2026-12-21T11:00:30+00:00"
-   },
-   {
-    "title": "No seat, no tip: Woman gets 'side eye' over $8 iced coffee, reigniting tipping debate",
-    "date": "2026-12-21T11:00:28+00:00"
    }
   ]
  }
