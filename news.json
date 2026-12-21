@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T13:07:39.158933+00:00",
+ "updated": "2026-12-21T13:12:39.823737+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נתניהו טוען: \"היינו צריכים להיות היום אחרי תקיפה באיראן\" | ישיר",
+    "date": "2026-12-21T13:10:34+00:00"
+   },
    {
     "title": "ההערכה של אלמוג כהן על ההפגנות: \"מריח שהולך להיות ירי חי. זה ייגמר במלחמת אזרחים\"",
     "date": "2026-12-21T12:42:01+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "תודה, תודה לכם",
     "date": "2026-12-21T11:06:42+00:00"
-   },
-   {
-    "title": "שאלת הסדרת מעמדם של המשתמטים",
-    "date": "2026-12-21T10:53:01+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Treasure hunters strike gold on Henry VIII's old hunting grounds with rare 500-year-old find",
+    "date": "2026-12-21T13:00:26+00:00"
+   },
+   {
     "title": "All Packers linebacker Ty'Ron Hopper wants for Christmas is his two front teeth",
     "date": "2026-12-21T12:47:53+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Rep Thomas Massie says 2028 GOP nominee needs to oppose Iran war, 'proxy wars' to win",
     "date": "2026-12-21T11:39:40+00:00"
-   },
-   {
-    "title": "ASRA NOMANI: How Anthropic sparked a backlash 'topple their empire' by cuffing Claude customers",
-    "date": "2026-12-21T11:00:30+00:00"
    }
   ]
  }
