@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T20:02:52.161327+00:00",
+ "updated": "2026-12-21T20:07:51.839020+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+    "date": "2026-12-21T20:06:21+00:00"
+   },
+   {
+    "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
+    "date": "2026-12-21T20:03:45+00:00"
+   },
+   {
     "title": "Christmas tree indicator points to cautious consumer spending",
     "date": "2026-12-21T20:02:08+00:00"
    },
@@ -123,10 +131,6 @@
     "date": "2026-12-21T19:31:01+00:00"
    },
    {
-    "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-    "date": "2026-12-21T19:26:06+00:00"
-   },
-   {
     "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
     "date": "2026-12-21T19:17:13+00:00"
    },
@@ -145,16 +149,16 @@
    {
     "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
     "date": "2026-12-21T18:45:08+00:00"
-   },
-   {
-    "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
-    "date": "2026-12-21T18:27:13+00:00"
    }
   ],
   "fox": [
    {
     "title": "Timothée Chalamet's history of cultural commentary, from George Floyd marches to AI warning",
     "date": "2026-12-21T20:00:55+00:00"
+   },
+   {
+    "title": "Table for one: Why more Americans — even couples — are eating alone this holiday season",
+    "date": "2026-12-21T19:58:10+00:00"
    },
    {
     "title": "Cowboys' lack of discipline 'absolutely atrocious,' former NFL head coach says",
@@ -195,10 +199,6 @@
    {
     "title": "Afghan men among those charged in Virginia high school brawl",
     "date": "2026-12-21T18:34:33+00:00"
-   },
-   {
-    "title": "Raiders fan gets dragged into crazy brawl, gently shoved over a row of seats and eats pillow soft punch",
-    "date": "2026-12-21T18:22:08+00:00"
    }
   ]
  }
