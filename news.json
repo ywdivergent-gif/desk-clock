@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-21T21:22:51.383017+00:00",
+ "updated": "2026-12-21T21:27:51.577180+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הפרעות בבורין והתמונות הקשות: \"זה עלול היה להסתיים באסון כמו דוואבשה\"",
+    "date": "2026-12-21T21:15:59+00:00"
+   },
    {
     "title": "ראש מועצת יש\"ע החדש: \"יו\"ש היא רצועת ביטחון. נשמר את תנופת ההתיישבות\"",
     "date": "2026-12-21T21:15:28+00:00"
    },
    {
-    "title": "נסיעת מבחן: הפגישה הראשונה בין טראמפ לאיזנקוט | מטרות רה\"מ במאר-א-לאגו",
+    "title": "נסיעת מבחן: כל מה שצריך לדעת לקראת הפגישה הראשונה של איזנקוט וטראמפ",
     "date": "2026-12-21T21:14:11+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "גולן בישיבת הממשלה: \"לעצור את הבנייה ההמונית ביו\"ש ואת ההריסות בחברה הערבית\"",
     "date": "2026-12-21T17:54:18+00:00"
-   },
-   {
-    "title": "סימם את אשתו וגייס גברים לאנוס אותה במשך 13 שנה: מאסר עולם ב\"פרשת ג'יזל פליקו הבריטית\"",
-    "date": "2026-12-21T17:50:01+00:00"
    }
   ],
   "ynetnews": [
@@ -107,12 +107,12 @@
     "date": "2026-12-21T21:20:45+00:00"
    },
    {
-    "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-    "date": "2026-12-21T21:07:17+00:00"
+    "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war & military operations",
+    "date": "2026-12-21T21:13:10+00:00"
    },
    {
-    "title": "Capital One to buy Cars.com for about $993 million",
-    "date": "2026-12-21T21:05:55+00:00"
+    "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+    "date": "2026-12-21T21:07:17+00:00"
    },
    {
     "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Cocky giant river otters taunt a jaguar lurking on the shore daring it to jump into the water",
+    "date": "2026-12-21T21:18:14+00:00"
+   },
+   {
+    "title": "Thousands of troops evacuated from unsafe barracks in Pentagon overhaul of emergency policy",
+    "date": "2026-12-21T21:16:18+00:00"
+   },
+   {
     "title": "Common, treatable condition often linked to death in Parkinson’s and dementia patients",
     "date": "2026-12-21T21:03:41+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Three Iranians killed in suspected US drone strike on Baghdad-Basra highway in southern Iraq",
     "date": "2026-12-21T20:25:51+00:00"
-   },
-   {
-    "title": "Airport officials force mom to dump 200 ounces of breast milk: 'Never been more mad'",
-    "date": "2026-12-21T20:25:20+00:00"
-   },
-   {
-    "title": "JK Rowling says ‘99.99%’ of encounters with strangers are positive despite transgender backlash",
-    "date": "2026-12-21T20:20:55+00:00"
    }
   ]
  }
