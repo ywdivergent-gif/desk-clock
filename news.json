@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T16:42:39.600326+00:00",
+ "updated": "2026-12-21T16:47:39.546789+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שרת האוצר חשפה: \"נפער בור תקציבי של מיליארדים בתקציב הביטחון, המשימה הראשונה - לתחקר\"",
+    "date": "2026-12-21T16:37:56+00:00"
+   },
    {
     "title": "ראש ממשלת גרינלנד מודה: פחדתי שטראמפ ישלח כוחות ללכוד אותי כמו את מדורו",
     "date": "2026-12-21T16:03:41+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נתניהו טען שרה\"מ ביטל תקיפה באיראן. איזנקוט: \"הוא משקר כמו שהוא נושם\"",
     "date": "2026-12-21T13:10:34+00:00"
-   },
-   {
-    "title": "אלמוג כהן: \"מריח שהולך להיות ירי חי. זה ייגמר במלחמת אזרחים\"",
-    "date": "2026-12-21T12:42:01+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
-    "date": "2026-12-21T16:42:21+00:00"
+    "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
+    "date": "2026-12-21T16:46:46+00:00"
    },
    {
-    "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
-    "date": "2026-12-21T16:40:37+00:00"
+    "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
+    "date": "2026-12-21T16:42:21+00:00"
    },
    {
     "title": "Capital One to buy Cars.com for about $993 million",
@@ -123,8 +123,8 @@
     "date": "2026-12-21T16:19:07+00:00"
    },
    {
-    "title": "Here's why Jim Cramer sees a buying opportunity as Micron shares slide",
-    "date": "2026-12-21T16:08:43+00:00"
+    "title": "We're buying more shares of our other 2 financial stocks",
+    "date": "2026-12-21T16:15:14+00:00"
    },
    {
     "title": "Some fast food stocks are attempting to break out. Josh Brown on how to trade them",
