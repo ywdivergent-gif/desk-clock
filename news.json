@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:17:13.896714+00:00",
+ "updated": "2026-12-21T03:22:14.092715+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "California mayoral hopeful who touted election safeguards jailed after lying about where she lived",
+    "date": "2026-12-21T03:07:32+00:00"
+   },
+   {
     "title": "Senate unanimously approves rule banning senator-staffer relationships",
     "date": "2026-12-21T02:30:57+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Polar bear chases group of people into building and paws at glass door in wild viral video",
     "date": "2026-12-21T00:11:27+00:00"
-   },
-   {
-    "title": "Spencer Pratt commits to staying in politics at AmFest, threatens to find ‘patriot farmer’ to challenge Thune",
-    "date": "2026-12-21T00:11:14+00:00"
    }
   ]
  }
