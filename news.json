@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:22:51.734046+00:00",
+ "updated": "2026-12-21T22:27:51.535493+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Hazing scandal rocks Boston College as 'thorough' investigation leads to men's hockey team suspension",
+    "date": "2026-12-21T22:19:56+00:00"
+   },
+   {
     "title": "Netanyahu warns Iran ‘buying time’ for WMDs as IRGC vows 'multifaceted' Hormuz operation",
     "date": "2026-12-21T22:14:44+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Thousands of troops evacuated from unsafe barracks in Pentagon overhaul of emergency policy",
     "date": "2026-12-21T21:16:18+00:00"
-   },
-   {
-    "title": "Common, treatable condition often linked to death in Parkinson’s and dementia patients",
-    "date": "2026-12-21T21:03:41+00:00"
    }
   ]
  }
