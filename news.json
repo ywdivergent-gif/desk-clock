@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:02:39.064591+00:00",
+ "updated": "2026-12-21T14:07:39.972487+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,28 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures climb on Monday, extending last week's 3-day Wall Street rally: Live updates",
+    "date": "2026-12-21T14:07:11+00:00"
+   },
+   {
+    "title": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
+    "date": "2026-12-21T14:06:43+00:00"
+   },
+   {
+    "title": "Treasury yields rise as holiday-shortened week begins",
+    "date": "2026-12-21T14:05:11+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves premarket Monday: CoreWeave, Anthropic, Nike, Oracle & more",
+    "date": "2026-12-21T14:05:10+00:00"
+   },
+   {
     "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
     "date": "2026-12-21T13:53:03+00:00"
    },
    {
     "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
     "date": "2026-12-21T13:45:01+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves premarket Monday: CoreWeave, Anthropic, Nike, Oracle & more",
-    "date": "2026-12-21T13:35:01+00:00"
    },
    {
     "title": "Here are Monday's biggest analyst calls: Anthropic, Nvidia, SpaceX, Tesla, Apple, Dollar General  & more",
@@ -123,24 +135,12 @@
     "date": "2026-12-21T13:29:02+00:00"
    },
    {
-    "title": "How wealthy investors use stock-market volatility to save on taxes",
-    "date": "2026-12-21T13:00:01+00:00"
-   },
-   {
     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
     "date": "2026-12-21T12:26:24+00:00"
    },
    {
-    "title": "Stock futures climb on Monday, extending last week's 3-day Wall Street rally: Live updates",
-    "date": "2026-12-21T12:11:43+00:00"
-   },
-   {
     "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
     "date": "2026-12-21T10:29:41+00:00"
-   },
-   {
-    "title": "Treasury yields hold steady as holiday-shortened week begins",
-    "date": "2026-12-21T08:41:15+00:00"
    },
    {
     "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
