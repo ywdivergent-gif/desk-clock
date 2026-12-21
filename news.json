@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:37:13.830410+00:00",
+ "updated": "2026-12-21T00:42:13.981413+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
+    "date": "2026-12-21T00:35:48+00:00"
+   },
+   {
+    "title": "Fernando Mendoza's 'miracle' touchdown run should give Raiders fans faith in the team's future",
+    "date": "2026-12-21T00:26:48+00:00"
+   },
+   {
     "title": "NORAD puts Santa Claus on its radar as beloved Christmas Eve military tradition enters its 71st year",
     "date": "2026-12-21T00:21:51+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Three NFL head coaches on the hot seat turn the heat higher with a day of brutal and inexplicable losses",
     "date": "2026-12-20T23:03:48+00:00"
-   },
-   {
-    "title": "Deadly car explosion near Tehran sparks ‘assassination’ claims as Iran issues defiant warning",
-    "date": "2026-12-20T23:02:03+00:00"
-   },
-   {
-    "title": "Four arrests mark sharp turn in probe of Florida commissioner’s son shot dead inside tent while camping",
-    "date": "2026-12-20T22:35:32+00:00"
    }
   ]
  }
