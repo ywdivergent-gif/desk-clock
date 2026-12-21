@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:27:51.535493+00:00",
+ "updated": "2026-12-21T22:32:51.402464+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Lauren Boebert makes surprise exit from Congress after losing one of Colorado's reddest districts",
+    "date": "2026-12-21T22:22:03+00:00"
+   },
+   {
     "title": "Hazing scandal rocks Boston College as 'thorough' investigation leads to men's hockey team suspension",
     "date": "2026-12-21T22:19:56+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Cocky giant river otters taunt a jaguar lurking on the shore daring it to jump into the water",
     "date": "2026-12-21T21:18:14+00:00"
-   },
-   {
-    "title": "Thousands of troops evacuated from unsafe barracks in Pentagon overhaul of emergency policy",
-    "date": "2026-12-21T21:16:18+00:00"
    }
   ]
  }
