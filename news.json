@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:22:39.509709+00:00",
+ "updated": "2026-12-21T14:27:39.588757+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves premarket Monday: CoreWeave, Anthropic, Nike, Oracle & more",
+    "date": "2026-12-21T14:26:12+00:00"
+   },
+   {
     "title": "Stock futures climb on Monday, extending last week's 3-day Wall Street rally: Live updates",
     "date": "2026-12-21T14:10:30+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Treasury yields rise as holiday-shortened week begins",
     "date": "2026-12-21T14:05:11+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves premarket Monday: CoreWeave, Anthropic, Nike, Oracle & more",
-    "date": "2026-12-21T14:05:10+00:00"
    },
    {
     "title": "Duke signs jersey patch deal with AI startup Serval",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Sophie Cunningham bucks dating rumors, puts PBR video mystery man in the friend zone",
+    "date": "2026-12-21T14:16:35+00:00"
+   },
    {
     "title": "Viral Reddit thread reveals what people are most confident will happen in the year 2027",
     "date": "2026-12-21T13:52:56+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Indiana-BYU shows why Curt Cignetti was right to call out the CFP selection committee | Ian Miller",
     "date": "2026-12-21T12:09:45+00:00"
-   },
-   {
-    "title": "Iconic restaurants in Dem-led state shuttering at alarming rate and more top headlines",
-    "date": "2026-12-21T12:06:28+00:00"
    }
   ]
  }
