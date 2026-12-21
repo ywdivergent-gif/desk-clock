@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:32:52.357496+00:00",
+ "updated": "2026-12-21T19:37:52.005189+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
+    "date": "2026-12-21T19:33:40+00:00"
+   },
+   {
+    "title": "Anthropic launches two new AI models, Claude Opus 5.6 and Claude Sonnet 5.6",
+    "date": "2026-12-21T19:31:01+00:00"
+   },
+   {
+    "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+    "date": "2026-12-21T19:26:06+00:00"
+   },
+   {
     "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
     "date": "2026-12-21T19:17:13+00:00"
    },
    {
-    "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
-    "date": "2026-12-21T19:13:59+00:00"
+    "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+    "date": "2026-12-21T19:15:23+00:00"
    },
    {
     "title": "This e-commerce software stock is emerging as an unlikely AI winner",
@@ -137,21 +149,17 @@
    {
     "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
     "date": "2026-12-21T18:27:13+00:00"
-   },
-   {
-    "title": "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
-    "date": "2026-12-21T17:51:04+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Monday: Anthropic, Viking Therapeutics, X-Energy, CoreWeave & more",
-    "date": "2026-12-21T17:34:35+00:00"
-   },
-   {
-    "title": "Jim Cramer's list of stocks to buy — and names to trim — right now",
-    "date": "2026-12-21T16:41:33+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "How to get popular Apple and Samsung phones for $0 upfront with T-Mobile's T-Mix plans",
+    "date": "2026-12-21T19:28:52+00:00"
+   },
+   {
+    "title": "TJ Watt is wrong, his interview with ESPN's Laura Rutledge was on the record, by definition",
+    "date": "2026-12-21T19:25:43+00:00"
+   },
    {
     "title": "PGA Tour sees significant decrease in total prize money with fewer events on 2027 schedule",
     "date": "2026-12-21T19:24:45+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "'Looksmaxxing' horror: Online guru 'Clavicular' denies alleged attack on teen",
     "date": "2026-12-21T17:47:02+00:00"
-   },
-   {
-    "title": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
-    "date": "2026-12-21T17:27:21+00:00"
-   },
-   {
-    "title": "Duke Blue Devils favored over Texas Tech Red Raiders in Madison Square Garden showdown",
-    "date": "2026-12-21T17:26:54+00:00"
    }
   ]
  }
