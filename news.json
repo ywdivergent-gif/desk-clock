@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:37:40.137665+00:00",
+ "updated": "2026-12-21T14:42:39.501298+00:00",
  "feeds": {
   "ynet": [
    {
@@ -39,7 +39,7 @@
     "date": "2026-12-21T12:36:08+00:00"
    },
    {
-    "title": "ליברמן: מיישמים את דברי שרה נתניהו - אם ביבי לא רה\"מ שהמדינה תישרף",
+    "title": "ליברמן: הם מממשים את דברי שרה נתניהו - אם ביבי לא רה\"מ שהמדינה תישרף",
     "date": "2026-12-21T12:16:34+00:00"
    },
    {
@@ -104,11 +104,15 @@
   "cnbc": [
    {
     "title": "Stocks jump to start holiday week as tech shares continue comeback: Live updates",
-    "date": "2026-12-21T14:35:32+00:00"
+    "date": "2026-12-21T14:42:11+00:00"
    },
    {
     "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-    "date": "2026-12-21T14:35:30+00:00"
+    "date": "2026-12-21T14:40:52+00:00"
+   },
+   {
+    "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+    "date": "2026-12-21T14:37:49+00:00"
    },
    {
     "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
@@ -135,10 +139,6 @@
     "date": "2026-12-21T13:53:03+00:00"
    },
    {
-    "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-    "date": "2026-12-21T13:45:01+00:00"
-   },
-   {
     "title": "Here are Monday's biggest analyst calls: Anthropic, Nvidia, SpaceX, Tesla, Apple, Dollar General  & more",
     "date": "2026-12-21T13:32:35+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "NASCAR fans are angry because a driver threw on a checkered bikini and did her best Danica Patrick? Come on.",
+    "date": "2026-12-21T14:33:10+00:00"
+   },
    {
     "title": "Sophie Cunningham bucks dating rumors, puts PBR video mystery man in the friend zone",
     "date": "2026-12-21T14:16:35+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Olympic softball legend Leah O'Brien-Amico recalls teammates' anti-Christian bias, praying to Satan",
     "date": "2026-12-21T12:16:09+00:00"
-   },
-   {
-    "title": "Indiana-BYU shows why Curt Cignetti was right to call out the CFP selection committee | Ian Miller",
-    "date": "2026-12-21T12:09:45+00:00"
    }
   ]
  }
