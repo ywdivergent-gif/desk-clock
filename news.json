@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:27:39.160392+00:00",
+ "updated": "2026-12-21T16:32:39.241309+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
+    "date": "2026-12-21T16:32:14+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
+    "date": "2026-12-21T16:32:12+00:00"
+   },
+   {
     "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
     "date": "2026-12-21T16:19:07+00:00"
    },
@@ -131,10 +139,6 @@
     "date": "2026-12-21T15:53:48+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
-    "date": "2026-12-21T15:53:08+00:00"
-   },
-   {
     "title": "Minnesota Gov.-elect Klobuchar appoints Democratic US Rep. Kelly Morrison to replace her in Senate",
     "date": "2026-12-21T15:27:36+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Capital One to buy Cars.com for about $993 million",
     "date": "2026-12-21T14:43:00+00:00"
-   },
-   {
-    "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
-    "date": "2026-12-21T14:37:49+00:00"
    }
   ],
   "fox": [
