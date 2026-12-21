@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T01:57:14.070922+00:00",
+ "updated": "2026-12-21T02:02:14.551868+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims",
+    "date": "2026-12-21T01:51:23+00:00"
+   },
+   {
     "title": "Young cop killed by suspected DUI driver while responding to another DUI days before Christmas: police",
     "date": "2026-12-21T01:29:57+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Skipping one everyday food could raise your disease risk, major study warns",
     "date": "2026-12-20T23:34:50+00:00"
-   },
-   {
-    "title": "Mamdani’s anti-rich push backfires as wealthy cash in on NYC home sales",
-    "date": "2026-12-20T23:32:12+00:00"
    }
   ]
  }
