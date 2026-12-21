@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:32:15.218955+00:00",
+ "updated": "2026-12-21T00:37:13.830410+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "NORAD puts Santa Claus on its radar as beloved Christmas Eve military tradition enters its 71st year",
+    "date": "2026-12-21T00:21:51+00:00"
+   },
+   {
+    "title": "Arizona prosecutors seek death penalty after they say first date ended in shallow desert grave",
+    "date": "2026-12-21T00:19:15+00:00"
+   },
+   {
     "title": "Polar bear chases group of people into building and paws at glass door in wild viral video",
     "date": "2026-12-21T00:11:27+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Four arrests mark sharp turn in probe of Florida commissioner’s son shot dead inside tent while camping",
     "date": "2026-12-20T22:35:32+00:00"
-   },
-   {
-    "title": "With ‘Protect College Sports Act’ set to pass in 2028, 2027 will be mad dash at last true ‘wild west’ season",
-    "date": "2026-12-20T22:13:16+00:00"
-   },
-   {
-    "title": "Attorney to cancel Andrew Jackson leads group that gave $1M to Obama Presidential Center",
-    "date": "2026-12-20T21:55:45+00:00"
    }
   ]
  }
