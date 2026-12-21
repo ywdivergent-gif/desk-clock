@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:32:39.373434+00:00",
+ "updated": "2026-12-21T13:37:39.274236+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves premarket Monday: CoreWeave, Anthropic, Nike, Oracle & more",
+    "date": "2026-12-21T13:35:01+00:00"
+   },
+   {
+    "title": "Here are Monday's biggest analyst calls: Anthropic, Nvidia, SpaceX, Tesla, Apple, Dollar General  & more",
+    "date": "2026-12-21T13:32:35+00:00"
+   },
+   {
+    "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+    "date": "2026-12-21T13:15:01+00:00"
+   },
+   {
     "title": "How wealthy investors use stock-market volatility to save on taxes",
     "date": "2026-12-21T13:00:01+00:00"
    },
@@ -137,21 +149,13 @@
    {
     "title": "Nvidia customer Megaspeed could face further action in Singapore",
     "date": "2026-12-21T03:38:01+00:00"
-   },
-   {
-    "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
-    "date": "2026-12-20T23:45:53+00:00"
-   },
-   {
-    "title": "SpaceX aborts Starship test flight due to fuel leak",
-    "date": "2026-12-20T22:39:30+00:00"
-   },
-   {
-    "title": "Annual defense bill fails for first time in over six decades",
-    "date": "2026-12-20T20:07:09+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Singer hit in the head with drone mid-performance at festival in India",
+    "date": "2026-12-21T13:25:24+00:00"
+   },
    {
     "title": "‘Ghostbusters’ actress says California government ‘not helping’ enough to combat Hollywood industry decline",
     "date": "2026-12-21T13:19:31+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Worst health habits for people 55 and up, according to longevity experts",
     "date": "2026-12-21T12:00:44+00:00"
-   },
-   {
-    "title": "Georgia father fumes as illegal immigrant with criminal record is charged in son's road rage murder",
-    "date": "2026-12-21T12:00:37+00:00"
    }
   ]
  }
