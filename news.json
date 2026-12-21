@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T15:47:39.862478+00:00",
+ "updated": "2026-12-21T15:52:39.512951+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+    "date": "2026-12-21T15:51:18+00:00"
+   },
+   {
     "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
     "date": "2026-12-21T15:32:36+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
     "date": "2026-12-21T15:09:00+00:00"
-   },
-   {
-    "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-    "date": "2026-12-21T15:05:13+00:00"
    },
    {
     "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
