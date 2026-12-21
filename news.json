@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T12:12:38.828730+00:00",
+ "updated": "2026-12-21T12:17:38.978787+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Iconic restaurants in Dem-led state shuttering at alarming rate and more top headlines",
+    "date": "2026-12-21T12:06:28+00:00"
+   },
+   {
     "title": "NFL Week 15 Sunday takeaways: How about more hype for the Panthers and a lot less for Shedeur Sanders?",
     "date": "2026-12-21T12:03:00+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Pioneer Woman's Cinnamon Rolls",
     "date": "2026-12-21T10:50:20+00:00"
-   },
-   {
-    "title": "Democrats’ new minimum wage plan could cost millions of Americans their jobs",
-    "date": "2026-12-21T10:00:44+00:00"
    }
   ]
  }
