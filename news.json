@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:42:52.340058+00:00",
+ "updated": "2026-12-21T19:47:51.936638+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Timothée Chalamet's history of cultural commentary, from George Floyd marches to AI warning",
+    "date": "2026-12-21T20:00:55+00:00"
+   },
+   {
     "title": "Cowboys' lack of discipline 'absolutely atrocious,' former NFL head coach says",
     "date": "2026-12-21T19:34:56+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Raiders fan gets dragged into crazy brawl, gently shoved over a row of seats and eats pillow soft punch",
     "date": "2026-12-21T18:22:08+00:00"
-   },
-   {
-    "title": "Sophie Cunningham asks a fair question: Why are no men among the reported WNBA commissioner candidates?",
-    "date": "2026-12-21T18:08:15+00:00"
    }
   ]
  }
