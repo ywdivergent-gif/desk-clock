@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:02:14.551868+00:00",
+ "updated": "2026-12-21T02:07:14.000862+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia customer Megaspeed could face further action in Singapore",
+    "date": "2026-12-21T02:02:34+00:00"
+   },
+   {
     "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
     "date": "2026-12-21T01:41:42+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "New Ukrainian strikes fully halt transport across Crimean Bridge, Kyiv says",
     "date": "2026-12-20T15:30:27+00:00"
-   },
-   {
-    "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
-    "date": "2026-12-20T14:30:01+00:00"
    }
   ],
   "fox": [
