@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T08:27:27.412211+00:00",
+ "updated": "2026-12-21T08:32:27.386430+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גופה שרופה של גבר נמצאה במגדל העמק, הנסיבות בבדיקה",
+    "date": "2026-12-21T08:26:19+00:00"
+   },
    {
     "title": "הצתות, תקיפות שוטרים - והעצורים משתחררים: מה ההסברים של המשטרה וביהמ\"ש?",
     "date": "2026-12-21T08:06:32+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בעקבות גל שערוריות מין: סנאטורים בארה\"ב לא יוכלו עוד לשכב עם עובדות",
     "date": "2026-12-20T22:43:48+00:00"
-   },
-   {
-    "title": "מפגינים ניסו להגיע לבית של גולן והציתו אש; קריאות קשות בהסתה לרציחתו: \"לתלות בקפלן\"",
-    "date": "2026-12-20T22:18:21+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+    "date": "2026-12-21T08:28:12+00:00"
+   },
+   {
     "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
     "date": "2026-12-21T08:19:57+00:00"
    },
@@ -129,10 +133,6 @@
    {
     "title": "Malaysia's Barisan Nasional coalition withdraws support for prime minister",
     "date": "2026-12-21T02:45:34+00:00"
-   },
-   {
-    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
-    "date": "2026-12-21T01:35:58+00:00"
    },
    {
     "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
