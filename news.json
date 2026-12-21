@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T14:07:39.972487+00:00",
+ "updated": "2026-12-21T14:12:39.085775+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מתן כהנא קרא מהכנסת: \"קורא לכלל נבחרי הציבור לפעול להרגעת הרוחות, זו חובתנו\"",
+    "date": "2026-12-21T14:07:19+00:00"
+   },
    {
     "title": "נתניהו טען שרה\"מ ביטל תקיפה באיראן. איזנקוט: \"הוא משקר כמו שהוא נושם\"",
     "date": "2026-12-21T13:10:34+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בן 3 נעלם בפיג'מת ספיידרמן, כעבור 12 שנה נקבע כי מת: \"אל תפסיקו לחפש אותו!\"",
     "date": "2026-12-21T11:10:36+00:00"
-   },
-   {
-    "title": "תודה, תודה לכם",
-    "date": "2026-12-21T11:06:42+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Stock futures climb on Monday, extending last week's 3-day Wall Street rally: Live updates",
-    "date": "2026-12-21T14:07:11+00:00"
+    "date": "2026-12-21T14:10:30+00:00"
+   },
+   {
+    "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
+    "date": "2026-12-21T14:10:04+00:00"
    },
    {
     "title": "Inside Wealth: How wealthy investors use stock-market volatility to save on taxes",
@@ -117,6 +121,10 @@
    {
     "title": "Stocks making the biggest moves premarket Monday: CoreWeave, Anthropic, Nike, Oracle & more",
     "date": "2026-12-21T14:05:10+00:00"
+   },
+   {
+    "title": "Duke signs jersey patch deal with AI startup Serval",
+    "date": "2026-12-21T14:00:02+00:00"
    },
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
@@ -141,14 +149,6 @@
    {
     "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
     "date": "2026-12-21T10:29:41+00:00"
-   },
-   {
-    "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
-    "date": "2026-12-21T07:22:50+00:00"
-   },
-   {
-    "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
-    "date": "2026-12-21T05:04:04+00:00"
    }
   ],
   "fox": [
