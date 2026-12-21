@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:42:51.485769+00:00",
+ "updated": "2026-12-21T22:47:51.529982+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Nike terminates NBA Legend Kevin Durant's lifetime partnership in shocking move: report",
+    "date": "2026-12-21T22:39:49+00:00"
+   },
+   {
     "title": "Lauren Boebert makes surprise exit from Congress after losing one of Colorado's reddest districts",
     "date": "2026-12-21T22:22:03+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
     "date": "2026-12-21T21:35:01+00:00"
-   },
-   {
-    "title": "Cocky giant river otters taunt a jaguar lurking on the shore daring it to jump into the water",
-    "date": "2026-12-21T21:18:14+00:00"
    }
   ]
  }
