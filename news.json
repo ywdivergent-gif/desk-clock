@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T15:07:39.489013+00:00",
+ "updated": "2026-12-21T15:12:39.856205+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בת 8 נהרגה מפגיעת אוטובוס בבית שמש, אחותה התינוקת במצב בינוני",
+    "date": "2026-12-21T15:02:59+00:00"
+   },
    {
     "title": "יותר מ-3 שנים אחרי הטבח: החלה הקמת ביהמ\"ש המיוחד, להעמדתם לדין של מחבלי 7/10",
     "date": "2026-12-21T14:44:49+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ליברמן: הם מממשים את דברי שרה נתניהו - אם ביבי לא רה\"מ שהמדינה תישרף",
     "date": "2026-12-21T12:16:34+00:00"
-   },
-   {
-    "title": "\"למנוע הסלמה\": דרישות הנשיא מאיזנקוט ונתניהו - ועדות הנהג שהותקף ליד בית גולן",
-    "date": "2026-12-21T11:48:08+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Stocks jump to start holiday week as tech shares continue comeback: Live updates",
-    "date": "2026-12-21T15:07:23+00:00"
+    "date": "2026-12-21T15:09:42+00:00"
+   },
+   {
+    "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+    "date": "2026-12-21T15:09:00+00:00"
    },
    {
     "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
@@ -145,10 +149,6 @@
    {
     "title": "Duke signs jersey patch deal with AI startup Serval",
     "date": "2026-12-21T14:00:02+00:00"
-   },
-   {
-    "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
-    "date": "2026-12-21T13:53:03+00:00"
    }
   ],
   "fox": [
@@ -197,7 +197,7 @@
     "date": "2026-12-21T12:47:53+00:00"
    },
    {
-    "title": "Olympic softball legend Leah O'Brien-Amico recalls teammates' anti-Christian bias, praying to Satan",
+    "title": "Olympic softball legend Leah O'Brien-Amico opens up on significance of faith in her career",
     "date": "2026-12-21T12:16:09+00:00"
    }
   ]
