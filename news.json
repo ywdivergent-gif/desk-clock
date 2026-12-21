@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T03:47:13.810480+00:00",
+ "updated": "2026-12-21T03:52:14.010863+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Micah Parsons asked if Caleb Williams is best QB he's faced, gives blunt answer that'll fuel Bears vs Packers",
+    "date": "2026-12-21T03:40:50+00:00"
+   },
+   {
     "title": "Deadly gunfire erupts after Hezbollah chief demands US envoy be expelled: 'Plague on Lebanon'",
     "date": "2026-12-21T03:08:48+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NORAD puts Santa Claus on its radar as beloved Christmas Eve military tradition enters its 71st year",
     "date": "2026-12-21T00:21:51+00:00"
-   },
-   {
-    "title": "Arizona prosecutors seek death penalty after they say first date ended in shallow desert grave",
-    "date": "2026-12-21T00:19:15+00:00"
    }
   ]
  }
