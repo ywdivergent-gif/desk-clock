@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:52:27.160615+00:00",
+ "updated": "2026-12-21T09:57:27.207799+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "The angels of Gen Z are showing a lost generation the way back to faith",
+    "date": "2026-12-21T09:50:26+00:00"
+   },
+   {
     "title": "Senate blocks Trump EEOC pick Matt Zandi after pregnancy rights uproar",
     "date": "2026-12-21T08:46:22+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Young cop killed by suspected DUI driver while responding to another DUI days before Christmas: police",
     "date": "2026-12-21T01:29:57+00:00"
-   },
-   {
-    "title": "Giants' Cam Skattebo earns praise from Ivanka Trump for late-game decision to seal win: 'Love this smart play'",
-    "date": "2026-12-21T01:29:30+00:00"
    }
   ]
  }
