@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T18:12:52.447462+00:00",
+ "updated": "2026-12-21T18:17:51.854442+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מושכים את בלם החירום, ויורדים למסילה: תיעוד הכאוס ששיתק את הרכבות בת\"א",
+    "date": "2026-12-21T18:07:48+00:00"
+   },
    {
     "title": "גולן בישיבת הממשלה: \"לעצור את הבנייה ההמונית ביו\"ש ואת ההריסות בחברה הערבית\"",
     "date": "2026-12-21T17:54:18+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "יותר מ-3 שנים אחרי הטבח: החלה הקמת ביהמ\"ש המיוחד, להעמדתם לדין של מחבלי 7/10",
     "date": "2026-12-21T14:44:49+00:00"
-   },
-   {
-    "title": "שני דיפלומטים סעודים אנסו בלונדון - ונמלטו מהמדינה: \"הנשים לא יזכו לצדק\"",
-    "date": "2026-12-21T14:23:10+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Sophie Cunningham asks a fair question: Why are no men among the reported WNBA commissioner candidates?",
+    "date": "2026-12-21T18:08:15+00:00"
+   },
+   {
+    "title": "How an unsolved Washington problem could be adding thousands to your home payment",
+    "date": "2026-12-21T18:07:32+00:00"
+   },
+   {
+    "title": "Man in contact with Islamist network who visited Berlin Christmas market is arrested",
+    "date": "2026-12-21T18:07:29+00:00"
+   },
+   {
     "title": "'Looksmaxxing' horror: Online guru 'Clavicular' denies alleged attack on teen",
     "date": "2026-12-21T17:47:02+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "WWE star Jade Cargill sends direct warning to critics who come after her family",
     "date": "2026-12-21T16:24:58+00:00"
-   },
-   {
-    "title": "Kenneth Walker III and Patrick Mahomes look to carry Chiefs past struggling Patriots in Week 15",
-    "date": "2026-12-21T16:19:00+00:00"
-   },
-   {
-    "title": "Treasury whistleblower payouts for busting fraudsters expected to begin this June",
-    "date": "2026-12-21T16:13:31+00:00"
-   },
-   {
-    "title": "Trump brags that pro-impeachment Republicans and Thomas Massie are in 'Trump Graveyard'",
-    "date": "2026-12-21T15:38:27+00:00"
    }
   ]
  }
