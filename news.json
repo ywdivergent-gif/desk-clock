@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:47:51.469738+00:00",
+ "updated": "2026-12-21T21:52:51.554426+00:00",
  "feeds": {
   "ynet": [
    {
@@ -127,10 +127,6 @@
     "date": "2026-12-21T21:04:44+00:00"
    },
    {
-    "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
-    "date": "2026-12-21T20:57:21+00:00"
-   },
-   {
     "title": "California sues DraftKings, accuses it of running illegal sports gambling platform",
     "date": "2026-12-21T20:34:34+00:00"
    },
@@ -149,9 +145,21 @@
    {
     "title": "The market looks to make it four in a row — plus, Amazon lets an outside AI agent in",
     "date": "2026-12-21T20:03:45+00:00"
+   },
+   {
+    "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
+    "date": "2026-12-21T19:52:12+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Steelers turn to Will Howard as new starting quarterback but not because of recent disappointment by offense",
+    "date": "2026-12-21T21:43:09+00:00"
+   },
+   {
+    "title": "Texas Tech Red Raiders managed two of the worst losses of the season to end their CFB Playoff run",
+    "date": "2026-12-21T21:41:14+00:00"
+   },
    {
     "title": "Congress targets China's AI ambitions with sweeping bipartisan chip crackdown headed to Trump",
     "date": "2026-12-21T21:35:01+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "ESPN firecracker Laura Rutledge doesn't appreciate the nasty allegations & I was wrong on the CFP playoffs",
     "date": "2026-12-21T20:32:31+00:00"
-   },
-   {
-    "title": "College football freshman carted out of bowl game on backboard, sparks classy gesture from opponent",
-    "date": "2026-12-21T20:28:25+00:00"
-   },
-   {
-    "title": "Gonzaga didn’t get a single AP vote, but one computer ranks the Zags ahead of three of the top five",
-    "date": "2026-12-21T20:26:18+00:00"
    }
   ]
  }
