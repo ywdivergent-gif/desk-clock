@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T16:32:39.241309+00:00",
+ "updated": "2026-12-21T16:37:39.702378+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Capital One to buy Cars.com for about $993 million",
+    "date": "2026-12-21T16:36:03+00:00"
+   },
+   {
+    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+    "date": "2026-12-21T16:34:10+00:00"
+   },
+   {
     "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
     "date": "2026-12-21T16:32:14+00:00"
    },
@@ -141,17 +149,13 @@
    {
     "title": "Minnesota Gov.-elect Klobuchar appoints Democratic US Rep. Kelly Morrison to replace her in Senate",
     "date": "2026-12-21T15:27:36+00:00"
-   },
-   {
-    "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-    "date": "2026-12-21T15:09:00+00:00"
-   },
-   {
-    "title": "Capital One to buy Cars.com for about $993 million",
-    "date": "2026-12-21T14:43:00+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "WWE star Jade Cargill sends direct warning to critics who come after her family",
+    "date": "2026-12-21T16:24:58+00:00"
+   },
    {
     "title": "Kenneth Walker III and Patrick Mahomes look to carry Chiefs past struggling Patriots in Week 15",
     "date": "2026-12-21T16:19:00+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Rosie O'Donnell says she nearly choked to death on pizza crust before son Blake saved her",
     "date": "2026-12-21T13:42:59+00:00"
-   },
-   {
-    "title": "Senate balks at some Trump nominees, confirming dozens of others",
-    "date": "2026-12-21T13:36:34+00:00"
    }
   ]
  }
