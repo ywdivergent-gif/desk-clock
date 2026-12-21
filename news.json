@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:02:51.992303+00:00",
+ "updated": "2026-12-21T21:07:51.533760+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+    "date": "2026-12-21T21:07:17+00:00"
+   },
+   {
+    "title": "Capital One to buy Cars.com for about $993 million",
+    "date": "2026-12-21T21:05:55+00:00"
+   },
+   {
+    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+    "date": "2026-12-21T21:04:44+00:00"
+   },
+   {
     "title": "S&P 500 rises for a fourth session as tech stocks extend rally: Live updates",
     "date": "2026-12-21T21:01:07+00:00"
    },
@@ -137,21 +149,13 @@
    {
     "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
     "date": "2026-12-21T19:56:26+00:00"
-   },
-   {
-    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-    "date": "2026-12-21T19:53:42+00:00"
-   },
-   {
-    "title": "Shares of this medical device maker are cheap while earnings are improving. How to trade it",
-    "date": "2026-12-21T19:52:12+00:00"
-   },
-   {
-    "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
-    "date": "2026-12-21T19:17:13+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Pastor in Wales goes viral as 'hot priest' after Christmas carol event post garners thousands of comments",
+    "date": "2026-12-21T20:55:11+00:00"
+   },
    {
     "title": "TIPPING POINT: Do you tip for counter service or only when seated at table?",
     "date": "2026-12-21T20:46:23+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Christmas boat parade disguise fails as Coast Guard intercepts 19 suspected illegal immigrants",
     "date": "2026-12-21T20:08:42+00:00"
-   },
-   {
-    "title": "Timothée Chalamet's history of cultural commentary, from George Floyd marches to AI warning",
-    "date": "2026-12-21T20:00:55+00:00"
    }
   ]
  }
