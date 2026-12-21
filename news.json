@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:02:27.478763+00:00",
+ "updated": "2026-12-21T10:07:27.311482+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
+    "date": "2026-12-21T10:04:25+00:00"
+   },
+   {
     "title": "Treasury yields hold steady as holiday-shortened week begins",
     "date": "2026-12-21T08:41:15+00:00"
    },
    {
     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
     "date": "2026-12-21T08:28:12+00:00"
-   },
-   {
-    "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
-    "date": "2026-12-21T08:19:57+00:00"
    },
    {
     "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Democrats’ new minimum wage plan could cost millions of Americans their jobs",
+    "date": "2026-12-21T10:00:44+00:00"
+   },
+   {
+    "title": "Plummeting crime rates point to an essential cause you know the left just hates",
+    "date": "2026-12-21T10:00:11+00:00"
+   },
+   {
+    "title": "Insider diagnoses key culprits as iconic blue state restaurants shutter at alarming rate: 'Death by 1000 cuts'",
+    "date": "2026-12-21T10:00:08+00:00"
+   },
+   {
     "title": "The angels of Gen Z are showing a lost generation the way back to faith",
     "date": "2026-12-21T09:50:26+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Senate unanimously approves rule banning senator-staffer relationships",
     "date": "2026-12-21T02:30:57+00:00"
-   },
-   {
-    "title": "Jerry Jones should make Mike Tomlin an offer he can’t refuse after another wasted Cowboys season",
-    "date": "2026-12-21T02:11:02+00:00"
-   },
-   {
-    "title": "US lets 122 humanitarian ships into Iran, undercutting Tehran's aid-blockade claims",
-    "date": "2026-12-21T01:51:23+00:00"
-   },
-   {
-    "title": "Young cop killed by suspected DUI driver while responding to another DUI days before Christmas: police",
-    "date": "2026-12-21T01:29:57+00:00"
    }
   ]
  }
