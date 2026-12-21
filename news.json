@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T17:42:40.031120+00:00",
+ "updated": "2026-12-21T17:47:51.959719+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "יו\"ר ועדת חוץ וביטחון להלום קרב שמחה מולו: \"כואב לך? קח אקמול\"",
+    "date": "2026-12-21T17:44:09+00:00"
+   },
    {
     "title": "\"צרחתי שהיד שלי תקועה בגדר, והשוטרים המשיכו למשוך\" | תיעוד",
     "date": "2026-12-21T17:36:01+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ועדת מתווה חוק הפטור מגיוס פונה לציבור: \"ניתן להגיש הצעות - נבחן אותן\"",
     "date": "2026-12-21T14:17:54+00:00"
-   },
-   {
-    "title": "מתן כהנא קרא מהכנסת: \"על כלל נבחרי הציבור לפעול להרגעת הרוחות, זו חובתנו\"",
-    "date": "2026-12-21T14:07:19+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Monday: Anthropic, Viking Therapeutics, X-Energy, CoreWeave & more",
-    "date": "2026-12-21T17:34:35+00:00"
+    "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
+    "date": "2026-12-21T17:46:02+00:00"
    },
    {
-    "title": "S&P 500 rises slightly, Nasdaq turns negative as year-end comeback loses some steam: Live updates",
-    "date": "2026-12-21T17:23:53+00:00"
+    "title": "Stocks making the biggest moves Monday: Anthropic, Viking Therapeutics, X-Energy, CoreWeave & more",
+    "date": "2026-12-21T17:34:35+00:00"
    },
    {
     "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
