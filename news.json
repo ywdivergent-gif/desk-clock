@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-21T10:52:27.358476+00:00",
+ "updated": "2026-12-21T10:57:27.273712+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שאלת הסדרת מעמדם של המשתמטים",
+    "date": "2026-12-21T10:53:01+00:00"
+   },
+   {
+    "title": "המשימה הכפולה של ממשלת איזנקוט בארה\"ב",
+    "date": "2026-12-21T10:48:34+00:00"
+   },
    {
     "title": "רום ברסלבסקי הצהיר \"עוזב את המדינה לתמיד\" - ובהמשך הבהיר: \"לא אעזוב לעולם\"",
     "date": "2026-12-21T10:36:37+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "פרשת ההתעללות בגן באריאל: סייעת שנחקרה בעבר נעצרה שוב",
     "date": "2026-12-21T08:00:35+00:00"
-   },
-   {
-    "title": "מסוק ימי ודחפורי D9 חדשים הגיעו לישראל: צפו בתיעוד",
-    "date": "2026-12-21T07:58:04+00:00"
-   },
-   {
-    "title": "תוגברה האבטחה על יאיר גולן: \"רמת האיום הנשקפת לו - הגבוהה ביותר\"",
-    "date": "2026-12-21T07:36:06+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Pioneer Woman's Cinnamon Rolls",
+    "date": "2026-12-21T10:50:20+00:00"
+   },
+   {
     "title": "Democrats’ new minimum wage plan could cost millions of Americans their jobs",
     "date": "2026-12-21T10:00:44+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "California mayoral hopeful who touted election safeguards jailed after lying about where she lived",
     "date": "2026-12-21T03:07:32+00:00"
-   },
-   {
-    "title": "Senate unanimously approves rule banning senator-staffer relationships",
-    "date": "2026-12-21T02:30:57+00:00"
    }
   ]
  }
