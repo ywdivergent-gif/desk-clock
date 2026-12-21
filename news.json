@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-21T16:22:39.764220+00:00",
+ "updated": "2026-12-21T16:27:39.160392+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "ראש ממשלת גרינלנד מודה: חששתי שטראמפ ישלח כוחות ללכוד אותי כמו את מדורו",
+    "title": "ראש ממשלת גרינלנד מודה: פחדתי שטראמפ ישלח כוחות ללכוד אותי כמו את מדורו",
     "date": "2026-12-21T16:03:41+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Kenneth Walker III and Patrick Mahomes look to carry Chiefs past struggling Patriots in Week 15",
+    "date": "2026-12-21T16:19:00+00:00"
+   },
+   {
     "title": "Treasury whistleblower payouts for busting fraudsters expected to begin this June",
     "date": "2026-12-21T16:13:31+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Senate balks at some Trump nominees, confirming dozens of others",
     "date": "2026-12-21T13:36:34+00:00"
-   },
-   {
-    "title": "Singer hit in the head with drone mid-performance at festival in India",
-    "date": "2026-12-21T13:25:24+00:00"
    }
   ]
  }
