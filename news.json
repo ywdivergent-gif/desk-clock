@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T13:47:39.610924+00:00",
+ "updated": "2026-12-21T13:52:43.990152+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
+    "date": "2026-12-21T13:45:01+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves premarket Monday: CoreWeave, Anthropic, Nike, Oracle & more",
     "date": "2026-12-21T13:35:01+00:00"
    },
@@ -131,10 +135,6 @@
     "date": "2026-12-21T12:11:43+00:00"
    },
    {
-    "title": "Microsoft CEO warns AI could impose a 'permanent tax' on businesses defending against cyberattacks",
-    "date": "2026-12-21T10:55:35+00:00"
-   },
-   {
     "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
     "date": "2026-12-21T10:29:41+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Rosie O'Donnell says she nearly choked to death on pizza crust before son Blake saved her",
+    "date": "2026-12-21T13:42:59+00:00"
+   },
    {
     "title": "Senate balks at some Trump nominees, confirming dozens of others",
     "date": "2026-12-21T13:36:34+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Andrew has ‘nowhere to hide’ as unheard Virginia Giuffre recordings intensify Epstein storm: experts",
     "date": "2026-12-21T12:00:52+00:00"
-   },
-   {
-    "title": "Mamdani’s war on free enterprise will make New Yorkers pay through the nose",
-    "date": "2026-12-21T12:00:47+00:00"
    }
   ]
  }
