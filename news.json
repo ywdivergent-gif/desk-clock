@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:27:27.630313+00:00",
+ "updated": "2026-12-21T10:32:27.116754+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Higher yields are only half the story. Why bond pros see more upside in 2027",
+    "date": "2026-12-21T10:29:41+00:00"
+   },
+   {
     "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
     "date": "2026-12-21T08:28:12+00:00"
    },
    {
     "title": "War, upsets and upheaval: Defining geopolitical moments of 2026",
     "date": "2026-12-21T07:22:50+00:00"
-   },
-   {
-    "title": "Investors are betting on a bond bounce in 2027. Here's why",
-    "date": "2026-12-21T06:00:01+00:00"
    },
    {
     "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
@@ -143,12 +143,12 @@
     "date": "2026-12-20T19:30:58+00:00"
    },
    {
-    "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-    "date": "2026-12-20T18:45:41+00:00"
+    "title": "The resilient S&P 500 is about to pull off a feat this year that it's never done before",
+    "date": "2026-12-20T19:28:31+00:00"
    },
    {
-    "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
-    "date": "2026-12-20T18:18:29+00:00"
+    "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+    "date": "2026-12-20T18:45:41+00:00"
    }
   ],
   "fox": [
