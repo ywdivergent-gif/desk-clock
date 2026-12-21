@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T19:12:54.004439+00:00",
+ "updated": "2026-12-21T19:17:52.097299+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המומחה שלא חוסל באיראן בשיחה עם ynet: \"אני חי - ואין לי קשר לאירועים\"",
+    "date": "2026-12-21T19:09:55+00:00"
+   },
    {
     "title": "נתניהו טוען: \"הרמטכ\"ל עדכן את ליברמן שיש פקודה מוכנה שלי לתקיפה באיראן. יש מסמך ביטול כתוב\"",
     "date": "2026-12-21T18:59:47+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ראש ממשלת גרינלנד מודה: פחדתי שטראמפ ישלח כוחות ללכוד אותי כמו את מדורו",
     "date": "2026-12-21T16:03:41+00:00"
-   },
-   {
-    "title": "\"פירוז בדיפלומטיה יוגבל בזמן\": הבטחות מועצת השלום לעזה, אחרי רצף הפגישות",
-    "date": "2026-12-21T15:58:44+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
+    "date": "2026-12-21T19:17:13+00:00"
+   },
+   {
+    "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
+    "date": "2026-12-21T19:13:59+00:00"
+   },
+   {
+    "title": "This e-commerce software stock is emerging as an unlikely AI winner",
+    "date": "2026-12-21T19:12:51+00:00"
+   },
+   {
     "title": "Santa vs. the death cross: Typical year-end strength colliding with bearish S&P 500 pattern",
     "date": "2026-12-21T19:09:51+00:00"
    },
@@ -111,16 +123,8 @@
     "date": "2026-12-21T19:09:18+00:00"
    },
    {
-    "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
-    "date": "2026-12-21T19:03:33+00:00"
-   },
-   {
     "title": "Christmas tree indicator points to cautious consumer spending",
     "date": "2026-12-21T18:50:52+00:00"
-   },
-   {
-    "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
-    "date": "2026-12-21T18:48:20+00:00"
    },
    {
     "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
@@ -145,13 +149,13 @@
    {
     "title": "Jim Cramer's list of stocks to buy — and names to trim — right now",
     "date": "2026-12-21T16:41:33+00:00"
-   },
-   {
-    "title": "Capital One to buy Cars.com for about $993 million",
-    "date": "2026-12-21T16:36:03+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Hochul declares she's 'proud to endorse' AOC in New York Senate race",
+    "date": "2026-12-21T19:05:54+00:00"
+   },
    {
     "title": "Timothée Chalamet's 'Saturday Night Live' call for AI safety sparks wave of supportive Democratic posts",
     "date": "2026-12-21T18:53:03+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Bill Maher says Donald Trump is 'f------ cool in person' during conversation with Nick Cannon",
     "date": "2026-12-21T16:56:20+00:00"
-   },
-   {
-    "title": "Reporter's Notebook: How Republican rebellions defined Mike Johnson’s speakership",
-    "date": "2026-12-21T16:50:12+00:00"
    }
   ]
  }
