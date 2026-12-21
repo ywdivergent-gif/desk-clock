@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T17:32:39.074348+00:00",
+ "updated": "2026-12-21T17:37:39.327535+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "S&P 500 rises slightly, Nasdaq turns negative as year-end comeback loses some steam: Live updates",
-    "date": "2026-12-21T17:23:53+00:00"
+    "title": "Stocks making the biggest moves Monday: Anthropic, Viking Therapeutics, X-Energy, CoreWeave & more",
+    "date": "2026-12-21T17:34:35+00:00"
    },
    {
-    "title": "Stocks making the biggest moves midday: Anthropic, Viking Therapeutics, X-Energy, CoreWeave & more",
-    "date": "2026-12-21T17:21:58+00:00"
+    "title": "S&P 500 rises slightly, Nasdaq turns negative as year-end comeback loses some steam: Live updates",
+    "date": "2026-12-21T17:23:53+00:00"
    },
    {
     "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Netanyahu tells Knesset that new regime spiked 'massive strike on Iran' before Eisenkot-Trump meeting",
+    "date": "2026-12-21T17:27:21+00:00"
+   },
+   {
+    "title": "Duke Blue Devils favored over Texas Tech Red Raiders in Madison Square Garden showdown",
+    "date": "2026-12-21T17:26:54+00:00"
+   },
+   {
     "title": "'Nobody Wants This' actress Feldshuh takes on Hollywood's anti-Israel rhetoric and 'three greatest myths'",
     "date": "2026-12-21T17:07:17+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Testing Early, Reducing Risk: Bringing New Space Technologies Closer to the Mission",
     "date": "2026-12-21T15:33:39+00:00"
-   },
-   {
-    "title": "How to turn holiday photos into a movie in minutes",
-    "date": "2026-12-21T15:26:02+00:00"
-   },
-   {
-    "title": "USMNT appoint proven manager Roberto Martinez as head coach through the 2030 World Cup",
-    "date": "2026-12-21T15:25:44+00:00"
    }
   ]
  }
