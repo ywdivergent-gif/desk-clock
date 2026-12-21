@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:57:52.023593+00:00",
+ "updated": "2026-12-21T20:02:52.161327+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Christmas tree indicator points to cautious consumer spending",
+    "date": "2026-12-21T20:02:08+00:00"
+   },
+   {
     "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
     "date": "2026-12-21T19:56:26+00:00"
    },
@@ -137,10 +141,6 @@
    {
     "title": "How wealthy investors use stock market volatility to save on taxes",
     "date": "2026-12-21T19:09:18+00:00"
-   },
-   {
-    "title": "Christmas tree indicator points to cautious consumer spending",
-    "date": "2026-12-21T18:50:52+00:00"
    },
    {
     "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
