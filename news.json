@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T19:52:52.053620+00:00",
+ "updated": "2026-12-21T19:57:52.023593+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+    "date": "2026-12-21T19:56:26+00:00"
+   },
+   {
+    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+    "date": "2026-12-21T19:53:42+00:00"
+   },
+   {
     "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
     "date": "2026-12-21T19:33:40+00:00"
    },
@@ -117,10 +125,6 @@
    {
     "title": "10-year Treasury yield retakes 5%. Here’s why it’s rising before the holidays",
     "date": "2026-12-21T19:17:13+00:00"
-   },
-   {
-    "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
-    "date": "2026-12-21T19:15:23+00:00"
    },
    {
     "title": "This e-commerce software stock is emerging as an unlikely AI winner",
@@ -141,10 +145,6 @@
    {
     "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
     "date": "2026-12-21T18:45:08+00:00"
-   },
-   {
-    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-    "date": "2026-12-21T18:37:32+00:00"
    },
    {
     "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
