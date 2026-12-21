@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T14:42:39.501298+00:00",
+ "updated": "2026-12-21T14:47:39.924435+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "יותר מ-3 אחרי הטבח, לקראת העמדתם לדין של מחבלי 7/10: החלה הקמת בית המשפט המיוחד",
+    "date": "2026-12-21T14:44:49+00:00"
+   },
    {
     "title": "שני דיפלומטים סעודים אנסו בלונדון - ונמלטו מהמדינה: \"הנשים לא יזכו לצדק\"",
     "date": "2026-12-21T14:23:10+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"למנוע הסלמה\": דרישות הנשיא מאיזנקוט ונתניהו - ועדות הנהג שהותקף ליד בית גולן",
     "date": "2026-12-21T11:48:08+00:00"
-   },
-   {
-    "title": "הגיעה למשטרה וחשפה התעללות: \"בעלי הכה אותי כי הזמנתי מהסופר בלי רשותו\"",
-    "date": "2026-12-21T11:16:20+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
+    "date": "2026-12-21T14:45:48+00:00"
+   },
+   {
     "title": "Stocks jump to start holiday week as tech shares continue comeback: Live updates",
     "date": "2026-12-21T14:42:11+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
     "date": "2026-12-21T14:37:49+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
-    "date": "2026-12-21T14:35:00+00:00"
    },
    {
     "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
