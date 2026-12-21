@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T14:52:40.264952+00:00",
+ "updated": "2026-12-21T14:57:40.101583+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,19 @@
   "cnbc": [
    {
     "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
-    "date": "2026-12-21T14:49:34+00:00"
+    "date": "2026-12-21T14:57:03+00:00"
    },
    {
     "title": "Stocks making the biggest moves Monday: CoreWeave, Anthropic, Nike, Oracle & more",
-    "date": "2026-12-21T14:45:48+00:00"
+    "date": "2026-12-21T14:54:07+00:00"
+   },
+   {
+    "title": "Kelly Evans: Cinemark showed money can be made in movies. Investor now sees potential in this stock",
+    "date": "2026-12-21T14:52:24+00:00"
+   },
+   {
+    "title": "Capital One to buy Cars.com for about $993 million",
+    "date": "2026-12-21T14:43:00+00:00"
    },
    {
     "title": "Stocks jump to start holiday week as tech shares continue comeback: Live updates",
@@ -117,6 +125,10 @@
    {
     "title": "OpenAI launches Voyager, bringing advanced models and capabilities to select companies",
     "date": "2026-12-21T14:37:49+00:00"
+   },
+   {
+    "title": "Job seekers are tired of hearing your bad advice: It’s ‘oblivious to the realities of the current market’",
+    "date": "2026-12-21T14:15:01+00:00"
    },
    {
     "title": "Rubio confirms U.S. is not close to resolving Iran war as attacks in Hormuz continue",
@@ -137,18 +149,6 @@
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Monday",
     "date": "2026-12-21T13:53:03+00:00"
-   },
-   {
-    "title": "Here are Monday's biggest analyst calls: Anthropic, Nvidia, SpaceX, Tesla, Apple, Dollar General  & more",
-    "date": "2026-12-21T13:32:35+00:00"
-   },
-   {
-    "title": "Dollar store upgraded as wealthy consumers trade down with budgets tightening",
-    "date": "2026-12-21T13:29:02+00:00"
-   },
-   {
-    "title": "Senate passes Protect College Sports Act: Here's what to know",
-    "date": "2026-12-21T12:57:38+00:00"
    }
   ],
   "fox": [
