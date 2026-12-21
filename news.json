@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T04:47:14.039092+00:00",
+ "updated": "2026-12-21T04:52:14.083112+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Frankie Valli, Four Seasons singer who inspired Jersey Boys, dies at 92",
+    "date": "2026-12-21T04:40:43+00:00"
+   },
+   {
     "title": "Detroit Lions outlast Minnesota Vikings in battle to stay alive atop competitive NFC North",
     "date": "2026-12-21T04:33:01+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "CJ Stroud takes the blame while DeMeco Ryans spreads it, and Texans players notice amid season's struggles",
     "date": "2026-12-21T01:03:20+00:00"
-   },
-   {
-    "title": "Iran puts US Navy fleet on notice as chilling Strait of Hormuz mine-laying video drops",
-    "date": "2026-12-21T00:35:48+00:00"
    }
   ]
  }
