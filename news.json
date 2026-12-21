@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-21T19:27:51.883930+00:00",
+ "updated": "2026-12-21T19:32:52.357496+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "דיווחים: ארה\"ב תקפה רכב בכביש מהיר בעיראק, לפחות שני איראנים חוסלו | תיעוד",
+    "date": "2026-12-21T19:23:57+00:00"
+   },
    {
     "title": "המומחה שלא חוסל באיראן בשיחה עם ynet: \"אני חי - ואין לי קשר לאירועים\"",
     "date": "2026-12-21T19:09:55+00:00"
@@ -15,7 +19,7 @@
     "date": "2026-12-21T18:15:20+00:00"
    },
    {
-    "title": "מפגינים נגד הממשלה חוסמים לסירוגין את הכניסה לי-ם, המשטרה: \"מחאה לא חוקית\"",
+    "title": "הכניסה לי-ם נחסמה לסירוגין בהפגנה נגד הממשלה: מוחים שפכו דלק על הכביש, והציתו | תיעוד",
     "date": "2026-12-21T18:14:34+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "שרת האוצר חשפה: \"נפער בור תקציבי של מיליארדים בתקציב הביטחון, המשימה הראשונה - לתחקר\"",
     "date": "2026-12-21T16:37:56+00:00"
-   },
-   {
-    "title": "ראש ממשלת גרינלנד מודה: פחדתי שטראמפ ישלח כוחות ללכוד אותי כמו את מדורו",
-    "date": "2026-12-21T16:03:41+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "PGA Tour sees significant decrease in total prize money with fewer events on 2027 schedule",
+    "date": "2026-12-21T19:24:45+00:00"
+   },
+   {
     "title": "Vance wins Turning Point USA AmericaFest 2028 straw poll, but another name surges since last year",
     "date": "2026-12-21T19:18:52+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Duke Blue Devils favored over Texas Tech Red Raiders in Madison Square Garden showdown",
     "date": "2026-12-21T17:26:54+00:00"
-   },
-   {
-    "title": "'Nobody Wants This' actress Feldshuh takes on Hollywood's anti-Israel rhetoric and 'three greatest myths'",
-    "date": "2026-12-21T17:07:17+00:00"
    }
   ]
  }
