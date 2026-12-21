@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T22:07:51.542865+00:00",
+ "updated": "2026-12-21T22:12:51.679888+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-    "date": "2026-12-21T22:06:55+00:00"
+    "date": "2026-12-21T22:08:11+00:00"
    },
    {
     "title": "Christmas tree indicator points to cautious consumer spending",
@@ -123,6 +123,10 @@
     "date": "2026-12-21T21:07:17+00:00"
    },
    {
+    "title": "Capital One to buy Cars.com for about $993 million",
+    "date": "2026-12-21T21:05:55+00:00"
+   },
+   {
     "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
     "date": "2026-12-21T21:04:44+00:00"
    },
@@ -133,10 +137,6 @@
    {
     "title": "U.S. Olympian seeks $3.3 million, alleging wrongful prosecution in Reflecting Pool case",
     "date": "2026-12-21T20:26:44+00:00"
-   },
-   {
-    "title": "Nvidia CEO Jensen Huang vows to work ‘tirelessly’ to regain trust. Here's his holiday letter to employees",
-    "date": "2026-12-21T20:09:14+00:00"
    },
    {
     "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Iran’s regime under pressure as Bessent backs striking truckers amid Trump’s economic crackdown",
+    "date": "2026-12-21T22:03:14+00:00"
+   },
+   {
+    "title": "Miami receiver Cooper Barkate clears the air after going viral for exchanging looks with sideline staffer",
+    "date": "2026-12-21T22:02:15+00:00"
+   },
    {
     "title": "Last-minute pet gifts that can still arrive before Christmas",
     "date": "2026-12-21T21:51:45+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Buffalo supermarket mass killer found guilty on all 27 federal counts, now faces death penalty",
     "date": "2026-12-21T20:39:46+00:00"
-   },
-   {
-    "title": "Bear biologist Wes Larson explains why bear attacks surged in 2026 and what we're getting wrong",
-    "date": "2026-12-21T20:38:56+00:00"
-   },
-   {
-    "title": "Olivia Rodrigo faces fire after ripping 'crazy' retreat on women's rights, touting '90s 'autonomy'",
-    "date": "2026-12-21T20:33:47+00:00"
    }
   ]
  }
