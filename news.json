@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:23:48.467623+00:00",
+ "updated": "2026-12-22T18:28:47.732355+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+    "date": "2026-12-22T18:25:04+00:00"
+   },
+   {
     "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
     "date": "2026-12-22T18:18:48+00:00"
    },
    {
-    "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
-    "date": "2026-12-22T18:06:17+00:00"
+    "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
+    "date": "2026-12-22T18:12:05+00:00"
    },
    {
-    "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-    "date": "2026-12-22T18:06:12+00:00"
+    "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
+    "date": "2026-12-22T18:06:17+00:00"
    },
    {
     "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
@@ -145,13 +149,13 @@
    {
     "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project",
     "date": "2026-12-22T17:29:48+00:00"
-   },
-   {
-    "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-    "date": "2026-12-22T17:22:19+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "LeBron James drops 'Indian giver' phrase on his podcast, critics froth at the mouth",
+    "date": "2026-12-22T18:18:31+00:00"
+   },
    {
     "title": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
     "date": "2026-12-22T18:07:16+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Texas Tech mega booster Cody Campbell rips NCAA decision: 'They were trying to ruin our season'",
     "date": "2026-12-22T16:59:19+00:00"
-   },
-   {
-    "title": "Georgia Southern Eagles favored in StaffDNA Cure Bowl as Toledo Rockets lose starting quarterback",
-    "date": "2026-12-22T16:48:11+00:00"
    }
   ]
  }
