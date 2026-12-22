@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T07:53:18.524295+00:00",
+ "updated": "2026-12-22T07:58:18.756878+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "התיעוד מהפרעות בירושלים: \"די, די, לא! אני יהודייה!\"",
+    "date": "2026-12-22T07:54:10+00:00"
+   },
    {
     "title": "\"שלחתי עשרות לכלא\": המג\"ד שניקה את הגדס\"ר הבדואי - והכפיל את הגיוס",
     "date": "2026-12-22T07:29:34+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "תמונת ראי",
     "date": "2026-12-22T04:53:34+00:00"
-   },
-   {
-    "title": "מבחן הפסגה הראשונה",
-    "date": "2026-12-22T04:50:41+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. export curbs could exacerbate chip shortages, boost China’s push to build its own machines, ASML warns",
+    "date": "2026-12-22T07:57:16+00:00"
+   },
+   {
     "title": "Stock futures mixed as investors assess the tech rally's staying power: Live updates",
     "date": "2026-12-22T07:39:58+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "SpaceX launches Starship in bid for first full rocket recovery",
     "date": "2026-12-21T22:25:09+00:00"
-   },
-   {
-    "title": "House passes AI export control bills, sending them to Trump amid Nvidia scandal fallout",
-    "date": "2026-12-21T22:08:11+00:00"
    }
   ],
   "fox": [
