@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T23:24:19.539339+00:00",
+ "updated": "2026-12-22T23:29:19.667207+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מפגינים חרדים חוסמים את כביש 4 והציתו עץ בגלל מעצר עריק",
+    "date": "2026-12-22T23:22:34+00:00"
+   },
    {
     "title": "לחיצת יד מוזרה וסלפי שגרירים באחוזה: התמונות מפגישת טראמפ-איזנקוט",
     "date": "2026-12-22T23:07:01+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "גבר נרצח ביריות ביפו",
     "date": "2026-12-22T20:14:11+00:00"
-   },
-   {
-    "title": "נערים תקפו נהג אוטובוס דרוזי בחיפה, ונמלטו: \"המצב הפך לבלתי נסבל\"",
-    "date": "2026-12-22T19:53:24+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+    "date": "2026-12-22T23:24:32+00:00"
+   },
+   {
     "title": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
     "date": "2026-12-22T23:23:21+00:00"
    },
@@ -139,10 +143,6 @@
     "date": "2026-12-22T21:02:42+00:00"
    },
    {
-    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-    "date": "2026-12-22T20:56:26+00:00"
-   },
-   {
     "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
     "date": "2026-12-22T20:17:23+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Ro Khanna allegedly pressed Democratic strategist about an X post as his wife gave birth",
+    "date": "2026-12-22T23:21:40+00:00"
+   },
    {
     "title": "SantaCon organizer admits $790K tax fraud after spending charity funds on lakefront upgrades and trips",
     "date": "2026-12-22T23:11:59+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Team Canada and Team USA having to wear generic sweaters for World Juniors is a travesty",
     "date": "2026-12-22T21:56:50+00:00"
-   },
-   {
-    "title": "EXCLUSIVE: Minnesota man admits role in $3.4M scheme to defraud state housing program",
-    "date": "2026-12-22T21:53:54+00:00"
    }
   ]
  }
