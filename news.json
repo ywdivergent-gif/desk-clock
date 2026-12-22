@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:43:47.526531+00:00",
+ "updated": "2026-12-22T17:48:47.484212+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+    "date": "2026-12-22T17:46:36+00:00"
+   },
+   {
+    "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
+    "date": "2026-12-22T17:45:45+00:00"
+   },
+   {
+    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+    "date": "2026-12-22T17:44:30+00:00"
+   },
+   {
     "title": "Chip stocks fall after House passes bill tightening AI export controls",
     "date": "2026-12-22T17:41:51+00:00"
    },
@@ -117,10 +129,6 @@
    {
     "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
     "date": "2026-12-22T17:39:55+00:00"
-   },
-   {
-    "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
-    "date": "2026-12-22T17:36:23+00:00"
    },
    {
     "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project",
@@ -141,14 +149,6 @@
    {
     "title": "30-year-old helped grow his father’s Mexican ice pop company into a $2 million-a-year business",
     "date": "2026-12-22T16:54:39+00:00"
-   },
-   {
-    "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
-    "date": "2026-12-22T16:49:31+00:00"
-   },
-   {
-    "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
-    "date": "2026-12-22T16:46:50+00:00"
    }
   ],
   "fox": [
