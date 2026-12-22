@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:08:47.492124+00:00",
+ "updated": "2026-12-22T19:13:47.677756+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, FMC & more",
+    "date": "2026-12-22T19:11:16+00:00"
+   },
+   {
     "title": "Op-ed: AI chip export bill: Why, when, and how China may choose to retaliate",
     "date": "2026-12-22T19:03:40+00:00"
    },
@@ -139,10 +143,6 @@
     "date": "2026-12-22T18:06:17+00:00"
    },
    {
-    "title": "Stocks making the biggest moves midday: Nvidia, Marvell, Cadence Design, ExxonMobil, FMC & more",
-    "date": "2026-12-22T17:54:51+00:00"
-   },
-   {
     "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
     "date": "2026-12-22T17:52:32+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Diego Maradona’s doctors and caregivers sentenced to prison for roles in soccer legend's death",
+    "date": "2026-12-22T19:06:45+00:00"
+   },
    {
     "title": "Mike Waltz calls Signalgate a ‘hullabaloo’ as he prepares to face world’s media from White House podium",
     "date": "2026-12-22T19:02:11+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "School's ‘absolutely insane’ gender policy for kids as young as 3 sparks push to strip federal funding",
     "date": "2026-12-22T18:00:46+00:00"
-   },
-   {
-    "title": "The real lessons AmericaFest reveals for the vice president and conservative movement",
-    "date": "2026-12-22T17:53:00+00:00"
    }
   ]
  }
