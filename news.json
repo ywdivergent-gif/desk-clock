@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:59:19.624620+00:00",
+ "updated": "2026-12-22T23:04:19.622526+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "NASA's cosmic Christmas tree sparks Grinch comparisons after agency shares holiday-themed image",
+    "date": "2026-12-22T22:57:20+00:00"
+   },
+   {
     "title": "NFL gives NBC an early Christmas present by flexing the Eagles out of Sunday Night Football",
     "date": "2026-12-22T22:46:12+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Alleged Chinese scam compound leader Su Yuanmiao extradited to US to face federal charges",
     "date": "2026-12-22T21:41:18+00:00"
-   },
-   {
-    "title": "Falcons turn to Daniel Jones as fourth starter this season, giving ex-Colts QB latest NFL shot",
-    "date": "2026-12-22T21:40:32+00:00"
    }
   ]
  }
