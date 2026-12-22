@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:08:47.715975+00:00",
+ "updated": "2026-12-22T20:13:47.448445+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
+    "date": "2026-12-22T20:12:34+00:00"
+   },
+   {
     "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
     "date": "2026-12-22T19:59:33+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
     "date": "2026-12-22T19:53:29+00:00"
-   },
-   {
-    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-    "date": "2026-12-22T19:49:16+00:00"
    },
    {
     "title": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
