@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:33:47.732280+00:00",
+ "updated": "2026-12-22T19:38:47.603836+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
+    "date": "2026-12-22T19:34:30+00:00"
+   },
+   {
     "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
     "date": "2026-12-22T19:17:01+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Trump says his library foundation is buying Red Cross HQ for $25 million in White House expansion project",
     "date": "2026-12-22T19:14:19+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, FMC & more",
-    "date": "2026-12-22T19:11:16+00:00"
    },
    {
     "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Why your bank keeps asking you to verify it's really you",
+    "date": "2026-12-22T19:30:31+00:00"
+   },
+   {
+    "title": "'Beer before wine, you'll be fine': Here's what science actually says about drink order",
+    "date": "2026-12-22T19:30:10+00:00"
+   },
    {
     "title": "Dem senator unveils Supreme Court overhaul that could force 3 conservative justices off the bench",
     "date": "2026-12-22T19:25:43+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "‘Yellowstone’ creator Taylor Sheridan says Hollywood pushes an agenda and thinks 'they're so f------ special'",
     "date": "2026-12-22T18:26:48+00:00"
-   },
-   {
-    "title": "Outgoing GOP Sen Joni Ernst wants defeated Republican colleague to replace Hegseth as war secretary",
-    "date": "2026-12-22T18:25:41+00:00"
-   },
-   {
-    "title": "LeBron James drops 'Indian giver' phrase on his podcast, critics froth at the mouth",
-    "date": "2026-12-22T18:18:31+00:00"
    }
   ]
  }
