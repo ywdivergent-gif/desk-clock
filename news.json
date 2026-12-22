@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:23:46.976995+00:00",
+ "updated": "2026-12-22T21:28:47.134357+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
+    "date": "2026-12-22T21:23:49+00:00"
+   },
+   {
     "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
     "date": "2026-12-22T21:22:48+00:00"
    },
@@ -141,10 +145,6 @@
    {
     "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
     "date": "2026-12-22T19:55:42+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
-    "date": "2026-12-22T19:34:30+00:00"
    },
    {
     "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
