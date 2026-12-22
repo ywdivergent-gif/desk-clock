@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T17:53:47.874025+00:00",
+ "updated": "2026-12-22T17:58:47.406490+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ביי ביי גוטרש: האישה שעושה היסטוריה באו\"ם - והאיסור החריג",
+    "date": "2026-12-22T17:50:23+00:00"
+   },
    {
     "title": "טראמפ הוא גם ה-DJ: \"הבית הלבן החורפי\" שאליו מגיע איזנקוט, עם חדר מצב מאולתר",
     "date": "2026-12-22T17:06:08+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"יכולים להגיד עד מחר למה הרבנים\": הקלטת ראש הוועדה לחוק הגיוס שהרגיזו את המשרתים",
     "date": "2026-12-22T12:50:36+00:00"
-   },
-   {
-    "title": "היועמ\"שית על מחבלי הנוחבה: \"המשפטים יתנהלו בשקיפות ופסקי הדין יופצו בעולם\"",
-    "date": "2026-12-22T12:30:37+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves midday: Nvidia, Marvell, ExxonMobil, FMC & more",
-    "date": "2026-12-22T17:50:26+00:00"
+    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
+    "date": "2026-12-22T17:55:53+00:00"
    },
    {
     "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-    "date": "2026-12-22T17:46:36+00:00"
+    "date": "2026-12-22T17:55:44+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves midday: Nvidia, Marvell, Cadence Design, ExxonMobil, FMC & more",
+    "date": "2026-12-22T17:54:51+00:00"
    },
    {
     "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
@@ -121,10 +125,6 @@
    {
     "title": "Nvidia credit rating cut by S&P Global due to ‘potential export-control violations’ and ‘executive oversight’",
     "date": "2026-12-22T17:40:13+00:00"
-   },
-   {
-    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-    "date": "2026-12-22T17:39:55+00:00"
    },
    {
     "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project",
@@ -155,6 +155,14 @@
    {
     "title": "Blue city school leaves parents in the dark on kids transitioning — drawing federal funding threat",
     "date": "2026-12-22T18:00:46+00:00"
+   },
+   {
+    "title": "The real lessons AmericaFest reveals for the vice president and conservative movement",
+    "date": "2026-12-22T17:53:00+00:00"
+   },
+   {
+    "title": "Anthropic is undermining human control of Claude – while gunning for a monopoly",
+    "date": "2026-12-22T17:48:23+00:00"
    },
    {
     "title": "Food Network star Ina Garten's favorite kitchen gadgets start at just $8",
@@ -191,14 +199,6 @@
    {
     "title": "Memphis football player Xavier Miles passes away after suffering medical emergency at team facility",
     "date": "2026-12-22T16:43:17+00:00"
-   },
-   {
-    "title": "Washington Huskies favored to cover in Independence Bowl as Arizona State loses key players",
-    "date": "2026-12-22T16:37:32+00:00"
-   },
-   {
-    "title": "Hochul backs AOC for Senate on affordability as economists warn her rent agenda could backfire",
-    "date": "2026-12-22T16:34:47+00:00"
    }
   ]
  }
