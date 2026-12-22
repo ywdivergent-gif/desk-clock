@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:18:31.951100+00:00",
+ "updated": "2026-12-22T16:23:31.918873+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
+    "date": "2026-12-22T16:20:50+00:00"
+   },
+   {
     "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
     "date": "2026-12-22T16:11:38+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
     "date": "2026-12-22T15:46:19+00:00"
-   },
-   {
-    "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
-    "date": "2026-12-22T15:39:57+00:00"
    },
    {
     "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
