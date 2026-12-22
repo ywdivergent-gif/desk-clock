@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T21:33:46.939737+00:00",
+ "updated": "2026-12-22T21:38:47.234250+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איחוד האמירויות נגד האופוזיציה בישראל: \"מתבטאים בגזענות נגד אזרחים ערבים\"",
+    "date": "2026-12-22T21:28:41+00:00"
+   },
    {
     "title": "ארבע זירות על השולחן במאר-א-לאגו: פסגת איזנקוט וטראמפ יוצאת לדרך",
     "date": "2026-12-22T21:09:25+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"עוד מכה ללב\": התגלו התעללויות נוספות ב\"גן הזוועות באריאל\", הנאשמות נעצרו שוב",
     "date": "2026-12-22T16:54:21+00:00"
-   },
-   {
-    "title": "עוד לפני החלטת הממשלה: צה\"ל חדל לעצור עריקים חרדים בפעילות יזומה",
-    "date": "2026-12-22T15:35:49+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Dangerous object wrapped in tinfoil inside kneepads nabbed by TSA officers",
+    "date": "2026-12-22T21:30:34+00:00"
+   },
+   {
     "title": "Trump admin cuts red tape for newlyweds with free tool to simplify last name changes",
     "date": "2026-12-22T21:17:30+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Sea lion relaxes on a couch after taking an early morning stroll down a highway miles from water",
     "date": "2026-12-22T20:19:30+00:00"
-   },
-   {
-    "title": "BetMGM Bonus Code FOXNEWS: Cover Your First Bet on Mavericks vs Warriors up to $1500",
-    "date": "2026-12-22T20:18:42+00:00"
    }
   ]
  }
