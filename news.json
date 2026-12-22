@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:48:47.484212+00:00",
+ "updated": "2026-12-22T17:53:47.874025+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves midday: Nvidia, Marvell, ExxonMobil, FMC & more",
+    "date": "2026-12-22T17:50:26+00:00"
+   },
+   {
     "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
     "date": "2026-12-22T17:46:36+00:00"
    },
@@ -113,14 +117,6 @@
    {
     "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
     "date": "2026-12-22T17:44:30+00:00"
-   },
-   {
-    "title": "Chip stocks fall after House passes bill tightening AI export controls",
-    "date": "2026-12-22T17:41:51+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
-    "date": "2026-12-22T17:41:08+00:00"
    },
    {
     "title": "Nvidia credit rating cut by S&P Global due to ‘potential export-control violations’ and ‘executive oversight’",
@@ -149,12 +145,20 @@
    {
     "title": "30-year-old helped grow his father’s Mexican ice pop company into a $2 million-a-year business",
     "date": "2026-12-22T16:54:39+00:00"
+   },
+   {
+    "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
+    "date": "2026-12-22T16:49:31+00:00"
    }
   ],
   "fox": [
    {
     "title": "Blue city school leaves parents in the dark on kids transitioning — drawing federal funding threat",
     "date": "2026-12-22T18:00:46+00:00"
+   },
+   {
+    "title": "Food Network star Ina Garten's favorite kitchen gadgets start at just $8",
+    "date": "2026-12-22T17:44:55+00:00"
    },
    {
     "title": "Joe Montana's passing yard mark surpassed by unsuspecting NFL veteran",
@@ -195,10 +199,6 @@
    {
     "title": "Hochul backs AOC for Senate on affordability as economists warn her rent agenda could backfire",
     "date": "2026-12-22T16:34:47+00:00"
-   },
-   {
-    "title": "Federal agent passionately defends his work during confrontation with activists: 'I wanna protect our people'",
-    "date": "2026-12-22T16:26:59+00:00"
    }
   ]
  }
