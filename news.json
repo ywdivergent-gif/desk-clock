@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T09:03:18.408742+00:00",
+ "updated": "2026-12-22T09:08:18.503423+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אמא של ספיר נחום נפטרה, אחותה מגדלת את ילדי הנרצחת: \"איך נותנים לו לצאת?\"",
+    "date": "2026-12-22T08:59:00+00:00"
+   },
    {
     "title": "ממצאים נוספים בפרשת \"גן הזוועות\" באריאל: שלוש הנאשמות נעצרו שוב",
     "date": "2026-12-22T08:27:59+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "להסיר את  האבק מההסכם עם מצרים",
     "date": "2026-12-22T05:04:01+00:00"
-   },
-   {
-    "title": "רולטה אמריקאית: ציפיות טראמפ מאיזנקוט",
-    "date": "2026-12-22T05:02:08+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq futures fall as investors assess the tech rally's staying power: Live updates",
+    "date": "2026-12-22T09:05:34+00:00"
+   },
+   {
     "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
     "date": "2026-12-22T08:42:47+00:00"
    },
    {
     "title": "ASML shares fall 3% after House passes bill tightening AI export controls",
     "date": "2026-12-22T08:39:46+00:00"
-   },
-   {
-    "title": "Stock futures mixed as investors assess the tech rally's staying power: Live updates",
-    "date": "2026-12-22T08:15:06+00:00"
    },
    {
     "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
