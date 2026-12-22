@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:53:47.602727+00:00",
+ "updated": "2026-12-22T20:58:47.518397+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+    "date": "2026-12-22T20:56:26+00:00"
+   },
+   {
     "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
     "date": "2026-12-22T20:53:09+00:00"
    },
@@ -145,13 +149,21 @@
    {
     "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
     "date": "2026-12-22T18:59:20+00:00"
-   },
-   {
-    "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-    "date": "2026-12-22T18:44:50+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Senators at odds over congressional stock trading ban as fight spills into new Congress: 'Totally corrupt'",
+    "date": "2026-12-22T20:50:23+00:00"
+   },
+   {
+    "title": "DHS Secretary Mullin sets self-deportation deadline for Somali refugees",
+    "date": "2026-12-22T20:48:42+00:00"
+   },
+   {
+    "title": "Ravens star Rashod Bateman placed on commissioner's exempt list after domestic violence indictment",
+    "date": "2026-12-22T20:43:42+00:00"
+   },
    {
     "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
     "date": "2026-12-22T20:37:56+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Surfer who took viral video of California migrant boat coming ashore says incident could have been deadly",
     "date": "2026-12-22T19:55:57+00:00"
-   },
-   {
-    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash When Betting on Pistons vs Thunder",
-    "date": "2026-12-22T19:55:38+00:00"
-   },
-   {
-    "title": "50 Cent scores massive legal victory as New York governor erases his criminal past",
-    "date": "2026-12-22T19:55:31+00:00"
-   },
-   {
-    "title": "Doug Gottlieb avoids suspension after ripping refs on live TV and the Horizon League calls them out, too",
-    "date": "2026-12-22T19:50:27+00:00"
    }
   ]
  }
