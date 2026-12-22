@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T16:58:47.591099+00:00",
+ "updated": "2026-12-22T17:03:47.564095+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"עוד מכה ללב\": התגלו התעללויות נוספות ב\"גן הזוועות באריאל\", הנאשמות נעצרו שוב",
+    "date": "2026-12-22T16:54:21+00:00"
+   },
    {
     "title": "עוד לפני החלטת הממשלה: צה\"ל חדל לעצור עריקים חרדים בפעילות יזומה",
     "date": "2026-12-22T15:35:49+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "טראמפ מוכר את מטה הצלב האדום - לקרן שבה שולט בנו: \"גניבה של רכוש פדרלי\"",
     "date": "2026-12-22T11:26:33+00:00"
-   },
-   {
-    "title": "האזהרה של מפקד המשטרה בי-ם: \"כשאדם מיידה בקבוק תבערה, עומדים לרשות השוטרים אמצעים חריפים לנטרול הסכנה\"",
-    "date": "2026-12-22T11:21:44+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "30-year-old helped grow his father’s Mexican ice pop company into a $2 million-a-year business",
-    "date": "2026-12-22T16:54:39+00:00"
+    "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+    "date": "2026-12-22T17:03:30+00:00"
    },
    {
     "title": "Stocks making the biggest moves Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
-    "date": "2026-12-22T16:53:48+00:00"
+    "date": "2026-12-22T17:00:30+00:00"
+   },
+   {
+    "title": "30-year-old helped grow his father’s Mexican ice pop company into a $2 million-a-year business",
+    "date": "2026-12-22T16:54:39+00:00"
    },
    {
     "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
@@ -125,10 +129,6 @@
    {
     "title": "Baird’s favorite stocks for 2027 include chip and data center plays that could more than double",
     "date": "2026-12-22T16:46:18+00:00"
-   },
-   {
-    "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
-    "date": "2026-12-22T16:44:57+00:00"
    },
    {
     "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
