@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:58:47.518397+00:00",
+ "updated": "2026-12-22T21:03:47.876277+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+    "date": "2026-12-22T21:02:42+00:00"
+   },
+   {
+    "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure: Live updates",
+    "date": "2026-12-22T21:01:45+00:00"
+   },
+   {
     "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
     "date": "2026-12-22T20:56:26+00:00"
    },
    {
     "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
     "date": "2026-12-22T20:53:09+00:00"
-   },
-   {
-    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-    "date": "2026-12-22T20:43:48+00:00"
    },
    {
     "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
@@ -145,13 +149,13 @@
    {
     "title": "Trump says his library foundation is buying Red Cross HQ for $25 million in White House expansion project",
     "date": "2026-12-22T19:14:19+00:00"
-   },
-   {
-    "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
-    "date": "2026-12-22T18:59:20+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Fernando Merndoza aces linemen gift, a locker room fart accusation, official verdicts on bad Christmas songs",
+    "date": "2026-12-22T20:55:55+00:00"
+   },
    {
     "title": "Senators at odds over congressional stock trading ban as fight spills into new Congress: 'Totally corrupt'",
     "date": "2026-12-22T20:50:23+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Betr Promo Code FOXNEWS Unlocks a 50% Deposit Match up to $100 + a Mystery Free Entry for Mavericks vs Warrior",
     "date": "2026-12-22T20:00:57+00:00"
-   },
-   {
-    "title": "Surfer who took viral video of California migrant boat coming ashore says incident could have been deadly",
-    "date": "2026-12-22T19:55:57+00:00"
    }
   ]
  }
