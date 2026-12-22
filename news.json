@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:38:31.967193+00:00",
+ "updated": "2026-12-22T16:43:31.961662+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+    "date": "2026-12-22T16:40:44+00:00"
+   },
+   {
     "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
     "date": "2026-12-22T16:37:18+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Piper Sandler says buy REITS in 2027 to ride out the bumpy economy. Here are three favorites",
     "date": "2026-12-22T14:57:13+00:00"
-   },
-   {
-    "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
-    "date": "2026-12-22T14:56:38+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Washington Huskies favored to cover in Independence Bowl as Arizona State loses key players",
+    "date": "2026-12-22T16:37:32+00:00"
+   },
+   {
+    "title": "Hochul backs AOC for Senate on affordability as economists warn her rent agenda could backfire",
+    "date": "2026-12-22T16:34:47+00:00"
+   },
    {
     "title": "Federal agent passionately defends his work during confrontation with activists: 'I wanna protect our people'",
     "date": "2026-12-22T16:26:59+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Colorado female volleyball players fight to defend ban on biological males in girls' sports",
     "date": "2026-12-22T15:05:38+00:00"
-   },
-   {
-    "title": "El-Sayed says accusing Israel of 'genocide' can 'honor' and 'dignify' history of Holocaust",
-    "date": "2026-12-22T15:04:22+00:00"
-   },
-   {
-    "title": "JFK secretly tried to stop press from exposing Marilyn Monroe affair after birthday performance: book",
-    "date": "2026-12-22T15:00:44+00:00"
    }
   ]
  }
