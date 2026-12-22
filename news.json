@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T21:43:46.998655+00:00",
+ "updated": "2026-12-22T21:48:47.269708+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "כשחדרי הלב אינם מסונכרנים",
+    "date": "2026-12-22T21:39:47+00:00"
+   },
    {
     "title": "איחוד האמירויות נגד האופוזיציה בישראל: \"מתבטאים בגזענות נגד אזרחים ערבים\"",
     "date": "2026-12-22T21:28:41+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "המפכ\"ל על ההפגנות נגד הממשלה: \"נפעל ביד קשה נגד מי שיתקוף ערבים\"",
     "date": "2026-12-22T17:01:05+00:00"
-   },
-   {
-    "title": "\"עוד מכה ללב\": התגלו התעללויות נוספות ב\"גן הזוועות באריאל\", הנאשמות נעצרו שוב",
-    "date": "2026-12-22T16:54:21+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Alleged Chinese scam compound leader Su Yuanmiao extradited to US to face federal charges",
+    "date": "2026-12-22T21:41:18+00:00"
+   },
+   {
+    "title": "Falcons turn to Daniel Jones as fourth starter this season, giving ex-Colts QB latest NFL shot",
+    "date": "2026-12-22T21:40:32+00:00"
+   },
+   {
     "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
     "date": "2026-12-22T21:35:53+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
     "date": "2026-12-22T20:37:56+00:00"
-   },
-   {
-    "title": "Rare bone cancer cluster confirmed in wealthy town, leaving state officials baffled",
-    "date": "2026-12-22T20:34:45+00:00"
-   },
-   {
-    "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 FanCash Bonus for Mavericks vs Warriors",
-    "date": "2026-12-22T20:25:39+00:00"
    }
   ]
  }
