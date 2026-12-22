@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:38:47.957173+00:00",
+ "updated": "2026-12-22T18:43:47.387008+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+    "date": "2026-12-22T18:40:49+00:00"
+   },
+   {
     "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-    "date": "2026-12-22T18:38:29+00:00"
+    "date": "2026-12-22T18:39:28+00:00"
    },
    {
     "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
@@ -137,10 +141,6 @@
    {
     "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
     "date": "2026-12-22T17:45:45+00:00"
-   },
-   {
-    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-    "date": "2026-12-22T17:44:30+00:00"
    },
    {
     "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
