@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:38:47.234250+00:00",
+ "updated": "2026-12-22T21:43:46.998655+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "US CDC sets out plan to regain measles elimination status",
+    "date": "2026-12-22T21:39:10+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
     "date": "2026-12-22T21:23:49+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
     "date": "2026-12-22T19:55:42+00:00"
-   },
-   {
-    "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
-    "date": "2026-12-22T19:14:27+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
+    "date": "2026-12-22T21:35:53+00:00"
+   },
    {
     "title": "Dangerous object wrapped in tinfoil inside kneepads nabbed by TSA officers",
     "date": "2026-12-22T21:30:34+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 FanCash Bonus for Mavericks vs Warriors",
     "date": "2026-12-22T20:25:39+00:00"
-   },
-   {
-    "title": "Sea lion relaxes on a couch after taking an early morning stroll down a highway miles from water",
-    "date": "2026-12-22T20:19:30+00:00"
    }
   ]
  }
