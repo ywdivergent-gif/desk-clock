@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:58:47.406490+00:00",
+ "updated": "2026-12-22T18:03:48.197599+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+    "date": "2026-12-22T18:02:07+00:00"
+   },
+   {
     "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-    "date": "2026-12-22T17:55:53+00:00"
+    "date": "2026-12-22T17:58:58+00:00"
    },
    {
     "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
@@ -121,10 +125,6 @@
    {
     "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
     "date": "2026-12-22T17:44:30+00:00"
-   },
-   {
-    "title": "Nvidia credit rating cut by S&P Global due to ‘potential export-control violations’ and ‘executive oversight’",
-    "date": "2026-12-22T17:40:13+00:00"
    },
    {
     "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project",
@@ -153,7 +153,7 @@
   ],
   "fox": [
    {
-    "title": "Blue city school leaves parents in the dark on kids transitioning — drawing federal funding threat",
+    "title": "School's ‘absolutely insane’ gender policy for kids as young as 3 sparks push to strip federal funding",
     "date": "2026-12-22T18:00:46+00:00"
    },
    {
