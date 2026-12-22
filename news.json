@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:58:31.940661+00:00",
+ "updated": "2026-12-22T16:03:31.833431+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+    "date": "2026-12-22T15:59:30+00:00"
+   },
+   {
     "title": "Chip stocks fall after House passes bill tightening AI export controls",
-    "date": "2026-12-22T15:58:10+00:00"
+    "date": "2026-12-22T15:58:51+00:00"
+   },
+   {
+    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
+    "date": "2026-12-22T15:58:20+00:00"
    },
    {
     "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
@@ -113,14 +121,6 @@
    {
     "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
     "date": "2026-12-22T15:39:57+00:00"
-   },
-   {
-    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-    "date": "2026-12-22T15:37:27+00:00"
-   },
-   {
-    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-    "date": "2026-12-22T15:34:36+00:00"
    },
    {
     "title": "Christmas tree indicator points to cautious consumer spending",
@@ -152,6 +152,18 @@
    }
   ],
   "fox": [
+   {
+    "title": "Faith No More's Mike Patton pays tribute to late NHL goalie Antti Niemi: \"a really great guy\"",
+    "date": "2026-12-22T15:54:26+00:00"
+   },
+   {
+    "title": "Troy Aikman, Joe Buck seem to forget their feud to address 'suspect' calls in Chiefs-Patriots game",
+    "date": "2026-12-22T15:53:31+00:00"
+   },
+   {
+    "title": "Get the 'rich mom' look without the rich mom budget — styles start at $14",
+    "date": "2026-12-22T15:53:16+00:00"
+   },
    {
     "title": "WEIGH IN! What's the most unusual Christmas gift you've ever received?",
     "date": "2026-12-22T15:28:47+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Laura Rutledge sausage segment on 'Monday Night Football' leaves football fans stunned",
     "date": "2026-12-22T14:14:33+00:00"
-   },
-   {
-    "title": "Pablo Torre faces antisemitism accusations for discussion on Jewish sports team owners",
-    "date": "2026-12-22T14:01:28+00:00"
-   },
-   {
-    "title": "Packers star Micah Parsons vows to never let his kids wear Nike shoes again after Kevin Durant drama",
-    "date": "2026-12-22T13:50:41+00:00"
-   },
-   {
-    "title": "Eisenkot in Catch-22 on use of force, beholden to Arab minority to stay in power, pro-Israel leader says",
-    "date": "2026-12-22T13:43:13+00:00"
    }
   ]
  }
