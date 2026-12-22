@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:23:04.609579+00:00",
+ "updated": "2026-12-22T00:28:04.511650+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+    "date": "2026-12-22T00:27:37+00:00"
+   },
+   {
     "title": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates",
     "date": "2026-12-22T00:18:46+00:00"
    },
@@ -145,16 +149,16 @@
    {
     "title": "U.S. Olympian seeks $3.3 million, alleging wrongful prosecution in Reflecting Pool case",
     "date": "2026-12-21T20:26:44+00:00"
-   },
-   {
-    "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
-    "date": "2026-12-21T20:06:21+00:00"
    }
   ],
   "fox": [
    {
     "title": "Suspected illegal aliens storm wealthy beach town amid wave of smuggling busts off coast",
     "date": "2026-12-22T13:00:15+00:00"
+   },
+   {
+    "title": "Iran claims missile, drone barrage targeted US air base, Patriot defenses in Kuwait",
+    "date": "2026-12-22T00:18:08+00:00"
    },
    {
     "title": "Ravens' Rashod Bateman indicted on domestic violence charges involving ex-girlfriend and their baby",
@@ -195,10 +199,6 @@
    {
     "title": "Netanyahu warns Iran ‘buying time’ for WMDs as IRGC vows 'multifaceted' Hormuz operation",
     "date": "2026-12-21T22:14:44+00:00"
-   },
-   {
-    "title": "Two tickets to the Eagles’ Christmas Eve game cost less than the Linc charges to park one car",
-    "date": "2026-12-21T22:12:51+00:00"
    }
   ]
  }
