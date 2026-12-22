@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:28:47.428550+00:00",
+ "updated": "2026-12-22T17:33:48.129325+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project",
+    "date": "2026-12-22T17:29:48+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
     "date": "2026-12-22T17:25:25+00:00"
    },
@@ -145,16 +149,16 @@
    {
     "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
     "date": "2026-12-22T16:37:18+00:00"
-   },
-   {
-    "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
-    "date": "2026-12-22T16:32:32+00:00"
    }
   ],
   "fox": [
    {
     "title": "Blue city school leaves parents in the dark on kids transitioning — drawing federal funding threat",
     "date": "2026-12-22T18:00:46+00:00"
+   },
+   {
+    "title": "Pain at the pump is finally easing — here’s how midterms factored into the cost flux",
+    "date": "2026-12-22T17:26:23+00:00"
    },
    {
     "title": "Deadly coronavirus relative surfaces in China with no clear link between patients",
@@ -195,10 +199,6 @@
    {
     "title": "‘A target on my children’s back’: ICE agents reveal how threats follow them home",
     "date": "2026-12-22T16:11:36+00:00"
-   },
-   {
-    "title": "Socialism's coming to town: DSA choir rewrites beloved carols to call for taxing the rich",
-    "date": "2026-12-22T16:02:36+00:00"
    }
   ]
  }
