@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:34:19.661631+00:00",
+ "updated": "2026-12-22T22:39:19.720008+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
-    "date": "2026-12-22T22:23:26+00:00"
+    "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+    "date": "2026-12-22T22:38:03+00:00"
    },
    {
-    "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-    "date": "2026-12-22T22:15:00+00:00"
+    "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
+    "date": "2026-12-22T22:23:26+00:00"
    },
    {
     "title": "US CDC sets out plan to regain measles elimination status",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump signals strong start ahead of Eisenkot meeting: ‘I think we’re going to do very well’",
+    "date": "2026-12-22T22:33:21+00:00"
+   },
+   {
     "title": "Prosecutors drop charges against parents accused of hosting massive teen party in wealthy suburb",
     "date": "2026-12-22T22:28:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
     "date": "2026-12-22T21:35:53+00:00"
-   },
-   {
-    "title": "Dangerous object wrapped in tinfoil inside kneepads nabbed by TSA officers",
-    "date": "2026-12-22T21:30:34+00:00"
    }
   ]
  }
