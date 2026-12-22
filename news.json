@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T23:14:19.693235+00:00",
+ "updated": "2026-12-22T23:19:19.705862+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לחיצת יד מוזרה וסלפי שגרירים באחוזה: התמונות מפגישת טראמפ-איזנקוט",
+    "date": "2026-12-22T23:07:01+00:00"
+   },
    {
     "title": "טראמפ ואיזנקוט נפגשים: \"נעבוד טוב מאוד, שמעתי שהוא קשוח\"",
     "date": "2026-12-22T22:12:56+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נערים תקפו נהג אוטובוס דרוזי בחיפה, ונמלטו: \"המצב הפך לבלתי נסבל\"",
     "date": "2026-12-22T19:53:24+00:00"
-   },
-   {
-    "title": "הרצוג והיועמ\"שית נפגשו לדיון על סיום משפט נתניהו: זה הפתרון של הנשיא",
-    "date": "2026-12-22T19:05:06+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+    "date": "2026-12-22T23:12:44+00:00"
+   },
+   {
     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
     "date": "2026-12-22T22:38:03+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Starbucks is once again betting on its social media buzz to draw consumers in",
     "date": "2026-12-22T20:15:02+00:00"
-   },
-   {
-    "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
-    "date": "2026-12-22T19:55:42+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "SantaCon organizer admits $790K tax fraud after spending charity funds on lakefront upgrades and trips",
+    "date": "2026-12-22T23:11:59+00:00"
+   },
    {
     "title": "NYPD officer recalls going into ‘dad mode’ during frigid Harlem River rescue of 6-year-old",
     "date": "2026-12-22T22:58:58+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "EXCLUSIVE: Minnesota man admits role in $3.4M scheme to defraud state housing program",
     "date": "2026-12-22T21:53:54+00:00"
-   },
-   {
-    "title": "This $10 wallet helps keep digital thieves away from your credit cards",
-    "date": "2026-12-22T21:45:30+00:00"
    }
   ]
  }
