@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T19:53:47.441094+00:00",
+ "updated": "2026-12-22T19:58:47.495835+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נערים תקפו נהג אוטובוס ערבי בחיפה, ונמלטו: \"המצב הפך לבלתי נסבל\"",
+    "date": "2026-12-22T19:53:24+00:00"
+   },
    {
     "title": "הרצוג והיועמ\"שית נפגשו לדיון על סיום משפט נתניהו: זה הפתרון של הנשיא",
     "date": "2026-12-22T19:05:06+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "התקיפה שלא הייתה: השאלות החמורות שנתניהו יצטרך להשיב עליהן בוועדה",
     "date": "2026-12-22T14:40:08+00:00"
-   },
-   {
-    "title": "ליברמן הנחה להיערך לכישלון פירוק חמאס מנשקו, דיווחים: \"3 הרוגים בתקיפה בעזה\"",
-    "date": "2026-12-22T14:22:28+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+    "date": "2026-12-22T19:55:42+00:00"
+   },
+   {
     "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
     "date": "2026-12-22T19:53:29+00:00"
    },
@@ -145,13 +149,21 @@
    {
     "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
     "date": "2026-12-22T18:18:48+00:00"
-   },
-   {
-    "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
-    "date": "2026-12-22T18:06:17+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Doug Gottlieb avoids suspension after ripping refs on live TV and the Horizon League calls them out, too",
+    "date": "2026-12-22T19:50:27+00:00"
+   },
+   {
+    "title": "Betr Promo Code FOXNEWS: Get a 50% Deposit Match up to $100 + a Mystery Free Entry Ahead of Pistons vs Thunder",
+    "date": "2026-12-22T19:49:10+00:00"
+   },
+   {
+    "title": "Zohran Mamdani's taxpayer-funded NYC office hosts workshops promoting DSA-style 'tax the rich' policies",
+    "date": "2026-12-22T19:48:51+00:00"
+   },
    {
     "title": "Skip the expensive bathroom remodel — this $16 showerhead could do the trick",
     "date": "2026-12-22T19:42:06+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Diego Maradona’s doctors and caregivers sentenced to prison for roles in soccer legend's death",
     "date": "2026-12-22T19:06:45+00:00"
-   },
-   {
-    "title": "Mike Waltz calls Signalgate a ‘hullabaloo’ as he prepares to face world’s media from White House podium",
-    "date": "2026-12-22T19:02:11+00:00"
-   },
-   {
-    "title": "Television execs think Sean McVay could leave coaching for broadcasting this offseason",
-    "date": "2026-12-22T18:57:22+00:00"
-   },
-   {
-    "title": "Cowboys' Jerry Jones sounds like someone who is ready to make a coaching change after playoff elimination",
-    "date": "2026-12-22T18:56:09+00:00"
    }
   ]
  }
