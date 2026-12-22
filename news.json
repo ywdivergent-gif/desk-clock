@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:23:18.652953+00:00",
+ "updated": "2026-12-22T09:28:18.492223+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Chip stocks fall after House passes bill tightening AI export controls",
+    "date": "2026-12-22T09:26:33+00:00"
+   },
+   {
+    "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+    "date": "2026-12-22T09:23:27+00:00"
+   },
+   {
     "title": "Nasdaq futures fall as investors assess the tech rally's staying power: Live updates",
     "date": "2026-12-22T09:05:34+00:00"
    },
@@ -111,16 +119,8 @@
     "date": "2026-12-22T08:42:47+00:00"
    },
    {
-    "title": "ASML shares fall 3% after House passes bill tightening AI export controls",
-    "date": "2026-12-22T08:39:46+00:00"
-   },
-   {
     "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
     "date": "2026-12-22T08:03:00+00:00"
-   },
-   {
-    "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
-    "date": "2026-12-22T06:00:01+00:00"
    },
    {
     "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
