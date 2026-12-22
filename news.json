@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:38:47.929289+00:00",
+ "updated": "2026-12-22T17:43:47.526531+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-    "date": "2026-12-22T17:37:36+00:00"
+    "title": "Chip stocks fall after House passes bill tightening AI export controls",
+    "date": "2026-12-22T17:41:51+00:00"
    },
    {
-    "title": "Chip stocks fall after House passes bill tightening AI export controls",
-    "date": "2026-12-22T17:37:19+00:00"
+    "title": "Stocks making the biggest moves Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
+    "date": "2026-12-22T17:41:08+00:00"
+   },
+   {
+    "title": "Nvidia credit rating cut by S&P Global due to ‘potential export-control violations’ and ‘executive oversight’",
+    "date": "2026-12-22T17:40:13+00:00"
+   },
+   {
+    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
+    "date": "2026-12-22T17:39:55+00:00"
    },
    {
     "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
@@ -117,14 +125,6 @@
    {
     "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project",
     "date": "2026-12-22T17:29:48+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
-    "date": "2026-12-22T17:25:25+00:00"
-   },
-   {
-    "title": "Nvidia credit rating cut by S&P because of ‘potential export-control violations’ and ‘executive oversight’",
-    "date": "2026-12-22T17:24:14+00:00"
    },
    {
     "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
@@ -155,6 +155,10 @@
    {
     "title": "Blue city school leaves parents in the dark on kids transitioning — drawing federal funding threat",
     "date": "2026-12-22T18:00:46+00:00"
+   },
+   {
+    "title": "Joe Montana's passing yard mark surpassed by unsuspecting NFL veteran",
+    "date": "2026-12-22T17:37:10+00:00"
    },
    {
     "title": "Americans in high-risk nation reminded that prescription drugs could bring 'severe punishment'",
@@ -195,10 +199,6 @@
    {
     "title": "Federal agent passionately defends his work during confrontation with activists: 'I wanna protect our people'",
     "date": "2026-12-22T16:26:59+00:00"
-   },
-   {
-    "title": "Conservative French mayor likened to Milei shakes up race to succeed Macron",
-    "date": "2026-12-22T16:19:35+00:00"
    }
   ]
  }
