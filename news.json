@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:49:19.569937+00:00",
+ "updated": "2026-12-22T22:54:19.741901+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "NFL gives NBC an early Christmas present by flexing the Eagles out of Sunday Night Football",
+    "date": "2026-12-22T22:46:12+00:00"
+   },
+   {
     "title": "Trump signals strong start ahead of Eisenkot meeting: ‘I think we’re going to do very well’",
     "date": "2026-12-22T22:33:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Falcons turn to Daniel Jones as fourth starter this season, giving ex-Colts QB latest NFL shot",
     "date": "2026-12-22T21:40:32+00:00"
-   },
-   {
-    "title": "Deadly blast at Serbian explosives factory raises fears of Russian sabotage",
-    "date": "2026-12-22T21:35:53+00:00"
    }
   ]
  }
