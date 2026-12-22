@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T18:03:48.197599+00:00",
+ "updated": "2026-12-22T18:08:47.705083+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נערים רעולי פנים בקריית אתא, הפגנה מול בית הח\"כית בירוחם: \"מדינה יהודית!\"",
+    "date": "2026-12-22T17:56:58+00:00"
+   },
    {
     "title": "ביי ביי גוטרש: האישה שעושה היסטוריה באו\"ם - והאיסור החריג",
     "date": "2026-12-22T17:50:23+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "השר הנפאלי שיבח את הטיפול בישראל בפצועים בתקרית הפגז: \"רמה עולמית\"",
     "date": "2026-12-22T12:52:13+00:00"
-   },
-   {
-    "title": "\"יכולים להגיד עד מחר למה הרבנים\": הקלטת ראש הוועדה לחוק הגיוס שהרגיזו את המשרתים",
-    "date": "2026-12-22T12:50:36+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-    "date": "2026-12-22T18:02:07+00:00"
+    "date": "2026-12-22T18:06:12+00:00"
    },
    {
     "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
@@ -119,12 +119,20 @@
     "date": "2026-12-22T17:54:51+00:00"
    },
    {
+    "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
+    "date": "2026-12-22T17:52:32+00:00"
+   },
+   {
     "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
     "date": "2026-12-22T17:45:45+00:00"
    },
    {
     "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
     "date": "2026-12-22T17:44:30+00:00"
+   },
+   {
+    "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
+    "date": "2026-12-22T17:30:01+00:00"
    },
    {
     "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project",
@@ -141,14 +149,6 @@
    {
     "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
     "date": "2026-12-22T17:02:55+00:00"
-   },
-   {
-    "title": "30-year-old helped grow his father’s Mexican ice pop company into a $2 million-a-year business",
-    "date": "2026-12-22T16:54:39+00:00"
-   },
-   {
-    "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
-    "date": "2026-12-22T16:49:31+00:00"
    }
   ],
   "fox": [
