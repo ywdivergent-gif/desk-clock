@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:38:47.603836+00:00",
+ "updated": "2026-12-22T19:43:47.585872+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "NYC man faces federal hate crime charges after alleged subway attack on queer rider",
+    "date": "2026-12-22T19:33:31+00:00"
+   },
+   {
     "title": "Why your bank keeps asking you to verify it's really you",
     "date": "2026-12-22T19:30:31+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump Accounts architect launches America.Gives to fund kids in need, pledges $1M match",
     "date": "2026-12-22T18:51:51+00:00"
-   },
-   {
-    "title": "‘Yellowstone’ creator Taylor Sheridan says Hollywood pushes an agenda and thinks 'they're so f------ special'",
-    "date": "2026-12-22T18:26:48+00:00"
    }
   ]
  }
