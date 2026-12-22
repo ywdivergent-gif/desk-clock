@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T13:58:31.799951+00:00",
+ "updated": "2026-12-22T14:03:31.863934+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves premarket Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
-    "date": "2026-12-22T13:55:32+00:00"
+    "date": "2026-12-22T13:59:41+00:00"
+   },
+   {
+    "title": "Here are Tuesday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Amazon, Netflix, Meta, Disney & more",
+    "date": "2026-12-22T13:37:40+00:00"
    },
    {
     "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
@@ -145,10 +149,6 @@
    {
     "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
     "date": "2026-12-22T08:03:00+00:00"
-   },
-   {
-    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-    "date": "2026-12-22T05:53:00+00:00"
    }
   ],
   "fox": [
