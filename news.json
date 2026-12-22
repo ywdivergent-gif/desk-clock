@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:28:32.261221+00:00",
+ "updated": "2026-12-22T16:33:32.203169+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,19 @@
   "cnbc": [
    {
     "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-    "date": "2026-12-22T16:28:13+00:00"
+    "date": "2026-12-22T16:32:36+00:00"
+   },
+   {
+    "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
+    "date": "2026-12-22T16:32:32+00:00"
+   },
+   {
+    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+    "date": "2026-12-22T16:30:11+00:00"
+   },
+   {
+    "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
+    "date": "2026-12-22T16:25:16+00:00"
    },
    {
     "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
@@ -117,10 +129,6 @@
    {
     "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
     "date": "2026-12-22T16:11:38+00:00"
-   },
-   {
-    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-    "date": "2026-12-22T15:59:30+00:00"
    },
    {
     "title": "Chip stocks fall after House passes bill tightening AI export controls",
@@ -141,17 +149,13 @@
    {
     "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
     "date": "2026-12-22T14:56:38+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
-    "date": "2026-12-22T14:30:46+00:00"
-   },
-   {
-    "title": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
-    "date": "2026-12-22T14:08:12+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Federal agent passionately defends his work during confrontation with activists: 'I wanna protect our people'",
+    "date": "2026-12-22T16:26:59+00:00"
+   },
    {
     "title": "Conservative French mayor likened to Milei shakes up race to succeed Macron",
     "date": "2026-12-22T16:19:35+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "JFK secretly tried to stop press from exposing Marilyn Monroe affair after birthday performance: book",
     "date": "2026-12-22T15:00:44+00:00"
-   },
-   {
-    "title": "I refuse to believe Black America can't change, not after what I've seen",
-    "date": "2026-12-22T14:50:13+00:00"
    }
   ]
  }
