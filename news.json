@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T15:38:32.127157+00:00",
+ "updated": "2026-12-22T15:43:31.935992+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עוד לפני החלטת הממשלה: צה\"ל חדל לעצור עריקים חרדים בפעילות יזומה",
+    "date": "2026-12-22T15:35:49+00:00"
+   },
    {
     "title": "גבר נהרג בהתהפכות רכב שטח בנגב",
     "date": "2026-12-22T15:26:02+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "האזהרה של מפקד המשטרה בי-ם: \"כשאדם מיידה בקבוק תבערה, עומדים לרשות השוטרים אמצעים חריפים לנטרול הסכנה\"",
     "date": "2026-12-22T11:21:44+00:00"
-   },
-   {
-    "title": "מתקפת נתניהו, הלעג של ליברמן ל\"מצבו הנפשי\" - וההוראה של איזנקוט מ\"כנף ציון\"",
-    "date": "2026-12-22T11:13:24+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
+    "date": "2026-12-22T15:39:57+00:00"
+   },
+   {
     "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
     "date": "2026-12-22T15:37:27+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
     "date": "2026-12-22T14:06:24+00:00"
-   },
-   {
-    "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
-    "date": "2026-12-22T13:24:25+00:00"
    }
   ],
   "fox": [
