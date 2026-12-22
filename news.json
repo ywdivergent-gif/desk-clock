@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T17:33:48.129325+00:00",
+ "updated": "2026-12-22T17:38:47.929289+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
+    "date": "2026-12-22T17:37:36+00:00"
+   },
+   {
+    "title": "Chip stocks fall after House passes bill tightening AI export controls",
+    "date": "2026-12-22T17:37:19+00:00"
+   },
+   {
+    "title": "Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation",
+    "date": "2026-12-22T17:36:23+00:00"
+   },
+   {
     "title": "Trump says his library foundation is buying Red Cross HQ for White House expansion project",
     "date": "2026-12-22T17:29:48+00:00"
    },
@@ -137,24 +149,16 @@
    {
     "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
     "date": "2026-12-22T16:46:50+00:00"
-   },
-   {
-    "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
-    "date": "2026-12-22T16:46:26+00:00"
-   },
-   {
-    "title": "Baird’s favorite stocks for 2027 include chip and data center plays that could more than double",
-    "date": "2026-12-22T16:46:18+00:00"
-   },
-   {
-    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-    "date": "2026-12-22T16:37:18+00:00"
    }
   ],
   "fox": [
    {
     "title": "Blue city school leaves parents in the dark on kids transitioning — drawing federal funding threat",
     "date": "2026-12-22T18:00:46+00:00"
+   },
+   {
+    "title": "Americans in high-risk nation reminded that prescription drugs could bring 'severe punishment'",
+    "date": "2026-12-22T17:30:08+00:00"
    },
    {
     "title": "Pain at the pump is finally easing — here’s how midterms factored into the cost flux",
@@ -195,10 +199,6 @@
    {
     "title": "Conservative French mayor likened to Milei shakes up race to succeed Macron",
     "date": "2026-12-22T16:19:35+00:00"
-   },
-   {
-    "title": "‘A target on my children’s back’: ICE agents reveal how threats follow them home",
-    "date": "2026-12-22T16:11:36+00:00"
    }
   ]
  }
