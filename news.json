@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:18:04.107464+00:00",
+ "updated": "2026-12-22T01:23:04.322685+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+    "date": "2026-12-22T01:14:14+00:00"
+   },
+   {
     "title": "Nike ends lifetime deal with Kevin Durant",
     "date": "2026-12-22T00:41:06+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
     "date": "2026-12-21T21:04:44+00:00"
-   },
-   {
-    "title": "California sues DraftKings, accuses it of running illegal sports gambling platform",
-    "date": "2026-12-21T20:34:34+00:00"
    }
   ],
   "fox": [
