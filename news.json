@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T18:08:47.705083+00:00",
+ "updated": "2026-12-22T18:13:56.647629+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המתנה של איזנקוט לטראמפ, והשאיפה לבסס כימיה: \"תחילת הדרך המשותפת\"",
+    "date": "2026-12-22T18:06:34+00:00"
+   },
    {
     "title": "נערים רעולי פנים בקריית אתא, הפגנה מול בית הח\"כית בירוחם: \"מדינה יהודית!\"",
     "date": "2026-12-22T17:56:58+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "לראשונה כרה\"מ: איזנקוט נחת בארה\"ב לקראת הפגישה עם טראמפ",
     "date": "2026-12-22T13:23:11+00:00"
-   },
-   {
-    "title": "השר הנפאלי שיבח את הטיפול בישראל בפצועים בתקרית הפגז: \"רמה עולמית\"",
-    "date": "2026-12-22T12:52:13+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
+    "date": "2026-12-22T18:07:16+00:00"
+   },
+   {
+    "title": "12 alleged Tren de Aragua members charged in connection with crime spree",
+    "date": "2026-12-22T18:03:57+00:00"
+   },
+   {
     "title": "School's ‘absolutely insane’ gender policy for kids as young as 3 sparks push to strip federal funding",
     "date": "2026-12-22T18:00:46+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Georgia Southern Eagles favored in StaffDNA Cure Bowl as Toledo Rockets lose starting quarterback",
     "date": "2026-12-22T16:48:11+00:00"
-   },
-   {
-    "title": "Masked gunmen invade former Trump prosecutor’s home in wealthy suburb, flee after realizing he’s armed: report",
-    "date": "2026-12-22T16:46:27+00:00"
-   },
-   {
-    "title": "Memphis football player Xavier Miles passes away after suffering medical emergency at team facility",
-    "date": "2026-12-22T16:43:17+00:00"
    }
   ]
  }
