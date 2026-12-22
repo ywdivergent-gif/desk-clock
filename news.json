@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:48:47.689129+00:00",
+ "updated": "2026-12-22T16:53:47.442116+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
+    "date": "2026-12-22T16:49:31+00:00"
+   },
+   {
     "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
     "date": "2026-12-22T16:46:50+00:00"
    },
    {
     "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
     "date": "2026-12-22T16:46:26+00:00"
+   },
+   {
+    "title": "Baird’s favorite stocks for 2027 include chip and data center plays that could more than double",
+    "date": "2026-12-22T16:46:18+00:00"
    },
    {
     "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
@@ -127,10 +135,6 @@
     "date": "2026-12-22T16:30:11+00:00"
    },
    {
-    "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
-    "date": "2026-12-22T16:25:16+00:00"
-   },
-   {
     "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
     "date": "2026-12-22T16:20:50+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
     "date": "2026-12-22T14:59:50+00:00"
-   },
-   {
-    "title": "Piper Sandler says buy REITS in 2027 to ride out the bumpy economy. Here are three favorites",
-    "date": "2026-12-22T14:57:13+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Masked gunmen invade former Trump prosecutor’s home in wealthy suburb, flee after realizing he’s armed: report",
+    "date": "2026-12-22T16:46:27+00:00"
+   },
+   {
+    "title": "Memphis football player Xavier Miles passes away after suffering medical emergency at team facility",
+    "date": "2026-12-22T16:43:17+00:00"
+   },
    {
     "title": "Washington Huskies favored to cover in Independence Bowl as Arizona State loses key players",
     "date": "2026-12-22T16:37:32+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "WEIGH IN! What's the most unusual Christmas gift you've ever received?",
     "date": "2026-12-22T15:28:47+00:00"
-   },
-   {
-    "title": "Netanyahu claims successor rejected last-minute Iran strike plan in ‘tragic decision’",
-    "date": "2026-12-22T15:20:14+00:00"
-   },
-   {
-    "title": "Colorado female volleyball players fight to defend ban on biological males in girls' sports",
-    "date": "2026-12-22T15:05:38+00:00"
    }
   ]
  }
