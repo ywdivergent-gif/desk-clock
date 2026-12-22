@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-22T20:18:47.642467+00:00",
+ "updated": "2026-12-22T20:23:48.653136+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "נערים תקפו נהג אוטובוס ערבי בחיפה, ונמלטו: \"המצב הפך לבלתי נסבל\"",
+    "title": "גבר נרצח ביריות ביפו",
+    "date": "2026-12-22T20:14:11+00:00"
+   },
+   {
+    "title": "נערים תקפו נהג אוטובוס דרוזי בחיפה, ונמלטו: \"המצב הפך לבלתי נסבל\"",
     "date": "2026-12-22T19:53:24+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "גבר נהרג בהתהפכות רכב שטח בנגב",
     "date": "2026-12-22T15:26:02+00:00"
-   },
-   {
-    "title": "התקיפה שלא הייתה: השאלות החמורות שנתניהו יצטרך להשיב עליהן בוועדה",
-    "date": "2026-12-22T14:40:08+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "The dad bod era is over and Chris Hemsworth's 'Avengers: Doomsday' performance is the proof",
+    "date": "2026-12-22T20:17:48+00:00"
+   },
+   {
+    "title": "Trump closes out 2026 with more than 3 million illegal alien departures, White House says",
+    "date": "2026-12-22T20:13:53+00:00"
+   },
+   {
     "title": "Betr Promo Code FOXNEWS Unlocks a 50% Deposit Match up to $100 + a Mystery Free Entry for Mavericks vs Warrior",
     "date": "2026-12-22T20:00:57+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "NYC man faces federal hate crime charges after alleged subway attack on queer rider",
     "date": "2026-12-22T19:33:31+00:00"
-   },
-   {
-    "title": "Why your bank keeps asking you to verify it's really you",
-    "date": "2026-12-22T19:30:31+00:00"
-   },
-   {
-    "title": "'Beer before wine, you'll be fine': Here's what science actually says about drink order",
-    "date": "2026-12-22T19:30:10+00:00"
    }
   ]
  }
