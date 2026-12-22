@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:13:32.075345+00:00",
+ "updated": "2026-12-22T16:18:31.951100+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
+    "date": "2026-12-22T16:11:38+00:00"
+   },
+   {
     "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
     "date": "2026-12-22T15:59:30+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
     "date": "2026-12-22T15:39:57+00:00"
-   },
-   {
-    "title": "Christmas tree indicator points to cautious consumer spending",
-    "date": "2026-12-22T15:27:35+00:00"
    },
    {
     "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "‘A target on my children’s back’: ICE agents reveal how threats follow them home",
+    "date": "2026-12-22T16:11:36+00:00"
+   },
    {
     "title": "Socialism's coming to town: DSA choir rewrites beloved carols to call for taxing the rich",
     "date": "2026-12-22T16:02:36+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Justin Thomas promises team chemistry has 'nothing to do' with winning Ryder Cup, claims Euros have drama too",
     "date": "2026-12-22T14:43:29+00:00"
-   },
-   {
-    "title": "Truffle oil, extra cheese and bottled water top the list of restaurant ripoffs, Reddit users say",
-    "date": "2026-12-22T14:17:15+00:00"
    }
   ]
  }
