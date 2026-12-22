@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:18:04.764930+00:00",
+ "updated": "2026-12-22T00:23:04.609579+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-    "date": "2026-12-21T23:37:11+00:00"
+    "title": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates",
+    "date": "2026-12-22T00:18:46+00:00"
    },
    {
-    "title": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates",
-    "date": "2026-12-21T23:36:37+00:00"
+    "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
+    "date": "2026-12-21T23:37:11+00:00"
    },
    {
     "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
@@ -157,6 +157,10 @@
     "date": "2026-12-22T13:00:15+00:00"
    },
    {
+    "title": "Ravens' Rashod Bateman indicted on domestic violence charges involving ex-girlfriend and their baby",
+    "date": "2026-12-22T00:15:00+00:00"
+   },
+   {
     "title": "LSU star MiLaysia Fulwiley caught on video in mid-boarding airplane dispute over her smelly food choice",
     "date": "2026-12-21T23:56:18+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Two tickets to the Eagles’ Christmas Eve game cost less than the Linc charges to park one car",
     "date": "2026-12-21T22:12:51+00:00"
-   },
-   {
-    "title": "DSA breaks with Mamdani for teaming with 'fascist' Trump to tackle subway crime, cites mass incarceration",
-    "date": "2026-12-21T22:09:13+00:00"
    }
   ]
  }
