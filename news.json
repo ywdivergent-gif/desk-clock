@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:28:47.732355+00:00",
+ "updated": "2026-12-22T18:33:47.814219+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-22T18:06:34+00:00"
    },
    {
-    "title": "נערים רעולי פנים בקריית אתא, הפגנה מול בית הח\"כית בירוחם: \"מדינה יהודית!\"",
+    "title": "נערים רעולי פנים ליד קריית אתא, הפגנה מול בית הח\"כית בירוחם: \"מדינה יהודית!\"",
     "date": "2026-12-22T17:56:58+00:00"
    },
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
+    "date": "2026-12-22T18:29:41+00:00"
+   },
+   {
     "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
     "date": "2026-12-22T18:25:04+00:00"
    },
    {
     "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
     "date": "2026-12-22T18:18:48+00:00"
-   },
-   {
-    "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
-    "date": "2026-12-22T18:12:05+00:00"
    },
    {
     "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "‘Yellowstone’ creator Taylor Sheridan says Hollywood pushes an agenda and thinks 'they're so f------ special'",
+    "date": "2026-12-22T18:26:48+00:00"
+   },
+   {
+    "title": "Outgoing GOP senator Joni Ernst wants defeated Republican colleague to replace Hegseth as War Secretary",
+    "date": "2026-12-22T18:25:41+00:00"
+   },
+   {
     "title": "LeBron James drops 'Indian giver' phrase on his podcast, critics froth at the mouth",
     "date": "2026-12-22T18:18:31+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Pain at the pump is finally easing — here’s how midterms factored into the cost flux",
     "date": "2026-12-22T17:26:23+00:00"
-   },
-   {
-    "title": "Deadly coronavirus relative surfaces in China with no clear link between patients",
-    "date": "2026-12-22T17:02:38+00:00"
-   },
-   {
-    "title": "Texas Tech mega booster Cody Campbell rips NCAA decision: 'They were trying to ruin our season'",
-    "date": "2026-12-22T16:59:19+00:00"
    }
   ]
  }
