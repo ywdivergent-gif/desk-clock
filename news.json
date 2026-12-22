@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:48:47.269708+00:00",
+ "updated": "2026-12-22T21:53:47.151633+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "This $10 wallet helps keep digital thieves away from your credit cards",
+    "date": "2026-12-22T21:45:30+00:00"
+   },
+   {
     "title": "Alleged Chinese scam compound leader Su Yuanmiao extradited to US to face federal charges",
     "date": "2026-12-22T21:41:18+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ravens star Rashod Bateman placed on commissioner's exempt list after domestic violence indictment",
     "date": "2026-12-22T20:43:42+00:00"
-   },
-   {
-    "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
-    "date": "2026-12-22T20:37:56+00:00"
    }
   ]
  }
