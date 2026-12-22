@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T17:08:47.790683+00:00",
+ "updated": "2026-12-22T17:13:47.738785+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "טראמפ הוא גם ה-DJ: \"הבית הלבן החורפי\" שאליו מגיע איזנקוט, עם חדר מצב מאולתר",
+    "date": "2026-12-22T17:06:08+00:00"
+   },
    {
     "title": "המפכ\"ל על ההפגנות נגד הממשלה: \"נפעל ביד קשה נגד מי שיתקוף ערבים\"",
     "date": "2026-12-22T17:01:05+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "היועמ\"שית על מחבלי הנוחבה: \"המשפטים יתנהלו בשקיפות ופסקי הדין יופצו בעולם\"",
     "date": "2026-12-22T12:30:37+00:00"
-   },
-   {
-    "title": "מר הפקרות: נתניהו שורף את המועדון",
-    "date": "2026-12-22T11:27:47+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Inside the Nordics’ ‘total defense’ model, as the rest of the world takes notice",
+    "date": "2026-12-22T17:10:25+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
+    "date": "2026-12-22T17:08:50+00:00"
+   },
+   {
     "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
     "date": "2026-12-22T17:03:30+00:00"
    },
    {
     "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
     "date": "2026-12-22T17:02:55+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
-    "date": "2026-12-22T17:00:30+00:00"
    },
    {
     "title": "30-year-old helped grow his father’s Mexican ice pop company into a $2 million-a-year business",
@@ -145,13 +149,13 @@
    {
     "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
     "date": "2026-12-22T16:30:11+00:00"
-   },
-   {
-    "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
-    "date": "2026-12-22T16:20:50+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Blue city school leaves parents in the dark on kids transitioning — drawing federal funding threat",
+    "date": "2026-12-22T18:00:46+00:00"
+   },
    {
     "title": "Deadly coronavirus relative surfaces in China with no clear link between patients",
     "date": "2026-12-22T17:02:38+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Socialism's coming to town: DSA choir rewrites beloved carols to call for taxing the rich",
     "date": "2026-12-22T16:02:36+00:00"
-   },
-   {
-    "title": "Faith No More's Mike Patton pays tribute to late NHL goalie Antti Niemi: \"a really great guy\"",
-    "date": "2026-12-22T15:54:26+00:00"
    }
   ]
  }
