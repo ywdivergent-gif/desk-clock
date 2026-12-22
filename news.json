@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T17:03:47.564095+00:00",
+ "updated": "2026-12-22T17:08:47.790683+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המפכ\"ל על ההפגנות נגד הממשלה: \"נפעל ביד קשה נגד מי שיתקוף ערבים\"",
+    "date": "2026-12-22T17:01:05+00:00"
+   },
    {
     "title": "\"עוד מכה ללב\": התגלו התעללויות נוספות ב\"גן הזוועות באריאל\", הנאשמות נעצרו שוב",
     "date": "2026-12-22T16:54:21+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מר הפקרות: נתניהו שורף את המועדון",
     "date": "2026-12-22T11:27:47+00:00"
-   },
-   {
-    "title": "טראמפ מוכר את מטה הצלב האדום - לקרן שבה שולט בנו: \"גניבה של רכוש פדרלי\"",
-    "date": "2026-12-22T11:26:33+00:00"
    }
   ],
   "ynetnews": [
@@ -107,6 +107,10 @@
     "date": "2026-12-22T17:03:30+00:00"
    },
    {
+    "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
+    "date": "2026-12-22T17:02:55+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
     "date": "2026-12-22T17:00:30+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "FAA to convene meeting to cut flights at San Diego airport, citing congestion",
     "date": "2026-12-22T16:20:50+00:00"
-   },
-   {
-    "title": "Chip stocks fall after House passes bill tightening AI export controls",
-    "date": "2026-12-22T15:58:51+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Deadly coronavirus relative surfaces in China with no clear link between patients",
+    "date": "2026-12-22T17:02:38+00:00"
+   },
+   {
+    "title": "Texas Tech mega booster Cody Campbell rips NCAA decision: 'They were trying to ruin our season'",
+    "date": "2026-12-22T16:59:19+00:00"
+   },
    {
     "title": "Georgia Southern Eagles favored in StaffDNA Cure Bowl as Toledo Rockets lose starting quarterback",
     "date": "2026-12-22T16:48:11+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Faith No More's Mike Patton pays tribute to late NHL goalie Antti Niemi: \"a really great guy\"",
     "date": "2026-12-22T15:54:26+00:00"
-   },
-   {
-    "title": "Troy Aikman, Joe Buck seem to forget their feud to address 'suspect' calls in Chiefs-Patriots game",
-    "date": "2026-12-22T15:53:31+00:00"
-   },
-   {
-    "title": "Get the 'rich mom' look without the rich mom budget — styles start at $14",
-    "date": "2026-12-22T15:53:16+00:00"
    }
   ]
  }
