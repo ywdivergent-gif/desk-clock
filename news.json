@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:08:32.019251+00:00",
+ "updated": "2026-12-22T15:13:31.912477+00:00",
  "feeds": {
   "ynet": [
    {
@@ -111,6 +111,10 @@
     "date": "2026-12-22T14:59:50+00:00"
    },
    {
+    "title": "Piper Sandler says buy REITS in 2027 to ride out the bumpy economy. Here are three favorites",
+    "date": "2026-12-22T14:57:13+00:00"
+   },
+   {
     "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
     "date": "2026-12-22T14:56:38+00:00"
    },
@@ -135,10 +139,6 @@
     "date": "2026-12-22T14:06:24+00:00"
    },
    {
-    "title": "Here are Tuesday's biggest analyst calls: Anthropic, SpaceX, Nvidia, Amazon, Netflix, Meta, Disney & more",
-    "date": "2026-12-22T13:37:40+00:00"
-   },
-   {
     "title": "SpaceX aims to cap Starship flight with unprecedented rocket recovery",
     "date": "2026-12-22T13:24:25+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Colorado female volleyball players fight to defend ban on biological males in girls' sports",
+    "date": "2026-12-22T15:05:38+00:00"
+   },
+   {
+    "title": "El-Sayed says accusing Israel of 'genocide' can 'honor' and 'dignify' history of Holocaust",
+    "date": "2026-12-22T15:04:22+00:00"
+   },
    {
     "title": "JFK secretly tried to stop press from exposing Marilyn Monroe affair after birthday performance: book",
     "date": "2026-12-22T15:00:44+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Taylor Sheridan says that he trains alongside Delta Force operators on his massive Texas ranch",
     "date": "2026-12-22T13:13:43+00:00"
-   },
-   {
-    "title": "Former US ambassador who spied for Cuba for decades to lose American citizenship",
-    "date": "2026-12-22T13:05:43+00:00"
-   },
-   {
-    "title": "Ruby Franke, mother convicted of abusing her children, is denied parole",
-    "date": "2026-12-22T13:03:54+00:00"
    }
   ]
  }
