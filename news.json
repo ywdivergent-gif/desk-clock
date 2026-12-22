@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T16:53:47.442116+00:00",
+ "updated": "2026-12-22T16:58:47.591099+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "30-year-old helped grow his father’s Mexican ice pop company into a $2 million-a-year business",
+    "date": "2026-12-22T16:54:39+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
+    "date": "2026-12-22T16:53:48+00:00"
+   },
+   {
     "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
     "date": "2026-12-22T16:49:31+00:00"
    },
@@ -141,17 +149,13 @@
    {
     "title": "Chip stocks fall after House passes bill tightening AI export controls",
     "date": "2026-12-22T15:58:51+00:00"
-   },
-   {
-    "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-    "date": "2026-12-22T15:46:19+00:00"
-   },
-   {
-    "title": "Trump says Democrats gave Iran a 'Hope Certificate' after Senate defense bill vote",
-    "date": "2026-12-22T14:59:50+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Georgia Southern Eagles favored in StaffDNA Cure Bowl as Toledo Rockets lose starting quarterback",
+    "date": "2026-12-22T16:48:11+00:00"
+   },
    {
     "title": "Masked gunmen invade former Trump prosecutor’s home in wealthy suburb, flee after realizing he’s armed: report",
     "date": "2026-12-22T16:46:27+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Get the 'rich mom' look without the rich mom budget — styles start at $14",
     "date": "2026-12-22T15:53:16+00:00"
-   },
-   {
-    "title": "WEIGH IN! What's the most unusual Christmas gift you've ever received?",
-    "date": "2026-12-22T15:28:47+00:00"
    }
   ]
  }
