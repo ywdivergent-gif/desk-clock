@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:04:19.622526+00:00",
+ "updated": "2026-12-22T23:09:19.684770+00:00",
  "feeds": {
   "ynet": [
    {
@@ -21,6 +21,10 @@
    {
     "title": "נתניהו שוב בתפקיד חייו",
     "date": "2026-12-22T22:02:00+00:00"
+   },
+   {
+    "title": "ערביי ישראל פוחדים לצאת מהבית: \"אנחנו הופכים למטרה בכל מקום במדינה\"",
+    "date": "2026-12-22T22:00:00+00:00"
    },
    {
     "title": "הארגון שרוצה להבעיר את המדינה: \"צריך לעשות משהו קיצוני. ללבות שנאה. הבעיה בערבי - שהוא ערבי\"",
@@ -45,10 +49,6 @@
    {
     "title": "הרצוג והיועמ\"שית נפגשו לדיון על סיום משפט נתניהו: זה הפתרון של הנשיא",
     "date": "2026-12-22T19:05:06+00:00"
-   },
-   {
-    "title": "אחרי שהוחלף בידי איזנקוט: אלוף מרקיזנו ייצא ללימודים - ויתמודד על תפקיד נוסף",
-    "date": "2026-12-22T18:36:38+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "NYPD officer recalls going into ‘dad mode’ during frigid Harlem River rescue of 6-year-old",
+    "date": "2026-12-22T22:58:58+00:00"
+   },
+   {
     "title": "NASA's cosmic Christmas tree sparks Grinch comparisons after agency shares holiday-themed image",
     "date": "2026-12-22T22:57:20+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "This $10 wallet helps keep digital thieves away from your credit cards",
     "date": "2026-12-22T21:45:30+00:00"
-   },
-   {
-    "title": "Alleged Chinese scam compound leader Su Yuanmiao extradited to US to face federal charges",
-    "date": "2026-12-22T21:41:18+00:00"
    }
   ]
  }
