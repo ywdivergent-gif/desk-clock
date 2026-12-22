@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:13:47.448445+00:00",
+ "updated": "2026-12-22T20:18:47.642467+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+    "date": "2026-12-22T20:17:23+00:00"
+   },
+   {
+    "title": "Starbucks is once again betting on its social media buzz to draw consumers in",
+    "date": "2026-12-22T20:15:02+00:00"
+   },
+   {
     "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
     "date": "2026-12-22T20:12:34+00:00"
+   },
+   {
+    "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
+    "date": "2026-12-22T20:08:17+00:00"
    },
    {
     "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
@@ -117,10 +129,6 @@
    {
     "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
     "date": "2026-12-22T19:53:29+00:00"
-   },
-   {
-    "title": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
-    "date": "2026-12-22T19:45:25+00:00"
    },
    {
     "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
@@ -141,14 +149,6 @@
    {
     "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
     "date": "2026-12-22T18:44:50+00:00"
-   },
-   {
-    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-    "date": "2026-12-22T18:40:49+00:00"
-   },
-   {
-    "title": "IRS, Treasury limit tax credit refunds for some immigrants. Up to 700,000 filers could be affected",
-    "date": "2026-12-22T18:18:48+00:00"
    }
   ],
   "fox": [
