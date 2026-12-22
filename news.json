@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:03:18.481511+00:00",
+ "updated": "2026-12-22T10:08:18.444207+00:00",
  "feeds": {
   "ynet": [
    {
@@ -111,10 +111,6 @@
     "date": "2026-12-22T09:23:27+00:00"
    },
    {
-    "title": "Nasdaq futures fall as investors assess the tech rally's staying power: Live updates",
-    "date": "2026-12-22T09:05:34+00:00"
-   },
-   {
     "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
     "date": "2026-12-22T08:42:47+00:00"
    },
@@ -149,12 +145,40 @@
    {
     "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
     "date": "2026-12-21T23:25:01+00:00"
+   },
+   {
+    "title": "Anthropic and OpenAI announce new models as safety debate intensifies",
+    "date": "2026-12-21T22:51:35+00:00"
    }
   ],
   "fox": [
    {
     "title": "Suspected illegal aliens storm wealthy beach town amid wave of smuggling busts off coast",
     "date": "2026-12-22T13:00:15+00:00"
+   },
+   {
+    "title": "Mangione’s weak sentence spotlights the danger of Republican failure on confirmations",
+    "date": "2026-12-22T10:00:50+00:00"
+   },
+   {
+    "title": "Trump official splits lawmakers on whether scandal should send him packing",
+    "date": "2026-12-22T10:00:47+00:00"
+   },
+   {
+    "title": "'Moderate' senator's pick to replace her in the Senate sets off wave of conservative backlash: 'Dr. Death'",
+    "date": "2026-12-22T10:00:43+00:00"
+   },
+   {
+    "title": "Congress ripped off our troops. They need another Trump ‘Warrior Dividend’ for Christmas",
+    "date": "2026-12-22T10:00:26+00:00"
+   },
+   {
+    "title": "Singham-linked groups plot day-one Capitol Hill protests as DSA-backed flank enters Democratic Congress",
+    "date": "2026-12-22T10:00:09+00:00"
+   },
+   {
+    "title": "We showed how to stop crime. Now we need to end the crisis of repeat juvenile offenders",
+    "date": "2026-12-22T10:00:02+00:00"
    },
    {
     "title": "State Dept yanks visas of 9 Latin Americans accused of helping China 'undermine' US national security",
@@ -175,30 +199,6 @@
    {
     "title": "CEO touts SpaceX shares landing in kids’ Trump accounts as ‘Capitalism 2.0’",
     "date": "2026-12-22T03:24:31+00:00"
-   },
-   {
-    "title": "ESPN, Caitlin Clark ignored the Stephanie White firing during Monday Night Football pregame show",
-    "date": "2026-12-22T03:07:53+00:00"
-   },
-   {
-    "title": "Judge rips into father who received max sentence for burning 3-year-old: 'You will die in prison'",
-    "date": "2026-12-22T02:49:20+00:00"
-   },
-   {
-    "title": "ASRA NOMANI: New Anthropic 'constitution' wants Claude AI to realize ‘dignity,’ ‘love’ and ‘fun’",
-    "date": "2026-12-22T02:48:56+00:00"
-   },
-   {
-    "title": "Taylor Swift hides after Patrick Mahomes' pass to Travis Kelce bounces off tight end's helmet",
-    "date": "2026-12-22T02:25:01+00:00"
-   },
-   {
-    "title": "Kentucky Democrat who campaigned on public safety lands behind bars weeks before taking office",
-    "date": "2026-12-22T01:48:54+00:00"
-   },
-   {
-    "title": "It's time for Roxanne Perez to step out from Judgment Day's shadow after incredible match vs Becky Lynch",
-    "date": "2026-12-22T01:47:54+00:00"
    }
   ]
  }
