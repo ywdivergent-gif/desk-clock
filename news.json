@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-22T22:08:47.079164+00:00",
+ "updated": "2026-12-22T22:13:47.264741+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ציונות אינה גזענות",
+    "date": "2026-12-22T22:08:00+00:00"
+   },
+   {
+    "title": "ועדת הכשרת ההשתמטות",
+    "date": "2026-12-22T22:06:00+00:00"
+   },
+   {
+    "title": "אנחת הרווחה של הקיצונים",
+    "date": "2026-12-22T22:04:00+00:00"
+   },
    {
     "title": "נתניהו שוב בתפקיד חייו",
     "date": "2026-12-22T22:02:00+00:00"
@@ -19,7 +31,7 @@
     "date": "2026-12-22T21:28:41+00:00"
    },
    {
-    "title": "ארבע זירות על השולחן במאר-א-לאגו: פסגת איזנקוט וטראמפ יוצאת לדרך | ישיר",
+    "title": "טראמפ קיבל את איזנקוט: \"נעבוד טוב מאוד, שמעתי שהוא קשוח\"",
     "date": "2026-12-22T21:09:25+00:00"
    },
    {
@@ -37,18 +49,6 @@
    {
     "title": "אחרי שהוחלף בידי איזנקוט: אלוף מרקיזנו ייצא ללימודים - ויתמודד על תפקיד נוסף",
     "date": "2026-12-22T18:36:38+00:00"
-   },
-   {
-    "title": "המתנה של איזנקוט לטראמפ, והשאיפה לבסס כימיה: \"תחילת הדרך המשותפת\"",
-    "date": "2026-12-22T18:06:34+00:00"
-   },
-   {
-    "title": "רעולי פנים בקריית אתא, 12 נערים עוכבו באשדוד: \"הציתו וגרמו נזק\"",
-    "date": "2026-12-22T17:56:58+00:00"
-   },
-   {
-    "title": "ביי ביי גוטרש: האישה שעושה היסטוריה באו\"ם - והאיסור החריג",
-    "date": "2026-12-22T17:50:23+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+    "date": "2026-12-22T22:12:24+00:00"
+   },
+   {
     "title": "US CDC sets out plan to regain measles elimination status",
     "date": "2026-12-22T21:54:59+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
     "date": "2026-12-22T21:19:22+00:00"
-   },
-   {
-    "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-    "date": "2026-12-22T21:06:10+00:00"
    },
    {
     "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
