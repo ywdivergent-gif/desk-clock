@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:03:47.876277+00:00",
+ "updated": "2026-12-22T21:08:47.066438+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-    "date": "2026-12-22T21:02:42+00:00"
+    "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure: Live updates",
+    "date": "2026-12-22T21:08:33+00:00"
    },
    {
-    "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure: Live updates",
-    "date": "2026-12-22T21:01:45+00:00"
+    "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
+    "date": "2026-12-22T21:06:10+00:00"
+   },
+   {
+    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+    "date": "2026-12-22T21:02:42+00:00"
    },
    {
     "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
@@ -135,10 +139,6 @@
     "date": "2026-12-22T19:55:42+00:00"
    },
    {
-    "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-    "date": "2026-12-22T19:53:29+00:00"
-   },
-   {
     "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
     "date": "2026-12-22T19:34:30+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Rachel Zoe faces industry backlash after revealing 'depressing' AI styling routine",
+    "date": "2026-12-22T21:03:06+00:00"
+   },
+   {
+    "title": "California universities under fire for alleged devotion to 'elevating the experiences of Black students'",
+    "date": "2026-12-22T21:00:41+00:00"
+   },
    {
     "title": "Fernando Merndoza aces linemen gift, a locker room fart accusation, official verdicts on bad Christmas songs",
     "date": "2026-12-22T20:55:55+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "The dad bod era is over and Chris Hemsworth's 'Avengers: Doomsday' performance is the proof",
     "date": "2026-12-22T20:17:48+00:00"
-   },
-   {
-    "title": "Trump closes out 2026 with more than 3 million illegal alien departures, White House says",
-    "date": "2026-12-22T20:13:53+00:00"
-   },
-   {
-    "title": "Betr Promo Code FOXNEWS Unlocks a 50% Deposit Match up to $100 + a Mystery Free Entry for Mavericks vs Warrior",
-    "date": "2026-12-22T20:00:57+00:00"
    }
   ]
  }
