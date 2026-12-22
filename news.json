@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:28:47.574105+00:00",
+ "updated": "2026-12-22T19:33:47.732280+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Dem senator unveils Supreme Court overhaul that could force 3 conservative justices off the bench",
+    "date": "2026-12-22T19:25:43+00:00"
+   },
+   {
     "title": "ASU coach Molly Miller delivers Christmas spirit along with another gift-wrapped win and motivational speech",
     "date": "2026-12-22T19:20:32+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "LeBron James drops 'Indian giver' phrase on his podcast, critics froth at the mouth",
     "date": "2026-12-22T18:18:31+00:00"
-   },
-   {
-    "title": "Trump library foundation agrees to buy Red Cross building, Trump says, eyeing White House expansion",
-    "date": "2026-12-22T18:07:16+00:00"
    }
   ]
  }
