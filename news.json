@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:33:47.814219+00:00",
+ "updated": "2026-12-22T18:38:47.957173+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
+    "date": "2026-12-22T18:38:29+00:00"
+   },
+   {
     "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
     "date": "2026-12-22T18:29:41+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Nvidia is trading at a steep discount. I'm not passing up this opportunity",
     "date": "2026-12-22T18:06:17+00:00"
-   },
-   {
-    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-    "date": "2026-12-22T17:58:58+00:00"
    },
    {
     "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
