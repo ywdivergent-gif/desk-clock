@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T19:03:47.695429+00:00",
+ "updated": "2026-12-22T19:08:47.492124+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אחרי שהוחלף בידי איזנקוט: הסיכום בין זמיר למזכיר הצבאי של נתניהו",
+    "date": "2026-12-22T19:05:06+00:00"
+   },
    {
     "title": "אחרי שהוחלף בידי איזנקוט: אלוף מרקיזנו ייצא ללימודים - ויתמודד על תפקיד נוסף",
     "date": "2026-12-22T18:36:38+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ליברמן הנחה להיערך לכישלון פירוק חמאס מנשקו, דיווחים: \"3 הרוגים בתקיפה בעזה\"",
     "date": "2026-12-22T14:22:28+00:00"
-   },
-   {
-    "title": "צבא ארה\"ב פתח בתרגיל בקריביים, קובה נערכת לפלישה: \"מחכה לכם גיהינום עלי אדמות\"",
-    "date": "2026-12-22T13:30:25+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Mike Waltz calls Signalgate a ‘hullabaloo’ as he prepares to face world’s media from White House podium",
+    "date": "2026-12-22T19:02:11+00:00"
+   },
+   {
     "title": "Television execs think Sean McVay could leave coaching for broadcasting this offseason",
     "date": "2026-12-22T18:57:22+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "The real lessons AmericaFest reveals for the vice president and conservative movement",
     "date": "2026-12-22T17:53:00+00:00"
-   },
-   {
-    "title": "Anthropic is undermining human control of Claude – while gunning for a monopoly",
-    "date": "2026-12-22T17:48:23+00:00"
    }
   ]
  }
