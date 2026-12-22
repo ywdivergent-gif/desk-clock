@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:58:47.495835+00:00",
+ "updated": "2026-12-22T20:03:47.460489+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
+    "date": "2026-12-22T19:59:33+00:00"
+   },
+   {
     "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
     "date": "2026-12-22T19:55:42+00:00"
    },
@@ -135,10 +139,6 @@
     "date": "2026-12-22T18:59:20+00:00"
    },
    {
-    "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-    "date": "2026-12-22T18:49:03+00:00"
-   },
-   {
     "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
     "date": "2026-12-22T18:44:50+00:00"
    },
@@ -152,6 +152,18 @@
    }
   ],
   "fox": [
+   {
+    "title": "Surfer who took viral video of California migrant boat coming ashore says incident could have been deadly",
+    "date": "2026-12-22T19:55:57+00:00"
+   },
+   {
+    "title": "Fanatics Sportsbook Promo Code FOXNEWS: Claim $1000 in FanCash When Betting on Pistons vs Thunder",
+    "date": "2026-12-22T19:55:38+00:00"
+   },
+   {
+    "title": "50 Cent scores massive legal victory as New York governor erases his criminal past",
+    "date": "2026-12-22T19:55:31+00:00"
+   },
    {
     "title": "Doug Gottlieb avoids suspension after ripping refs on live TV and the Horizon League calls them out, too",
     "date": "2026-12-22T19:50:27+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Dem senator unveils Supreme Court overhaul that could force 3 conservative justices off the bench",
     "date": "2026-12-22T19:25:43+00:00"
-   },
-   {
-    "title": "ASU coach Molly Miller delivers Christmas spirit along with another gift-wrapped win and motivational speech",
-    "date": "2026-12-22T19:20:32+00:00"
-   },
-   {
-    "title": "Trump causes Dem rift with move that has top party figures splintering",
-    "date": "2026-12-22T19:20:09+00:00"
-   },
-   {
-    "title": "Diego Maradona’s doctors and caregivers sentenced to prison for roles in soccer legend's death",
-    "date": "2026-12-22T19:06:45+00:00"
    }
   ]
  }
