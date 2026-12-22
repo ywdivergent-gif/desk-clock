@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T14:03:31.863934+00:00",
+ "updated": "2026-12-22T14:08:31.692238+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Pablo Torre faces antisemitism accusations for discussion on Jewish sports team owners",
+    "date": "2026-12-22T14:01:28+00:00"
+   },
+   {
     "title": "Packers star Micah Parsons vows to never let his kids wear Nike shoes again after Kevin Durant drama",
     "date": "2026-12-22T13:50:41+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Singham-linked groups plot day-one Capitol Hill protests and more top headlines",
     "date": "2026-12-22T12:24:06+00:00"
-   },
-   {
-    "title": "Lost your wallet? A $20,000 robot could help with that",
-    "date": "2026-12-22T12:17:51+00:00"
    }
   ]
  }
