@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-22T19:13:47.677756+00:00",
+ "updated": "2026-12-22T19:18:48.014503+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "אחרי שהוחלף בידי איזנקוט: הסיכום בין זמיר למזכיר הצבאי של נתניהו",
+    "title": "הרצוג והיועמ\"שית נפגשו לדיון על סיום משפט נתניהו: זה הפתרון של הנשיא",
     "date": "2026-12-22T19:05:06+00:00"
    },
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, FMC & more",
-    "date": "2026-12-22T19:11:16+00:00"
+    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
+    "date": "2026-12-22T19:17:01+00:00"
    },
    {
-    "title": "Op-ed: AI chip export bill: Why, when, and how China may choose to retaliate",
-    "date": "2026-12-22T19:03:40+00:00"
+    "title": "Op-ed: The AI chip exports bill threat most likely to trigger Chinese retaliation",
+    "date": "2026-12-22T19:14:27+00:00"
+   },
+   {
+    "title": "Trump says his library foundation is buying Red Cross HQ for $25 million in White House expansion project",
+    "date": "2026-12-22T19:14:19+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, FMC & more",
+    "date": "2026-12-22T19:11:16+00:00"
    },
    {
     "title": "Josh Brown buys IBM, says buyers are ‘in control’ here",
@@ -127,10 +135,6 @@
     "date": "2026-12-22T18:40:49+00:00"
    },
    {
-    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-    "date": "2026-12-22T18:39:28+00:00"
-   },
-   {
     "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
     "date": "2026-12-22T18:25:04+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Why Jim Cramer is warming up to the idea of owning Elon Musk’s SpaceX",
     "date": "2026-12-22T17:52:32+00:00"
-   },
-   {
-    "title": "It’s a buyer’s market for condos in much of the U.S.—even in cities with housing shortages",
-    "date": "2026-12-22T17:30:01+00:00"
    }
   ],
   "fox": [
