@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:38:47.689120+00:00",
+ "updated": "2026-12-22T20:43:47.607198+00:00",
  "feeds": {
   "ynet": [
    {
@@ -23,7 +23,7 @@
     "date": "2026-12-22T18:06:34+00:00"
    },
    {
-    "title": "נערים רעולי פנים ליד קריית אתא, הפגנה מול בית הח\"כית בירוחם: \"מדינה יהודית!\"",
+    "title": "רעולי פנים בקריית אתא, 12 נערים עוכבו באשדוד: \"הציתו וגרמו נזק\"",
     "date": "2026-12-22T17:56:58+00:00"
    },
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
+    "date": "2026-12-22T20:43:33+00:00"
+   },
+   {
     "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
     "date": "2026-12-22T20:17:23+00:00"
    },
    {
     "title": "Starbucks is once again betting on its social media buzz to draw consumers in",
     "date": "2026-12-22T20:15:02+00:00"
-   },
-   {
-    "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
-    "date": "2026-12-22T20:12:34+00:00"
    },
    {
     "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Ukraine unleashes homegrown ‘ATACMS rival’ in first ‘100% effective’ strike on Russia",
+    "date": "2026-12-22T20:37:56+00:00"
+   },
+   {
+    "title": "Rare bone cancer cluster confirmed in wealthy town, leaving state officials baffled",
+    "date": "2026-12-22T20:34:45+00:00"
+   },
+   {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 FanCash Bonus for Mavericks vs Warriors",
     "date": "2026-12-22T20:25:39+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Doug Gottlieb avoids suspension after ripping refs on live TV and the Horizon League calls them out, too",
     "date": "2026-12-22T19:50:27+00:00"
-   },
-   {
-    "title": "Betr Promo Code FOXNEWS: Get a 50% Deposit Match up to $100 + a Mystery Free Entry Ahead of Pistons vs Thunder",
-    "date": "2026-12-22T19:49:10+00:00"
-   },
-   {
-    "title": "Zohran Mamdani's taxpayer-funded NYC office hosts workshops promoting DSA-style 'tax the rich' policies",
-    "date": "2026-12-22T19:48:51+00:00"
    }
   ]
  }
