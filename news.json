@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-22T15:28:31.810234+00:00",
+ "updated": "2026-12-22T15:33:31.913935+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גבר נהרג בהתהפכות רכב שטח בנגב",
+    "date": "2026-12-22T15:26:02+00:00"
+   },
    {
     "title": "התקיפה שלא הייתה: השאלות החמורות שנתניהו יצטרך להשיב עליהן בוועדה",
     "date": "2026-12-22T14:40:08+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מתקפת נתניהו, הלעג של ליברמן ל\"מצבו הנפשי\" - וההוראה של איזנקוט מ\"כנף ציון\"",
     "date": "2026-12-22T11:13:24+00:00"
-   },
-   {
-    "title": "האלימות כבר לא נשארת מחוץ לבית החולים",
-    "date": "2026-12-22T11:01:18+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+    "date": "2026-12-22T15:31:59+00:00"
+   },
+   {
     "title": "Christmas tree indicator points to cautious consumer spending",
     "date": "2026-12-22T15:27:35+00:00"
    },
@@ -133,10 +137,6 @@
    {
     "title": "Stocks making the biggest moves Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
     "date": "2026-12-22T14:30:46+00:00"
-   },
-   {
-    "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-    "date": "2026-12-22T14:08:55+00:00"
    },
    {
     "title": "KBW downgrades Coinbase, sees bitcoin under continued pressure from cybersecurity fear",
