@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:23:31.841011+00:00",
+ "updated": "2026-12-22T15:28:31.810234+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-    "date": "2026-12-22T15:21:45+00:00"
+    "title": "Christmas tree indicator points to cautious consumer spending",
+    "date": "2026-12-22T15:27:35+00:00"
    },
    {
-    "title": "Christmas tree indicator points to cautious consumer spending",
-    "date": "2026-12-22T15:20:41+00:00"
+    "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
+    "date": "2026-12-22T15:21:45+00:00"
    },
    {
     "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Netanyahu claims successor rejected last-minute Iran strike plan in ‘tragic decision’",
+    "date": "2026-12-22T15:20:14+00:00"
+   },
+   {
     "title": "Colorado female volleyball players fight to defend ban on biological males in girls' sports",
     "date": "2026-12-22T15:05:38+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "California official sounds alarm on ‘wacko’ human composting burial method as Newsom-signed law takes effect",
     "date": "2026-12-22T13:41:24+00:00"
-   },
-   {
-    "title": "Taylor Sheridan says that he trains alongside Delta Force operators on his massive Texas ranch",
-    "date": "2026-12-22T13:13:43+00:00"
    }
   ]
  }
