@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:44:19.550839+00:00",
+ "updated": "2026-12-22T23:49:19.730133+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+    "date": "2026-12-22T23:45:21+00:00"
+   },
+   {
     "title": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
     "date": "2026-12-22T23:39:11+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
     "date": "2026-12-22T20:17:23+00:00"
-   },
-   {
-    "title": "Starbucks is once again betting on its social media buzz to draw consumers in",
-    "date": "2026-12-22T20:15:02+00:00"
    }
   ],
   "fox": [
