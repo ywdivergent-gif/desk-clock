@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:44:44.212290+00:00",
+ "updated": "2026-12-23T15:49:56.970716+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+    "date": "2026-12-23T15:46:24+00:00"
+   },
+   {
     "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
     "date": "2026-12-23T15:35:38+00:00"
    },
@@ -127,10 +131,6 @@
     "date": "2026-12-23T15:03:18+00:00"
    },
    {
-    "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-    "date": "2026-12-23T14:53:32+00:00"
-   },
-   {
     "title": "Earn 4% with this CD and take your money out whenever you want",
     "date": "2026-12-23T14:46:28+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Remains found in trash bag believed to be 3-year-old Massachusetts girl last seen a year ago",
+    "date": "2026-12-23T15:43:30+00:00"
+   },
+   {
+    "title": "The Independence Bowl was a beautiful disaster that proved we simply can not quit bowl season",
+    "date": "2026-12-23T15:41:50+00:00"
+   },
    {
     "title": "NYPD Christmas tree and menorah abruptly removed from office, then replaced: ‘A mistake’",
     "date": "2026-12-23T15:27:31+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Leaked tapes expose SPLC’s internal battles, capture top official admitting ‘we are hypocrites’: report",
     "date": "2026-12-23T13:54:34+00:00"
-   },
-   {
-    "title": "LIVE CHAT: What's your favorite Clint Eastwood movie?",
-    "date": "2026-12-23T13:30:53+00:00"
-   },
-   {
-    "title": "Teacher hides AirTags in stuffed animals to catch thieves",
-    "date": "2026-12-23T13:28:44+00:00"
    }
   ]
  }
