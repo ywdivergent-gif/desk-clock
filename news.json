@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:59:56.852918+00:00",
+ "updated": "2026-12-23T16:04:56.916163+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+    "date": "2026-12-23T16:04:16+00:00"
+   },
+   {
     "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
     "date": "2026-12-23T15:52:08+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Our top 10 things to watch in the stock market Wednesday",
     "date": "2026-12-23T14:05:59+00:00"
-   },
-   {
-    "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-    "date": "2026-12-23T13:51:38+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Columbia students react to anti-Israel group accusing Darializa Chevalier of 'stolen valor'",
+    "date": "2026-12-23T16:00:43+00:00"
+   },
+   {
+    "title": "Jana Kramer admits spending Christmas morning without her kids 'will always forever sting'",
+    "date": "2026-12-23T16:00:27+00:00"
+   },
    {
     "title": "Nashville Predators minority owner Nick Saban gets the team fired up with pre-game lineup read",
     "date": "2026-12-23T15:55:12+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Hockey kid steals the show during Penguins intermission with a ruthless shot at Mike McCarthy",
     "date": "2026-12-23T14:07:34+00:00"
-   },
-   {
-    "title": "Justin Timberlake denies 'romantic' moment with co-star as Jessica Biel admits what 'broke' her heart",
-    "date": "2026-12-23T14:00:38+00:00"
-   },
-   {
-    "title": "Latest in Supreme Court leak probe raises question over who decides what staff can tell DOJ",
-    "date": "2026-12-23T14:00:13+00:00"
    }
   ]
  }
