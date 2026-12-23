@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:59:20.134152+00:00",
+ "updated": "2026-12-23T02:04:19.656283+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Milwaukee Bucks fire GM Jon Horst days after NBA suspended him for breaking league rules",
+    "date": "2026-12-23T01:52:24+00:00"
+   },
+   {
     "title": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
     "date": "2026-12-23T01:30:12+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Outgoing Democratic governor pardons noncitizen ex-mayor who illegally voted in Kansas elections",
     "date": "2026-12-22T23:58:54+00:00"
-   },
-   {
-    "title": "One 9-hour window is the absolute worst time to drive for Christmas this week",
-    "date": "2026-12-22T23:52:55+00:00"
    }
   ]
  }
