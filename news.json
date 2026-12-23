@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:39:57.088106+00:00",
+ "updated": "2026-12-23T20:44:57.359061+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
+    "date": "2026-12-23T20:42:53+00:00"
+   },
+   {
     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
     "date": "2026-12-23T20:36:29+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
     "date": "2026-12-23T20:22:45+00:00"
-   },
-   {
-    "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
-    "date": "2026-12-23T20:21:26+00:00"
    },
    {
     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
