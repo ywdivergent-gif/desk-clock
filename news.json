@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:44:19.685251+00:00",
+ "updated": "2026-12-23T03:49:19.769995+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "LSU men's basketball keeps winning going in first game without suspended coach Will Wade",
+    "date": "2026-12-23T03:37:18+00:00"
+   },
+   {
     "title": "After yet another home loss, the SEC's preferential treatment needs to end | Ian Miller",
     "date": "2026-12-23T03:09:05+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
     "date": "2026-12-23T00:56:50+00:00"
-   },
-   {
-    "title": "Nothing captures the holiday spirit quite like a brawl at a youth football game where fans join in from stands",
-    "date": "2026-12-23T00:56:41+00:00"
    }
   ]
  }
