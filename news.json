@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:09:19.630489+00:00",
+ "updated": "2026-12-23T03:14:19.640543+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Trump says 'no immediate plan' for new military action against Iran",
-    "date": "2026-12-23T03:05:41+00:00"
+    "date": "2026-12-23T03:11:07+00:00"
    },
    {
     "title": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "After yet another home loss, the SEC's preferential treatment needs to end | Ian Miller",
+    "date": "2026-12-23T03:09:05+00:00"
+   },
+   {
     "title": "Georgia judge disqualifies Democrat who voted in Nevada primary, opening seat for GOP",
     "date": "2026-12-23T02:54:42+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Nothing captures the holiday spirit quite like a brawl at a youth football game where fans join in from stands",
     "date": "2026-12-23T00:56:41+00:00"
-   },
-   {
-    "title": "Netflix star Jade Chan describes ‘terrifying’ NYC powder attack, faults repeat-offender laws",
-    "date": "2026-12-23T00:49:44+00:00"
    }
   ]
  }
