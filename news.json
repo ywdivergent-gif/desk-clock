@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T19:04:58.652995+00:00",
+ "updated": "2026-12-23T19:09:57.141362+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "היועמ\"שית קרובה להחלטה על תיקי נתניהו: בתביעה רוצים להמשיך - למרות הסיכון",
+    "date": "2026-12-23T19:05:12+00:00"
+   },
+   {
+    "title": "צחי ברוורמן הודיע ללפיד: מוותר על המינוי לשגריר בלונדון",
+    "date": "2026-12-23T19:03:07+00:00"
+   },
    {
     "title": "הח\"כית מישר הוחלפה בהצבעה על מינוי טיבי: הדיון הסוער בוועדה הסתיים בשירת ההמנון",
     "date": "2026-12-23T18:12:54+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "שוחרר החשוד שהשליך בקבוק תבערה בירושלים; בין החשודים בהצתת ניידת בת\"א - בן 14",
     "date": "2026-12-23T15:13:35+00:00"
-   },
-   {
-    "title": "יו\"ר הכנסת הפתיע בוועדה: \"המטרה - לקדם רפורמה משפטית בהסכמה\"",
-    "date": "2026-12-23T14:46:39+00:00"
-   },
-   {
-    "title": "אם המילואימניקים יישברו ישראל תעמוד בפני שוקת שבורה",
-    "date": "2026-12-23T14:43:25+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Why the S&P 500 and Nvidia could be headed for new lows",
-    "date": "2026-12-23T19:00:01+00:00"
+    "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
+    "date": "2026-12-23T19:08:35+00:00"
    },
    {
     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "3 great edible food gifts for the holidays that can survive the mail",
+    "date": "2026-12-23T19:05:02+00:00"
+   },
+   {
     "title": "Suspect charged in murder of Michigan teen is illegal immigrant released by Biden admin, sources say",
     "date": "2026-12-23T18:57:33+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Amazon's Winter Sale just dropped — Shop the deals up to 65% off",
     "date": "2026-12-23T16:57:05+00:00"
-   },
-   {
-    "title": "Ex-WWE champion explains why she chose to keep her 'really hot content' on different site over OnlyFans",
-    "date": "2026-12-23T16:37:37+00:00"
    }
   ]
  }
