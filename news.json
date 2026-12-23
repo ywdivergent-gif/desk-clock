@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T05:04:32.695864+00:00",
+ "updated": "2026-12-23T05:09:32.652324+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איזנקוט: \"דריכות המערכת? סיפורי עלי באבא. דוד זיני? לא אמרתי שהוא יעזוב\"",
+    "date": "2026-12-23T04:59:36+00:00"
+   },
+   {
+    "title": "חם מהרגיל לקראת סוף השבוע, בשבת ירידה ניכרת בטמפרטורות | התחזית",
+    "date": "2026-12-23T04:56:55+00:00"
+   },
    {
     "title": "מהגן בנגב, מהתיכון ביקנעם: החברות והחברים שגדלו יחד - וסיימו ביחד קורס טיס",
     "date": "2026-12-23T04:47:12+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "אנחת הרווחה של הקיצונים",
     "date": "2026-12-22T22:04:00+00:00"
-   },
-   {
-    "title": "נתניהו שוב בתפקיד חייו",
-    "date": "2026-12-22T22:02:00+00:00"
-   },
-   {
-    "title": "ערביי ישראל פוחדים לצאת מהבית: \"אנחנו הופכים למטרה בכל מקום במדינה\"",
-    "date": "2026-12-22T22:00:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Japan’s megabanks are betting billions on India’s credit boom",
+    "date": "2026-12-23T05:07:39+00:00"
+   },
+   {
     "title": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
     "date": "2026-12-23T04:54:43+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
     "date": "2026-12-22T22:38:03+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
-    "date": "2026-12-22T22:23:26+00:00"
    }
   ],
   "fox": [
