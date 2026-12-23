@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T09:34:32.638128+00:00",
+ "updated": "2026-12-23T09:39:32.386672+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+    "date": "2026-12-23T09:36:08+00:00"
+   },
+   {
     "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
     "date": "2026-12-23T08:46:15+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
     "date": "2026-12-22T23:45:21+00:00"
-   },
-   {
-    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-    "date": "2026-12-22T23:24:32+00:00"
    }
   ],
   "fox": [
