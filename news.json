@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T23:05:21.088464+00:00",
+ "updated": "2026-12-23T23:10:21.184393+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "משתפרים, אבל לאט: התזוזה במספר הצוערים בטיס מהפריפריה לא מספיקה",
+    "date": "2026-12-23T23:01:34+00:00"
+   },
    {
     "title": "תאונה קטלנית בנגב: רוכבת אופנוע נהרגה בכביש 60",
     "date": "2026-12-23T22:34:58+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "השלכות המצור: איראן מגבשת תקציב בלי הכנסות מייצוא נפט",
     "date": "2026-12-23T20:34:59+00:00"
-   },
-   {
-    "title": "אש באופקים: 14 נעצרו, שוטרת נפצעה מאבן; הפגנות בנהריה, באר שבע וירושלים",
-    "date": "2026-12-23T20:27:20+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Taylor Swift handed out $100 bills to Arrowhead Stadium workers after Chiefs loss to Patriots",
+    "date": "2026-12-23T23:03:48+00:00"
+   },
+   {
     "title": "Pablo Torre ran with unsubstantiated claims on Jewish owners, and nobody around him is saying a word",
     "date": "2026-12-23T22:59:41+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "The ultimate Christmas betting guide: NFL, NBA, bowl games and the best bets for the festive week",
     "date": "2026-12-23T20:58:09+00:00"
-   },
-   {
-    "title": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
-    "date": "2026-12-23T20:56:53+00:00"
    }
   ]
  }
