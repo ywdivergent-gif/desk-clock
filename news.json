@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:24:32.613181+00:00",
+ "updated": "2026-12-23T07:29:32.601017+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures fall as release of Fed’s preferred inflation gauge looms: Live updates",
+    "date": "2026-12-23T07:25:50+00:00"
+   },
+   {
     "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
     "date": "2026-12-23T07:17:30+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
     "date": "2026-12-23T06:00:01+00:00"
-   },
-   {
-    "title": "Stock futures fall as release of Fed’s preferred inflation gauge looms: Live updates",
-    "date": "2026-12-23T05:35:56+00:00"
    },
    {
     "title": "Japan’s megabanks are betting billions on India’s credit boom",
