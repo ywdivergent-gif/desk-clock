@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T18:14:56.988642+00:00",
+ "updated": "2026-12-23T18:19:56.851124+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הח\"כית מישר הוחלפה בהצבעה על מינוי טיבי: הדיון הסוער בוועדה הסתיים בשירת ההמנון",
+    "date": "2026-12-23T18:12:54+00:00"
+   },
    {
     "title": "\"עלה על הציפיות\": הגיבוי של טראמפ לאיזנקוט, וההסכמה לגבי עתיד סוריה",
     "date": "2026-12-23T17:39:12+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אם המילואימניקים יישברו ישראל תעמוד בפני שוקת שבורה",
     "date": "2026-12-23T14:43:25+00:00"
-   },
-   {
-    "title": "אשר קרא לדחות את ההפגנה בקפלן כדי לא לחלל שבת ונתקל בתגובה חריפה: \"עבד נרצע\"",
-    "date": "2026-12-23T14:32:08+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Choose wisely: Protect College Sports Act raises the stakes for athletes chasing transfer portal paydays",
+    "date": "2026-12-23T18:14:35+00:00"
+   },
+   {
     "title": "Kevin Durant Nike sneakers are seeing a surge in resale action after his shocking split with the company",
     "date": "2026-12-23T17:32:37+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Why the Atlanta Hawks have the edge over the Detroit Pistons in a depleted Christmas Eve Eve matchup",
     "date": "2026-12-23T16:20:25+00:00"
-   },
-   {
-    "title": "Brazen pickpockets target popular destination as crime wave hits US tourist hubs",
-    "date": "2026-12-23T16:10:44+00:00"
    }
   ]
  }
