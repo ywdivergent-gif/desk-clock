@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:00:21.229409+00:00",
+ "updated": "2026-12-23T22:05:21.051760+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+    "date": "2026-12-23T22:04:35+00:00"
+   },
+   {
+    "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+    "date": "2026-12-23T22:02:35+00:00"
+   },
+   {
     "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
     "date": "2026-12-23T21:55:01+00:00"
    },
    {
     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
     "date": "2026-12-23T21:47:50+00:00"
-   },
-   {
-    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-    "date": "2026-12-23T21:43:19+00:00"
    },
    {
     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
@@ -139,10 +143,6 @@
     "date": "2026-12-23T18:09:00+00:00"
    },
    {
-    "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-    "date": "2026-12-23T17:54:37+00:00"
-   },
-   {
     "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
     "date": "2026-12-23T17:10:38+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Judge extends block on Colorado's voter-approved girls' sports measure, possibly through spring season",
+    "date": "2026-12-23T21:58:41+00:00"
+   },
    {
     "title": "Clint Eastwood’s daughter says she’ll always remember her father for his ‘tender heart’",
     "date": "2026-12-23T21:56:21+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "One common snack may slash diabetes risk, while another popular favorite falls short",
     "date": "2026-12-23T20:06:14+00:00"
-   },
-   {
-    "title": "Joe Rogan questions socialist LA mayor’s mostly-female hires, compares ‘girl power’ to ‘White power’",
-    "date": "2026-12-23T19:58:37+00:00"
    }
   ]
  }
