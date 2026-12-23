@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:34:44.369201+00:00",
+ "updated": "2026-12-23T15:39:44.622415+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
+    "date": "2026-12-23T15:35:38+00:00"
+   },
+   {
     "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
     "date": "2026-12-23T15:29:17+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
     "date": "2026-12-23T13:51:38+00:00"
-   },
-   {
-    "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-    "date": "2026-12-23T13:27:10+00:00"
    }
   ],
   "fox": [
