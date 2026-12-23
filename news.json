@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-23T16:19:57.218802+00:00",
+ "updated": "2026-12-23T16:24:56.851111+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "No Drama Eisenkot סוף עידן ההתלהמות מול איראן",
+    "title": "No Drama Eisenkot: סוף עידן ההתלהמות מול איראן",
     "date": "2026-12-23T16:13:35+00:00"
    },
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
+    "date": "2026-12-23T16:22:33+00:00"
+   },
+   {
+    "title": "US new home sales drop to more than four-year low in November",
+    "date": "2026-12-23T16:15:06+00:00"
+   },
+   {
     "title": "Toyota and Nissan reportedly in talks on engine cooperation",
     "date": "2026-12-23T16:07:23+00:00"
    },
@@ -113,10 +121,6 @@
    {
     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
     "date": "2026-12-23T16:04:16+00:00"
-   },
-   {
-    "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
-    "date": "2026-12-23T15:52:08+00:00"
    },
    {
     "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
@@ -145,13 +149,13 @@
    {
     "title": "Earn 4% with this CD and take your money out whenever you want",
     "date": "2026-12-23T14:46:28+00:00"
-   },
-   {
-    "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
-    "date": "2026-12-23T14:34:02+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Why the Atlanta Hawks have the edge over the Detroit Pistons in a depleted Christmas Eve Eve matchup",
+    "date": "2026-12-23T16:20:25+00:00"
+   },
    {
     "title": "Brazen pickpockets target popular destination as crime wave hits US tourist hubs",
     "date": "2026-12-23T16:10:44+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
     "date": "2026-12-23T15:19:55+00:00"
-   },
-   {
-    "title": "'Yellowstone' creator Taylor Sheridan won't go near 'stupid' Hollywood red carpets after writing off LA",
-    "date": "2026-12-23T15:01:03+00:00"
    }
   ]
  }
