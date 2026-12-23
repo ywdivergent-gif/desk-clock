@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:04:19.656283+00:00",
+ "updated": "2026-12-23T02:09:19.592449+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Clint Eastwood, Oscar-winning actor and director, dies at 96",
+    "date": "2026-12-23T01:56:56+00:00"
+   },
+   {
     "title": "Milwaukee Bucks fire GM Jon Horst days after NBA suspended him for breaking league rules",
     "date": "2026-12-23T01:52:24+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "LeBron James decides to stay with Nike after Kevin Durant's firing, leaving teammate Jaylen Brown fuming",
     "date": "2026-12-22T23:59:31+00:00"
-   },
-   {
-    "title": "Outgoing Democratic governor pardons noncitizen ex-mayor who illegally voted in Kansas elections",
-    "date": "2026-12-22T23:58:54+00:00"
    }
   ]
  }
