@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T09:14:32.508669+00:00",
+ "updated": "2026-12-23T09:19:32.745799+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"המתקפה הסודית\" של פוטין: נחשפה הסיבה לפיצוץ האדיר במפעל ה-TNT האירופי",
+    "date": "2026-12-23T09:10:57+00:00"
+   },
    {
     "title": "ערביי ישראל פוחדים לצאת מהבית: \"אנחנו הופכים למטרה בכל מקום\" | מונולוגים מצמררים",
     "date": "2026-12-23T09:06:32+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מתל אביב ועד נהריה: התשלומים שהמדינה עיכבה שנתיים לקידום הקהילה הגאה",
     "date": "2026-12-23T06:00:21+00:00"
-   },
-   {
-    "title": "\"אנחנו עדיין בקרב\": עם לוחמי השריון ב\"לא שגרה\" הלבנונית",
-    "date": "2026-12-23T05:57:14+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "DHS fires ICE officer who shot and killed Colombian national during Maine traffic stop",
+    "date": "2026-12-23T09:13:22+00:00"
+   },
+   {
     "title": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
     "date": "2026-12-23T07:39:18+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
     "date": "2026-12-23T01:30:12+00:00"
-   },
-   {
-    "title": "Craig Carton dances on Chiefs' grave after Monday night loss to Patriots, declares Kansas City dynasty dead",
-    "date": "2026-12-23T01:12:21+00:00"
    }
   ]
  }
