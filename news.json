@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T11:59:44.331518+00:00",
+ "updated": "2026-12-23T12:04:44.211091+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מחיר עצירת הסיוע: האכזבה שאיזנקוט לא הסתיר - מול חשבון של מיליארדים בשנה",
+    "date": "2026-12-23T11:59:32+00:00"
+   },
    {
     "title": "חיבר ספר על \"ערפד רוצח\" - ונעצר אחרי 12 שנה בגלל קורא שחיקה אותו",
     "date": "2026-12-23T11:31:29+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ערביי ישראל פוחדים לצאת מהבית: \"אנחנו הופכים למטרה בכל מקום\" | מונולוגים מצמררים",
     "date": "2026-12-23T09:06:32+00:00"
-   },
-   {
-    "title": "לא פחות מ-35 שניות: לחיצת היד שגנבה את ההצגה",
-    "date": "2026-12-23T09:04:14+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Democrats left out one key detail at Senate hearing about packing the Supreme Court",
+    "date": "2026-12-23T12:00:02+00:00"
+   },
+   {
     "title": "Judges blocking girls' sports measures in Washington and Colorado are having ripple effects in other states",
     "date": "2026-12-23T11:33:31+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Where's the beef? Philadelphia police investigate string of meat truck thefts",
     "date": "2026-12-23T10:19:14+00:00"
-   },
-   {
-    "title": "FBI broke Section 702 domestic surveillance rules, newly released court ruling shows",
-    "date": "2026-12-23T10:08:24+00:00"
    }
   ]
  }
