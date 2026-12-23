@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:00:21.145014+00:00",
+ "updated": "2026-12-23T23:05:21.088464+00:00",
  "feeds": {
   "ynet": [
    {
@@ -27,15 +27,15 @@
     "date": "2026-12-23T22:05:50+00:00"
    },
    {
+    "title": "הם לא מיעוט",
+    "date": "2026-12-23T22:03:00+00:00"
+   },
+   {
     "title": "השר שמותר לו הכל",
     "date": "2026-12-23T22:03:00+00:00"
    },
    {
     "title": "לא להוסיף שמן",
-    "date": "2026-12-23T22:03:00+00:00"
-   },
-   {
-    "title": "הם לא מיעוט",
     "date": "2026-12-23T22:03:00+00:00"
    },
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-    "date": "2026-12-23T22:31:49+00:00"
+    "date": "2026-12-23T23:02:13+00:00"
    },
    {
     "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Pablo Torre ran with unsubstantiated claims on Jewish owners, and nobody around him is saying a word",
+    "date": "2026-12-23T22:59:41+00:00"
+   },
+   {
     "title": "DOJ sues Rhode Island injection site over allegations it allows pregnant women to use heroin",
     "date": "2026-12-23T22:54:33+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Mysterious killing of Iranian scientist puts Tehran’s suspected chemical weapons program in spotlight",
     "date": "2026-12-23T20:56:53+00:00"
-   },
-   {
-    "title": "NFL influencer Annie Agar goes Christmas caroling, J.J. Watt's $1,500 jacket causes a stir & holiday dogs!",
-    "date": "2026-12-23T20:54:18+00:00"
    }
   ]
  }
