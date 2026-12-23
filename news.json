@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:14:44.074169+00:00",
+ "updated": "2026-12-23T13:19:44.388362+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Wednesday: Rare earth miners, AI chipmakers, Anthropic & more",
+    "date": "2026-12-23T12:59:40+00:00"
+   },
+   {
     "title": "Here are Wednesday's biggest analyst calls: Apple, Anthropic, SpaceX, Nvidia, Disney, Dollar General & more",
     "date": "2026-12-23T12:55:04+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Japan’s megabanks are betting billions on India’s credit boom",
     "date": "2026-12-23T05:07:39+00:00"
-   },
-   {
-    "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
-    "date": "2026-12-23T04:45:19+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Popular ski town gets holiday travel attention with 500% search jump",
+    "date": "2026-12-23T13:15:32+00:00"
+   },
+   {
+    "title": "Updated Super Bowl odds entering Week 16: Our best bets with three weeks left in the NFL regular season",
+    "date": "2026-12-23T13:14:18+00:00"
+   },
    {
     "title": "Squatters are trying to ‘steal time,’ lawyer warns homeowners after alleged $2.3M mansion takeover",
     "date": "2026-12-23T13:00:01+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Democrats left out one key detail at Senate hearing about packing the Supreme Court",
     "date": "2026-12-23T12:00:02+00:00"
-   },
-   {
-    "title": "Judges blocking girls' sports measures in Washington and Colorado are having ripple effects in other states",
-    "date": "2026-12-23T11:33:31+00:00"
-   },
-   {
-    "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
-    "date": "2026-12-23T11:27:48+00:00"
    }
   ]
  }
