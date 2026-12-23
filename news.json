@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:49:57.388856+00:00",
+ "updated": "2026-12-23T18:54:56.864277+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+    "date": "2026-12-23T18:50:01+00:00"
+   },
+   {
     "title": "U.S. new home sales drop to more than four-year low in November",
     "date": "2026-12-23T18:42:14+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
     "date": "2026-12-23T16:30:04+00:00"
-   },
-   {
-    "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
-    "date": "2026-12-23T16:22:33+00:00"
    }
   ],
   "fox": [
