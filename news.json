@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T12:54:44.241955+00:00",
+ "updated": "2026-12-23T12:59:44.545631+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הרמז של זמיר לטייסים, והמסר לממשלה: \"זקוקים לחיילים. נציג את צרכינו מול החוקים\"",
+    "date": "2026-12-23T12:53:33+00:00"
+   },
    {
     "title": "עכברים הסתובבו בין מוצרי המזון: \"גדוד שלם יכול לחטוף הרעלה\"",
     "date": "2026-12-23T12:51:13+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אחרי הכאוס בזמן הפגנת הענק: משרד התחבורה יתגבר רכבות - כבר במוצ\"ש",
     "date": "2026-12-23T10:09:33+00:00"
-   },
-   {
-    "title": "סוף דצמבר, כמעט 30 מעלות: שיאי החום שעשויים להישבר",
-    "date": "2026-12-23T09:35:56+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Here are Wednesday's biggest analyst calls: Apple, Anthropic, SpaceX, Nvidia, Disney, Dollar General & more",
+    "date": "2026-12-23T12:55:04+00:00"
+   },
+   {
     "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
     "date": "2026-12-23T12:36:35+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "OpenAI’s ‘wedding’ report shows the risks of humanizing AI, experts say",
     "date": "2026-12-23T04:45:19+00:00"
-   },
-   {
-    "title": "Trump says 'no immediate plan' for new military action against Iran",
-    "date": "2026-12-23T03:11:07+00:00"
    }
   ],
   "fox": [
