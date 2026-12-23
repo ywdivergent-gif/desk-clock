@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:29:57.267436+00:00",
+ "updated": "2026-12-23T17:34:57.143183+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Wednesday: Hub Group, Disney, Anthropic, rare earth miners & more",
+    "date": "2026-12-23T17:33:28+00:00"
+   },
+   {
     "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
     "date": "2026-12-23T17:10:51+00:00"
    },
    {
     "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
     "date": "2026-12-23T17:10:38+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Rare earth miners, AI chipmakers, Anthropic & more",
-    "date": "2026-12-23T17:02:23+00:00"
    },
    {
     "title": "U.S. new home sales drop to more than four-year low in November",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Which positions will be most plentiful (or most barren) in this year's transfer portal?",
+    "date": "2026-12-23T17:26:03+00:00"
+   },
+   {
+    "title": "Taliban provides proof of American's death after years of denying knowledge of his fate",
+    "date": "2026-12-23T17:21:56+00:00"
+   },
+   {
     "title": "Grocery shopper issues warning after making unsettling discovery 4 slices into bread loaf",
     "date": "2026-12-23T17:08:13+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Gen X mom's 'quitting Christmas' question goes viral: Campos-Duffy blames social media pressure for burnout",
     "date": "2026-12-23T16:07:18+00:00"
-   },
-   {
-    "title": "Columbia students react to anti-Israel group accusing Darializa Chevalier of 'stolen valor'",
-    "date": "2026-12-23T16:00:43+00:00"
-   },
-   {
-    "title": "Jana Kramer admits spending Christmas morning without her kids 'will always forever sting'",
-    "date": "2026-12-23T16:00:27+00:00"
    }
   ]
  }
