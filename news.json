@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T07:39:32.619622+00:00",
+ "updated": "2026-12-23T07:44:32.200970+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
+    "date": "2026-12-23T07:39:18+00:00"
+   },
+   {
     "title": "Hollywood mourns Clint Eastwood as stars share emotional memories of legendary actor",
     "date": "2026-12-23T05:11:32+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Craig Carton dances on Chiefs' grave after Monday night loss to Patriots, declares Kansas City dynasty dead",
     "date": "2026-12-23T01:12:21+00:00"
-   },
-   {
-    "title": "Former NBA player DeMarcus Cousins and his ex-coach George Karl revive bitter feud with social media jabs",
-    "date": "2026-12-23T01:09:13+00:00"
    }
   ]
  }
