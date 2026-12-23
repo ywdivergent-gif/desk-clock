@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:59:57.234946+00:00",
+ "updated": "2026-12-23T20:04:56.914272+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-    "date": "2026-12-23T19:49:30+00:00"
+    "title": "Stake in Golden State Warriors parent company being sold for about $11 billion valuation",
+    "date": "2026-12-23T20:04:04+00:00"
    },
    {
-    "title": "Stake in Golden State Warriors parent company being sold for about $11 billion valuation",
-    "date": "2026-12-23T19:48:19+00:00"
+    "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+    "date": "2026-12-23T19:49:30+00:00"
    },
    {
     "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Democratic governors split as McMahon pushes holdout states on federal scholarship tax credit program",
+    "date": "2026-12-23T19:53:17+00:00"
+   },
+   {
     "title": "Dems offer rare praise of Musk’s generous Christmastime gift to children’s Trump accounts",
     "date": "2026-12-23T19:39:58+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Former NYPD Joint Terrorism Task Force member details ‘proper steps’ for safety at Christmas, New Year events",
     "date": "2026-12-23T18:28:28+00:00"
-   },
-   {
-    "title": "Mother of Memphis football player speaks out after son’s fatal medical emergency at practice",
-    "date": "2026-12-23T18:17:30+00:00"
    }
   ]
  }
