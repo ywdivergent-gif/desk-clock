@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:09:44.207872+00:00",
+ "updated": "2026-12-23T14:14:44.391510+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-    "date": "2026-12-23T14:08:31+00:00"
+    "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+    "date": "2026-12-23T14:12:39+00:00"
    },
    {
-    "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-    "date": "2026-12-23T14:07:33+00:00"
+    "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+    "date": "2026-12-23T14:10:57+00:00"
    },
    {
     "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Hockey kid steals the show during Penguins intermission with a ruthless shot at Mike McCarthy",
+    "date": "2026-12-23T14:07:34+00:00"
+   },
+   {
     "title": "Justin Timberlake denies 'romantic' moment with co-star as Jessica Biel admits what 'broke' her heart",
     "date": "2026-12-23T14:00:38+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "How OutKick, Pablo Torre and Craig Carton ended up trading shots over Robert Kraft and antisemitism claims",
     "date": "2026-12-23T12:46:14+00:00"
-   },
-   {
-    "title": "Hollywood legend Clint Eastwood dead at 96 and more top headlines",
-    "date": "2026-12-23T12:22:49+00:00"
    }
   ]
  }
