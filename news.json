@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:24:44.004815+00:00",
+ "updated": "2026-12-23T12:29:44.107924+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Hollywood legend Clint Eastwood dead at 96 and more top headlines",
+    "date": "2026-12-23T12:22:49+00:00"
+   },
+   {
     "title": "Pro wrestler known as Centella dead at 25",
     "date": "2026-12-23T12:09:01+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "DeSantis delivers crushing blow to Dem prosecutor with just two weeks left as governor",
     "date": "2026-12-23T11:00:55+00:00"
-   },
-   {
-    "title": "Greg Gutfeld reflects on becoming a dad at 60, tells childless singles 'you've been lied to'",
-    "date": "2026-12-23T11:00:48+00:00"
    }
   ]
  }
