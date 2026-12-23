@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T18:39:57.071428+00:00",
+ "updated": "2026-12-23T18:44:57.284891+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. new home sales drop to more than four-year low in November",
+    "date": "2026-12-23T18:42:14+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
     "date": "2026-12-23T18:21:09+00:00"
    },
@@ -131,10 +135,6 @@
     "date": "2026-12-23T17:10:38+00:00"
    },
    {
-    "title": "U.S. new home sales drop to more than four-year low in November",
-    "date": "2026-12-23T16:51:43+00:00"
-   },
-   {
     "title": "Investors who lost faith in the bull this year paid the price",
     "date": "2026-12-23T16:44:27+00:00"
    },
@@ -153,7 +153,7 @@
   ],
   "fox": [
    {
-    "title": "Former NYPD Joint Terrorism Task Force member details ‘proper steps’ for safety at Christmas, New Years events",
+    "title": "Former NYPD Joint Terrorism Task Force member details ‘proper steps’ for safety at Christmas, New Year events",
     "date": "2026-12-23T18:28:28+00:00"
    },
    {
