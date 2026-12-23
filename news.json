@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-23T22:05:21.051760+00:00",
+ "updated": "2026-12-23T22:10:21.177318+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לא להוסיף שמן",
+    "date": "2026-12-23T22:03:00+00:00"
+   },
+   {
+    "title": "הם לא מיעוט",
+    "date": "2026-12-23T22:03:00+00:00"
+   },
+   {
+    "title": "השר שמותר לו הכל",
+    "date": "2026-12-23T22:03:00+00:00"
+   },
+   {
+    "title": "וביבי שותק",
+    "date": "2026-12-23T22:02:00+00:00"
+   },
    {
     "title": "עוד ליל עימותים בביירות, חיזבאללה: \"לא שרפנו את עץ חג המולד\"",
     "date": "2026-12-23T21:41:21+00:00"
@@ -33,22 +49,6 @@
    {
     "title": "היועמ\"שית קרובה להחלטה על תיקי נתניהו: בתביעה רוצים להמשיך - למרות הסיכון",
     "date": "2026-12-23T19:05:12+00:00"
-   },
-   {
-    "title": "צחי ברוורמן הודיע ללפיד: מוותר על המינוי לשגריר בלונדון",
-    "date": "2026-12-23T19:03:07+00:00"
-   },
-   {
-    "title": "הח\"כית מישר הוחלפה בהצבעה על מינוי טיבי: הדיון הסוער בוועדה הסתיים בשירת ההמנון",
-    "date": "2026-12-23T18:12:54+00:00"
-   },
-   {
-    "title": "הגיבוי של טראמפ לאיזנקוט, וההסכמה לגבי עתיד סוריה | אלה ה\"קווים האדומים\" ביחס לאיראן",
-    "date": "2026-12-23T17:39:12+00:00"
-   },
-   {
-    "title": "הקרב של הפלסטינים על המיליארדים - והמסר לאיזנקוט: ״זה לא יעבור בשקט״",
-    "date": "2026-12-23T17:37:03+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-    "date": "2026-12-23T22:04:35+00:00"
+    "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+    "date": "2026-12-23T22:07:54+00:00"
    },
    {
-    "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-    "date": "2026-12-23T22:02:35+00:00"
+    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+    "date": "2026-12-23T22:04:35+00:00"
    },
    {
     "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Dan Dakich lauds MLB for no longer requiring players to wear 'Pride Night' uniforms: 'Best story of the week'",
+    "date": "2026-12-23T22:04:35+00:00"
+   },
+   {
     "title": "Judge extends block on Colorado's voter-approved girls' sports measure, possibly through spring season",
     "date": "2026-12-23T21:58:41+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "MLB responds to Congress with detailed letter about it's reasoning for a labor stoppage",
     "date": "2026-12-23T20:19:57+00:00"
-   },
-   {
-    "title": "One common snack may slash diabetes risk, while another popular favorite falls short",
-    "date": "2026-12-23T20:06:14+00:00"
    }
   ]
  }
