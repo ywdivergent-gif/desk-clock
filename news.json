@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:44:57.016608+00:00",
+ "updated": "2026-12-23T19:49:57.352506+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+    "date": "2026-12-23T19:49:30+00:00"
+   },
+   {
     "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
-    "date": "2026-12-23T19:20:58+00:00"
+    "date": "2026-12-23T19:45:45+00:00"
    },
    {
     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
@@ -117,10 +121,6 @@
    {
     "title": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
     "date": "2026-12-23T18:21:09+00:00"
-   },
-   {
-    "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-    "date": "2026-12-23T18:14:15+00:00"
    },
    {
     "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
