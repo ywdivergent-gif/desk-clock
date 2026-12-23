@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T22:15:21.269652+00:00",
+ "updated": "2026-12-23T22:20:21.241439+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שרעבי למילואימניקים: מתחרט על חבירה לליברמן? נראה לי שהתשובה ברורה | תיעוד",
+    "date": "2026-12-23T22:12:43+00:00"
+   },
+   {
+    "title": "נעצר חשוד בהסתה אחרי התחקיר על הארגון שמובילו קרא \"ללבות שנאה\"",
+    "date": "2026-12-23T22:11:27+00:00"
+   },
    {
     "title": "עוד ליל עימותים בביירות, חיזבאללה: \"לא שרפנו את עץ חג המולד\"",
     "date": "2026-12-23T22:05:50+00:00"
@@ -11,24 +19,16 @@
     "date": "2026-12-23T22:03:00+00:00"
    },
    {
-    "title": "הם לא מיעוט",
+    "title": "השר שמותר לו הכל",
     "date": "2026-12-23T22:03:00+00:00"
    },
    {
-    "title": "השר שמותר לו הכל",
+    "title": "הם לא מיעוט",
     "date": "2026-12-23T22:03:00+00:00"
    },
    {
     "title": "וביבי שותק",
     "date": "2026-12-23T22:02:00+00:00"
-   },
-   {
-    "title": "נעצר חשוד בהסתה אחרי התחקיר על הארגון שמובילו קרא \"ללבות שנאה\"",
-    "date": "2026-12-23T21:38:45+00:00"
-   },
-   {
-    "title": "שרעבי למילואימניקים: מתחרט על חבירה לליברמן? נראה לי שהתשובה ברורה | תיעוד",
-    "date": "2026-12-23T20:56:30+00:00"
    },
    {
     "title": "השלכות המצור: איראן מגבשת תקציב בלי הכנסות מייצוא נפט",
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-    "date": "2026-12-23T22:12:49+00:00"
+    "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+    "date": "2026-12-23T22:19:53+00:00"
    },
    {
-    "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-    "date": "2026-12-23T22:07:54+00:00"
+    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+    "date": "2026-12-23T22:12:49+00:00"
    },
    {
     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
