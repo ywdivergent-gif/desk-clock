@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:59:43.951239+00:00",
+ "updated": "2026-12-23T11:04:44.234583+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Judge blocks New York City delivery driver protection law in win for Amazon, Uber",
+    "date": "2026-12-23T10:59:15+00:00"
+   },
+   {
     "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
     "date": "2026-12-23T10:54:02+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
     "date": "2026-12-22T23:45:21+00:00"
-   },
-   {
-    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-    "date": "2026-12-22T23:24:32+00:00"
    }
   ],
   "fox": [
