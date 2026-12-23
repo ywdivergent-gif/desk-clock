@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T21:45:21.031287+00:00",
+ "updated": "2026-12-23T21:50:21.108923+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עוד ליל עימותים בביירות, חיזבאללה: \"לא שרפנו את עץ חג המולד\"",
+    "date": "2026-12-23T21:41:21+00:00"
+   },
    {
     "title": "נעצר חשוד בהסתה אחרי התחקיר על הארגון שמובילו קרא \"ללבות שנאה\"",
     "date": "2026-12-23T21:38:45+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הקרב של הפלסטינים על המיליארדים - והמסר לאיזנקוט: ״זה לא יעבור בשקט״",
     "date": "2026-12-23T17:37:03+00:00"
-   },
-   {
-    "title": "האסירים היו בדרך לעבודה – וחילצו ילדים וסבתא מבית בוער",
-    "date": "2026-12-23T17:35:08+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+    "date": "2026-12-23T21:47:50+00:00"
+   },
+   {
     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
     "date": "2026-12-23T21:43:19+00:00"
    },
    {
     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
     "date": "2026-12-23T21:37:12+00:00"
-   },
-   {
-    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-    "date": "2026-12-23T21:27:38+00:00"
    },
    {
     "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Bobby Shantz, last surviving Philadelphia Athletics player and 1952 AL MVP, dead at 101",
+    "date": "2026-12-23T21:45:52+00:00"
+   },
    {
     "title": "Didn't get what you wanted? Here's what to spend your holiday money on",
     "date": "2026-12-23T21:07:47+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "The NFL's lackluster schedule during Christmas week is a disservice to all football fans",
     "date": "2026-12-23T19:58:08+00:00"
-   },
-   {
-    "title": "Panama police arrest 6 suspects in ‘execution’ of 2 American women on cacao farm",
-    "date": "2026-12-23T19:56:46+00:00"
    }
   ]
  }
