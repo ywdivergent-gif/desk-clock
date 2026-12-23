@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T22:10:21.177318+00:00",
+ "updated": "2026-12-23T22:15:21.269652+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עוד ליל עימותים בביירות, חיזבאללה: \"לא שרפנו את עץ חג המולד\"",
+    "date": "2026-12-23T22:05:50+00:00"
+   },
    {
     "title": "לא להוסיף שמן",
     "date": "2026-12-23T22:03:00+00:00"
@@ -17,10 +21,6 @@
    {
     "title": "וביבי שותק",
     "date": "2026-12-23T22:02:00+00:00"
-   },
-   {
-    "title": "עוד ליל עימותים בביירות, חיזבאללה: \"לא שרפנו את עץ חג המולד\"",
-    "date": "2026-12-23T21:41:21+00:00"
    },
    {
     "title": "נעצר חשוד בהסתה אחרי התחקיר על הארגון שמובילו קרא \"ללבות שנאה\"",
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+    "date": "2026-12-23T22:12:49+00:00"
+   },
+   {
     "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
     "date": "2026-12-23T22:07:54+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
     "date": "2026-12-23T21:55:01+00:00"
-   },
-   {
-    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-    "date": "2026-12-23T21:47:50+00:00"
    },
    {
     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Trump blocks Newsom’s green agenda climate tax as California’s gas price battle continues",
+    "date": "2026-12-23T22:11:54+00:00"
+   },
+   {
+    "title": "Airport officials uncover terrifying 2,500-year-old stone demon head in suitcase",
+    "date": "2026-12-23T22:07:53+00:00"
+   },
    {
     "title": "Dan Dakich lauds MLB for no longer requiring players to wear 'Pride Night' uniforms: 'Best story of the week'",
     "date": "2026-12-23T22:04:35+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Hide your kids, hide your wife: festive moose crashes interview to get closer look at Christmas decorations",
     "date": "2026-12-23T20:29:42+00:00"
-   },
-   {
-    "title": "Trump admin sidelines 36,000 truckers who failed English proficiency requirements amid safety crackdown",
-    "date": "2026-12-23T20:21:32+00:00"
-   },
-   {
-    "title": "MLB responds to Congress with detailed letter about it's reasoning for a labor stoppage",
-    "date": "2026-12-23T20:19:57+00:00"
    }
   ]
  }
