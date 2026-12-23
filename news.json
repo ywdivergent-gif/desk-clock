@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T14:34:44.204997+00:00",
+ "updated": "2026-12-23T14:39:44.152823+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אשר קרא לדחות את ההפגנה בקפלן כדי לא לחלל שבת ונתקל בתגובה חריפה: \"עבד נרצע\"",
+    "date": "2026-12-23T14:32:08+00:00"
+   },
    {
     "title": "נורמליזציה עם ביירות עוברת דרך אתונה",
     "date": "2026-12-23T14:17:01+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "קרלסון טען שהגסת' דוחף את איזנקוט לתקוף באיראן, הוא השיב: \"פייק זבל\"",
     "date": "2026-12-23T12:15:02+00:00"
-   },
-   {
-    "title": "מחיר עצירת הסיוע: האכזבה שאיזנקוט לא הסתיר - מול חשבון של מיליארדים בשנה",
-    "date": "2026-12-23T11:59:32+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
+    "date": "2026-12-23T14:34:02+00:00"
+   },
+   {
     "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
     "date": "2026-12-23T14:23:44+00:00"
    },
    {
     "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
     "date": "2026-12-23T14:20:19+00:00"
+   },
+   {
+    "title": "Three analysts just raised their price targets on Disney heading in to 2027. Here’s why",
+    "date": "2026-12-23T14:15:06+00:00"
    },
    {
     "title": "Our top 10 things to watch in the stock market Wednesday",
@@ -141,17 +149,13 @@
    {
     "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
     "date": "2026-12-23T12:36:35+00:00"
-   },
-   {
-    "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
-    "date": "2026-12-23T12:00:01+00:00"
-   },
-   {
-    "title": "Judge blocks New York City delivery driver protection law in win for Amazon, Uber",
-    "date": "2026-12-23T10:59:15+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "LeBron James backs Cooper Flagg in the face of bubbling anti-White basketball player narrative",
+    "date": "2026-12-23T14:31:18+00:00"
+   },
    {
     "title": "United flight to Las Vegas aborts landing when high winds rock aircraft",
     "date": "2026-12-23T14:18:34+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Squatters are trying to ‘steal time,’ lawyer warns homeowners after alleged $2.3M mansion takeover",
     "date": "2026-12-23T13:00:01+00:00"
-   },
-   {
-    "title": "Florida daycare owners charged after baby killed by racoon as state discloses extent of injuries",
-    "date": "2026-12-23T12:47:20+00:00"
    }
   ]
  }
