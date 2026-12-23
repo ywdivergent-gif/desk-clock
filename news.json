@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:59:44.413634+00:00",
+ "updated": "2026-12-23T15:04:44.109399+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Republicans are losing faith in the economy under Trump, surveys show",
-    "date": "2026-12-23T14:57:01+00:00"
+    "date": "2026-12-23T15:03:18+00:00"
+   },
+   {
+    "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+    "date": "2026-12-23T14:53:32+00:00"
    },
    {
     "title": "Earn 4% with this CD and take your money out whenever you want",
@@ -145,10 +149,6 @@
    {
     "title": "Stocks making the biggest moves Wednesday: Rare earth miners, AI chipmakers, Anthropic & more",
     "date": "2026-12-23T12:59:40+00:00"
-   },
-   {
-    "title": "Here are Wednesday's biggest analyst calls: Apple, Anthropic, SpaceX, Nvidia, Disney, Dollar General & more",
-    "date": "2026-12-23T12:55:04+00:00"
    }
   ],
   "fox": [
