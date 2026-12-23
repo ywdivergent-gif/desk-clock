@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:40:20.970329+00:00",
+ "updated": "2026-12-23T23:45:21.058872+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Retired UFC fighter Dustin Poirier says he has 'irreversible damage' to his brain from years of fighting",
+    "date": "2026-12-23T23:41:44+00:00"
+   },
+   {
     "title": "Major League Baseball is misleading fans again, says the league has been losing money with record revenues",
     "date": "2026-12-23T23:33:07+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Clint Eastwood’s daughter says she’ll always remember her father for his ‘tender heart’",
     "date": "2026-12-23T21:56:21+00:00"
-   },
-   {
-    "title": "Bobby Shantz, last surviving Philadelphia Athletics player and 1952 AL MVP, dead at 101",
-    "date": "2026-12-23T21:45:52+00:00"
    }
   ]
  }
