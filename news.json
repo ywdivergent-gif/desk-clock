@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:04:56.916163+00:00",
+ "updated": "2026-12-23T16:09:57.024421+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-23T15:50:49+00:00"
    },
    {
-    "title": "נהג פרץ את המחסום, כביש 1 נסגר: חשד לרכב ממולכד באזור מעלה אדומים",
+    "title": "נהג פרץ מחסום, כביש 1 נסגר לשעות: נשלל חשד לרכב ממולכד באזור מעלה אדומים",
     "date": "2026-12-23T15:38:15+00:00"
    },
    {
@@ -15,7 +15,7 @@
     "date": "2026-12-23T15:36:00+00:00"
    },
    {
-    "title": "הצתת הניידת בליל הכאוס בת״א: בין החשודים - גם בן 14",
+    "title": "הצתת הניידת בליל הכאוס בת\"א: בין החשודים - גם בן 14",
     "date": "2026-12-23T15:13:35+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+    "date": "2026-12-23T16:05:09+00:00"
+   },
+   {
     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
     "date": "2026-12-23T16:04:16+00:00"
    },
@@ -141,10 +145,6 @@
    {
     "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
     "date": "2026-12-23T14:34:02+00:00"
-   },
-   {
-    "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-    "date": "2026-12-23T14:23:44+00:00"
    },
    {
     "title": "Our top 10 things to watch in the stock market Wednesday",
