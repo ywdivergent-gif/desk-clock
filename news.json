@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T13:39:44.376880+00:00",
+ "updated": "2026-12-23T13:44:44.909568+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שוטר מג\"ב נאשם בביצוע מעשה מגונה בחיילת בזמן שישנה",
+    "date": "2026-12-23T13:35:18+00:00"
+   },
    {
     "title": "ראש העיר קילל ואיים לרצוח: \"מתנצל, לא אשתה יותר באירועים\"",
     "date": "2026-12-23T13:30:38+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"מלחמת שבטים\" בצופים: תלמידי תיכון זרקו צואה ושתן על חבריהם לשכבה",
     "date": "2026-12-23T10:43:12+00:00"
-   },
-   {
-    "title": "חיזבאללה מנסה להתעצם הרחק מהקו הצהוב: צה\"ל תקף בעומק לבנון",
-    "date": "2026-12-23T10:14:54+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
+    "date": "2026-12-23T13:41:21+00:00"
+   },
+   {
     "title": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
     "date": "2026-12-23T13:37:35+00:00"
    },
@@ -141,10 +145,6 @@
    {
     "title": "Judge blocks New York City delivery driver protection law in win for Amazon, Uber",
     "date": "2026-12-23T10:59:15+00:00"
-   },
-   {
-    "title": "Treasury yields are little changed ahead of PCE inflation data",
-    "date": "2026-12-23T10:06:04+00:00"
    },
    {
     "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
