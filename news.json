@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T15:54:57.064540+00:00",
+ "updated": "2026-12-23T15:59:56.852918+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ברזיל מסכלת פיגועים לפני השבעת לולה, \"מופע דמעות\" של נשיא ארגנטינה בפרלמנט",
+    "date": "2026-12-23T15:50:49+00:00"
+   },
    {
     "title": "נהג פרץ את המחסום, כביש 1 נסגר: חשד לרכב ממולכד באזור מעלה אדומים",
     "date": "2026-12-23T15:38:15+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שוטר מג\"ב נאשם בביצוע מעשה מגונה בחיילת בזמן שישנה",
     "date": "2026-12-23T13:35:18+00:00"
-   },
-   {
-    "title": "ראש העיר קילל ואיים לרצוח: \"סליחה, לא אשתה יותר באירועים\"",
-    "date": "2026-12-23T13:30:38+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Nashville Predators minority owner Nick Saban gets the team fired up with pre-game lineup read",
+    "date": "2026-12-23T15:55:12+00:00"
+   },
+   {
     "title": "Remains found in trash bag believed to be 3-year-old Massachusetts girl last seen a year ago",
     "date": "2026-12-23T15:43:30+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Latest in Supreme Court leak probe raises question over who decides what staff can tell DOJ",
     "date": "2026-12-23T14:00:13+00:00"
-   },
-   {
-    "title": "Leaked tapes expose SPLC’s internal battles, capture top official admitting ‘we are hypocrites’: report",
-    "date": "2026-12-23T13:54:34+00:00"
    }
   ]
  }
