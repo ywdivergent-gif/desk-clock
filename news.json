@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:59:56.787665+00:00",
+ "updated": "2026-12-23T17:04:56.986114+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Wednesday: Rare earth miners, AI chipmakers, Anthropic & more",
+    "date": "2026-12-23T17:02:23+00:00"
+   },
+   {
     "title": "U.S. new home sales drop to more than four-year low in November",
     "date": "2026-12-23T16:51:43+00:00"
    },
@@ -143,15 +147,15 @@
     "date": "2026-12-23T15:35:38+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Wednesday: Rare earth miners, AI chipmakers, Anthropic & more",
-    "date": "2026-12-23T15:16:49+00:00"
-   },
-   {
     "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
     "date": "2026-12-23T15:16:06+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Amazon's Winter Sale just dropped — Shop the deals up to 65% off",
+    "date": "2026-12-23T16:57:05+00:00"
+   },
    {
     "title": "Ex-WWE champion explains why she chose to keep her 'really hot content' on different site over OnlyFans",
     "date": "2026-12-23T16:37:37+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Remains found in trash bag believed to be 3-year-old Massachusetts girl last seen a year ago",
     "date": "2026-12-23T15:43:30+00:00"
-   },
-   {
-    "title": "The Independence Bowl was a beautiful disaster that proved we simply can not quit bowl season",
-    "date": "2026-12-23T15:41:50+00:00"
    }
   ]
  }
