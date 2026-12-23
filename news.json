@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T06:14:32.230171+00:00",
+ "updated": "2026-12-23T06:19:32.494101+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איזנקוט עבר את טבילת האש במאר-א-לאגו. המבחן האמיתי מחכה לו בוושינגטון | פרשנות",
+    "date": "2026-12-23T06:15:28+00:00"
+   },
    {
     "title": "מתל אביב ועד נהריה: התשלומים שהמדינה עיכבה שנתיים לקידום הקהילה הגאה",
     "date": "2026-12-23T06:00:21+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "לחיצת היד המוזרה, וציוץ השגריר: \"נוצרה מערכת יחסים חמה בין טראמפ לאיזנקוט\"",
     "date": "2026-12-22T23:07:01+00:00"
-   },
-   {
-    "title": "ציונות אינה גזענות",
-    "date": "2026-12-22T22:08:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. court finds FBI violated domestic surveillance rules",
+    "date": "2026-12-23T06:16:45+00:00"
+   },
+   {
     "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
     "date": "2026-12-23T06:00:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
     "date": "2026-12-22T23:24:32+00:00"
-   },
-   {
-    "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
-    "date": "2026-12-22T23:12:44+00:00"
    }
   ],
   "fox": [
