@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T20:44:57.359061+00:00",
+ "updated": "2026-12-23T20:49:57.037694+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Pennsylvania schools launch nation’s first class to fight surging teen gambling addiction",
+    "date": "2026-12-23T20:44:03+00:00"
+   },
+   {
     "title": "Hide your kids, hide your wife: festive moose crashes interview to get closer look at Christmas decorations",
     "date": "2026-12-23T20:29:42+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Bill Belichick plays coy when asked whether he’d participate in time-honored college football tradition",
     "date": "2026-12-23T19:31:38+00:00"
-   },
-   {
-    "title": "China could turn US chip crackdown against America’s own military by cutting off rare earths",
-    "date": "2026-12-23T19:30:36+00:00"
    }
   ]
  }
