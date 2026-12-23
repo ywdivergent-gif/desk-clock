@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T20:59:56.612574+00:00",
+ "updated": "2026-12-23T21:04:57.018673+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שרעבי למילואימניקים: מתחרט על חבירה לליברמן? נראה לי שהתשובה ברורה | תיעוד",
+    "date": "2026-12-23T20:56:30+00:00"
+   },
    {
     "title": "השלכות המצור: איראן מגבשת תקציב בלי הכנסות מייצוא נפט",
     "date": "2026-12-23T20:34:59+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "סלעים על הכביש באריאל, עצורים במאחז: התיעודים החריגים והדיווח המאוחר",
     "date": "2026-12-23T16:46:00+00:00"
-   },
-   {
-    "title": "No Drama Eisenkot: סוף עידן ההתלהמות מול איראן",
-    "date": "2026-12-23T16:13:35+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
-    "date": "2026-12-23T20:42:53+00:00"
+    "title": "Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended: Live updates",
+    "date": "2026-12-23T21:04:39+00:00"
+   },
+   {
+    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+    "date": "2026-12-23T21:02:02+00:00"
    },
    {
     "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
@@ -139,10 +143,6 @@
     "date": "2026-12-23T17:54:37+00:00"
    },
    {
-    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-    "date": "2026-12-23T17:48:13+00:00"
-   },
-   {
     "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
     "date": "2026-12-23T17:10:38+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "NFL influencer Annie Agar goes Christmas caroling, J.J. Watt's $1,500 jacket causes a stir & holiday dogs!",
+    "date": "2026-12-23T20:54:18+00:00"
+   },
    {
     "title": "Pennsylvania schools launch nation’s first class to fight surging teen gambling addiction",
     "date": "2026-12-23T20:44:03+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Fanatics Sportsbook Promo Code FOXNEWS Unlocks $1000 in FanCash for Rockets vs 76ers, Nuggets vs Lakers",
     "date": "2026-12-23T19:36:13+00:00"
-   },
-   {
-    "title": "Bill Belichick plays coy when asked whether he’d participate in time-honored college football tradition",
-    "date": "2026-12-23T19:31:38+00:00"
    }
   ]
  }
