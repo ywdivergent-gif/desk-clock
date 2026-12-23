@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T12:49:44.162998+00:00",
+ "updated": "2026-12-23T12:54:44.241955+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עכברים הסתובבו בין מוצרי המזון: \"גדוד שלם יכול לחטוף הרעלה\"",
+    "date": "2026-12-23T12:51:13+00:00"
+   },
    {
     "title": "קרלסון טען שהגסת' דוחף את איזנקוט לתקוף באיראן, הוא השיב: \"פייק זבל\"",
     "date": "2026-12-23T12:15:02+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "סוף דצמבר, כמעט 30 מעלות: שיאי החום שעשויים להישבר",
     "date": "2026-12-23T09:35:56+00:00"
-   },
-   {
-    "title": "\"המתקפה הסודית\" של פוטין: נחשפה הסיבה לפיצוץ האדיר במפעל ה-TNT האירופי",
-    "date": "2026-12-23T09:10:57+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Florida daycare owners charged after baby killed by racoon as state discloses extent of injuries",
+    "date": "2026-12-23T12:47:20+00:00"
+   },
+   {
+    "title": "How OutKick, Pablo Torre and Craig Carton ended up trading shots over Robert Kraft and antisemitism claims",
+    "date": "2026-12-23T12:46:14+00:00"
+   },
+   {
     "title": "Hollywood legend Clint Eastwood dead at 96 and more top headlines",
     "date": "2026-12-23T12:22:49+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Human vs ChatGPT NFL Week 16 betting picks: Red-hot analyst bets on all three Christmas Day games",
     "date": "2026-12-23T11:24:09+00:00"
-   },
-   {
-    "title": "Anti-Israel campaigners suffer setback as major union blocks pension divestment push — for now",
-    "date": "2026-12-23T11:12:20+00:00"
-   },
-   {
-    "title": "DeSantis delivers crushing blow to Dem prosecutor with just two weeks left as governor",
-    "date": "2026-12-23T11:00:55+00:00"
    }
   ]
  }
