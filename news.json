@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T05:19:32.820511+00:00",
+ "updated": "2026-12-23T05:24:32.689454+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Hollywood mourns Clint Eastwood as stars share emotional memories of legendary actor",
+    "date": "2026-12-23T05:11:32+00:00"
+   },
+   {
     "title": "LSU men's basketball keeps winning going in first game without suspended coach Will Wade",
     "date": "2026-12-23T03:37:18+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Former NBA player DeMarcus Cousins and his ex-coach George Karl revive bitter feud with social media jabs",
     "date": "2026-12-23T01:09:13+00:00"
-   },
-   {
-    "title": "Nvidia chips found inside Iranian drones used to attack US forces in Middle East: report",
-    "date": "2026-12-23T00:56:50+00:00"
    }
   ]
  }
