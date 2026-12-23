@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:09:44.034736+00:00",
+ "updated": "2026-12-23T12:14:44.206880+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Pro wrestler known as Centella dead at 25",
+    "date": "2026-12-23T12:09:01+00:00"
+   },
+   {
     "title": "Luigi Mangione’s prison placement recommendation part of ‘sweetheart deal,’ former NYPD inspector says",
     "date": "2026-12-23T12:00:57+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Greg Gutfeld reflects on becoming a dad at 60, tells childless singles 'you've been lied to'",
     "date": "2026-12-23T11:00:48+00:00"
-   },
-   {
-    "title": "Schumer's retirement sparks debate over AOC's influence as Dems acknowledge 'appetite for change'",
-    "date": "2026-12-23T11:00:38+00:00"
    }
   ]
  }
