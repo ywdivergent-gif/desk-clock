@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:59:19.645310+00:00",
+ "updated": "2026-12-23T00:04:19.752513+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Outgoing Democratic governor pardons noncitizen ex-mayor who illegally voted in Kansas elections",
+    "date": "2026-12-22T23:58:54+00:00"
+   },
+   {
     "title": "One 9-hour window is the absolute worst time to drive for Christmas this week",
     "date": "2026-12-22T23:52:55+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Iran vows 'painful revenge' for Iraq, Tehran 'assassinations' targeting IRGC",
     "date": "2026-12-22T22:27:51+00:00"
-   },
-   {
-    "title": "Two fans who stormed the field at Super Bowl LX plead guilty to a felony, banned from NFL games",
-    "date": "2026-12-22T22:18:54+00:00"
    }
   ]
  }
