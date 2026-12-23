@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T14:04:44.379678+00:00",
+ "updated": "2026-12-23T14:09:44.207872+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,11 +104,11 @@
   "cnbc": [
    {
     "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-    "date": "2026-12-23T14:01:37+00:00"
+    "date": "2026-12-23T14:08:31+00:00"
    },
    {
     "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-    "date": "2026-12-23T13:59:30+00:00"
+    "date": "2026-12-23T14:07:33+00:00"
    },
    {
     "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Justin Timberlake denies 'romantic' moment with co-star as Jessica Biel admits what 'broke' her heart",
+    "date": "2026-12-23T14:00:38+00:00"
+   },
+   {
+    "title": "Latest in Supreme Court leak probe raises question over who decides what staff can tell DOJ",
+    "date": "2026-12-23T14:00:13+00:00"
+   },
+   {
     "title": "Leaked tapes expose SPLC’s internal battles, capture top official admitting ‘we are hypocrites’: report",
     "date": "2026-12-23T13:54:34+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Hollywood legend Clint Eastwood dead at 96 and more top headlines",
     "date": "2026-12-23T12:22:49+00:00"
-   },
-   {
-    "title": "Pro wrestler known as Centella dead at 25",
-    "date": "2026-12-23T12:09:01+00:00"
-   },
-   {
-    "title": "Luigi Mangione’s prison placement recommendation part of ‘sweetheart deal,’ former NYPD inspector says",
-    "date": "2026-12-23T12:00:57+00:00"
    }
   ]
  }
