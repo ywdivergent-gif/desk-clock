@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:34:19.873837+00:00",
+ "updated": "2026-12-23T02:39:19.479057+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "California city council members refuse to stand for Pledge of Allegiance, igniting political firestorm",
+    "date": "2026-12-23T02:31:03+00:00"
+   },
+   {
     "title": "Alleged ‘conman’ tapped as ‘useful channel’ in US-Iran deal talks, White House confirms",
     "date": "2026-12-23T02:10:15+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NBA owners roll the dice on Las Vegas expansion franchise amid gambling scandal",
     "date": "2026-12-23T00:22:07+00:00"
-   },
-   {
-    "title": "Wayfair End-of-Year Clearance Sale: Save up to 86% on bedding, furniture and at-home fitness finds",
-    "date": "2026-12-23T00:08:31+00:00"
    }
   ]
  }
