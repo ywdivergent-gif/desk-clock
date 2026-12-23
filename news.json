@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:14:44.025311+00:00",
+ "updated": "2026-12-23T11:19:44.242213+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Anti-Israel campaigners suffer setback as major union blocks pension divestment push — for now",
+    "date": "2026-12-23T11:12:20+00:00"
+   },
+   {
     "title": "Greg Gutfeld reflects on becoming a dad at 60, tells childless singles 'you've been lied to'",
     "date": "2026-12-23T11:00:48+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "DHS fires ICE officer who shot and killed Colombian national during Maine traffic stop",
     "date": "2026-12-23T09:13:22+00:00"
-   },
-   {
-    "title": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
-    "date": "2026-12-23T07:39:18+00:00"
    }
   ]
  }
