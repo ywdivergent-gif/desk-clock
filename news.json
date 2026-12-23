@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:09:43.928595+00:00",
+ "updated": "2026-12-23T10:14:44.085671+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,14 +103,6 @@
   ],
   "cnbc": [
    {
-    "title": "Stock futures fall as release of Fed’s preferred inflation gauge looms: Live updates",
-    "date": "2026-12-23T10:06:59+00:00"
-   },
-   {
-    "title": "Trump reportedly warns AI chip export curbs risk ‘large scale trade war’",
-    "date": "2026-12-23T09:57:33+00:00"
-   },
-   {
     "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
     "date": "2026-12-23T09:44:20+00:00"
    },
@@ -143,15 +135,27 @@
     "date": "2026-12-23T02:24:22+00:00"
    },
    {
-    "title": "Wednesday's big stock stories: What’s likely to move the market in the next trading session",
-    "date": "2026-12-23T00:08:45+00:00"
-   },
-   {
     "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
     "date": "2026-12-22T23:56:51+00:00"
+   },
+   {
+    "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
+    "date": "2026-12-22T23:45:21+00:00"
+   },
+   {
+    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+    "date": "2026-12-22T23:24:32+00:00"
+   },
+   {
+    "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+    "date": "2026-12-22T23:12:44+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "FBI broke Section 702 domestic surveillance rules, newly released court ruling shows",
+    "date": "2026-12-23T10:08:24+00:00"
+   },
    {
     "title": "Midterm success gives Democrats only one big obstacle to fix pricey power bills",
     "date": "2026-12-23T10:00:41+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "California city council members refuse to stand for Pledge of Allegiance, igniting political firestorm",
     "date": "2026-12-23T02:31:03+00:00"
-   },
-   {
-    "title": "Alleged ‘conman’ tapped as ‘useful channel’ in US-Iran deal talks, White House confirms",
-    "date": "2026-12-23T02:10:15+00:00"
    }
   ]
  }
