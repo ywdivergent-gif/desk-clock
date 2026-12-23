@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:34:44.270194+00:00",
+ "updated": "2026-12-23T12:39:43.965608+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+    "date": "2026-12-23T12:36:35+00:00"
+   },
+   {
     "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
     "date": "2026-12-23T12:00:01+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Judge blocks New York City delivery driver protection law in win for Amazon, Uber",
     "date": "2026-12-23T10:59:15+00:00"
-   },
-   {
-    "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
-    "date": "2026-12-23T10:54:02+00:00"
    },
    {
     "title": "Treasury yields are little changed ahead of PCE inflation data",
