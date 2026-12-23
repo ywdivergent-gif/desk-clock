@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:04:44.234583+00:00",
+ "updated": "2026-12-23T11:09:44.429322+00:00",
  "feeds": {
   "ynet": [
    {
@@ -15,7 +15,7 @@
     "date": "2026-12-23T10:12:02+00:00"
    },
    {
-    "title": "יפה בן דויד: \"תיקון חוק החינוך המיוחד היה הונאה אחת גדולה\"",
+    "title": "יפה בן דויד: \"תיקון חוק החינוך המיוחד ערכי וחינוכי, אבל הוא נכשל\"",
     "date": "2026-12-23T10:10:15+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
+    "date": "2026-12-23T11:08:41+00:00"
+   },
+   {
     "title": "Judge blocks New York City delivery driver protection law in win for Amazon, Uber",
     "date": "2026-12-23T10:59:15+00:00"
    },
@@ -145,13 +149,29 @@
    {
     "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
     "date": "2026-12-22T23:56:51+00:00"
-   },
-   {
-    "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
-    "date": "2026-12-22T23:45:21+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Greg Gutfeld reflects on becoming a dad at 60, tells childless singles 'you've been lied to'",
+    "date": "2026-12-23T11:00:48+00:00"
+   },
+   {
+    "title": "Schumer's retirement sparks debate over AOC's influence as Dems acknowledge 'appetite for change'",
+    "date": "2026-12-23T11:00:38+00:00"
+   },
+   {
+    "title": "Mom called 'wolf in sheep's clothing' for burning husband, running him over as sons turn, daughters defend",
+    "date": "2026-12-23T11:00:27+00:00"
+   },
+   {
+    "title": "Anti-Trump union boss sentenced to prison for stealing nearly $1M in union funds to bankroll swanky lifestyle",
+    "date": "2026-12-23T11:00:18+00:00"
+   },
+   {
+    "title": "Eating like an Italian grandmother: Inside the Mediterranean diet trend known as 'Nonnamaxxing'",
+    "date": "2026-12-23T11:00:02+00:00"
+   },
    {
     "title": "Where's the beef? Philadelphia police investigate string of meat truck thefts",
     "date": "2026-12-23T10:19:14+00:00"
@@ -179,26 +199,6 @@
    {
     "title": "Trump taps Jarrod Agen as White House communications director, replacing Steven Cheung",
     "date": "2026-12-23T07:39:18+00:00"
-   },
-   {
-    "title": "Hollywood mourns Clint Eastwood as stars share emotional memories of legendary actor",
-    "date": "2026-12-23T05:11:32+00:00"
-   },
-   {
-    "title": "LSU men's basketball keeps winning going in first game without suspended coach Will Wade",
-    "date": "2026-12-23T03:37:18+00:00"
-   },
-   {
-    "title": "After yet another home loss, the SEC's preferential treatment needs to end | Ian Miller",
-    "date": "2026-12-23T03:09:05+00:00"
-   },
-   {
-    "title": "Georgia judge disqualifies Democrat who voted in Nevada primary, opening seat for GOP",
-    "date": "2026-12-23T02:54:42+00:00"
-   },
-   {
-    "title": "Former NFL star Chris Johnson joins Titans' Ring of Honor in private ceremony at his home amid ALS battle",
-    "date": "2026-12-23T02:48:59+00:00"
    }
   ]
  }
