@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T12:04:44.211091+00:00",
+ "updated": "2026-12-23T12:09:44.034736+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+    "date": "2026-12-23T12:00:01+00:00"
+   },
+   {
+    "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+    "date": "2026-12-23T12:00:01+00:00"
+   },
+   {
     "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
     "date": "2026-12-23T11:40:56+00:00"
    },
@@ -141,17 +149,25 @@
    {
     "title": "Trump says 'no immediate plan' for new military action against Iran",
     "date": "2026-12-23T03:11:07+00:00"
-   },
-   {
-    "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
-    "date": "2026-12-23T00:08:53+00:00"
-   },
-   {
-    "title": "Jim Cramer says these 5 stocks would make great Christmas gifts for your kids",
-    "date": "2026-12-22T23:56:51+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Luigi Mangione’s prison placement recommendation part of ‘sweetheart deal,’ former NYPD inspector says",
+    "date": "2026-12-23T12:00:57+00:00"
+   },
+   {
+    "title": "4 games to start a new family game night tradition",
+    "date": "2026-12-23T12:00:38+00:00"
+   },
+   {
+    "title": "HEATHER JOHNSTON: Christian Zionism in a changing political landscape",
+    "date": "2026-12-23T12:00:26+00:00"
+   },
+   {
+    "title": "Common foot issue could predict earlier death in some groups, study finds",
+    "date": "2026-12-23T12:00:12+00:00"
+   },
    {
     "title": "Democrats left out one key detail at Senate hearing about packing the Supreme Court",
     "date": "2026-12-23T12:00:02+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "Schumer's retirement sparks debate over AOC's influence as Dems acknowledge 'appetite for change'",
     "date": "2026-12-23T11:00:38+00:00"
-   },
-   {
-    "title": "Mom called 'wolf in sheep's clothing' for burning husband, running him over as sons turn, daughters defend",
-    "date": "2026-12-23T11:00:27+00:00"
-   },
-   {
-    "title": "Anti-Trump union boss sentenced to prison for stealing nearly $1M in union funds to bankroll swanky lifestyle",
-    "date": "2026-12-23T11:00:18+00:00"
-   },
-   {
-    "title": "Eating like an Italian grandmother: Inside the Mediterranean diet trend known as 'Nonnamaxxing'",
-    "date": "2026-12-23T11:00:02+00:00"
-   },
-   {
-    "title": "Where's the beef? Philadelphia police investigate string of meat truck thefts",
-    "date": "2026-12-23T10:19:14+00:00"
    }
   ]
  }
