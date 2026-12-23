@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T17:34:57.143183+00:00",
+ "updated": "2026-12-23T17:39:57.073617+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הקרב של הפלסטינים על המיליארדים - והמסר לאיזנקוט: ״זה לא יעבור בשקט״",
+    "date": "2026-12-23T17:37:03+00:00"
+   },
+   {
+    "title": "האסירים היו בדרך לעבודה – וחילצו ילדים וסבתא מבית בוער",
+    "date": "2026-12-23T17:35:08+00:00"
+   },
    {
     "title": "סלעים על הכביש באריאל, עצורים במאחז: התיעודים החריגים והדיווח המאוחר",
     "date": "2026-12-23T16:46:00+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "נורמליזציה עם ביירות עוברת דרך אתונה",
     "date": "2026-12-23T14:17:01+00:00"
-   },
-   {
-    "title": "כשהסוביודיצה נרמסת והצנזורה הופכת לכלי משחק פוליטי",
-    "date": "2026-12-23T13:50:28+00:00"
-   },
-   {
-    "title": "ביהמ\"ש הכריע: רוצח הילד הלל דדון לא יישב בכלא ויישלח לאשפוז",
-    "date": "2026-12-23T13:48:01+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
+    "date": "2026-12-23T17:38:57+00:00"
+   },
+   {
+    "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+    "date": "2026-12-23T17:36:45+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: Hub Group, Disney, Anthropic, rare earth miners & more",
     "date": "2026-12-23T17:33:28+00:00"
    },
@@ -141,17 +149,17 @@
    {
     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
     "date": "2026-12-23T16:04:16+00:00"
-   },
-   {
-    "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
-    "date": "2026-12-23T15:35:38+00:00"
-   },
-   {
-    "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-    "date": "2026-12-23T15:16:06+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Kevin Durant Nike sneakers are seeing a surge in resale action after his shocking split with the company",
+    "date": "2026-12-23T17:32:37+00:00"
+   },
+   {
+    "title": "$2M for prison yoga, gastric bypass pill for beagles: Rand Paul highlights government waste in Festivus report",
+    "date": "2026-12-23T17:30:40+00:00"
+   },
    {
     "title": "Which positions will be most plentiful (or most barren) in this year's transfer portal?",
     "date": "2026-12-23T17:26:03+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Brazen pickpockets target popular destination as crime wave hits US tourist hubs",
     "date": "2026-12-23T16:10:44+00:00"
-   },
-   {
-    "title": "Follow the Money: NFL Week 16 midweek betting report, line movements, and weather to watch",
-    "date": "2026-12-23T16:10:18+00:00"
-   },
-   {
-    "title": "Gen X mom's 'quitting Christmas' question goes viral: Campos-Duffy blames social media pressure for burnout",
-    "date": "2026-12-23T16:07:18+00:00"
    }
   ]
  }
