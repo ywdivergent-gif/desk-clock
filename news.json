@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:35:21.421712+00:00",
+ "updated": "2026-12-23T23:40:20.970329+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Major League Baseball is misleading fans again, says the league has been losing money with record revenues",
+    "date": "2026-12-23T23:33:07+00:00"
+   },
+   {
     "title": "Man bursts into flames after federal wildlife officer deploys stun gun at gas pump",
     "date": "2026-12-23T23:25:11+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Bobby Shantz, last surviving Philadelphia Athletics player and 1952 AL MVP, dead at 101",
     "date": "2026-12-23T21:45:52+00:00"
-   },
-   {
-    "title": "Didn't get what you wanted? Here's what to spend your holiday money on",
-    "date": "2026-12-23T21:07:47+00:00"
    }
   ]
  }
