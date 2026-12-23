@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T00:54:19.621907+00:00",
+ "updated": "2026-12-23T00:59:19.625043+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Netflix star Jade Chan describes ‘terrifying’ NYC powder attack, faults repeat-offender laws",
+    "date": "2026-12-23T00:49:44+00:00"
+   },
+   {
     "title": "If Victor Wembanyama is the next face of the NBA, the league has a big problem in America",
     "date": "2026-12-23T00:44:59+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NYPD officer recalls going into ‘dad mode’ during frigid Harlem River rescue of 6-year-old",
     "date": "2026-12-22T22:58:58+00:00"
-   },
-   {
-    "title": "NASA's cosmic Christmas tree sparks Grinch comparisons after agency shares holiday-themed image",
-    "date": "2026-12-22T22:57:20+00:00"
    }
   ]
  }
