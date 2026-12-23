@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:29:57.061157+00:00",
+ "updated": "2026-12-23T16:34:57.061194+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,6 +107,10 @@
     "date": "2026-12-23T16:29:03+00:00"
    },
    {
+    "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+    "date": "2026-12-23T16:24:32+00:00"
+   },
+   {
     "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
     "date": "2026-12-23T16:22:33+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Republicans are losing faith in the economy under Trump, surveys show",
     "date": "2026-12-23T15:03:18+00:00"
-   },
-   {
-    "title": "Earn 4% with this CD and take your money out whenever you want",
-    "date": "2026-12-23T14:46:28+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Some Detroiters want their city to follow Evanston, Ill., in issuing $25,000 reparations checks to Blacks",
+    "date": "2026-12-23T16:28:59+00:00"
+   },
    {
     "title": "Why the Atlanta Hawks have the edge over the Detroit Pistons in a depleted Christmas Eve Eve matchup",
     "date": "2026-12-23T16:20:25+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Why Oregon State on the moneyline is the pick for the Poinsettia Bowl against Stanford",
     "date": "2026-12-23T15:25:20+00:00"
-   },
-   {
-    "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
-    "date": "2026-12-23T15:19:55+00:00"
    }
   ]
  }
