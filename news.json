@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T16:49:56.983720+00:00",
+ "updated": "2026-12-23T16:54:57.156257+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "סלעים על הכביש באריאל, עצורים במאחז: התיעודים החריגים והדיווח המאוחר",
+    "date": "2026-12-23T16:46:00+00:00"
+   },
    {
     "title": "No Drama Eisenkot: סוף עידן ההתלהמות מול איראן",
     "date": "2026-12-23T16:13:35+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ביהמ\"ש הכריע: רוצח הילד הלל דדון לא יישב בכלא ויישלח לאשפוז",
     "date": "2026-12-23T13:48:01+00:00"
-   },
-   {
-    "title": "טראמפ ואיזנקוט: ממערכה משותפת לאסטרטגיה משותפת",
-    "date": "2026-12-23T13:46:02+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. new home sales drop to more than four-year low in November",
+    "date": "2026-12-23T16:51:43+00:00"
+   },
+   {
     "title": "Investors who lost faith in the bull this year paid the price",
     "date": "2026-12-23T16:44:27+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
     "date": "2026-12-23T16:30:04+00:00"
-   },
-   {
-    "title": "U.S. new home sales drop to more than four-year low in November",
-    "date": "2026-12-23T16:29:03+00:00"
    },
    {
     "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
