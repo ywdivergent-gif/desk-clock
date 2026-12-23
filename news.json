@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:04:19.588948+00:00",
+ "updated": "2026-12-23T03:09:19.630489+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Trump says 'no immediate plan' for new military action against Iran",
-    "date": "2026-12-23T02:46:15+00:00"
+    "date": "2026-12-23T03:05:41+00:00"
    },
    {
     "title": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Georgia judge disqualifies Democrat who voted in Nevada primary, opening seat for GOP",
+    "date": "2026-12-23T02:54:42+00:00"
+   },
+   {
     "title": "Former NFL star Chris Johnson joins Titans' Ring of Honor in private ceremony at his home amid ALS battle",
     "date": "2026-12-23T02:48:59+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Netflix star Jade Chan describes ‘terrifying’ NYC powder attack, faults repeat-offender laws",
     "date": "2026-12-23T00:49:44+00:00"
-   },
-   {
-    "title": "If Victor Wembanyama is the next face of the NBA, the league has a big problem in America",
-    "date": "2026-12-23T00:44:59+00:00"
    }
   ]
  }
