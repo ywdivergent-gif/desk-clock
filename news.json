@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T13:19:44.388362+00:00",
+ "updated": "2026-12-23T13:24:44.338907+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
+    "date": "2026-12-23T13:15:02+00:00"
+   },
+   {
+    "title": "Republicans are losing faith in the economy under Trump, surveys show",
+    "date": "2026-12-23T13:00:01+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: Rare earth miners, AI chipmakers, Anthropic & more",
     "date": "2026-12-23T12:59:40+00:00"
    },
@@ -123,10 +131,6 @@
     "date": "2026-12-23T12:00:01+00:00"
    },
    {
-    "title": "The S&P 500's biggest winner this year isn't an AI name. How to trade it from here",
-    "date": "2026-12-23T11:40:56+00:00"
-   },
-   {
     "title": "Judge blocks New York City delivery driver protection law in win for Amazon, Uber",
     "date": "2026-12-23T10:59:15+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
     "date": "2026-12-23T07:17:30+00:00"
-   },
-   {
-    "title": "Japan’s megabanks are betting billions on India’s credit boom",
-    "date": "2026-12-23T05:07:39+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "HBO's 'Harry Potter' series director shares plans for Triwizard Tournament and season two timeline",
+    "date": "2026-12-23T13:16:23+00:00"
+   },
    {
     "title": "Popular ski town gets holiday travel attention with 500% search jump",
     "date": "2026-12-23T13:15:32+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Common foot issue could predict earlier death in some groups, study finds",
     "date": "2026-12-23T12:00:12+00:00"
-   },
-   {
-    "title": "Democrats left out one key detail at Senate hearing about packing the Supreme Court",
-    "date": "2026-12-23T12:00:02+00:00"
    }
   ]
  }
