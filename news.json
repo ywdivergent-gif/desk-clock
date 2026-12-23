@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T22:30:21.299143+00:00",
+ "updated": "2026-12-23T22:35:21.213114+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+    "date": "2026-12-23T22:31:49+00:00"
+   },
+   {
     "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
     "date": "2026-12-23T22:19:53+00:00"
    },
    {
     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
     "date": "2026-12-23T22:12:49+00:00"
-   },
-   {
-    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-    "date": "2026-12-23T22:04:35+00:00"
    },
    {
     "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "NASA chief says Space Force will need to guard lunar base as space grows less peaceful",
+    "date": "2026-12-23T22:29:45+00:00"
+   },
    {
     "title": "Trump blocks Newsom’s green agenda climate tax as California’s gas price battle continues",
     "date": "2026-12-23T22:11:54+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Pennsylvania schools launch nation’s first class to fight surging teen gambling addiction",
     "date": "2026-12-23T20:44:03+00:00"
-   },
-   {
-    "title": "Hide your kids, hide your wife: festive moose crashes interview to get closer look at Christmas decorations",
-    "date": "2026-12-23T20:29:42+00:00"
    }
   ]
  }
