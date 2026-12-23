@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T05:59:32.228144+00:00",
+ "updated": "2026-12-23T06:04:32.604299+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"אנחנו עדיין בקרב\": עם לוחמי השריון ב\"לא שגרה\" הלבנונית",
+    "date": "2026-12-23T05:57:14+00:00"
+   },
    {
     "title": "איזנקוט: \"דריכת המערכת? סיפורי עלי באבא. דוד זיני? לא אמרתי שהוא יעזוב\"",
     "date": "2026-12-23T04:59:36+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ועדת הכשרת ההשתמטות",
     "date": "2026-12-22T22:06:00+00:00"
-   },
-   {
-    "title": "אנחת הרווחה של הקיצונים",
-    "date": "2026-12-22T22:04:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia’s $70 billion investment spree in 2026 deepens AI companies’ reliance on chipmaker",
+    "date": "2026-12-23T06:00:01+00:00"
+   },
+   {
     "title": "Stock futures fall as release of Fed’s preferred inflation gauge looms: Live updates",
     "date": "2026-12-23T05:35:56+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
     "date": "2026-12-22T23:12:44+00:00"
-   },
-   {
-    "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-    "date": "2026-12-22T22:38:03+00:00"
    }
   ],
   "fox": [
