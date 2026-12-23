@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:34:57.061194+00:00",
+ "updated": "2026-12-23T16:39:56.918902+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+    "date": "2026-12-23T16:38:52+00:00"
+   },
+   {
     "title": "U.S. new home sales drop to more than four-year low in November",
     "date": "2026-12-23T16:29:03+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "Trump leaves open whether he’ll sign AI chip export control bill",
     "date": "2026-12-23T16:04:16+00:00"
-   },
-   {
-    "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-    "date": "2026-12-23T15:46:24+00:00"
    },
    {
     "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
