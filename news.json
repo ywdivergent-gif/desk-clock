@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T20:34:57.826183+00:00",
+ "updated": "2026-12-23T20:39:57.088106+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "השלכות המצור: איראן מגבשת תקציב בלי הכנסות מייצוא נפט",
+    "date": "2026-12-23T20:34:59+00:00"
+   },
    {
     "title": "אש באופקים: 14 נעצרו, שוטרת נפצעה מאבן; הפגנות בנהריה, באר שבע וירושלים",
     "date": "2026-12-23T20:27:20+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "No Drama Eisenkot: סוף עידן ההתלהמות מול איראן",
     "date": "2026-12-23T16:13:35+00:00"
-   },
-   {
-    "title": "ברזיל מסכלת פיגועים לפני השבעת לולה, \"מופע דמעות\" של נשיא ארגנטינה בפרלמנט",
-    "date": "2026-12-23T15:50:49+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+    "date": "2026-12-23T20:36:29+00:00"
+   },
+   {
     "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
     "date": "2026-12-23T20:23:56+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "S&P 500 gains, shaking off a hot inflation report, as markets look to continue year-end rebound: Live updates",
     "date": "2026-12-23T20:21:26+00:00"
-   },
-   {
-    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-    "date": "2026-12-23T20:04:52+00:00"
    },
    {
     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Hide your kids, hide your wife: festive moose crashes interview to get closer look at Christmas decorations",
+    "date": "2026-12-23T20:29:42+00:00"
+   },
    {
     "title": "Trump admin sidelines 36,000 truckers who failed English proficiency requirements amid safety crackdown",
     "date": "2026-12-23T20:21:32+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "China could turn US chip crackdown against America’s own military by cutting off rare earths",
     "date": "2026-12-23T19:30:36+00:00"
-   },
-   {
-    "title": "Insurance giant confirms data breach; is your info at risk?",
-    "date": "2026-12-23T19:30:32+00:00"
    }
   ]
  }
