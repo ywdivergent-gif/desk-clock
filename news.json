@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:14:56.909601+00:00",
+ "updated": "2026-12-23T21:19:56.988155+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+    "date": "2026-12-23T21:17:19+00:00"
+   },
+   {
+    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+    "date": "2026-12-23T21:15:48+00:00"
+   },
+   {
     "title": "Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended: Live updates",
     "date": "2026-12-23T21:09:26+00:00"
    },
@@ -123,10 +131,6 @@
     "date": "2026-12-23T20:22:45+00:00"
    },
    {
-    "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-    "date": "2026-12-23T18:50:01+00:00"
-   },
-   {
     "title": "U.S. new home sales drop to more than four-year low in November",
     "date": "2026-12-23T18:42:14+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
     "date": "2026-12-23T17:10:38+00:00"
-   },
-   {
-    "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-    "date": "2026-12-23T16:40:33+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Didn't get what you wanted? Here's what to spend your holiday money on",
+    "date": "2026-12-23T21:07:47+00:00"
+   },
    {
     "title": "The ultimate Christmas betting guide: NFL, NBA, bowl games and the best bets for the festive week",
     "date": "2026-12-23T20:58:09+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Panama police arrest 6 suspects in ‘execution’ of 2 American women on cacao farm",
     "date": "2026-12-23T19:56:46+00:00"
-   },
-   {
-    "title": "Democratic governors split as McMahon pushes holdout states on federal scholarship tax credit program",
-    "date": "2026-12-23T19:53:17+00:00"
    }
   ]
  }
