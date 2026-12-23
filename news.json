@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T15:24:44.524281+00:00",
+ "updated": "2026-12-23T15:29:44.076353+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Why Oregon State on the moneyline is the pick for the Poinsettia Bowl against Stanford",
+    "date": "2026-12-23T15:25:20+00:00"
+   },
+   {
     "title": "Russian missiles kill civilians in Ukraine hours before holiday ceasefire",
     "date": "2026-12-23T15:19:55+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "HBO's 'Harry Potter' series director shares plans for Triwizard Tournament and season two timeline",
     "date": "2026-12-23T13:16:23+00:00"
-   },
-   {
-    "title": "Popular ski town gets holiday travel attention with 500% search jump",
-    "date": "2026-12-23T13:15:32+00:00"
    }
   ]
  }
