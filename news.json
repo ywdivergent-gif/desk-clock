@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T14:39:44.152823+00:00",
+ "updated": "2026-12-23T14:44:44.489658+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אם המילואימניקים יישברו ישראל תעמוד בפני שוקת שבורה",
+    "date": "2026-12-23T14:43:25+00:00"
+   },
    {
     "title": "אשר קרא לדחות את ההפגנה בקפלן כדי לא לחלל שבת ונתקל בתגובה חריפה: \"עבד נרצע\"",
     "date": "2026-12-23T14:32:08+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "עכברים הסתובבו בין מוצרי המזון: \"גדוד שלם יכול לחטוף הרעלה\"",
     "date": "2026-12-23T12:51:13+00:00"
-   },
-   {
-    "title": "קרלסון טען שהגסת' דוחף את איזנקוט לתקוף באיראן, הוא השיב: \"פייק זבל\"",
-    "date": "2026-12-23T12:15:02+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Earn 4% with this CD and take your money out whenever you want",
+    "date": "2026-12-23T14:43:11+00:00"
+   },
+   {
     "title": "OpenAI’s poetry-writing agents just proved that bots aren’t superior to us in this small way",
     "date": "2026-12-23T14:34:02+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Here are Wednesday's biggest analyst calls: Apple, Anthropic, SpaceX, Nvidia, Disney, Dollar General & more",
     "date": "2026-12-23T12:55:04+00:00"
-   },
-   {
-    "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
-    "date": "2026-12-23T12:36:35+00:00"
    }
   ],
   "fox": [
