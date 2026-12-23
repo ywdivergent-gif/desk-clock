@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:34:19.632777+00:00",
+ "updated": "2026-12-23T01:39:19.582826+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "US Marines launch Guantanamo Bay drills to crush 'hemispheric threats' amid Cuba tension",
+    "date": "2026-12-23T01:30:12+00:00"
+   },
+   {
     "title": "Craig Carton dances on Chiefs' grave after Monday night loss to Patriots, declares Kansas City dynasty dead",
     "date": "2026-12-23T01:12:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "One 9-hour window is the absolute worst time to drive for Christmas this week",
     "date": "2026-12-22T23:52:55+00:00"
-   },
-   {
-    "title": "Bears sign Super Bowl champion to practice squad and Caleb Williams is literally jumping for joy",
-    "date": "2026-12-22T23:52:26+00:00"
    }
   ]
  }
