@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T21:40:21.058353+00:00",
+ "updated": "2026-12-23T21:45:21.031287+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נעצר חשוד בהסתה אחרי התחקיר על הארגון שמובילו קרא \"ללבות שנאה\"",
+    "date": "2026-12-23T21:38:45+00:00"
+   },
    {
     "title": "שרעבי למילואימניקים: מתחרט על חבירה לליברמן? נראה לי שהתשובה ברורה | תיעוד",
     "date": "2026-12-23T20:56:30+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "האסירים היו בדרך לעבודה – וחילצו ילדים וסבתא מבית בוער",
     "date": "2026-12-23T17:35:08+00:00"
-   },
-   {
-    "title": "סלעים על הכביש באריאל, עצורים במאחז: התיעודים החריגים והדיווח המאוחר",
-    "date": "2026-12-23T16:46:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+    "date": "2026-12-23T21:43:19+00:00"
+   },
+   {
     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
     "date": "2026-12-23T21:37:12+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
     "date": "2026-12-23T21:02:02+00:00"
-   },
-   {
-    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-    "date": "2026-12-23T20:36:29+00:00"
    },
    {
     "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
