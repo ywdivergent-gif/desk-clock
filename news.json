@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:35:21.137994+00:00",
+ "updated": "2026-12-23T21:40:21.058353+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Dow closes above 50,000 as year-end rally gains steam, U.S.-China trade truce extended",
-    "date": "2026-12-23T21:34:53+00:00"
+    "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+    "date": "2026-12-23T21:37:12+00:00"
    },
    {
     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
     "date": "2026-12-23T21:27:38+00:00"
-   },
-   {
-    "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-    "date": "2026-12-23T21:17:19+00:00"
    },
    {
     "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
@@ -149,6 +145,10 @@
    {
     "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
     "date": "2026-12-23T17:10:38+00:00"
+   },
+   {
+    "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
+    "date": "2026-12-23T16:40:33+00:00"
    }
   ],
   "fox": [
