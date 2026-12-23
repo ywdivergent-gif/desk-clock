@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T10:44:44.315694+00:00",
+ "updated": "2026-12-23T10:49:44.001365+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"מלחמת שבטים\" בצופים: תלמידי תיכון זרקו צואה ושתן על חבריהם לשכבה",
+    "date": "2026-12-23T10:43:12+00:00"
+   },
    {
     "title": "חיזבאללה מנסה להתעצם הרחק מהקו הצהוב: צה\"ל תקף בעומק לבנון",
     "date": "2026-12-23T10:14:54+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "קזינו בגבול סוריה? הטרייד של טראמפ בפגישה עם איזנקוט",
     "date": "2026-12-23T08:05:44+00:00"
-   },
-   {
-    "title": "הרצוג: \"ילד לא יכול לומר 'בשבילי נברא העולם' לבד. מישהו צריך להאמין בו\"",
-    "date": "2026-12-23T07:12:53+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
+    "date": "2026-12-23T10:48:44+00:00"
+   },
+   {
     "title": "Treasury yields are little changed ahead of PCE inflation data",
     "date": "2026-12-23T10:06:04+00:00"
    },
@@ -129,10 +133,6 @@
    {
     "title": "Trump says 'no immediate plan' for new military action against Iran",
     "date": "2026-12-23T03:11:07+00:00"
-   },
-   {
-    "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
-    "date": "2026-12-23T02:24:22+00:00"
    },
    {
     "title": "Bitcoin rallies after Anthropic research appears to temper quantum jitters",
