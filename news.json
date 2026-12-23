@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:49:19.579562+00:00",
+ "updated": "2026-12-23T02:54:19.653199+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Former NFL star Chris Johnson joins Titans' Ring of Honor in private ceremony at his home amid ALS battle",
+    "date": "2026-12-23T02:48:59+00:00"
+   },
+   {
     "title": "California city council members refuse to stand for Pledge of Allegiance, igniting political firestorm",
     "date": "2026-12-23T02:31:03+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "If Victor Wembanyama is the next face of the NBA, the league has a big problem in America",
     "date": "2026-12-23T00:44:59+00:00"
-   },
-   {
-    "title": "NBA owners roll the dice on Las Vegas expansion franchise amid gambling scandal",
-    "date": "2026-12-23T00:22:07+00:00"
    }
   ]
  }
