@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T14:19:44.143763+00:00",
+ "updated": "2026-12-23T14:24:44.193732+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נורמליזציה עם ביירות עוברת דרך אתונה",
+    "date": "2026-12-23T14:17:01+00:00"
+   },
    {
     "title": "כשהסוביודיצה נרמסת והצנזורה הופכת לכלי משחק פוליטי",
     "date": "2026-12-23T13:50:28+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מחיר עצירת הסיוע: האכזבה שאיזנקוט לא הסתיר - מול חשבון של מיליארדים בשנה",
     "date": "2026-12-23T11:59:32+00:00"
-   },
-   {
-    "title": "חיבר ספר על \"ערפד רוצח\" - ונעצר אחרי 12 שנה בגלל קורא שחיקה אותו",
-    "date": "2026-12-23T11:31:29+00:00"
    }
   ],
   "ynetnews": [
@@ -104,11 +104,11 @@
   "cnbc": [
    {
     "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-    "date": "2026-12-23T14:12:39+00:00"
+    "date": "2026-12-23T14:23:44+00:00"
    },
    {
     "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
-    "date": "2026-12-23T14:10:57+00:00"
+    "date": "2026-12-23T14:20:19+00:00"
    },
    {
     "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "United flight to Las Vegas aborts landing when high winds rock aircraft",
+    "date": "2026-12-23T14:18:34+00:00"
+   },
+   {
     "title": "Hockey kid steals the show during Penguins intermission with a ruthless shot at Mike McCarthy",
     "date": "2026-12-23T14:07:34+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Florida daycare owners charged after baby killed by racoon as state discloses extent of injuries",
     "date": "2026-12-23T12:47:20+00:00"
-   },
-   {
-    "title": "How OutKick, Pablo Torre and Craig Carton ended up trading shots over Robert Kraft and antisemitism claims",
-    "date": "2026-12-23T12:46:14+00:00"
    }
   ]
  }
