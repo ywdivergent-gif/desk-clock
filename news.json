@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-23T13:49:44.132468+00:00",
+ "updated": "2026-12-23T13:54:44.346282+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ביהמ\"ש הכריע: רוצח הילד הלל דדון לא יישב בכלא ויישלח לאשפוז",
+    "date": "2026-12-23T13:48:01+00:00"
+   },
+   {
+    "title": "טראמפ ואיזנקוט: ממערכה משותפת לאסטרטגיה משותפת",
+    "date": "2026-12-23T13:46:02+00:00"
+   },
    {
     "title": "שוטר מג\"ב נאשם בביצוע מעשה מגונה בחיילת בזמן שישנה",
     "date": "2026-12-23T13:35:18+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "תושב הקריות יואשם: \"הביע כוונה לרצוח את איזנקוט\" | ההפגנות שבהן השתתף - והציטוטים",
     "date": "2026-12-23T11:17:47+00:00"
-   },
-   {
-    "title": "שרת החינוך לשעבר: \"גם 20 סייעות בכיתה זה לא פתרון. צריך שינויים רדיקליים\"",
-    "date": "2026-12-23T11:06:19+00:00"
-   },
-   {
-    "title": "\"מלחמת שבטים\" בצופים: תלמידי תיכון זרקו צואה ושתן על חבריהם לשכבה",
-    "date": "2026-12-23T10:43:12+00:00"
    }
   ],
   "ynetnews": [
@@ -104,11 +104,15 @@
   "cnbc": [
    {
     "title": "10-year Treasury yield rises above 5.02% as inflation remains elevated",
-    "date": "2026-12-23T13:41:21+00:00"
+    "date": "2026-12-23T13:53:13+00:00"
    },
    {
-    "title": "Fed's preferred inflation gauge was 3.8% in November, higher than expected, adding to pressure on Fed",
-    "date": "2026-12-23T13:37:35+00:00"
+    "title": "Core inflation accelerated to a three-year high, Fed’s preferred measure shows",
+    "date": "2026-12-23T13:52:31+00:00"
+   },
+   {
+    "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
+    "date": "2026-12-23T13:51:38+00:00"
    },
    {
     "title": "Republicans are losing faith in the economy under Trump, surveys show",
@@ -133,10 +137,6 @@
    {
     "title": "Clint Eastwood, famed tough guy actor and Oscar-winning director, dies at 96",
     "date": "2026-12-23T12:36:35+00:00"
-   },
-   {
-    "title": "A new class of drugs could reshape treatment for a common blood cancer. J&J is leading the race",
-    "date": "2026-12-23T12:00:01+00:00"
    },
    {
     "title": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
