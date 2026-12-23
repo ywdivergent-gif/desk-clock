@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:39:57.073617+00:00",
+ "updated": "2026-12-23T17:44:57.170259+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "We're scooping up more of this consumer staples stock",
+    "date": "2026-12-23T17:40:38+00:00"
+   },
+   {
     "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
     "date": "2026-12-23T17:38:57+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Toyota and Nissan reportedly in talks on engine cooperation",
     "date": "2026-12-23T16:07:23+00:00"
-   },
-   {
-    "title": "Trump leaves open whether he’ll sign AI chip export control bill",
-    "date": "2026-12-23T16:04:16+00:00"
    }
   ],
   "fox": [
