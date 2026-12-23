@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T02:14:19.765915+00:00",
+ "updated": "2026-12-23T02:19:19.599041+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Alleged ‘conman’ tapped as ‘useful channel’ in US-Iran deal talks, White House confirms",
+    "date": "2026-12-23T02:10:15+00:00"
+   },
+   {
     "title": "Clint Eastwood, Oscar-winning actor and director, dies at 96",
     "date": "2026-12-23T01:56:56+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Wayfair End-of-Year Clearance Sale: Save up to 86% on bedding, furniture and at-home fitness finds",
     "date": "2026-12-23T00:08:31+00:00"
-   },
-   {
-    "title": "LeBron James decides to stay with Nike after Kevin Durant's firing, leaving teammate Jaylen Brown fuming",
-    "date": "2026-12-22T23:59:31+00:00"
    }
   ]
  }
