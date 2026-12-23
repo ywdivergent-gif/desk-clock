@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:50:21.108923+00:00",
+ "updated": "2026-12-23T21:55:21.074065+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+    "date": "2026-12-23T21:55:01+00:00"
+   },
+   {
     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
     "date": "2026-12-23T21:47:50+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
     "date": "2026-12-23T20:23:56+00:00"
-   },
-   {
-    "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-    "date": "2026-12-23T20:22:45+00:00"
    },
    {
     "title": "U.S. new home sales drop to more than four-year low in November",
