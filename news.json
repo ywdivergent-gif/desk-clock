@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T07:14:32.556839+00:00",
+ "updated": "2026-12-23T07:19:32.200849+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הרצוג: \"ילד לא יכול לומר 'בשבילי נברא העולם' לבד. מישהו צריך להאמין בו\"",
+    "date": "2026-12-23T07:12:53+00:00"
+   },
    {
     "title": "האיחוד האירופי מחלק \"מתנות\" לישראל: \"הזדמנות לדף חדש\" | שורת המחוות",
     "date": "2026-12-23T07:07:11+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "המשימה הבלתי אפשרית של ועדת החקירה ל-7 באוקטובר | עם טובה צימוקי",
     "date": "2026-12-23T03:00:00+00:00"
-   },
-   {
-    "title": "טראמפ נפגש עם איזנקוט: \"איראן? אין תוכנית מיידית; סיוע צבאי? ישראל לא צריכה\"",
-    "date": "2026-12-23T01:23:28+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "America's relationships and global order will be tested in 2027's electoral supercycle",
+    "date": "2026-12-23T07:17:30+00:00"
+   },
+   {
     "title": "U.S. court finds FBI violated domestic surveillance rules",
     "date": "2026-12-23T06:16:45+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
     "date": "2026-12-22T23:45:21+00:00"
-   },
-   {
-    "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
-    "date": "2026-12-22T23:24:32+00:00"
    }
   ],
   "fox": [
