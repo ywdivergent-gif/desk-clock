@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-23T11:29:44.283083+00:00",
+ "updated": "2026-12-23T11:34:44.187138+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "חיבר ספר על \"ערפד רוצח\" - ונעצר אחרי 12 שנה בגלל קורא שחיקה אותו",
+    "date": "2026-12-23T11:31:29+00:00"
+   },
    {
     "title": "שב\"כ הודיע על אישום שיוגש נגד תושב הקריות: \"הביע כוונה לרצוח את איזנקוט\"",
     "date": "2026-12-23T11:17:47+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "לא פחות מ-35 שניות: לחיצת היד שגנבה את ההצגה",
     "date": "2026-12-23T09:04:14+00:00"
-   },
-   {
-    "title": "\"כשמשהו לא עובד, למי מתקשרים קודם? לאמא, שצריכה לוותר על עצמה\"",
-    "date": "2026-12-23T08:54:25+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
+    "date": "2026-12-23T11:27:48+00:00"
+   },
+   {
+    "title": "Human vs ChatGPT NFL Week 16 betting picks: Red-hot analyst bets on all three Christmas Day games",
+    "date": "2026-12-23T11:24:09+00:00"
+   },
+   {
     "title": "Anti-Israel campaigners suffer setback as major union blocks pension divestment push — for now",
     "date": "2026-12-23T11:12:20+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Social media acts like a funhouse mirror for Gen Z’s warped view of US economy",
     "date": "2026-12-23T10:00:24+00:00"
-   },
-   {
-    "title": "Americans pulled together in nation’s darkest hour in 1776. Have we lost that spirit?",
-    "date": "2026-12-23T10:00:11+00:00"
-   },
-   {
-    "title": "DHS fires ICE officer who shot and killed Colombian national during Maine traffic stop",
-    "date": "2026-12-23T09:13:22+00:00"
    }
   ]
  }
