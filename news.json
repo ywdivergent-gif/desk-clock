@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-23T12:59:44.545631+00:00",
+ "updated": "2026-12-23T13:04:44.465401+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "הרמז של זמיר לטייסים, והמסר לממשלה: \"זקוקים לחיילים. נציג את צרכינו מול החוקים\"",
+    "title": "מחסור באנשי מקצוע, פחות שעות טיפול - וילדי החינוך המיוחד משלמים את המחיר",
+    "date": "2026-12-23T12:59:05+00:00"
+   },
+   {
+    "title": "הרמז של זמיר לטייסים החדשים, והמסר לממשלה מול חוק הפטור: \"זקוקים לעוד חיילים\"",
     "date": "2026-12-23T12:53:33+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "יפה בן דויד: \"תיקון חוק החינוך המיוחד ערכי וחינוכי, אבל הוא נכשל\"",
     "date": "2026-12-23T10:10:15+00:00"
-   },
-   {
-    "title": "אחרי הכאוס בזמן הפגנת הענק: משרד התחבורה יתגבר רכבות - כבר במוצ\"ש",
-    "date": "2026-12-23T10:09:33+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Squatters are trying to ‘steal time,’ lawyer warns homeowners after alleged $2.3M mansion takeover",
+    "date": "2026-12-23T13:00:01+00:00"
+   },
+   {
     "title": "Florida daycare owners charged after baby killed by racoon as state discloses extent of injuries",
     "date": "2026-12-23T12:47:20+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Waltz fires parting shots at UN, warns Cuba’s communist rulers ahead of White House move",
     "date": "2026-12-23T11:27:48+00:00"
-   },
-   {
-    "title": "Human vs ChatGPT NFL Week 16 betting picks: Red-hot analyst bets on all three Christmas Day games",
-    "date": "2026-12-23T11:24:09+00:00"
    }
   ]
  }
