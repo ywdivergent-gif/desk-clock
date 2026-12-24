@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-24T11:00:48.637791+00:00",
+ "updated": "2026-12-24T11:05:49.611690+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הפגנות, כן או לא?",
+    "date": "2026-12-24T10:53:13+00:00"
+   },
    {
     "title": "גולן לא מתחרט על הדחת דובר המשטרה שכינה אותו \"עוכר ישראל\": \"אין מקום לפוליטיקה\"",
     "date": "2026-12-24T10:38:36+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"קטע שרשרת ייצור ואספקת חומר רגיש\": פרטים חדשים מחיסול המדען האיראני",
     "date": "2026-12-24T08:00:08+00:00"
-   },
-   {
-    "title": "הסמג\"ד שנפל כדי שהחקלאי בעוטף יוכל לקטוף את הקלמנטינות שלו",
-    "date": "2026-12-24T07:52:26+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities",
+    "date": "2026-12-24T11:00:00+00:00"
+   },
+   {
     "title": "Retiring GOP senator reveals the one phone call he'd take after leaving Washington",
     "date": "2026-12-24T10:00:36+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "US to deploy more than 50 million sterile flies weekly from new facility to fight flesh-eating parasite",
     "date": "2026-12-24T01:53:32+00:00"
-   },
-   {
-    "title": "Traveler accidentally flushes valuable item down plane toilet, triggering scramble to save it",
-    "date": "2026-12-24T01:15:58+00:00"
    }
   ]
  }
