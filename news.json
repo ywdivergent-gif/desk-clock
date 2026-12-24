@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:30:20.939469+00:00",
+ "updated": "2026-12-24T01:35:21.146528+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+    "date": "2026-12-24T01:32:32+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
     "date": "2026-12-24T01:01:02+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
     "date": "2026-12-23T21:02:02+00:00"
-   },
-   {
-    "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
-    "date": "2026-12-23T20:23:56+00:00"
    }
   ],
   "fox": [
