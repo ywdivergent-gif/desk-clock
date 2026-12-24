@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:00:34.175164+00:00",
+ "updated": "2026-12-24T06:05:34.608159+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
+    "date": "2026-12-24T06:00:02+00:00"
+   },
+   {
     "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
     "date": "2026-12-24T05:39:35+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
     "date": "2026-12-23T22:12:49+00:00"
-   },
-   {
-    "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-    "date": "2026-12-23T21:55:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Alabama man, 78, sentenced to life for beating wife allegedly sought hitman from jail to 'finish the job'",
+    "date": "2026-12-24T05:52:59+00:00"
+   },
    {
     "title": "LeBron James sells Futures Basketball League stake, says 'nothing is changing with Nike and me'",
     "date": "2026-12-24T04:00:21+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo",
     "date": "2026-12-24T00:16:57+00:00"
-   },
-   {
-    "title": "Liberty executive arrested after allegedly taking phone from Amazon worker in heated confrontation: report",
-    "date": "2026-12-23T23:57:30+00:00"
    }
   ]
  }
