@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:00:48.520817+00:00",
+ "updated": "2026-12-24T13:05:48.565785+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,24 @@
   ],
   "cnbc": [
    {
+    "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+    "date": "2026-12-24T13:03:24+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves premarket: XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
+    "date": "2026-12-24T13:01:53+00:00"
+   },
+   {
+    "title": "Business is booming in the year-round Christmas town",
+    "date": "2026-12-24T13:00:02+00:00"
+   },
+   {
     "title": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
     "date": "2026-12-24T12:57:50+00:00"
    },
    {
     "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
     "date": "2026-12-24T12:42:58+00:00"
-   },
-   {
-    "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-    "date": "2026-12-24T11:30:34+00:00"
    },
    {
     "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
@@ -141,17 +149,29 @@
    {
     "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
     "date": "2026-12-23T23:31:24+00:00"
-   },
-   {
-    "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
-    "date": "2026-12-23T22:19:53+00:00"
-   },
-   {
-    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-    "date": "2026-12-23T22:12:49+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Super Bowl champion, former Raiders coach Antonio Pierce open to getting back into coaching",
+    "date": "2026-12-24T12:56:43+00:00"
+   },
+   {
+    "title": "Fox News ‘Antisemitism Exposed’ Newsletter: Bully for Mamdani",
+    "date": "2026-12-24T12:55:37+00:00"
+   },
+   {
+    "title": "Sound off! What’s the craziest Christmas travel experience you've ever had?",
+    "date": "2026-12-24T12:55:18+00:00"
+   },
+   {
+    "title": "Christmas comes early for Trump as federal judge tosses lawsuit and more top headlines",
+    "date": "2026-12-24T12:54:53+00:00"
+   },
+   {
+    "title": "House Dem says Trump luring his party into impeachment battle for ulterior motive",
+    "date": "2026-12-24T12:51:59+00:00"
+   },
    {
     "title": "The vanishing Christians of the Middle East — and the safe haven in Israel",
     "date": "2026-12-24T12:45:25+00:00"
@@ -179,26 +199,6 @@
    {
     "title": "Packers star Micah Parsons doesn't let his children believe in Santa Claus",
     "date": "2026-12-24T12:09:38+00:00"
-   },
-   {
-    "title": "After nearly 70 years, America faces a new opportunity to reshape relations with Cuba",
-    "date": "2026-12-24T12:00:29+00:00"
-   },
-   {
-    "title": "One everyday habit outside home and work may be the missing key to healthy aging",
-    "date": "2026-12-24T12:00:23+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: 30 years after JonBenét Ramsey's murder, her father is still fighting at 83",
-    "date": "2026-12-24T12:00:21+00:00"
-   },
-   {
-    "title": "Florida Gov.-elect Byron Donalds recounts past arrests and how faith changed his life",
-    "date": "2026-12-24T11:00:59+00:00"
-   },
-   {
-    "title": "The angels among us are real, and God sends them to us right when we need them",
-    "date": "2026-12-24T11:00:59+00:00"
    }
   ]
  }
