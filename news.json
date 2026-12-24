@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-24T14:56:03.195745+00:00",
+ "updated": "2026-12-24T15:01:03.120416+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שב\"כ: איראן מנסה לנצל ישראלים בחסות המחאות - ופועלת להסתה והגברת קיטוב",
+    "date": "2026-12-24T14:57:44+00:00"
+   },
    {
     "title": "להיתקע ב-F-16 בלי דלק מעל איראן: הטייס והנווטת משחזרים את רגעי הדרמה",
     "date": "2026-12-24T14:45:26+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נאשם שסימם צעירה - וביצע בה מעשים מגונים בבית כנסת במשך 10 שעות",
     "date": "2026-12-24T12:23:13+00:00"
-   },
-   {
-    "title": "הזירות פתוחות, השורות קצרות, טראמפ לוחץ: מפת האתגרים של צה\"ל ב-2027",
-    "date": "2026-12-24T11:55:53+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Huckabee delivers Christmas message of faith and hope from the Holy Land",
+    "date": "2026-12-24T14:53:36+00:00"
+   },
+   {
     "title": "AEW star Chris Jericho says Clint Eastwood 'personally' asked for him to audition for 'American Sniper'",
     "date": "2026-12-24T14:44:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fox News ‘Antisemitism Exposed’ Newsletter: Bully for Mamdani",
     "date": "2026-12-24T12:55:37+00:00"
-   },
-   {
-    "title": "Sound off! What’s the craziest Christmas travel experience you've ever had?",
-    "date": "2026-12-24T12:55:18+00:00"
    }
   ]
  }
