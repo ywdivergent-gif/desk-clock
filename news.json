@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:15:50.818804+00:00",
+ "updated": "2026-12-24T14:20:48.827108+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+    "date": "2026-12-24T14:18:35+00:00"
+   },
+   {
+    "title": "This beauty giant is back on the 'Best Stocks' list. Josh Brown breaks it down",
+    "date": "2026-12-24T14:04:31+00:00"
+   },
+   {
     "title": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
     "date": "2026-12-24T14:01:10+00:00"
    },
    {
     "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
     "date": "2026-12-24T13:43:10+00:00"
-   },
-   {
-    "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-    "date": "2026-12-24T13:37:52+00:00"
    },
    {
     "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
@@ -145,13 +149,17 @@
    {
     "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
     "date": "2026-12-24T06:07:43+00:00"
-   },
-   {
-    "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
-    "date": "2026-12-24T06:00:02+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "TNT's Adam Lefkoe owns up to his awkward 'Playoff Marco' postgame moment with Miami's Mario Cristobal",
+    "date": "2026-12-24T14:15:36+00:00"
+   },
+   {
+    "title": "Zelenskyy reports ‘violations by the Russian side’ as Trump-brokered Ukraine ceasefire goes into effect",
+    "date": "2026-12-24T14:12:42+00:00"
+   },
    {
     "title": "Paige Spiranac kicks off the holidays with Christmas costumes that definitely bring the holiday cheer",
     "date": "2026-12-24T14:01:10+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "The vanishing Christians of the Middle East — and the safe haven in Israel",
     "date": "2026-12-24T12:45:25+00:00"
-   },
-   {
-    "title": "ASRA NOMANI: Prominent Muslim scholar arrested for attempted murder after years as secret online provocateur",
-    "date": "2026-12-24T12:43:12+00:00"
-   },
-   {
-    "title": "Boston law professor calls on blue states to launch a 'national divorce' from America",
-    "date": "2026-12-24T12:26:14+00:00"
    }
   ]
  }
