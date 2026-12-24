@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-24T12:45:48.791829+00:00",
+ "updated": "2026-12-24T12:50:48.834714+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שבועיים אחרי ההשבעה, תמונת נתניהו הייתה תלויה בקונסוליה בניו יורק",
+    "date": "2026-12-24T12:47:49+00:00"
+   },
    {
     "title": "הורשע בדריסת מפגין שמאל - ומונה לראש לשכת שר המשפטים בממשלת הימין הקיצוני",
     "date": "2026-12-24T12:35:01+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אחרי הפגישה עם טראמפ: מה מחכה לשרים בישיבת הממשלה הקרובה",
     "date": "2026-12-24T09:59:26+00:00"
-   },
-   {
-    "title": "\"ערבי מסריח, אתה צריך למות\": נהג מונית שהסיע רופאים הותקף ביו\"ש, חלונות נופצו",
-    "date": "2026-12-24T09:47:54+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
-    "date": "2026-12-24T12:45:35+00:00"
+    "date": "2026-12-24T12:50:07+00:00"
    },
    {
     "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "The vanishing Christians of the Middle East — and the safe haven in Israel",
+    "date": "2026-12-24T12:45:25+00:00"
+   },
+   {
+    "title": "ASRA NOMANI: Prominent Muslim scholar arrested for attempted murder after years as secret online provocateur",
+    "date": "2026-12-24T12:43:12+00:00"
+   },
+   {
     "title": "Boston law professor calls on blue states to launch a 'national divorce' from America",
     "date": "2026-12-24T12:26:14+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "The angels among us are real, and God sends them to us right when we need them",
     "date": "2026-12-24T11:00:59+00:00"
-   },
-   {
-    "title": "Cracker Barrel brings back beloved Southern tradition for one day only",
-    "date": "2026-12-24T11:00:44+00:00"
-   },
-   {
-    "title": "Luigi Mangione made bizarre stop at private airport after CEO assassination, former NYPD official reveals",
-    "date": "2026-12-24T11:00:29+00:00"
    }
   ]
  }
