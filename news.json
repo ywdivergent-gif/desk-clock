@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-24T13:40:48.660657+00:00",
+ "updated": "2026-12-24T13:45:48.934626+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "גולן לא מתחרט על הודעת ההדחה בריאיון, דובר המשטרה: \"אני פה להישאר\"",
+    "title": "נהג משאית נקנס ב-150 אירו - כי השעון המעורר צלצל חזק מדי: \"חשבתי 1 באפריל\"",
+    "date": "2026-12-24T13:41:11+00:00"
+   },
+   {
+    "title": "דובר המשטרה מגיב להודעת ההדחה בריאיון: \"אני פה להישאר\"",
     "date": "2026-12-24T13:34:43+00:00"
    },
    {
-    "title": "יותר מ-2,000 שוטרים ייפרסו בת\"א, המשטרה:: \"לא נסבול מה שהיה בשבת האחרונה\"",
+    "title": "יותר מ-2,000 שוטרים ייפרסו בת\"א, המשטרה: \"לא נסבול מה שהיה בשבת האחרונה\"",
     "date": "2026-12-24T13:33:52+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "הפגנות, כן או לא?",
     "date": "2026-12-24T10:53:13+00:00"
-   },
-   {
-    "title": "אזהרות צה\"ל, ומחאות האשפה: כך חיזבאללה מקשה עוד יותר על דייגי לבנון",
-    "date": "2026-12-24T10:32:33+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-    "date": "2026-12-24T13:37:52+00:00"
+    "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+    "date": "2026-12-24T13:43:10+00:00"
    },
    {
-    "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-    "date": "2026-12-24T13:35:48+00:00"
+    "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+    "date": "2026-12-24T13:37:52+00:00"
    },
    {
     "title": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
