@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-24T15:21:03.489508+00:00",
+ "updated": "2026-12-24T15:26:03.031460+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "פקח אוטובוס ערבי ננשך על ידי נוסע שלא שילם, הואשם בתקיפה - וזוכה",
+    "date": "2026-12-24T15:15:25+00:00"
+   },
    {
     "title": "הרמטכ\"ל: \"עדים לגל הסתה מכוער כלפי מיעוטים לא יהודים - אין לזה מקום\"",
     "date": "2026-12-24T15:05:58+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שבועיים אחרי ההשבעה, תמונת נתניהו הייתה תלויה בקונסוליה בניו יורק",
     "date": "2026-12-24T12:47:49+00:00"
-   },
-   {
-    "title": "הורשע בדריסת מפגין שמאל - ומונה לראש לשכת שר המשפטים בממשלת הימין הקיצוני",
-    "date": "2026-12-24T12:35:01+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
-    "date": "2026-12-24T15:03:12+00:00"
+    "title": "Stocks making the biggest moves Thursday: Generac, XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
+    "date": "2026-12-24T15:21:25+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Thursday: XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
-    "date": "2026-12-24T14:55:49+00:00"
+    "title": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
+    "date": "2026-12-24T15:03:12+00:00"
    },
    {
     "title": "Business is booming in the year-round Christmas town",
