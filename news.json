@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:06:03.067093+00:00",
+ "updated": "2026-12-24T16:11:03.299622+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Business is booming in the year-round Christmas town",
+    "date": "2026-12-24T16:08:01+00:00"
+   },
+   {
     "title": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
     "date": "2026-12-24T15:49:07+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
     "date": "2026-12-24T15:05:11+00:00"
-   },
-   {
-    "title": "Business is booming in the year-round Christmas town",
-    "date": "2026-12-24T14:45:10+00:00"
    },
    {
     "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "GOP push to keep Sharia law out of government programs moves to statehouses",
+    "date": "2026-12-24T16:00:58+00:00"
+   },
+   {
+    "title": "‘Duck Dynasty’ star Phil Robertson wanted once-secret daughter to ‘break him out’ of memory care",
+    "date": "2026-12-24T16:00:25+00:00"
+   },
    {
     "title": "Inside a $2.6 million RV that expands when you park",
     "date": "2026-12-24T15:55:39+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in",
     "date": "2026-12-24T14:36:58+00:00"
-   },
-   {
-    "title": "Troy Aikman says NFL's Roger Goodell has 'taken exception to some things that I've said' during broadcasts",
-    "date": "2026-12-24T14:21:37+00:00"
-   },
-   {
-    "title": "TNT's Adam Lefkoe owns up to his awkward 'Playoff Marco' postgame moment with Miami's Mario Cristobal",
-    "date": "2026-12-24T14:15:36+00:00"
    }
   ]
  }
