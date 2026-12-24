@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:56:14.698841+00:00",
+ "updated": "2026-12-24T22:01:14.769366+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Former Chiefs receiver Bobby Sippio headed to jury trial over Florida bass fishing violation",
+    "date": "2026-12-24T21:52:01+00:00"
+   },
+   {
     "title": "Man in full Santa suit arrested for suspected DUI after snowy two-car crash in Washington",
     "date": "2026-12-24T20:28:08+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fox News AI Newsletter: Tech leaders' doomsday retreats",
     "date": "2026-12-24T18:45:04+00:00"
-   },
-   {
-    "title": "Steve Cohen wins his first title as a professional sports team owner, and did it at a bargain in WTGL",
-    "date": "2026-12-24T18:40:06+00:00"
    }
   ]
  }
