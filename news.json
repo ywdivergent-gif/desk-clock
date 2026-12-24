@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-24T04:10:34.351309+00:00",
+ "updated": "2026-12-24T04:15:35.124865+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המדינה הוסיפה תקנים לעובדות סוציאליות - אבל אין מי שיאייש אותם",
+    "date": "2026-12-24T04:08:12+00:00"
+   },
    {
     "title": "עזבי אמריקה, הפעם זה עלינו",
     "date": "2026-12-24T03:28:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "עוד ליל עימותים בביירות, חיזבאללה: \"לא שרפנו את עץ חג המולד\"",
     "date": "2026-12-23T22:05:50+00:00"
-   },
-   {
-    "title": "השר שמותר לו הכל",
-    "date": "2026-12-23T22:03:00+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "LeBron James sells Futures Basketball League stake, says 'nothing is changing with Nike and me'",
+    "date": "2026-12-24T04:00:21+00:00"
+   },
+   {
     "title": "SEC's College Football Playoff problems against the Big Ten are even worse than they look | Ian Miller",
     "date": "2026-12-24T03:19:22+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Liberty executive arrested after allegedly taking phone from Amazon worker in heated confrontation: report",
     "date": "2026-12-23T23:57:30+00:00"
-   },
-   {
-    "title": "Retired UFC fighter Dustin Poirier says he has 'irreversible damage' to his brain from years of fighting",
-    "date": "2026-12-23T23:41:44+00:00"
    }
   ]
  }
