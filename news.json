@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T18:51:03.255686+00:00",
+ "updated": "2026-12-24T18:56:03.279104+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Delta plane slides off runway in snowy Minneapolis-St Paul",
+    "date": "2026-12-24T18:51:13+00:00"
+   },
+   {
+    "title": "Fox News AI Newsletter: Tech leaders' doomsday retreats",
+    "date": "2026-12-24T18:45:04+00:00"
+   },
+   {
     "title": "Steve Cohen wins his first title as a professional sports team owner, and did it at a bargain in WTGL",
     "date": "2026-12-24T18:40:06+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "FanDuel Promo Code: Bet $1, Get $100 if Jake Paul Beats Cédric Doumbé",
     "date": "2026-12-24T18:10:20+00:00"
-   },
-   {
-    "title": "Jacob Wheeler's family gets a Christmas surprise, festive outdoor videos & a beer box full of crappie",
-    "date": "2026-12-24T18:05:18+00:00"
-   },
-   {
-    "title": "ParlayPlay Promo Code FOXNEWS: $100 Deposit Match + a Free Pick Ahead of Jake Paul vs Cédric Doumbé",
-    "date": "2026-12-24T18:02:04+00:00"
    }
   ]
  }
