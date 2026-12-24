@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:15:48.631006+00:00",
+ "updated": "2026-12-24T12:20:48.606706+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Packers star Micah Parsons doesn't let his children believe in Santa Claus",
+    "date": "2026-12-24T12:09:38+00:00"
+   },
+   {
     "title": "After nearly 70 years, America faces a new opportunity to reshape relations with Cuba",
     "date": "2026-12-24T12:00:29+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Tom Cotton sounds a new warning about China and the future of American AI",
     "date": "2026-12-24T10:00:03+00:00"
-   },
-   {
-    "title": "After six combat tours, every Christmas by the firepit is a gift",
-    "date": "2026-12-24T09:50:38+00:00"
    }
   ]
  }
