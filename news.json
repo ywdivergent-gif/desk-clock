@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-24T15:56:10.110611+00:00",
+ "updated": "2026-12-24T16:01:03.343112+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בהירה ומפוקסלת: הכומתה החדשה בצה\"ל - והמהלך שמאחוריה",
+    "date": "2026-12-24T15:51:54+00:00"
+   },
    {
     "title": "אוזלת יד מוחלטת: פורעים מנסים להצית את הבית הפלסטיני שעות אחרי הדיון בבג\"ץ",
     "date": "2026-12-24T15:47:56+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נהג משאית נקנס ב-150 אירו - כי השעון המעורר צלצל חזק מדי: \"חשבתי 1 באפריל\"",
     "date": "2026-12-24T13:41:11+00:00"
-   },
-   {
-    "title": "דובר המשטרה נגד \"הדחתו\" בריאיון של יאיר גולן: \"אני פה להישאר\"",
-    "date": "2026-12-24T13:34:43+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Morgan Wallen's new music tease 'Don't Let Me' goes viral as fans await official release",
+    "date": "2026-12-24T15:48:57+00:00"
+   },
+   {
+    "title": "Miami Heat dancer collapses on court during halftime performance in frightening medical emergency",
+    "date": "2026-12-24T15:48:24+00:00"
+   },
+   {
     "title": "College basketball broadcasting legend's son calls out Hall of Fame for Red Panda nomination",
     "date": "2026-12-24T15:43:55+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Zelenskyy reports ‘violations by the Russian side’ as Trump-brokered Ukraine ceasefire goes into effect",
     "date": "2026-12-24T14:12:42+00:00"
-   },
-   {
-    "title": "Paige Spiranac kicks off the holidays with Christmas costumes that definitely bring the holiday cheer",
-    "date": "2026-12-24T14:01:10+00:00"
-   },
-   {
-    "title": "Most Americans say Christmas is losing its religious meaning, new survey finds",
-    "date": "2026-12-24T14:00:03+00:00"
    }
   ]
  }
