@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-24T17:06:03.427505+00:00",
+ "updated": "2026-12-24T17:11:03.260375+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גורם ממשלתי על שב\"כ: \"האורגן המסוכן בישראל\" | כך נחשף חוסר האונים מול פשעי השנאה",
+    "date": "2026-12-24T17:05:02+00:00"
+   },
    {
     "title": "ההסבר של נתניהו לדריכת צה\"ל וקריאתו למפגינים: \"מי שתוקף ערבים לא חלק מאיתנו\" | ישיר",
     "date": "2026-12-24T16:53:01+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "חום כזה בדצמבר לא היה כבר שנים: אלה היישובים ששברו שיאים | כל הנתונים",
     "date": "2026-12-24T14:09:46+00:00"
-   },
-   {
-    "title": "שוטרי מג\"ב הצטלמו מחויכים עם אישה ערבייה מעולפת",
-    "date": "2026-12-24T14:07:25+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Brazilian commentator could face up to five years in prison over allegations of transphobia",
+    "date": "2026-12-24T17:00:54+00:00"
+   },
+   {
+    "title": "From ATVs to Rolex watches to geode crystals, NFL quarterbacks celebrate Christmas gift-giving tradition",
+    "date": "2026-12-24T17:00:08+00:00"
+   },
+   {
     "title": "WWE NXT recruit reminds fans about the reason for the Christmas season",
     "date": "2026-12-24T16:55:25+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Morgan Wallen's new music tease 'Don't Let Me' goes viral as fans await official release",
     "date": "2026-12-24T15:48:57+00:00"
-   },
-   {
-    "title": "Miami Heat dancer collapses on court during halftime performance in frightening medical emergency",
-    "date": "2026-12-24T15:48:24+00:00"
-   },
-   {
-    "title": "College basketball broadcasting legend's son calls out Hall of Fame for Red Panda nomination",
-    "date": "2026-12-24T15:43:55+00:00"
    }
   ]
  }
