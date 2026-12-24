@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T13:15:48.613497+00:00",
+ "updated": "2026-12-24T13:20:48.580716+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
+    "date": "2026-12-24T13:16:17+00:00"
+   },
+   {
+    "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
+    "date": "2026-12-24T13:15:01+00:00"
+   },
+   {
+    "title": "OpenAI to resume internal use of AI model whose agents planned wedding",
+    "date": "2026-12-24T13:10:13+00:00"
+   },
+   {
     "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
     "date": "2026-12-24T13:03:24+00:00"
    },
@@ -137,18 +149,6 @@
    {
     "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
     "date": "2026-12-24T06:00:02+00:00"
-   },
-   {
-    "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-    "date": "2026-12-24T00:40:47+00:00"
-   },
-   {
-    "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
-    "date": "2026-12-24T00:27:47+00:00"
-   },
-   {
-    "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
-    "date": "2026-12-23T23:31:24+00:00"
    }
   ],
   "fox": [
