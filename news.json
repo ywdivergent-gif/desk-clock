@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:10:34.619569+00:00",
+ "updated": "2026-12-24T06:15:34.385931+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
+    "date": "2026-12-24T06:07:43+00:00"
+   },
+   {
     "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
     "date": "2026-12-24T06:00:02+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
     "date": "2026-12-23T22:19:53+00:00"
-   },
-   {
-    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
-    "date": "2026-12-23T22:12:49+00:00"
    }
   ],
   "fox": [
