@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T08:10:34.193580+00:00",
+ "updated": "2026-12-24T08:15:34.694458+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
+    "date": "2026-12-24T08:04:08+00:00"
+   },
+   {
     "title": "Alabama man, 78, sentenced to life for beating wife allegedly sought hitman from jail to 'finish the job'",
     "date": "2026-12-24T05:52:59+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Patriots star who drew flag for lighting up Patrick Mahomes says NFL fined him for big hit",
     "date": "2026-12-24T00:41:32+00:00"
-   },
-   {
-    "title": "UN appoints first woman to lead global body after months of deadlock leave permanent leadership in limbo",
-    "date": "2026-12-24T00:16:57+00:00"
    }
   ]
  }
