@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T11:35:50.988332+00:00",
+ "updated": "2026-12-24T11:40:48.705299+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+    "date": "2026-12-24T11:39:58+00:00"
+   },
+   {
     "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
     "date": "2026-12-24T11:30:34+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
     "date": "2026-12-23T22:12:49+00:00"
-   },
-   {
-    "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
-    "date": "2026-12-23T21:55:01+00:00"
    }
   ],
   "fox": [
