@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:05:21.078437+00:00",
+ "updated": "2026-12-24T00:10:21.167001+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+    "date": "2026-12-23T23:58:09+00:00"
+   },
+   {
+    "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
+    "date": "2026-12-23T23:54:35+00:00"
+   },
+   {
     "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
     "date": "2026-12-23T23:31:24+00:00"
    },
@@ -141,17 +149,13 @@
    {
     "title": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
     "date": "2026-12-23T18:21:09+00:00"
-   },
-   {
-    "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-    "date": "2026-12-23T17:10:38+00:00"
-   },
-   {
-    "title": "UAE ‘Spy Sheikh’ gives up 49% Trump crypto stake weeks before Democrats gain power",
-    "date": "2026-12-23T16:40:33+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Liberty executive arrested after allegedly taking phone from Amazon worker in heated confrontation: report",
+    "date": "2026-12-23T23:57:30+00:00"
+   },
    {
     "title": "Retired UFC fighter Dustin Poirier says he has 'irreversible damage' to his brain from years of fighting",
     "date": "2026-12-23T23:41:44+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Judge extends block on Colorado's voter-approved girls' sports measure, possibly through spring season",
     "date": "2026-12-23T21:58:41+00:00"
-   },
-   {
-    "title": "Clint Eastwood’s daughter says she’ll always remember her father for his ‘tender heart’",
-    "date": "2026-12-23T21:56:21+00:00"
    }
   ]
  }
