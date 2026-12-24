@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T22:11:15.004511+00:00",
+ "updated": "2026-12-24T22:16:14.893127+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
+    "date": "2026-12-24T22:04:48+00:00"
+   },
+   {
     "title": "DSA gains control of ‘media capital of the world’ as former Dem city council candidate warns of a ‘coup’",
     "date": "2026-12-24T22:00:27+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Chuck Norris Honored By Family in Tribute Post on First Christmas Eve Since Death",
     "date": "2026-12-24T18:51:14+00:00"
-   },
-   {
-    "title": "Delta plane slides off runway in snowy Minneapolis-St Paul",
-    "date": "2026-12-24T18:51:13+00:00"
    }
   ]
  }
