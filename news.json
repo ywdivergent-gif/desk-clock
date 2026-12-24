@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-24T14:45:48.616710+00:00",
+ "updated": "2026-12-24T14:51:03.094194+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "להיתקע ב-F-16 בלי דלק מעל איראן: הטייס והנווטת משחזרים את רגעי הדרמה",
+    "date": "2026-12-24T14:45:26+00:00"
+   },
    {
     "title": "חום כזה בדצמבר לא היה כבר שנים: אלה היישובים ששברו שיאים | כל הנתונים",
     "date": "2026-12-24T14:09:46+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הזירות פתוחות, השורות קצרות, טראמפ לוחץ: מפת האתגרים של צה\"ל ב-2027",
     "date": "2026-12-24T11:55:53+00:00"
-   },
-   {
-    "title": "תושב לוד הורשע בריגול לאיראן: הדרישה לעונש תקדימי - והמהלך לשלילת אזרחותו",
-    "date": "2026-12-24T11:27:25+00:00"
    }
   ],
   "ynetnews": [
@@ -119,6 +119,10 @@
     "date": "2026-12-24T14:33:56+00:00"
    },
    {
+    "title": "Our top 10 things to watch in the stock market Thursday",
+    "date": "2026-12-24T14:27:06+00:00"
+   },
+   {
     "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
     "date": "2026-12-24T14:18:35+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
     "date": "2026-12-24T10:21:21+00:00"
-   },
-   {
-    "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
-    "date": "2026-12-24T06:41:17+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in",
+    "date": "2026-12-24T14:36:58+00:00"
+   },
    {
     "title": "Troy Aikman says NFL's Roger Goodell has 'taken exception to some things that I've said' during broadcasts",
     "date": "2026-12-24T14:21:37+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Christmas comes early for Trump as federal judge tosses lawsuit and more top headlines",
     "date": "2026-12-24T12:54:53+00:00"
-   },
-   {
-    "title": "House Dem says Trump luring his party into impeachment battle for ulterior motive",
-    "date": "2026-12-24T12:51:59+00:00"
    }
   ]
  }
