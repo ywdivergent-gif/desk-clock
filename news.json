@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:51:03.094194+00:00",
+ "updated": "2026-12-24T14:56:03.195745+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Business is booming in the year-round Christmas town",
-    "date": "2026-12-24T14:45:10+00:00"
+    "title": "Stocks making the biggest moves Thursday: XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
+    "date": "2026-12-24T14:55:49+00:00"
    },
    {
     "title": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
-    "date": "2026-12-24T14:43:07+00:00"
+    "date": "2026-12-24T14:54:43+00:00"
+   },
+   {
+    "title": "Business is booming in the year-round Christmas town",
+    "date": "2026-12-24T14:45:10+00:00"
    },
    {
     "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
@@ -143,15 +147,15 @@
     "date": "2026-12-24T13:10:13+00:00"
    },
    {
-    "title": "Stocks making the biggest moves premarket: XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
-    "date": "2026-12-24T13:01:53+00:00"
-   },
-   {
     "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
     "date": "2026-12-24T10:21:21+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "AEW star Chris Jericho says Clint Eastwood 'personally' asked for him to audition for 'American Sniper'",
+    "date": "2026-12-24T14:44:21+00:00"
+   },
    {
     "title": "Was the fatal subway beating of Jacky Liang a hate crime? Dems weigh in",
     "date": "2026-12-24T14:36:58+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Sound off! What’s the craziest Christmas travel experience you've ever had?",
     "date": "2026-12-24T12:55:18+00:00"
-   },
-   {
-    "title": "Christmas comes early for Trump as federal judge tosses lawsuit and more top headlines",
-    "date": "2026-12-24T12:54:53+00:00"
    }
   ]
  }
