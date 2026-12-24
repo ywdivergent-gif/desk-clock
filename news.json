@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-24T12:25:48.783523+00:00",
+ "updated": "2026-12-24T12:30:48.430270+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נאשם שסימם צעירה - וביצע בה מעשים מגונים בבית כנסת במשך 10 שעות",
+    "date": "2026-12-24T12:23:13+00:00"
+   },
    {
     "title": "הזירות פתוחות, השורות קצרות, טראמפ לוחץ: מפת האתגרים של צה\"ל ב-2027",
     "date": "2026-12-24T11:55:53+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בעקבות האלימות הגואה: סיפור על גזענות וחושך",
     "date": "2026-12-24T09:39:22+00:00"
-   },
-   {
-    "title": "מפקד אוגדת איו\"ש הודה בכישלון בטיפול בפשיעה הלאומנית: \"צפויים חודשים אלימים עוד יותר\"",
-    "date": "2026-12-24T09:26:50+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
+    "date": "2026-12-24T12:28:10+00:00"
+   },
+   {
     "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
     "date": "2026-12-24T11:39:58+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
     "date": "2026-12-24T10:21:21+00:00"
-   },
-   {
-    "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
-    "date": "2026-12-24T09:45:45+00:00"
    },
    {
     "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
