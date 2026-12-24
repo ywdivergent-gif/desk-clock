@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:00:48.743175+00:00",
+ "updated": "2026-12-24T14:05:48.393402+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
-    "date": "2026-12-24T13:50:39+00:00"
+    "date": "2026-12-24T14:01:10+00:00"
    },
    {
     "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Most Americans say Christmas is losing its religious meaning, new survey finds",
+    "date": "2026-12-24T14:00:03+00:00"
+   },
+   {
     "title": "Massive 2,800-year-old discovery from biblical kings' time uncovered beneath parking lot",
     "date": "2026-12-24T13:00:54+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "UCLA coach Mick Cronin is flat-out wrong to compare international roster cap to 1960s segregation",
     "date": "2026-12-24T12:25:59+00:00"
-   },
-   {
-    "title": "How a New York Jets punter's family turned an Arizona street into a Christmas lights show",
-    "date": "2026-12-24T12:20:25+00:00"
    }
   ]
  }
