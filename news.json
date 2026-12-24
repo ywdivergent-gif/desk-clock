@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:11:14.887574+00:00",
+ "updated": "2026-12-24T23:16:14.707021+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Major League Baseball commissioner Rob Manfred admits they don't care about 'results' of World Series",
+    "date": "2026-12-24T23:02:22+00:00"
+   },
+   {
     "title": "Beirut replaces burned Christmas tree as Hezbollah pauses protests over disarmament standoff",
     "date": "2026-12-24T22:04:48+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "‘It’s a Wonderful Life’ child star recalls filming with Jimmy Stewart, shares why the movie is timeless",
     "date": "2026-12-24T19:00:08+00:00"
-   },
-   {
-    "title": "Chuck Norris Honored By Family in Tribute Post on First Christmas Eve Since Death",
-    "date": "2026-12-24T18:51:14+00:00"
    }
   ]
  }
