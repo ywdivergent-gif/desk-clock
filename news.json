@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:40:48.775563+00:00",
+ "updated": "2026-12-24T14:45:48.616710+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Business is booming in the year-round Christmas town",
+    "date": "2026-12-24T14:45:10+00:00"
+   },
+   {
     "title": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
-    "date": "2026-12-24T14:37:44+00:00"
+    "date": "2026-12-24T14:43:07+00:00"
+   },
+   {
+    "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+    "date": "2026-12-24T14:42:00+00:00"
    },
    {
     "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
@@ -135,20 +143,12 @@
     "date": "2026-12-24T13:01:53+00:00"
    },
    {
-    "title": "Business is booming in the year-round Christmas town",
-    "date": "2026-12-24T13:00:02+00:00"
-   },
-   {
     "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
     "date": "2026-12-24T10:21:21+00:00"
    },
    {
     "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
     "date": "2026-12-24T06:41:17+00:00"
-   },
-   {
-    "title": "The controversial Rosebank oil field in Britain highlights a global energy tension",
-    "date": "2026-12-24T06:07:43+00:00"
    }
   ],
   "fox": [
