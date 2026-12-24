@@ -1,10 +1,14 @@
 {
- "updated": "2026-12-24T18:36:03.432748+00:00",
+ "updated": "2026-12-24T18:41:03.250114+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "נכנס לגלוש בים וטרם יצא: חיפושים אחר צעיר מכוכב יאיר",
-    "date": "2026-12-24T18:14:38+00:00"
+    "title": "אחרי שעתיים של חיפושים: גולש שנעדר אותר בחיים",
+    "date": "2026-12-24T18:34:12+00:00"
+   },
+   {
+    "title": "נהג האוטובוס הערבי חובש כיפה \"בשביל לשרוד\": \"למה אני צריך לשלם בחיים שלי?\"",
+    "date": "2026-12-24T18:32:20+00:00"
    },
    {
     "title": "גופה בלי ראש מ-1970: ה-DNA חשף את האלמנה, שבגיל 86 מואשמת ברצח בעלה",
@@ -45,10 +49,6 @@
    {
     "title": "פקח אוטובוס ערבי ננשך על ידי נוסע שלא שילם, הואשם בתקיפה - וזוכה",
     "date": "2026-12-24T15:15:25+00:00"
-   },
-   {
-    "title": "הרמטכ\"ל: \"עדים לגל הסתה מכוער כלפי מיעוטים לא יהודים - אין לזה מקום\"",
-    "date": "2026-12-24T15:05:58+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end: Live updates",
-    "date": "2026-12-24T18:05:20+00:00"
+    "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
+    "date": "2026-12-24T18:39:51+00:00"
+   },
+   {
+    "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
+    "date": "2026-12-24T18:38:42+00:00"
    },
    {
     "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
@@ -131,10 +135,6 @@
     "date": "2026-12-24T15:05:11+00:00"
    },
    {
-    "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
-    "date": "2026-12-24T14:42:00+00:00"
-   },
-   {
     "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
     "date": "2026-12-24T14:33:56+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Radical city council goes too far for progressive mayor in forcing $10M police cuts days after chief’s murder",
+    "date": "2026-12-24T18:30:18+00:00"
+   },
+   {
+    "title": "UK school's Christmas lunch sparks wider debate over Britain's cultural identity",
+    "date": "2026-12-24T18:28:26+00:00"
+   },
    {
     "title": "bet365 Bonus Code FOXNEWS: Claim $200 in Bonus Bets Before Jake Paul vs Cédric Doumbé",
     "date": "2026-12-24T18:20:35+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Ro Khanna pushes ‘America’s next New Deal’ with $25 minimum wage as he weighs presidential bid: report",
     "date": "2026-12-24T17:55:54+00:00"
-   },
-   {
-    "title": "Best Sportsbook Promos for Jake Paul vs Cédric Doumbé: $2000+ up for Grabs Across Our Favorite Sportsbooks",
-    "date": "2026-12-24T17:53:07+00:00"
-   },
-   {
-    "title": "Former New York Jets star pass-catcher dead at 76",
-    "date": "2026-12-24T17:51:49+00:00"
    }
   ]
  }
