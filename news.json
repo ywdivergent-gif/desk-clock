@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:15:21.267965+00:00",
+ "updated": "2026-12-24T01:20:21.045622+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
+    "date": "2026-12-24T01:07:52+00:00"
+   },
+   {
     "title": "Will Howard's girlfriend Skyler Skoglund shares her NFL highlights ahead of Steelers quarterback's first start",
     "date": "2026-12-24T00:58:52+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "DOJ sues Rhode Island injection site over allegations it allows pregnant women to use heroin",
     "date": "2026-12-23T22:54:33+00:00"
-   },
-   {
-    "title": "NASA chief says Space Force will need to guard lunar base as space grows less peaceful",
-    "date": "2026-12-23T22:29:45+00:00"
    }
   ]
  }
