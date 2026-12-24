@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T14:30:48.624501+00:00",
+ "updated": "2026-12-24T14:35:48.596007+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks rise as investors bet on Santa Claus rally in shortened session: Live updates",
+    "date": "2026-12-24T14:35:18+00:00"
+   },
+   {
+    "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
+    "date": "2026-12-24T14:33:56+00:00"
+   },
+   {
     "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
     "date": "2026-12-24T14:18:35+00:00"
    },
    {
     "title": "This beauty giant is back on the 'Best Stocks' list. Josh Brown breaks it down",
     "date": "2026-12-24T14:04:31+00:00"
-   },
-   {
-    "title": "Stock futures gain as investors bet on Santa rally in shortened session: Live updates",
-    "date": "2026-12-24T14:01:10+00:00"
    },
    {
     "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
@@ -133,10 +137,6 @@
    {
     "title": "Business is booming in the year-round Christmas town",
     "date": "2026-12-24T13:00:02+00:00"
-   },
-   {
-    "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-    "date": "2026-12-24T12:42:58+00:00"
    },
    {
     "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
