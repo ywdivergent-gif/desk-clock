@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T00:20:21.168632+00:00",
+ "updated": "2026-12-24T00:25:21.077965+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-    "date": "2026-12-23T23:58:09+00:00"
+    "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
+    "date": "2026-12-24T00:23:53+00:00"
    },
    {
-    "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
-    "date": "2026-12-23T23:54:35+00:00"
+    "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
+    "date": "2026-12-23T23:58:09+00:00"
    },
    {
     "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "UN appoints first woman to lead global body as months of deadlock leave permanent leadership in limbo",
+    "date": "2026-12-24T00:16:57+00:00"
+   },
+   {
     "title": "Liberty executive arrested after allegedly taking phone from Amazon worker in heated confrontation: report",
     "date": "2026-12-23T23:57:30+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Dan Dakich lauds MLB for no longer requiring players to wear 'Pride Night' uniforms: 'Best story of the week'",
     "date": "2026-12-23T22:04:35+00:00"
-   },
-   {
-    "title": "Judge extends block on Colorado's voter-approved girls' sports measure, possibly through spring season",
-    "date": "2026-12-23T21:58:41+00:00"
    }
   ]
  }
