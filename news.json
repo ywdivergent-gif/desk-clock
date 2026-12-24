@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-24T10:20:48.545856+00:00",
+ "updated": "2026-12-24T10:25:48.673753+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "צעירה נהרגה בתאונה בין כלי רכב סמוך לצור הדסה",
+    "date": "2026-12-24T10:18:05+00:00"
+   },
    {
     "title": "אחרי הפגישה עם טראמפ: מה מחכה לשרים בישיבת הממשלה הקרובה",
     "date": "2026-12-24T09:59:26+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "חוסל מפקד בחמאס שהשתתף בחטיפת חיילים ב-7/10: \"המשיך לקדם טרור\"",
     "date": "2026-12-24T07:38:21+00:00"
-   },
-   {
-    "title": "עקב אחר האישה, נכנס בכוח לביתה - ותקף: עבריין המין ששוחרר מואשם באונס בחיפה",
-    "date": "2026-12-24T06:34:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
+    "date": "2026-12-24T10:21:21+00:00"
+   },
+   {
     "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
     "date": "2026-12-24T09:45:45+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "AI is accelerating cyberattacks — experts warn of even more damage in 2027",
     "date": "2026-12-24T06:00:02+00:00"
-   },
-   {
-    "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
-    "date": "2026-12-24T02:20:30+00:00"
    },
    {
     "title": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
