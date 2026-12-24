@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:06:03.463208+00:00",
+ "updated": "2026-12-24T15:11:03.818476+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "John Cleese dares UK police to arrest him after ex-officer convicted for anti-Islam post",
+    "date": "2026-12-24T15:00:58+00:00"
+   },
+   {
     "title": "Huckabee delivers Christmas message of faith and hope from the Holy Land",
     "date": "2026-12-24T14:53:36+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Super Bowl champion, former Raiders coach Antonio Pierce open to getting back into coaching",
     "date": "2026-12-24T12:56:43+00:00"
-   },
-   {
-    "title": "Fox News ‘Antisemitism Exposed’ Newsletter: Bully for Mamdani",
-    "date": "2026-12-24T12:55:37+00:00"
    }
   ]
  }
