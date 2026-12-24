@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-24T21:41:14.845128+00:00",
+ "updated": "2026-12-24T21:46:14.934857+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שישה נערים על קורקינטים ואופניים נפגעו מרכב בקריית אתא, שניים מהם במצב אנוש",
+    "date": "2026-12-24T21:37:11+00:00"
+   },
    {
     "title": "בדרך ל-F-35: טורקיה מתחילה בהעברת ה-S-400 לאינדונזיה",
     "date": "2026-12-24T21:15:14+00:00"
@@ -13,10 +17,6 @@
    {
     "title": "ברכת חג המולד של משרד החוץ עוררה סערה: \"עלבון לנצרות\"",
     "date": "2026-12-24T20:33:51+00:00"
-   },
-   {
-    "title": "שישה נערים על קורקינטים ואופניים נפגעו מרכב בקריית אתא, שניים מהם במצב אנוש",
-    "date": "2026-12-24T20:32:41+00:00"
    },
    {
     "title": "העולם חוגג את חג המולד: המסיבה חזרה לבית לחם, נוסעים בארה\"ב תקועים בשלג",
@@ -185,6 +185,10 @@
     "date": "2026-12-24T19:00:08+00:00"
    },
    {
+    "title": "Chuck Norris Honored By Family in Tribute Post on First Christmas Eve Since Death",
+    "date": "2026-12-24T18:51:14+00:00"
+   },
+   {
     "title": "Delta plane slides off runway in snowy Minneapolis-St Paul",
     "date": "2026-12-24T18:51:13+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Steve Cohen wins his first title as a professional sports team owner, and did it at a bargain in WTGL",
     "date": "2026-12-24T18:40:06+00:00"
-   },
-   {
-    "title": "Packers linebacker can now wish us all a Merry Christmas after regaining his two front teeth",
-    "date": "2026-12-24T18:35:01+00:00"
    }
   ]
  }
