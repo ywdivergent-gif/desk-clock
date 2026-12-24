@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:20:21.045622+00:00",
+ "updated": "2026-12-24T01:25:22.042007+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Traveler accidentally flushes valuable item down plane toilet, triggering scramble to save it",
+    "date": "2026-12-24T01:15:58+00:00"
+   },
+   {
     "title": "Trump says Russia-Ukraine Christmas ceasefire is 'in effect NOW,' calls it 'step forward toward PEACE'",
     "date": "2026-12-24T01:07:52+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Pablo Torre's employers remain silent as backlash grows on his anti-Semitic tropes",
     "date": "2026-12-23T22:59:41+00:00"
-   },
-   {
-    "title": "DOJ sues Rhode Island injection site over allegations it allows pregnant women to use heroin",
-    "date": "2026-12-23T22:54:33+00:00"
    }
   ]
  }
