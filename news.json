@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:26:15.128433+00:00",
+ "updated": "2026-12-24T21:31:14.856461+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+    "date": "2026-12-24T21:23:37+00:00"
+   },
+   {
     "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
     "date": "2026-12-24T18:39:51+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
     "date": "2026-12-24T13:43:10+00:00"
-   },
-   {
-    "title": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
-    "date": "2026-12-24T13:15:01+00:00"
    }
   ],
   "fox": [
