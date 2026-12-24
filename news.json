@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T02:15:21.316025+00:00",
+ "updated": "2026-12-24T02:20:21.073247+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
+    "date": "2026-12-24T02:18:09+00:00"
+   },
+   {
     "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
     "date": "2026-12-24T01:32:32+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
     "date": "2026-12-23T21:37:12+00:00"
-   },
-   {
-    "title": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-    "date": "2026-12-23T21:02:02+00:00"
    }
   ],
   "fox": [
