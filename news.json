@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-24T11:05:49.611690+00:00",
+ "updated": "2026-12-24T11:10:48.573823+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הרוגלה הישראלית, המסמכים הסודיים והמעצר בצמרת: \"ווטרגייט היווני\" מתפוצץ מחדש",
+    "date": "2026-12-24T10:59:57+00:00"
+   },
    {
     "title": "הפגנות, כן או לא?",
     "date": "2026-12-24T10:53:13+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "כבשה את העולם עם הקיי-פופ - אבל לא מרשה לרקוד: מרד הבליינים בדרום קוריאה",
     "date": "2026-12-24T08:29:37+00:00"
-   },
-   {
-    "title": "\"קטע שרשרת ייצור ואספקת חומר רגיש\": פרטים חדשים מחיסול המדען האיראני",
-    "date": "2026-12-24T08:00:08+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,22 @@
   ],
   "fox": [
    {
+    "title": "Florida Gov.-elect Byron Donalds recounts past arrests and how faith changed his life",
+    "date": "2026-12-24T11:00:59+00:00"
+   },
+   {
+    "title": "The angels among us are real, and God sends them to us right when we need them",
+    "date": "2026-12-24T11:00:59+00:00"
+   },
+   {
+    "title": "Cracker Barrel brings back beloved Southern tradition for one day only",
+    "date": "2026-12-24T11:00:44+00:00"
+   },
+   {
+    "title": "Luigi Mangione made bizarre stop at private airport after CEO assassination, former NYPD official reveals",
+    "date": "2026-12-24T11:00:29+00:00"
+   },
+   {
     "title": "House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities",
     "date": "2026-12-24T11:00:00+00:00"
    },
@@ -183,22 +199,6 @@
    {
     "title": "LeBron James sells Futures Basketball League stake, says 'nothing is changing with Nike and me'",
     "date": "2026-12-24T04:00:21+00:00"
-   },
-   {
-    "title": "SEC's College Football Playoff problems against the Big Ten are even worse than they look | Ian Miller",
-    "date": "2026-12-24T03:19:22+00:00"
-   },
-   {
-    "title": "NYC hospital criminally probed over pregnancy drug consent allegations",
-    "date": "2026-12-24T03:05:12+00:00"
-   },
-   {
-    "title": "Cowboys star CeeDee Lamb says he has been fined over $200,000 for his 'appearance' on the field",
-    "date": "2026-12-24T01:54:10+00:00"
-   },
-   {
-    "title": "US to deploy more than 50 million sterile flies weekly from new facility to fight flesh-eating parasite",
-    "date": "2026-12-24T01:53:32+00:00"
    }
   ]
  }
