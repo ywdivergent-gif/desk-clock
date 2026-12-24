@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T16:01:03.343112+00:00",
+ "updated": "2026-12-24T16:06:03.067093+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-24T15:51:54+00:00"
    },
    {
-    "title": "אוזלת יד מוחלטת: פורעים מנסים להצית את הבית הפלסטיני שעות אחרי הדיון בבג\"ץ",
+    "title": "אוזלת יד מוחלטת: פורעים הציתו אש ליד הבית הפלסטיני שעות אחרי הדיון בבג\"ץ",
     "date": "2026-12-24T15:47:56+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Inside a $2.6 million RV that expands when you park",
+    "date": "2026-12-24T15:55:39+00:00"
+   },
+   {
     "title": "Morgan Wallen's new music tease 'Don't Let Me' goes viral as fans await official release",
     "date": "2026-12-24T15:48:57+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "TNT's Adam Lefkoe owns up to his awkward 'Playoff Marco' postgame moment with Miami's Mario Cristobal",
     "date": "2026-12-24T14:15:36+00:00"
-   },
-   {
-    "title": "Zelenskyy reports ‘violations by the Russian side’ as Trump-brokered Ukraine ceasefire goes into effect",
-    "date": "2026-12-24T14:12:42+00:00"
    }
   ]
  }
