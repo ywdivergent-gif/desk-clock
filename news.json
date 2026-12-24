@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-24T10:00:48.560257+00:00",
+ "updated": "2026-12-24T10:05:48.567066+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אחרי הפגישה עם טראמפ: מה מחכה לשרים בישיבת הממשלה הקרובה",
+    "date": "2026-12-24T09:59:26+00:00"
+   },
    {
     "title": "\"ערבי מסריח, אתה צריך למות\": נהג מונית שהסיע רופאים הותקף ביו\"ש, חלונות נופצו",
     "date": "2026-12-24T09:47:54+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "עקב אחר האישה, נכנס בכוח לביתה - ותקף: עבריין המין ששוחרר מואשם באונס בחיפה",
     "date": "2026-12-24T06:34:00+00:00"
-   },
-   {
-    "title": "יואב קיש על המחאה: \"כל מה שהם עשו לנו - הם יקבלו בעצמם. כדי שהם ידעו וירגישו\"",
-    "date": "2026-12-24T06:04:48+00:00"
    }
   ],
   "ynetnews": [
@@ -127,10 +127,6 @@
     "date": "2026-12-24T02:18:09+00:00"
    },
    {
-    "title": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
-    "date": "2026-12-24T01:01:02+00:00"
-   },
-   {
     "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
     "date": "2026-12-24T00:40:47+00:00"
    },
@@ -139,19 +135,27 @@
     "date": "2026-12-24T00:27:47+00:00"
    },
    {
-    "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
-    "date": "2026-12-23T23:58:09+00:00"
-   },
-   {
     "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
     "date": "2026-12-23T23:31:24+00:00"
    },
    {
     "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
     "date": "2026-12-23T22:19:53+00:00"
+   },
+   {
+    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+    "date": "2026-12-23T22:12:49+00:00"
+   },
+   {
+    "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+    "date": "2026-12-23T21:55:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "After six combat tours, every Christmas by the firepit is a gift",
+    "date": "2026-12-24T09:50:38+00:00"
+   },
    {
     "title": "Federal judge tosses lawsuit seeking to block Trump's Miami presidential library",
     "date": "2026-12-24T08:04:08+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "UCLA basketball's Mick Cronin says Protect College Sports Act's international roster cap 'sold out' players",
     "date": "2026-12-24T00:44:08+00:00"
-   },
-   {
-    "title": "Patriots star who drew flag for lighting up Patrick Mahomes says NFL fined him for big hit",
-    "date": "2026-12-24T00:41:32+00:00"
    }
   ]
  }
