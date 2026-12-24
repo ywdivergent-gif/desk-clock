@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:00:21.093871+00:00",
+ "updated": "2026-12-24T01:05:21.195958+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves midday: Hub Group, Disney, Anthropic, FTAI Aviation & more",
+    "date": "2026-12-24T01:01:02+00:00"
+   },
+   {
     "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
     "date": "2026-12-24T00:40:47+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Goldman Sachs' once-hot stock has cooled off. What could drive a rebound in 2027",
     "date": "2026-12-23T20:23:56+00:00"
-   },
-   {
-    "title": "U.S. new home sales drop to more than four-year low in November",
-    "date": "2026-12-23T18:42:14+00:00"
    }
   ],
   "fox": [
