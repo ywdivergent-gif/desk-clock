@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-24T11:10:48.573823+00:00",
+ "updated": "2026-12-24T11:15:48.795325+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"אתה רוצה להיות יגאל עמיר?\": הואשם שאיים לרצוח את איזנקוט, והגיע לביתו",
+    "date": "2026-12-24T11:13:02+00:00"
+   },
    {
     "title": "הרוגלה הישראלית, המסמכים הסודיים והמעצר בצמרת: \"ווטרגייט היווני\" מתפוצץ מחדש",
     "date": "2026-12-24T10:59:57+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הכיר את איש הקבע שנכנס לסוריה, וסיפק לו נשק: אזרח סורי הואשם בפרשת ההברחות",
     "date": "2026-12-24T08:33:00+00:00"
-   },
-   {
-    "title": "כבשה את העולם עם הקיי-פופ - אבל לא מרשה לרקוד: מרד הבליינים בדרום קוריאה",
-    "date": "2026-12-24T08:29:37+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+    "date": "2026-12-24T11:12:14+00:00"
+   },
+   {
     "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
     "date": "2026-12-24T10:21:21+00:00"
    },
@@ -145,19 +149,15 @@
    {
     "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
     "date": "2026-12-23T21:55:01+00:00"
-   },
-   {
-    "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-    "date": "2026-12-23T21:37:12+00:00"
    }
   ],
   "fox": [
    {
-    "title": "Florida Gov.-elect Byron Donalds recounts past arrests and how faith changed his life",
+    "title": "The angels among us are real, and God sends them to us right when we need them",
     "date": "2026-12-24T11:00:59+00:00"
    },
    {
-    "title": "The angels among us are real, and God sends them to us right when we need them",
+    "title": "Florida Gov.-elect Byron Donalds recounts past arrests and how faith changed his life",
     "date": "2026-12-24T11:00:59+00:00"
    },
    {
