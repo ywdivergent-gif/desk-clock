@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-24T17:16:03.412772+00:00",
+ "updated": "2026-12-24T17:21:03.107905+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "תסיסה בישר נגד אליסף פרץ וקריאה לסנקציות: \"בא להטריל את ראש הממשלה\"",
+    "date": "2026-12-24T17:11:57+00:00"
+   },
    {
     "title": "גורם ממשלתי על שב\"כ: \"האורגן המסוכן בישראל\" | כך נחשף חוסר האונים מול פשעי השנאה",
     "date": "2026-12-24T17:05:02+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "להיתקע ב-F-16 בלי דלק מעל איראן: הטייס והנווטת משחזרים את רגעי הדרמה",
     "date": "2026-12-24T14:45:26+00:00"
-   },
-   {
-    "title": "חום כזה בדצמבר לא היה כבר שנים: אלה היישובים ששברו שיאים | כל הנתונים",
-    "date": "2026-12-24T14:09:46+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "GRINCH’D: Trump official blocked by judge from sending Christmas wishes to federal workers",
+    "date": "2026-12-24T17:11:07+00:00"
+   },
+   {
     "title": "Brazilian commentator could face up to five years in prison over allegations of transphobia",
     "date": "2026-12-24T17:00:54+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Inside a $2.6 million RV that expands when you park",
     "date": "2026-12-24T15:55:39+00:00"
-   },
-   {
-    "title": "Morgan Wallen's new music tease 'Don't Let Me' goes viral as fans await official release",
-    "date": "2026-12-24T15:48:57+00:00"
    }
   ]
  }
