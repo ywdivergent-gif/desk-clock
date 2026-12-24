@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:41:14.764910+00:00",
+ "updated": "2026-12-24T23:46:14.878774+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "The Hitchhiker’s Guide to the stalled defense bill and why congress can’t be recalled to pass it",
+    "date": "2026-12-24T23:39:27+00:00"
+   },
+   {
+    "title": "Jake Paul suffers second straight sixth-round loss in shocking Christmas Eve knockout",
+    "date": "2026-12-24T23:32:37+00:00"
+   },
+   {
     "title": "Major League Baseball commissioner Rob Manfred admits they don't care about 'results' of World Series",
     "date": "2026-12-24T23:02:22+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "How an iconic White House Christmas tradition honors fallen troops",
     "date": "2026-12-24T19:00:20+00:00"
-   },
-   {
-    "title": "‘Cherry Pie’ star Bobbie Jean Brown says people were ‘repulsed’ after she traded Hollywood excess for Jesus",
-    "date": "2026-12-24T19:00:14+00:00"
-   },
-   {
-    "title": "‘It’s a Wonderful Life’ child star recalls filming with Jimmy Stewart, shares why the movie is timeless",
-    "date": "2026-12-24T19:00:08+00:00"
    }
   ]
  }
