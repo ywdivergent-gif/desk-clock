@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T05:25:35.298030+00:00",
+ "updated": "2026-12-24T05:30:34.653744+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
+    "date": "2026-12-24T05:26:46+00:00"
+   },
+   {
+    "title": "From a KOSPI boom to K-pop AI: How the technology reshaped South Korea in 2026",
+    "date": "2026-12-24T05:17:54+00:00"
+   },
+   {
     "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
     "date": "2026-12-24T02:20:30+00:00"
    },
@@ -123,10 +131,6 @@
     "date": "2026-12-24T00:27:47+00:00"
    },
    {
-    "title": "Stock futures higher as chips stocks, trade deal extension bolster year-end rally: Live updates",
-    "date": "2026-12-24T00:23:53+00:00"
-   },
-   {
     "title": "Inside India newsletter: One of the world’s biggest digital markets moves to curb social media, AI use by children",
     "date": "2026-12-23T23:58:09+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
     "date": "2026-12-23T21:55:01+00:00"
-   },
-   {
-    "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-    "date": "2026-12-23T21:37:12+00:00"
    }
   ],
   "fox": [
