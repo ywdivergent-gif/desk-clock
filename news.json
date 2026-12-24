@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T12:30:48.430270+00:00",
+ "updated": "2026-12-24T12:36:01.627176+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Boston law professor calls on blue states to launch a 'national divorce' from America",
+    "date": "2026-12-24T12:26:14+00:00"
+   },
+   {
+    "title": "UCLA coach Mick Cronin is flat-out wrong to compare international roster cap to 1960s segregation",
+    "date": "2026-12-24T12:25:59+00:00"
+   },
+   {
     "title": "How a New York Jets punter's family turned an Arizona street into a Christmas lights show",
     "date": "2026-12-24T12:20:25+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Luigi Mangione made bizarre stop at private airport after CEO assassination, former NYPD official reveals",
     "date": "2026-12-24T11:00:29+00:00"
-   },
-   {
-    "title": "House Dems show their hand, tap lawyer with history battling Trump — from impeachment to sanctuary cities",
-    "date": "2026-12-24T11:00:00+00:00"
-   },
-   {
-    "title": "Retiring GOP senator reveals the one phone call he'd take after leaving Washington",
-    "date": "2026-12-24T10:00:36+00:00"
    }
   ]
  }
