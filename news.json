@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:01:54.698731+00:00",
+ "updated": "2026-12-25T19:06:54.958244+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
+    "date": "2026-12-25T19:00:57+00:00"
+   },
+   {
+    "title": "Storms force hundreds of US flight cancellations, nearly 1,900 delays on Christmas Day",
+    "date": "2026-12-25T18:59:08+00:00"
+   },
+   {
     "title": "Seahawks call in rock and metal legend Zakk Wylde to handle Christmas Day anthem duties",
     "date": "2026-12-25T18:35:20+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Social Security cuts state access after cyberattacks",
     "date": "2026-12-25T16:31:24+00:00"
-   },
-   {
-    "title": "Christians face threat this Christmas in African nation amid GOP push to restrict US aid, defense chief warns",
-    "date": "2026-12-25T16:00:09+00:00"
-   },
-   {
-    "title": "Mark Wahlberg hopes ‘non-negotiable’ faith routine rubs off on his four kids",
-    "date": "2026-12-25T16:00:08+00:00"
    }
   ]
  }
