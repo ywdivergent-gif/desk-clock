@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:26:27.684432+00:00",
+ "updated": "2026-12-25T02:31:27.700570+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+    "date": "2026-12-25T02:26:05+00:00"
+   },
+   {
     "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
     "date": "2026-12-25T00:22:25+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
     "date": "2026-12-24T14:18:35+00:00"
-   },
-   {
-    "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-    "date": "2026-12-24T13:43:10+00:00"
    }
   ],
   "fox": [
