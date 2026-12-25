@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:51:54.846458+00:00",
+ "updated": "2026-12-25T16:56:54.595607+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
+    "date": "2026-12-25T16:48:28+00:00"
+   },
+   {
     "title": "Social Security cuts state access after cyberattacks",
     "date": "2026-12-25T16:31:24+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NBA superstar Stephen Curry plays through 'mysterious' injury as Warriors fall to Clippers",
     "date": "2026-12-25T15:01:53+00:00"
-   },
-   {
-    "title": "How faith and friendship helped Texans receiver Tank Dell and a Texas teen overcome devastating injuries",
-    "date": "2026-12-25T14:33:49+00:00"
    }
   ]
  }
