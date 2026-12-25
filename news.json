@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:21:27.627892+00:00",
+ "updated": "2026-12-25T06:26:27.694065+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Clint Eastwood's son breaks silence following legendary actor's death",
+    "date": "2026-12-25T06:21:08+00:00"
+   },
+   {
     "title": "Texans top injury-depleted Eagles as CJ Stroud throws two touchdowns on Christmas Eve",
     "date": "2026-12-25T04:46:18+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Savannah Guthrie marks Christmas with 'Bring her home' plea as Nancy Guthrie remains missing",
     "date": "2026-12-25T00:48:18+00:00"
-   },
-   {
-    "title": "Ticket prices continue to plunge just before Eagles, Texans kick off on Christmas Eve",
-    "date": "2026-12-25T00:15:01+00:00"
    }
   ]
  }
