@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-25T21:07:06.742418+00:00",
+ "updated": "2026-12-25T21:12:06.892734+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"יתרון גובה\" באיילון, עיכוב רעולי פנים - וחשש שהחפ\"ק יותקף: כך תנסה המשטרה למנוע מהומות",
+    "date": "2026-12-25T21:02:03+00:00"
+   },
    {
     "title": "נתלים על טנדר וצועקים \"אללה אכבר, יא שרמוטות שמאלנים\" | תיעוד חריג מרחובות ת\"א",
     "date": "2026-12-25T20:58:12+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נעצר חשוד בתקיפת ח\"כ יונתן שלו: \"ירק על הרכב ואמר 'אין לך בושה, הולך עם ערבים'\"",
     "date": "2026-12-25T12:52:17+00:00"
-   },
-   {
-    "title": "צו איסור פרסום על מעצר בן 20 בחשד לטרור: \"תכנן להתנקש באישיות פוליטית בכירה מאוד\"",
-    "date": "2026-12-25T12:33:49+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "San Antonio Spurs push NBA-best record to 27-6 with Christmas Day win over New York Knicks",
+    "date": "2026-12-25T21:05:07+00:00"
+   },
+   {
+    "title": "Ex-Rockette crowned Miss America 2027 says faith saved her after injury and secret eating disorder battle",
+    "date": "2026-12-25T21:00:08+00:00"
+   },
+   {
     "title": "King Charles III urges 'forgiveness' in Christmas speech as divided royal family spends holidays apart",
     "date": "2026-12-25T20:11:33+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Storms force hundreds of US flight cancellations, nearly 1,900 delays on Christmas Day",
     "date": "2026-12-25T18:59:08+00:00"
-   },
-   {
-    "title": "Seahawks call in rock and metal legend Zakk Wylde to handle Christmas Day anthem duties",
-    "date": "2026-12-25T18:35:20+00:00"
-   },
-   {
-    "title": "Here are five things from Christmases past that we desperately need to see make a comeback",
-    "date": "2026-12-25T18:27:18+00:00"
    }
   ]
  }
