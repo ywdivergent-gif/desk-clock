@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:32:06.902878+00:00",
+ "updated": "2026-12-25T21:37:07.013099+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest",
+    "date": "2026-12-25T21:33:25+00:00"
+   },
+   {
     "title": "Serena Williams gets ripped to shreds on social media after sharing plans to build her own AI agent",
     "date": "2026-12-25T21:24:48+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
     "date": "2026-12-25T19:15:48+00:00"
-   },
-   {
-    "title": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
-    "date": "2026-12-25T19:00:57+00:00"
    }
   ]
  }
