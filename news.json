@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-25T17:51:54.727224+00:00",
+ "updated": "2026-12-25T17:56:54.796203+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בעלת בית הקפה שעצבנה את הממשלה בלבנון - והפכה ל\"גיבורה\" של חיזבאללה",
+    "date": "2026-12-25T17:49:31+00:00"
+   },
    {
     "title": "\"טיל התעמולה\" של משמרות המהפכה: מסמך שחושף את שיטות ופחדי המשטר",
     "date": "2026-12-25T16:53:48+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "תושב באקה אל-גרבייה נעצר בחשד שאיים על חייה של ח\"כית מ\"הדמוקרטים\"",
     "date": "2026-12-25T11:18:25+00:00"
-   },
-   {
-    "title": "\"הוא בטוח שהוא יזוכה\": הנאשם המסוכן ברצח שוב ניצח את המערכת",
-    "date": "2026-12-25T10:39:43+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Three NFL teams and NFL Players Association wish fans 'happy holiday,' leaving Christmas out of Christmas Day",
+    "date": "2026-12-25T17:44:55+00:00"
+   },
+   {
     "title": "Prince William, Kate Middleton 'relieved' as Harry and Meghan spend eighth Christmas apart from royals: expert",
     "date": "2026-12-25T17:14:19+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
     "date": "2026-12-25T15:27:46+00:00"
-   },
-   {
-    "title": "Zach Ertz denied franchise catch record in perhaps final career home game as Eagles fail to throw him a pass",
-    "date": "2026-12-25T15:20:36+00:00"
    }
   ]
  }
