@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T16:36:54.486830+00:00",
+ "updated": "2026-12-25T16:41:54.777680+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
+    "date": "2026-12-25T16:38:12+00:00"
+   },
+   {
     "title": "AI is accelerating cyberattacks. The playbook looks familiar",
     "date": "2026-12-25T12:00:01+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
     "date": "2026-12-24T16:34:28+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Generac, XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
-    "date": "2026-12-24T15:21:25+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Social Security cuts state access after cyberattacks",
+    "date": "2026-12-25T16:31:24+00:00"
+   },
    {
     "title": "Christians face threat this Christmas in African nation amid GOP push to restrict US aid, defense chief warns",
     "date": "2026-12-25T16:00:09+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "How faith and friendship helped Texans receiver Tank Dell and a Texas teen overcome devastating injuries",
     "date": "2026-12-25T14:33:49+00:00"
-   },
-   {
-    "title": "Vodka, MiGs & models: A Screencaps reader recounts a Russian defense trade show that reads like a novel",
-    "date": "2026-12-25T14:20:29+00:00"
    }
   ]
  }
