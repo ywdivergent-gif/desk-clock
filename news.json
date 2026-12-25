@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T19:21:54.735074+00:00",
+ "updated": "2026-12-25T19:26:59.788262+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Iran vows to destroy US artificial intelligence infrastructure if war resumes",
+    "date": "2026-12-25T19:15:48+00:00"
+   },
+   {
     "title": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
     "date": "2026-12-25T19:00:57+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
     "date": "2026-12-25T16:48:28+00:00"
-   },
-   {
-    "title": "Social Security cuts state access after cyberattacks",
-    "date": "2026-12-25T16:31:24+00:00"
    }
   ]
  }
