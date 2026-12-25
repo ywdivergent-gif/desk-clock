@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:06:54.907347+00:00",
+ "updated": "2026-12-25T17:11:54.714610+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "James Carville says Marco Rubio has 'more skill than I thought' ahead of 2028 Republican race",
+    "date": "2026-12-25T17:00:01+00:00"
+   },
+   {
     "title": "Trump says ‘America is Great Again’ while calling out blue state crime in Christmas post",
     "date": "2026-12-25T16:48:28+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Weigh in! What's your favorite and least favorite Christmas gift ever received?",
     "date": "2026-12-25T15:06:56+00:00"
-   },
-   {
-    "title": "NBA superstar Stephen Curry plays through 'mysterious' injury as Warriors fall to Clippers",
-    "date": "2026-12-25T15:01:53+00:00"
    }
   ]
  }
