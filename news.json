@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:11:27.553027+00:00",
+ "updated": "2026-12-25T04:16:27.662116+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Shaquille O'Neal, Rob Gronkowski and more share their go-to Christmas movies of all time",
+    "date": "2026-12-25T04:04:51+00:00"
+   },
+   {
     "title": "Most bowl games are expected to be canceled thanks to 24-team College Football Playoff, new report says",
     "date": "2026-12-25T03:42:44+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns",
     "date": "2026-12-25T00:00:56+00:00"
-   },
-   {
-    "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
-    "date": "2026-12-24T23:59:05+00:00"
    }
   ]
  }
