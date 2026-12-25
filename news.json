@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T05:51:27.856431+00:00",
+ "updated": "2026-12-25T05:56:27.687461+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+    "date": "2026-12-25T05:49:54+00:00"
+   },
+   {
     "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
     "date": "2026-12-25T05:23:17+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
     "date": "2026-12-24T15:05:11+00:00"
-   },
-   {
-    "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
-    "date": "2026-12-24T14:33:56+00:00"
    }
   ],
   "fox": [
