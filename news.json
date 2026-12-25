@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-25T03:51:28.204176+00:00",
+ "updated": "2026-12-25T03:56:27.537674+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שאפו על ועדת העורף. עכשיו שתתכנס",
+    "date": "2026-12-25T03:51:00+00:00"
+   },
    {
     "title": "אליך, אחינו הערבי",
     "date": "2026-12-25T03:38:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בירת הסמים של ישראל, ואיפה הכי הרבה פריצות לבתים | חפשו את השכונה שלכם",
     "date": "2026-12-24T22:01:00+00:00"
-   },
-   {
-    "title": "מילון קפלן 2.0 / רענן שקד",
-    "date": "2026-12-24T22:00:00+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Most bowl games are expected to be canceled thanks to 24-team College Football Playoff, new report says",
+    "date": "2026-12-25T03:42:44+00:00"
+   },
+   {
     "title": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
     "date": "2026-12-25T03:10:26+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks after NORAD calls, warns Tehran 'better behave'",
     "date": "2026-12-24T23:59:05+00:00"
-   },
-   {
-    "title": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
-    "date": "2026-12-24T23:39:27+00:00"
    }
   ]
  }
