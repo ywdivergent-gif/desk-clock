@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:11:54.579887+00:00",
+ "updated": "2026-12-25T15:16:54.743744+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Weigh in! What's your favorite and least favorite Christmas gift ever received?",
+    "date": "2026-12-25T15:06:56+00:00"
+   },
+   {
     "title": "NBA superstar Stephen Curry plays through 'mysterious' injury as Warriors fall to Clippers",
     "date": "2026-12-25T15:01:53+00:00"
    },
@@ -194,10 +198,6 @@
    },
    {
     "title": "4 unexpected blue zones reveal simple daily habits for living longer, healthier lives",
-    "date": "2026-12-25T12:00:59+00:00"
-   },
-   {
-    "title": "Caleb Williams and the Bears at home make Chicago the smart NFL Christmas Day pick over Green Bay",
     "date": "2026-12-25T12:00:59+00:00"
    }
   ]
