@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T12:36:41.034892+00:00",
+ "updated": "2026-12-25T12:41:40.804006+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Android phones can now share photos with a simple tap",
+    "date": "2026-12-25T12:28:33+00:00"
+   },
+   {
     "title": "4 unexpected blue zones reveal simple daily habits for living longer, healthier lives",
     "date": "2026-12-25T12:00:59+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Clint Eastwood's son breaks silence following legendary actor's death",
     "date": "2026-12-25T06:21:08+00:00"
-   },
-   {
-    "title": "Texans top injury-depleted Eagles as CJ Stroud throws two touchdowns on Christmas Eve",
-    "date": "2026-12-25T04:46:18+00:00"
    }
   ]
  }
