@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-25T05:21:27.965644+00:00",
+ "updated": "2026-12-25T05:26:28.068107+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "20 שנה אחרי, נחשפה הבגידה בשב\"כ: הסוכן הכפול מחמאס שהונה את הארגון",
+    "title": "חשיפה: הסוכן הכפול של חמאס שהפיל את שב\"כ והוביל לוחמים למלכודות מוות",
     "date": "2026-12-25T04:31:07+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
+    "date": "2026-12-25T05:23:17+00:00"
+   },
+   {
     "title": "Copper faces a $332 billion mining investment gap even as prices slide",
     "date": "2026-12-25T02:26:05+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Meta ordered to halt sales of smart glasses in the Netherlands",
     "date": "2026-12-24T14:33:56+00:00"
-   },
-   {
-    "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-    "date": "2026-12-24T14:18:35+00:00"
    }
   ],
   "fox": [
