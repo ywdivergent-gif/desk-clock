@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T00:01:14.712878+00:00",
+ "updated": "2026-12-25T00:06:14.770758+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Trump 'trying to draw' Democrats into impeaching him early, House Democrat warns",
+    "date": "2026-12-25T00:00:56+00:00"
+   },
+   {
+    "title": "Trump weighs in on Iran, Cuba during Christmas Eve remarks following NORAD calls, warns Tehran \"better behave\"",
+    "date": "2026-12-24T23:59:05+00:00"
+   },
+   {
     "title": "The Hitchhiker’s Guide to the stalled defense bill and why Congress can’t be recalled to pass it",
     "date": "2026-12-24T23:39:27+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Former combat soldier working for Colorado defense contractor left shaken by Bigfoot sighting",
     "date": "2026-12-24T19:17:56+00:00"
-   },
-   {
-    "title": "UK city council tells Christmas markets not to be too Christian: report",
-    "date": "2026-12-24T19:10:39+00:00"
-   },
-   {
-    "title": "How an iconic White House Christmas tradition honors fallen troops",
-    "date": "2026-12-24T19:00:20+00:00"
    }
   ]
  }
