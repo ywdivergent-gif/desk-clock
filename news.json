@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T15:31:54.562889+00:00",
+ "updated": "2026-12-25T15:36:54.588799+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Russia, Ukraine trade blame over drone strikes violating Christmas ceasefire",
+    "date": "2026-12-25T15:27:46+00:00"
+   },
+   {
     "title": "Zach Ertz denied franchise catch record in perhaps final career home game as Eagles fail to throw him a pass",
     "date": "2026-12-25T15:20:36+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Enes Kanter Freedom recalls the personal cost of speaking out against Turkey's Erdoğan",
     "date": "2026-12-25T13:00:03+00:00"
-   },
-   {
-    "title": "Android phones can now share photos with a simple tap",
-    "date": "2026-12-25T12:28:33+00:00"
    }
   ]
  }
