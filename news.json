@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T21:27:06.775953+00:00",
+ "updated": "2026-12-25T21:32:06.902878+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Serena Williams gets ripped to shreds on social media after sharing plans to build her own AI agent",
+    "date": "2026-12-25T21:24:48+00:00"
+   },
+   {
     "title": "San Antonio Spurs push NBA-best record to 27-6 with Christmas Day win over New York Knicks",
     "date": "2026-12-25T21:05:07+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Beyond Trump: How conservatives are defining the GOP’s roadmap back to power",
     "date": "2026-12-25T19:00:57+00:00"
-   },
-   {
-    "title": "Storms force hundreds of US flight cancellations, nearly 1,900 delays on Christmas Day",
-    "date": "2026-12-25T18:59:08+00:00"
    }
   ]
  }
