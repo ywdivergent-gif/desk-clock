@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-25T12:56:40.635487+00:00",
+ "updated": "2026-12-25T13:01:40.810732+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "יונתן שלו טוען שהותקף: \"ירק על הרכב ואמר 'אין לך בושה, הולך עם ערבים'\"",
+    "date": "2026-12-25T12:52:17+00:00"
+   },
    {
     "title": "צו איסור פרסום על מעצר בן 20 שחשוד בטרור: \"עבירה שעניינה פגיעה בנבחר ציבור\"",
     "date": "2026-12-25T12:33:49+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "3 מחבלים חוסלו ברצועה - בהם ראש חוליה שחדר לקיבוץ בארי ב-7/10",
     "date": "2026-12-25T08:01:18+00:00"
-   },
-   {
-    "title": "איראן ניסתה להצית מהומה בטייבה? הכרזה החשודה, והשיחה במבטא כבד לאימאם: \"רוצה לשרוף את המסגד שלך\"",
-    "date": "2026-12-25T07:46:43+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "AI is accelerating cyberattacks. The playbook looks familiar",
+    "date": "2026-12-25T12:00:01+00:00"
+   },
+   {
     "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
     "date": "2026-12-25T05:49:54+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Stocks making the biggest moves Thursday: Generac, XPLR Infrastructure, Anthropic, SK Hynix and more: Live updates",
     "date": "2026-12-24T15:21:25+00:00"
-   },
-   {
-    "title": "This unloved retail stock is one of the great capital return stories. Investors are sticking with it",
-    "date": "2026-12-24T15:05:11+00:00"
    }
   ],
   "fox": [
