@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-25T12:01:40.658281+00:00",
+ "updated": "2026-12-25T12:06:40.944839+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מתחת לאדמה: צה\"ל השמיד 5 מנהרות ב\"שמורת הטבע\" של חיזבאללה",
+    "date": "2026-12-25T11:58:35+00:00"
+   },
    {
     "title": "אגרת הגודש עלתה על המסלול המהיר: בקרוב תצטרכו לשלם בכניסה לגוש דן",
     "date": "2026-12-25T11:33:36+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נחטף בחיים, ונהרג מתקיפת צה\"ל | הושלם תחקיר מותו של סמ\"ר תמיר נמרודי",
     "date": "2026-12-25T06:08:16+00:00"
-   },
-   {
-    "title": "חשיפה: הסוכן הכפול שהפיל את שב\"כ והוביל לוחמים למלכודות מוות",
-    "date": "2026-12-25T04:31:07+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Caleb Williams and the Bears at home make Chicago the smart NFL Christmas Day pick over Green Bay",
+    "date": "2026-12-25T12:00:59+00:00"
+   },
+   {
+    "title": "4 unexpected blue zones reveal simple daily habits for living longer, healthier lives",
+    "date": "2026-12-25T12:00:59+00:00"
+   },
+   {
+    "title": "Pentagon's biggest 2026 UFO file releases: From silent black triangles to glowing orbs",
+    "date": "2026-12-25T12:00:18+00:00"
+   },
+   {
     "title": "Pope urges world to 'wake up' amid humanitarian crises and tech advances in Christmas address",
     "date": "2026-12-25T11:43:40+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Texans top injury-depleted Eagles as CJ Stroud throws two touchdowns on Christmas Eve",
     "date": "2026-12-25T04:46:18+00:00"
-   },
-   {
-    "title": "Shaquille O'Neal, Rob Gronkowski and more share their go-to Christmas movies of all time",
-    "date": "2026-12-25T04:04:51+00:00"
-   },
-   {
-    "title": "Most bowl games are expected to be canceled thanks to 24-team College Football Playoff, new report says",
-    "date": "2026-12-25T03:42:44+00:00"
-   },
-   {
-    "title": "UAE investors exit Trump family crypto venture as congressional scrutiny looms",
-    "date": "2026-12-25T03:10:26+00:00"
    }
   ]
  }
