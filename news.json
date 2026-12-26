@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:17:18.999546+00:00",
+ "updated": "2026-12-26T06:22:19.273714+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Ecuador landslides triggered by heavy rains kill 17",
+    "date": "2026-12-26T06:19:49+00:00"
+   },
+   {
     "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
     "date": "2026-12-26T06:00:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
     "date": "2026-12-24T18:38:42+00:00"
-   },
-   {
-    "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
-    "date": "2026-12-24T17:46:45+00:00"
    }
   ],
   "fox": [
