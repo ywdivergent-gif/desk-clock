@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:47:55.510836+00:00",
+ "updated": "2026-12-26T13:52:56.041186+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Timberwolves' Jaden McDaniels shocks arena with his choices in 'This or That' Christmas movie game",
+    "date": "2026-12-26T13:39:44+00:00"
+   },
+   {
     "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
     "date": "2026-12-26T13:32:25+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "The identity thief may be after your 401(k), not your credit card",
     "date": "2026-12-26T11:34:29+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Inside the seven hours that turned JonBenet Ramsey's disappearance into a mystery",
-    "date": "2026-12-26T11:00:32+00:00"
    }
   ]
  }
