@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T00:42:06.823985+00:00",
+ "updated": "2026-12-26T00:47:06.997797+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "911 caller detained after woman found shot dead on Texas highway on Christmas morning",
+    "date": "2026-12-26T00:37:26+00:00"
+   },
+   {
     "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
     "date": "2026-12-25T23:22:46+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ex-Rockette crowned Miss America 2027 says faith saved her after injury and secret eating disorder battle",
     "date": "2026-12-25T21:00:08+00:00"
-   },
-   {
-    "title": "King Charles III urges 'forgiveness' in Christmas speech as divided royal family spends holidays apart",
-    "date": "2026-12-25T20:11:33+00:00"
    }
   ]
  }
