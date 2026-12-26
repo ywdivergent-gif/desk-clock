@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-26T23:03:08.411272+00:00",
+ "updated": "2026-12-26T23:08:08.418439+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "חזון, מדיניות-אסטרטגיה ותפיסת ביטחון",
+    "date": "2026-12-26T23:00:40+00:00"
+   },
    {
     "title": "דם ליד עמדת הממתקים, מסתור מאחורי המקרר: זירת הירי בבן 10 - ורצח בן 17 בסמוך",
     "date": "2026-12-26T22:56:13+00:00"
@@ -27,6 +31,10 @@
     "date": "2026-12-26T22:00:00+00:00"
    },
    {
+    "title": "\"צונאמי של קוקאין\" - במחירים שפויים: אירופה הופכת לזירת כנופיות",
+    "date": "2026-12-26T22:00:00+00:00"
+   },
+   {
     "title": "דיווח: טורקיה העבירה את מנהיג חמאס למתקן מבוצר - מחשש שיחוסל",
     "date": "2026-12-26T21:55:31+00:00"
    },
@@ -41,14 +49,6 @@
    {
     "title": "נהג אוטובוס ערבי הוטח לקרקע במודיעין עילית | תיעוד התקיפה",
     "date": "2026-12-26T19:32:50+00:00"
-   },
-   {
-    "title": "בירת הסמים של ישראל, ואיפה הכי הרבה פריצות לבתים | חפשו את השכונה שלכם",
-    "date": "2026-12-26T18:25:07+00:00"
-   },
-   {
-    "title": "תוך שעה, באותו יישוב בנגב: בן 4 נפצע מירי, קבלן נרצח; בצפון: בן 10 נפצע קשה מיריות",
-    "date": "2026-12-26T18:23:20+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Riley Green has a blunt message for anti-hunting critics leaving nasty comments on his posts",
+    "date": "2026-12-26T22:59:36+00:00"
+   },
+   {
     "title": "Headset outage leads to chaotic ending in Pinstripe Bowl between Northwestern and Virginia",
     "date": "2026-12-26T22:50:19+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Popular flu drug linked to worse outcomes for certain severely ill patients, study finds",
     "date": "2026-12-26T20:30:57+00:00"
-   },
-   {
-    "title": "Incoming Dem socialist slammed for appearing to criticize police after Jacky Liang's death",
-    "date": "2026-12-26T19:56:27+00:00"
    }
   ]
  }
