@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:12:31.002502+00:00",
+ "updated": "2026-12-26T11:17:30.796914+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
+    "date": "2026-12-26T11:13:29+00:00"
+   },
+   {
     "title": "Ecuador landslides triggered by heavy rains kill 17",
     "date": "2026-12-26T06:19:49+00:00"
    },
@@ -145,13 +149,21 @@
    {
     "title": "Oil slips as Trump eases Iran fears, but set for big annual gain",
     "date": "2026-12-24T18:38:42+00:00"
-   },
-   {
-    "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
-    "date": "2026-12-24T17:46:45+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "MICHAEL RUIZ: Inside the seven hours that turned JonBenet Ramsey's disappearance into a mystery",
+    "date": "2026-12-26T11:00:32+00:00"
+   },
+   {
+    "title": "7 expert tips to beat a hangover with hydration, nutrition and liver support",
+    "date": "2026-12-26T11:00:17+00:00"
+   },
+   {
+    "title": "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026",
+    "date": "2026-12-26T11:00:07+00:00"
+   },
    {
     "title": "Santa missed a few things? Save up to 76% on what you really wanted",
     "date": "2026-12-26T10:00:00+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
     "date": "2026-12-26T02:42:18+00:00"
-   },
-   {
-    "title": "Social media celebrates Christmas by watching ex-Big Leaguers Jose Canseco and John Rocker beefing on X",
-    "date": "2026-12-26T02:07:32+00:00"
-   },
-   {
-    "title": "LeBron and Bronny James make history as first father-son duo to face each other on Christmas Day",
-    "date": "2026-12-26T01:54:28+00:00"
-   },
-   {
-    "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
-    "date": "2026-12-26T01:43:40+00:00"
    }
   ]
  }
