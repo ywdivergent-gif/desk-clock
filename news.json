@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:12:06.908755+00:00",
+ "updated": "2026-12-26T01:17:06.998846+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Cuba braces for possible US military strike with air-raid drills, school exercises",
+    "date": "2026-12-26T01:09:36+00:00"
+   },
+   {
     "title": "911 caller detained after woman found shot dead on Texas highway on Christmas morning",
     "date": "2026-12-26T00:37:26+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "San Antonio Spurs push NBA-best record to 27-6 with Christmas Day win over New York Knicks",
     "date": "2026-12-25T21:05:07+00:00"
-   },
-   {
-    "title": "Ex-Rockette crowned Miss America 2027 says faith saved her after injury and secret eating disorder battle",
-    "date": "2026-12-25T21:00:08+00:00"
    }
   ]
  }
