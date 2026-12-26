@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:47:55.729738+00:00",
+ "updated": "2026-12-26T15:52:56.191403+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-26T15:10:08+00:00"
    },
    {
-    "title": "תוך שעה, באותו יישוב בנגב: בן 4 נפצע מירי, גבר נרצח",
+    "title": "תוך שעה, באותו יישוב בנגב: בן 4 נפצע מירי, גבר נרצח לעיני אשתו ובתו",
     "date": "2026-12-26T14:54:07+00:00"
    },
    {
@@ -23,7 +23,7 @@
     "date": "2026-12-26T14:04:17+00:00"
    },
    {
-    "title": "נהג מונית ערבי הותקף בגז פלפל, החשוד נמלט: \"חייבים לעצור את זה\" | תיעוד",
+    "title": "נהג מונית ערבי רוסס בגז בחיפה, מדבקות \"יהודים נקמה\" בבית רופא בחדרה | תיעוד",
     "date": "2026-12-26T12:47:31+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Don't pour out that leftover holiday wine yet — here's how long an open bottle actually lasts",
+    "date": "2026-12-26T15:38:44+00:00"
+   },
+   {
     "title": "WNBA star Sophie Cunningham shows off shotgun skills on Christmas Day in latest pitch to cowboys",
     "date": "2026-12-26T15:30:06+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Packers' Zaire Franklin says he and his family received threats after leg twist injury of Bears' Kyle Monangai",
     "date": "2026-12-26T13:25:15+00:00"
-   },
-   {
-    "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
-    "date": "2026-12-26T13:06:43+00:00"
    }
   ]
  }
