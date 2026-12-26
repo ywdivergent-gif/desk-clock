@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-26T16:52:56.361602+00:00",
+ "updated": "2026-12-26T16:57:55.848783+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "האירוניה של כריסמס ונובי גוד",
+    "date": "2026-12-26T16:49:59+00:00"
+   },
    {
     "title": "סגנו של גולן לא שולל רפורמת נגד - ומבצע לאיסוף נשק: \"אפשר לקנות בפי 4\"",
     "date": "2026-12-26T16:33:57+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אחרי \"הפוגת החג\" של חיזבאללה: תומכיו התפרעו בביירות, הדרך לנמל התעופה נחסמה",
     "date": "2026-12-26T12:21:54+00:00"
-   },
-   {
-    "title": "\"למה מחכים, שיהיה רצח?\": היא מצלמת אותו מכה אותה, אבל מסרבת לוותר עליו",
-    "date": "2026-12-26T12:12:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+    "date": "2026-12-26T16:55:20+00:00"
+   },
+   {
     "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
     "date": "2026-12-26T14:06:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
     "date": "2026-12-25T01:00:01+00:00"
-   },
-   {
-    "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
-    "date": "2026-12-25T00:22:25+00:00"
    }
   ],
   "fox": [
