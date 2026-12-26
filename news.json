@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:12:20.146996+00:00",
+ "updated": "2026-12-26T02:17:19.933962+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Social media celebrates Christmas by watching ex-Big Leaguers Jose Canseco and John Rocker beefing on X",
+    "date": "2026-12-26T02:07:32+00:00"
+   },
+   {
     "title": "LeBron and Bronny James make history as first father-son duo to face each other on Christmas Day",
     "date": "2026-12-26T01:54:28+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NFL officiating under scrutiny after penalties and missed calls shape Packers vs Bears outcome",
     "date": "2026-12-25T22:21:14+00:00"
-   },
-   {
-    "title": "Bears give their fans the ultimate Christmas present: a playoff berth with win over archrival Packers",
-    "date": "2026-12-25T21:51:30+00:00"
    }
   ]
  }
