@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:22:55.681389+00:00",
+ "updated": "2026-12-26T16:27:55.735873+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Women's sports outlet leaves Sophie Cunningham off its list of the year's most viral female athletes",
+    "date": "2026-12-26T16:17:47+00:00"
+   },
+   {
     "title": "From federal raids to fiery hearings: 6 moments that defined Capitol Hill in 2026",
     "date": "2026-12-26T16:00:31+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Pamela Smart’s lawyer says one choice left her in prison for life – while teens are all free in murder case",
     "date": "2026-12-26T14:00:23+00:00"
-   },
-   {
-    "title": "Why America needs the Sentinel ICBM to counter China's nuclear buildup",
-    "date": "2026-12-26T14:00:20+00:00"
    }
   ]
  }
