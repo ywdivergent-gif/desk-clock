@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-26T16:32:55.725275+00:00",
+ "updated": "2026-12-26T16:37:55.638936+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "סגנו של גולן לא שולל רפורמת נגד - ומבצע לאיסוף נשק: \"אפשר לקנות בפי 4\"",
+    "date": "2026-12-26T16:33:57+00:00"
+   },
    {
     "title": "המילואימניקים ובני ביתם הם לא עט להשכיר",
     "date": "2026-12-26T16:24:57+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"למה מחכים, שיהיה רצח?\": היא מצלמת אותו מכה אותה, אבל מסרבת לוותר עליו",
     "date": "2026-12-26T12:12:00+00:00"
-   },
-   {
-    "title": "המתקפה הקטלנית של בוקו חראם - והגינוי ממקרון: \"הטרור מכה בצ'אד פעם נוספת\"",
-    "date": "2026-12-26T11:21:09+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Built from Scratch: How $1,500 Ford truck grew into nationwide fruit-tree business",
+    "date": "2026-12-26T16:28:45+00:00"
+   },
+   {
     "title": "Women's sports outlet leaves Sophie Cunningham off its list of the year's most viral female athletes",
     "date": "2026-12-26T16:17:47+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Tourists face steep price surge in major city as it cracks down on overcrowding",
     "date": "2026-12-26T15:00:17+00:00"
-   },
-   {
-    "title": "Pamela Smart’s lawyer says one choice left her in prison for life – while teens are all free in murder case",
-    "date": "2026-12-26T14:00:23+00:00"
    }
   ]
  }
