@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:42:20.226467+00:00",
+ "updated": "2026-12-26T01:47:20.333879+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
+    "date": "2026-12-26T01:43:40+00:00"
+   },
+   {
     "title": "Bills comeback to beat Broncos in Christmas thriller as Josh Allen shines, take control of AFC's top seed",
     "date": "2026-12-26T01:27:59+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Former Nickelodeon star quit acting to 'do drugs freely': 'Is there an adult anywhere?'",
     "date": "2026-12-25T21:39:27+00:00"
-   },
-   {
-    "title": "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest",
-    "date": "2026-12-25T21:33:25+00:00"
    }
   ]
  }
