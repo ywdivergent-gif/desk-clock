@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-26T13:42:55.720366+00:00",
+ "updated": "2026-12-26T13:47:55.510836+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בן 3 נפצע בנגב, ככל הנראה מירי",
+    "date": "2026-12-26T13:39:27+00:00"
+   },
    {
     "title": "נהג מונית ערבי הותקף בגז פלפל, החשוד נמלט: \"חייבים לעצור את זה\" | תיעוד",
     "date": "2026-12-26T12:47:31+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "התחזית: חם מהרגיל, לקראת מהפך במזג האוויר",
     "date": "2026-12-26T03:34:01+00:00"
-   },
-   {
-    "title": "מועצת השלום לעזה: פגישה בין קושנר לבכיר חמאס? \"שקרי לחלוטין\"",
-    "date": "2026-12-25T23:52:43+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "US Navy warship spotted off Cuba on Christmas Eve as invasion fears mount",
+    "date": "2026-12-26T13:32:25+00:00"
+   },
+   {
     "title": "Packers' Zaire Franklin says he and his family received threats after leg twist injury of Bears' Kyle Monangai",
     "date": "2026-12-26T13:25:15+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "MICHAEL RUIZ: Inside the seven hours that turned JonBenet Ramsey's disappearance into a mystery",
     "date": "2026-12-26T11:00:32+00:00"
-   },
-   {
-    "title": "7 expert tips to beat a hangover with hydration, nutrition and liver support",
-    "date": "2026-12-26T11:00:17+00:00"
    }
   ]
  }
