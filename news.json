@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T04:17:20.545453+00:00",
+ "updated": "2026-12-26T04:22:20.219434+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
+    "date": "2026-12-26T04:11:58+00:00"
+   },
+   {
     "title": "Bills quarterback Josh Allen does something out of character and reveals his NFL coach of the year endorsement",
     "date": "2026-12-26T03:10:07+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Putin orders massive military draft for 2027 in second-largest Russian call-up in a decade: report",
     "date": "2026-12-25T23:22:46+00:00"
-   },
-   {
-    "title": "Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount",
-    "date": "2026-12-25T23:15:50+00:00"
    }
   ]
  }
