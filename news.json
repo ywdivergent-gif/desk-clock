@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-26T22:58:08.599611+00:00",
+ "updated": "2026-12-26T23:03:08.411272+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "דם ליד עמדת הממתקים, מסתור מאחורי המקרר: זירת הירי בבן 10 - ורצח בן 17 בסמוך",
+    "date": "2026-12-26T22:56:13+00:00"
+   },
    {
     "title": "ניצן אלון יכול להוריד את גובה הלהבות",
     "date": "2026-12-26T22:43:03+00:00"
@@ -29,10 +33,6 @@
    {
     "title": "חיזבאללה בינתיים שותק: זהו הרמטכ\"ל שהיה יעד התקיפה",
     "date": "2026-12-26T21:40:15+00:00"
-   },
-   {
-    "title": "דם ליד עמדת הממתקים, מסתור מאחורי המקרר: זירת הירי בבן 10 - ורצח בן 17 בסמוך",
-    "date": "2026-12-26T21:03:40+00:00"
    },
    {
     "title": "זמיר פיקד מהבור של חיל האוויר: צה\"ל תקף בלבנון את רמטכ\"ל חיזבאללה, ההערכה - הוא חוסל",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Headset outage leads to chaotic ending in Pinstripe Bowl between Northwestern and Virginia",
+    "date": "2026-12-26T22:50:19+00:00"
+   },
+   {
     "title": "Police find 3 children, woman stabbed to death in Florida apartment complex after 911 call: 'Horrific'",
     "date": "2026-12-26T22:36:45+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Incoming Dem socialist slammed for appearing to criticize police after Jacky Liang's death",
     "date": "2026-12-26T19:56:27+00:00"
-   },
-   {
-    "title": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
-    "date": "2026-12-26T19:36:39+00:00"
    }
   ]
  }
