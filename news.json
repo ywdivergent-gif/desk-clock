@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:17:55.565047+00:00",
+ "updated": "2026-12-26T13:22:55.604127+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
+    "date": "2026-12-26T13:06:43+00:00"
+   },
+   {
     "title": "More Americans die of heart attacks on these 3 holiday dates, research shows",
     "date": "2026-12-26T13:00:37+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Snake bites, DJ gigs and toddler trouble: The Trump administration's wildest viral moments of 2026",
     "date": "2026-12-26T11:00:07+00:00"
-   },
-   {
-    "title": "Santa missed a few things? Save up to 76% on what you really wanted",
-    "date": "2026-12-26T10:00:00+00:00"
    }
   ]
  }
