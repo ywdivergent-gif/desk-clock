@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-26T19:33:08.245923+00:00",
+ "updated": "2026-12-26T19:38:08.919663+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נהג אוטובוס ערבי הוטח לקרקע במודיעין עילית | תיעוד התקיפה",
+    "date": "2026-12-26T19:32:50+00:00"
+   },
    {
     "title": "בירת הסמים של ישראל, ואיפה הכי הרבה פריצות לבתים | חפשו את השכונה שלכם",
     "date": "2026-12-26T18:25:07+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "רוסיה טוענת: איש אינו יודע בוודאות היכן האורניום המועשר באיראן",
     "date": "2026-12-26T15:10:08+00:00"
-   },
-   {
-    "title": "דרישת ליברמן לחקור את נתניהו, ובלוני הענק שחדרו ממצרים | כותרות השבת",
-    "date": "2026-12-26T14:27:36+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Serbian presidential frontrunner says it is too soon to blame Russia for deadly blasts",
+    "date": "2026-12-26T19:28:24+00:00"
+   },
+   {
     "title": "ESPN's Mina Kimes jumps to defense of pal Pablo Torre's anti-semitism, calls his critics 'shameless grifters'",
     "date": "2026-12-26T19:19:15+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Betr Promo Code FOXNEWS Unlocks a 50% Deposit Match up to $100 + a Mystery Free Entry for Commanders vs Viking",
     "date": "2026-12-26T18:25:26+00:00"
-   },
-   {
-    "title": "Christmas Day shooting at Mississippi Waffle House leaves one dead, another injured",
-    "date": "2026-12-26T17:56:56+00:00"
    }
   ]
  }
