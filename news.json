@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T22:43:08.209898+00:00",
+ "updated": "2026-12-26T22:48:08.322333+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Police find 3 children, woman stabbed to death in Florida apartment complex after 911 call: 'Horrific'",
+    "date": "2026-12-26T22:36:45+00:00"
+   },
+   {
     "title": "Sean McVay takes full blame for Rams' loss to Seahawks that put playoff hopes in jeopardy",
     "date": "2026-12-26T22:30:25+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ex-LA mayor Karen Bass under the microscope as California expands AT&T investigation",
     "date": "2026-12-26T19:36:39+00:00"
-   },
-   {
-    "title": "Serbian presidential frontrunner says it is too soon to blame Russia for deadly blasts",
-    "date": "2026-12-26T19:28:24+00:00"
    }
   ]
  }
