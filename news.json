@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-26T17:07:55.695503+00:00",
+ "updated": "2026-12-26T17:12:55.680168+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"כדור בראש אתה צריך לקבל\": נעצרו חשודים באיומים על יאיר גולן ויונתן שלו",
+    "date": "2026-12-26T17:01:46+00:00"
+   },
    {
     "title": "האירוניה של כריסמס ונובי גוד",
     "date": "2026-12-26T16:49:59+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נהג מונית ערבי רוסס בגז בחיפה, מדבקות \"יהודים נקמה\" בבית רופא בחדרה | תיעוד",
     "date": "2026-12-26T12:47:31+00:00"
-   },
-   {
-    "title": "אחרי \"הפוגת החג\" של חיזבאללה: תומכיו התפרעו בביירות, הדרך לנמל התעופה נחסמה",
-    "date": "2026-12-26T12:21:54+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "‘Star Trek’ icon William Shatner says he was broke and living in a truck after show’s cancellation",
+    "date": "2026-12-26T17:00:20+00:00"
+   },
+   {
     "title": "Betr Promo Code FOXNEWS: Claim a 50% Deposit Match up to $100 + a Mystery Free Entry for Bengals vs Colts",
     "date": "2026-12-26T16:55:15+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Don't pour out that leftover holiday wine yet — here's how long an open bottle actually lasts",
     "date": "2026-12-26T15:38:44+00:00"
-   },
-   {
-    "title": "WNBA star Sophie Cunningham shows off shotgun skills on Christmas Day in latest pitch to cowboys",
-    "date": "2026-12-26T15:30:06+00:00"
    }
   ]
  }
