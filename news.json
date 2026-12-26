@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T11:42:30.716463+00:00",
+ "updated": "2026-12-26T11:47:30.901085+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "The identity thief may be after your 401(k), not your credit card",
+    "date": "2026-12-26T11:34:29+00:00"
+   },
+   {
     "title": "MICHAEL RUIZ: Inside the seven hours that turned JonBenet Ramsey's disappearance into a mystery",
     "date": "2026-12-26T11:00:32+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Virginia doctor shot, beaten with hammer allegedly by ex-patient who left behind chilling manifesto: police",
     "date": "2026-12-26T02:59:16+00:00"
-   },
-   {
-    "title": "DOJ exposes Rep. Robert Garcia's Epstein files claim, says Democrat looked at records twice in 11 months",
-    "date": "2026-12-26T02:42:18+00:00"
    }
   ]
  }
