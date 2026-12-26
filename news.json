@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T14:02:55.615990+00:00",
+ "updated": "2026-12-26T14:07:55.699922+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
+    "date": "2026-12-26T14:06:01+00:00"
+   },
+   {
     "title": "Buffett's children remain in control at Berkshire... for now",
     "date": "2026-12-26T13:52:10+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Business is booming in the year-round Christmas town",
     "date": "2026-12-24T22:35:24+00:00"
-   },
-   {
-    "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
-    "date": "2026-12-24T18:39:51+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Pamela Smart’s lawyer says one choice left her in prison for life – while teens are all free in murder case",
+    "date": "2026-12-26T14:00:23+00:00"
+   },
+   {
+    "title": "Why America needs the Sentinel ICBM to counter China's nuclear buildup",
+    "date": "2026-12-26T14:00:20+00:00"
+   },
    {
     "title": "Timberwolves' Jaden McDaniels shocks arena with his choices in 'This or That' Christmas movie game",
     "date": "2026-12-26T13:39:44+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "BMW design team helps develop stair-climbing AI wheelchair",
     "date": "2026-12-26T12:01:10+00:00"
-   },
-   {
-    "title": "Bigfoot researchers split over federal files that leave trail of questions in hunt for answers",
-    "date": "2026-12-26T12:00:31+00:00"
-   },
-   {
-    "title": "The identity thief may be after your 401(k), not your credit card",
-    "date": "2026-12-26T11:34:29+00:00"
    }
   ]
  }
