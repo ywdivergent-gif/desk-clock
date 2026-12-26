@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-26T15:07:55.612399+00:00",
+ "updated": "2026-12-26T15:12:55.662904+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "רוסיה טוענת: איש אינו יודע בוודאות היכן האורניום המועשר באיראן",
+    "date": "2026-12-26T15:10:08+00:00"
+   },
    {
     "title": "תוך שעה, באותו יישוב בנגב: בן 4 נפצע מירי, גבר נרצח",
     "date": "2026-12-26T14:54:07+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ברקע המתיחות: ספינת מלחמה אמריקנית נצפתה מול חופי קובה | צפו",
     "date": "2026-12-26T09:29:58+00:00"
-   },
-   {
-    "title": "בלוני ענק חדרו ממצרים לישראל - ונתפסו: \"ניסיון הברחה לעזה\" | תיעוד",
-    "date": "2026-12-26T08:16:19+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Judi Dench thought Clint Eastwood's phone call was a prank and nearly hung up on him",
+    "date": "2026-12-26T15:00:24+00:00"
+   },
+   {
+    "title": "Tourists face steep price surge in major city as it cracks down on overcrowding",
+    "date": "2026-12-26T15:00:17+00:00"
+   },
+   {
     "title": "Pamela Smart’s lawyer says one choice left her in prison for life – while teens are all free in murder case",
     "date": "2026-12-26T14:00:23+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Japanese wallet theft, voting rights and gun bans: Justice Jackson's year of Supreme Court showdowns",
     "date": "2026-12-26T13:00:05+00:00"
-   },
-   {
-    "title": "Inside a nonpartisan push to stop 'fast food' anti-Israel TikTok myths from infecting Congress",
-    "date": "2026-12-26T12:40:33+00:00"
-   },
-   {
-    "title": "BMW design team helps develop stair-climbing AI wheelchair",
-    "date": "2026-12-26T12:01:10+00:00"
    }
   ]
  }
