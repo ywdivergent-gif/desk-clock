@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T12:12:30.960889+00:00",
+ "updated": "2026-12-26T12:17:30.886270+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "BMW design team helps develop stair-climbing AI wheelchair",
+    "date": "2026-12-26T12:01:10+00:00"
+   },
+   {
+    "title": "Bigfoot researchers split over federal files that leave trail of questions in hunt for answers",
+    "date": "2026-12-26T12:00:31+00:00"
+   },
+   {
     "title": "The identity thief may be after your 401(k), not your credit card",
     "date": "2026-12-26T11:34:29+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Kim Jong Un touts 'civilized life' at new ski resort opening near Chinese border",
     "date": "2026-12-26T04:11:58+00:00"
-   },
-   {
-    "title": "Bills quarterback Josh Allen does something out of character and reveals his NFL coach of the year endorsement",
-    "date": "2026-12-26T03:10:07+00:00"
-   },
-   {
-    "title": "Virginia doctor shot, beaten with hammer allegedly by ex-patient who left behind chilling manifesto: police",
-    "date": "2026-12-26T02:59:16+00:00"
    }
   ]
  }
