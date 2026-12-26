@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:02:31.058029+00:00",
+ "updated": "2026-12-26T10:07:32.143877+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Santa missed a few things? Save up to 76% on what you really wanted",
+    "date": "2026-12-26T10:00:00+00:00"
+   },
+   {
     "title": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say",
     "date": "2026-12-26T09:09:54+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Scotland's proposed school guidance could push Christmas carols out of assemblies, Christian group warns",
     "date": "2026-12-26T01:43:40+00:00"
-   },
-   {
-    "title": "Bills comeback to beat Broncos in Christmas thriller as Josh Allen shines, take control of AFC's top seed",
-    "date": "2026-12-26T01:27:59+00:00"
    }
   ]
  }
