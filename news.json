@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:32:20.035789+00:00",
+ "updated": "2026-12-26T01:37:20.545276+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Bills comeback to beat Broncos in Christmas thriller as Josh Allen shines, take control of AFC's top seed",
+    "date": "2026-12-26T01:27:59+00:00"
+   },
+   {
     "title": "Even an inflatable Rudolph the Red-Nosed Reindeer wants Steelers coach Mike McCarthy fired",
     "date": "2026-12-26T01:19:26+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Federal judge rules ICE violated Mexican man's rights in viral Seattle airport arrest",
     "date": "2026-12-25T21:33:25+00:00"
-   },
-   {
-    "title": "Serena Williams gets ripped to shreds on social media after sharing plans to build her own AI agent",
-    "date": "2026-12-25T21:24:48+00:00"
    }
   ]
  }
