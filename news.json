@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:02:18.845370+00:00",
+ "updated": "2026-12-26T06:07:19.496065+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+    "date": "2026-12-26T06:00:01+00:00"
+   },
+   {
     "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
     "date": "2026-12-25T16:38:12+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
     "date": "2026-12-24T17:46:45+00:00"
-   },
-   {
-    "title": "Christmas Eve rally lifts our stocks — and why we’re not sweating Meta’s glasses setback",
-    "date": "2026-12-24T16:44:04+00:00"
    }
   ],
   "fox": [
