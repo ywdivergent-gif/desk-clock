@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:12:31.006413+00:00",
+ "updated": "2026-12-26T09:17:30.911344+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Body of missing 5-year-old boy recovered in water near Staten Island home, police say",
+    "date": "2026-12-26T09:09:54+00:00"
+   },
+   {
     "title": "Retailers are closing out 2026 with big price cuts — here's what's worth buying",
     "date": "2026-12-26T09:00:24+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Bills comeback to beat Broncos in Christmas thriller as Josh Allen shines, take control of AFC's top seed",
     "date": "2026-12-26T01:27:59+00:00"
-   },
-   {
-    "title": "Even an inflatable Rudolph the Red-Nosed Reindeer wants Steelers coach Mike McCarthy fired",
-    "date": "2026-12-26T01:19:26+00:00"
    }
   ]
  }
