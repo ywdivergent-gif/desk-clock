@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T17:37:55.687890+00:00",
+ "updated": "2026-12-26T17:42:55.829526+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+    "date": "2026-12-26T17:42:30+00:00"
+   },
+   {
     "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
     "date": "2026-12-26T17:15:53+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Buffett's children remain in control at Berkshire... for now",
     "date": "2026-12-26T13:52:10+00:00"
-   },
-   {
-    "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
-    "date": "2026-12-26T11:13:29+00:00"
    },
    {
     "title": "Ecuador landslides triggered by heavy rains kill 17",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Bengals vs. Colts best bets: A Jonathan Taylor prop and a plus-money Ja'Marr Chase sprinkle",
+    "date": "2026-12-26T17:29:38+00:00"
+   },
    {
     "title": "JD Vance's 'Merry Fraudmas' puts fraudsters on notice as watchdog calls out government 'blind eye'",
     "date": "2026-12-26T17:22:08+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "He missed three crucial extra points then became nation's best kicker — now he has advice for Braylon Staley",
     "date": "2026-12-26T15:50:38+00:00"
-   },
-   {
-    "title": "Spencer Pratt calls out Mamdani over Christmas Day message: ‘cheap socialist points’",
-    "date": "2026-12-26T15:50:20+00:00"
    }
   ]
  }
