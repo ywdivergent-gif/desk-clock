@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T13:52:56.041186+00:00",
+ "updated": "2026-12-26T13:57:55.604921+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Buffett's children remain in control at Berkshire... for now",
+    "date": "2026-12-26T13:52:10+00:00"
+   },
+   {
     "title": "Russia attacks Kyiv after Christmas ceasefire, one person killed",
     "date": "2026-12-26T11:13:29+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end",
     "date": "2026-12-24T18:39:51+00:00"
-   },
-   {
-    "title": "From squishies to PAW Patrol, three ways investors can play the toy boom in 2027",
-    "date": "2026-12-24T17:46:45+00:00"
    }
   ],
   "fox": [
