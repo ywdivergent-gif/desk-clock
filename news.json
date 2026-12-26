@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-26T22:33:08.347637+00:00",
+ "updated": "2026-12-26T22:38:09.221932+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "סוריה תחילה",
+    "date": "2026-12-26T22:32:48+00:00"
+   },
+   {
+    "title": "בלוף ההסכמה",
+    "date": "2026-12-26T22:30:54+00:00"
+   },
+   {
+    "title": "להפר את מאזן האימה",
+    "date": "2026-12-26T22:28:53+00:00"
+   },
    {
     "title": "דיווח: טורקיה העבירה את מנהיג חמאס למתקן מבוצר - מחשש שיחוסל",
     "date": "2026-12-26T21:55:31+00:00"
@@ -37,18 +49,6 @@
    {
     "title": "האחראי על הכוונת פיגועים ביו\"ש: צה\"ל חיסל בעזה את ראש מטה הגדה בחמאס",
     "date": "2026-12-26T17:27:09+00:00"
-   },
-   {
-    "title": "\"כדור בראש אתה צריך לקבל\": נעצרו חשודים באיומים על יאיר גולן ויונתן שלו",
-    "date": "2026-12-26T17:01:46+00:00"
-   },
-   {
-    "title": "האירוניה של כריסמס ונובי גוד",
-    "date": "2026-12-26T16:49:59+00:00"
-   },
-   {
-    "title": "סגנו של גולן לא שולל רפורמת נגד - ומבצע לאיסוף נשק: \"אפשר לקנות בפי 4\"",
-    "date": "2026-12-26T16:33:57+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Sean McVay takes full blame for Rams' loss to Seahawks that put playoff hopes in jeopardy",
+    "date": "2026-12-26T22:30:25+00:00"
+   },
+   {
     "title": "How the death of bowl season stole another holiday tradition from college football fans",
     "date": "2026-12-26T22:10:10+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Serbian presidential frontrunner says it is too soon to blame Russia for deadly blasts",
     "date": "2026-12-26T19:28:24+00:00"
-   },
-   {
-    "title": "ESPN's Mina Kimes jumps to defense of pal Pablo Torre's anti-semitism, calls his critics 'shameless grifters'",
-    "date": "2026-12-26T19:19:15+00:00"
    }
   ]
  }
