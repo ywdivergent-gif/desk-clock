@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T15:37:55.656545+00:00",
+ "updated": "2026-12-26T15:42:55.934073+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "WNBA star Sophie Cunningham shows off shotgun skills on Christmas Day in latest pitch to cowboys",
+    "date": "2026-12-26T15:30:06+00:00"
+   },
+   {
     "title": "Cuba's regime is 'shaky' and 'losing its footing,' UN Ambassador Mike Waltz says",
     "date": "2026-12-26T15:25:28+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Russia launches deadly ballistic missile attack on Ukraine immediately after Christmas ceasefire ends",
     "date": "2026-12-26T13:06:43+00:00"
-   },
-   {
-    "title": "More Americans die of heart attacks on these 3 holiday dates, research shows",
-    "date": "2026-12-26T13:00:37+00:00"
    }
   ]
  }
