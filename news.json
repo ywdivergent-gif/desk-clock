@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:07:31.988993+00:00",
+ "updated": "2026-12-26T09:12:31.006413+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Retailers are closing out 2026 with big price cuts — here's what's worth buying",
+    "date": "2026-12-26T09:00:24+00:00"
+   },
+   {
     "title": "Previously deported illegal migrant wanted in fatal hit-and-run that killed father of four in Texas",
     "date": "2026-12-26T07:30:24+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Even an inflatable Rudolph the Red-Nosed Reindeer wants Steelers coach Mike McCarthy fired",
     "date": "2026-12-26T01:19:26+00:00"
-   },
-   {
-    "title": "Cuba braces for possible US military strike with air-raid drills, school exercises",
-    "date": "2026-12-26T01:09:36+00:00"
    }
   ]
  }
