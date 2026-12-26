@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:22:20.258677+00:00",
+ "updated": "2026-12-26T01:27:20.707369+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Even an inflatable Rudolph the Red-Nosed Reindeer wants Steelers coach Mike McCarthy fired",
+    "date": "2026-12-26T01:19:26+00:00"
+   },
+   {
     "title": "Cuba braces for possible US military strike with air-raid drills, school exercises",
     "date": "2026-12-26T01:09:36+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Serena Williams gets ripped to shreds on social media after sharing plans to build her own AI agent",
     "date": "2026-12-25T21:24:48+00:00"
-   },
-   {
-    "title": "San Antonio Spurs push NBA-best record to 27-6 with Christmas Day win over New York Knicks",
-    "date": "2026-12-25T21:05:07+00:00"
    }
   ]
  }
