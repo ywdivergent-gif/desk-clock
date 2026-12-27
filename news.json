@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T22:39:04.071279+00:00",
+ "updated": "2026-12-27T22:44:03.670698+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says he will let export-control bill become law without his signature",
+    "date": "2026-12-27T22:40:57+00:00"
+   },
+   {
     "title": "2 big things we're watching in the stock market in the week ahead",
     "date": "2026-12-27T22:30:10+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Ecuador landslides triggered by heavy rains kill 17",
     "date": "2026-12-26T06:19:49+00:00"
-   },
-   {
-    "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-    "date": "2026-12-26T06:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Mike McCarthy, with 'Fire Mike' chants echoing at home, should ask Aaron Rodgers back to save Steelers season",
+    "date": "2026-12-27T22:39:17+00:00"
+   },
    {
     "title": "Battle of superyachts is turning luxury island into spectacle of excess",
     "date": "2026-12-27T22:26:42+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Geno Smith leaves Jets game with left knee injury but not before he delivers choice words to Patriots linemen",
     "date": "2026-12-27T19:22:32+00:00"
-   },
-   {
-    "title": "Lone incoming GOP rep from Maine backs deporting Biden-era migrants — but draws line on legal workers",
-    "date": "2026-12-27T19:22:23+00:00"
    }
   ]
  }
