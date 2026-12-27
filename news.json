@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-27T22:49:03.525204+00:00",
+ "updated": "2026-12-27T22:54:03.639559+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נשיא לבנון ציטט מרכז מחקר ישראלי - ועורר זעם | צפו",
+    "date": "2026-12-27T22:49:07+00:00"
+   },
+   {
+    "title": "גם אוקראינה סייעה להפיל את אסד: המלחמה החשאית של זלנסקי בפוטין",
+    "date": "2026-12-27T22:46:14+00:00"
+   },
    {
     "title": "טראמפ ל\"פוקס ניוז\": ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה",
     "date": "2026-12-27T22:42:35+00:00"
@@ -15,20 +23,12 @@
     "date": "2026-12-27T21:57:48+00:00"
    },
    {
-    "title": "נשיא לבנון ציטט מרכז מחקר ישראלי - ועורר זעם | צפו",
-    "date": "2026-12-27T21:39:09+00:00"
-   },
-   {
     "title": "ארגוני המשרתים נפגשו עם ועדת שקדי: \"לא נהיה רק אורחים לרגע\"",
     "date": "2026-12-27T21:09:33+00:00"
    },
    {
     "title": "אחרי שיאי החום, הגשם חוזר - וגם השלג | התחזית המלאה",
     "date": "2026-12-27T21:06:09+00:00"
-   },
-   {
-    "title": "גם אוקראינה סייעה להפיל את אסד: המלחמה החשאית של זלנסקי בפוטין",
-    "date": "2026-12-27T20:48:29+00:00"
    },
    {
     "title": "מאחורי החיסול הדרמטי של רמטכ\"ל חיזבאללה",
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
-    "date": "2026-12-27T22:45:36+00:00"
+    "title": "Trump says he will let export-control bill become law without his signature",
+    "date": "2026-12-27T22:53:44+00:00"
    },
    {
-    "title": "Trump says he will let export-control bill become law without his signature",
-    "date": "2026-12-27T22:40:57+00:00"
+    "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+    "date": "2026-12-27T22:45:36+00:00"
    },
    {
     "title": "2 big things we're watching in the stock market in the week ahead",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Lauren Boebert trades Congress for Cameo, reveals surprising passion she hopes to pursue for life",
+    "date": "2026-12-27T22:45:02+00:00"
+   },
+   {
+    "title": "'Making the Band' star dead at 50",
+    "date": "2026-12-27T22:41:22+00:00"
+   },
+   {
     "title": "Mike McCarthy, with 'Fire Mike' chants echoing at home, should ask Aaron Rodgers back to save Steelers season",
     "date": "2026-12-27T22:39:17+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "49ers vs Chiefs and Titans vs Raiders picks: The market changed the call on Kansas City",
     "date": "2026-12-27T19:47:06+00:00"
-   },
-   {
-    "title": "Best Sportsbook Promo Codes for NFL Week 16: $2000+ Available for Blockbuster Games Like Chiefs vs 49ers",
-    "date": "2026-12-27T19:26:51+00:00"
-   },
-   {
-    "title": "Geno Smith leaves Jets game with left knee injury but not before he delivers choice words to Patriots linemen",
-    "date": "2026-12-27T19:22:32+00:00"
    }
   ]
  }
