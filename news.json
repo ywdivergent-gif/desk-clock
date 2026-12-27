@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:48:19.839491+00:00",
+ "updated": "2026-12-27T02:53:19.722660+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
+    "date": "2026-12-27T02:42:33+00:00"
+   },
+   {
     "title": "Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite",
     "date": "2026-12-27T02:11:01+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Headset outage leads to chaotic ending in Pinstripe Bowl between Northwestern and Virginia",
     "date": "2026-12-26T22:50:19+00:00"
-   },
-   {
-    "title": "Police find 3 children, woman stabbed to death in Florida apartment complex after 911 call: 'Horrific'",
-    "date": "2026-12-26T22:36:45+00:00"
    }
   ]
  }
