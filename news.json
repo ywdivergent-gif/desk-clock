@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-27T19:29:03.622552+00:00",
+ "updated": "2026-12-27T19:34:03.601599+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מורה בשומרון הזמינה תלמידים ל\"כנס נוער\": \"נלחמים על מדינה יהודית\"",
+    "date": "2026-12-27T19:29:00+00:00"
+   },
+   {
+    "title": "הדרך שבה קטאר חדרה לארצות הברית - והמהלך שלפיד מקדם",
+    "date": "2026-12-27T19:27:24+00:00"
+   },
    {
     "title": "ואנס פנה לאיראן: צריך מגעים ישירים \"כדי למנוע הסלמה\" | דיווח",
     "date": "2026-12-27T18:37:30+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "טרגדיה בפלורידה, יום אחרי חג המולד: גבר דקר למוות את אשתו ושלושה מילדיו",
     "date": "2026-12-27T15:55:18+00:00"
-   },
-   {
-    "title": "חיים בשכונות המסוכנות בישראל: \"בלילות האנשים סגורים בבתים\"",
-    "date": "2026-12-27T14:44:03+00:00"
-   },
-   {
-    "title": "אוטובוס התנגש ברכבים פרטיים ליד נתב\"ג: כביש 1 נחסם לכיוון ת\"א, עומסים במקום",
-    "date": "2026-12-27T14:34:59+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+    "date": "2026-12-27T19:33:03+00:00"
+   },
+   {
     "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
     "date": "2026-12-27T14:17:41+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
     "date": "2026-12-27T13:42:06+00:00"
-   },
-   {
-    "title": "Israeli military kills Hezbollah commander, group says",
-    "date": "2026-12-27T07:53:10+00:00"
    },
    {
     "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
