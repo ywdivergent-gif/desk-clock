@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:39:04.134043+00:00",
+ "updated": "2026-12-27T20:44:03.651834+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Minnesota played one of the worst offensive games of the season in ugly Cactus Bowl loss to UCF",
+    "date": "2026-12-27T20:34:46+00:00"
+   },
+   {
     "title": "Morning matcha, evening rosemary: When to drink tea based on your health goals, and what type to reach for",
     "date": "2026-12-27T19:56:30+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects",
     "date": "2026-12-27T18:38:14+00:00"
-   },
-   {
-    "title": "The nation’s debt tab now costs more than defending the country — and it’s still growing",
-    "date": "2026-12-27T18:30:55+00:00"
    }
   ]
  }
