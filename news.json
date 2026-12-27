@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-27T18:24:03.505377+00:00",
+ "updated": "2026-12-27T18:29:03.510172+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עוזב את המעון הרשמי: שיירת נתניהו הגיעה לבית ברחוב עזה - לראשונה זה שנה",
+    "date": "2026-12-27T18:20:01+00:00"
+   },
    {
     "title": "דוח סודי חושף את כשלי ארה\"ב במלחמה באיראן: \"לא ערוכים לעימות מול סין\"",
     "date": "2026-12-27T18:13:40+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "חילופים במועצת הביטחון: ההזדמנות המדינית של ישראל - והשיא השלילי באו\"ם",
     "date": "2026-12-27T14:21:41+00:00"
-   },
-   {
-    "title": "רונן בר במתקפה חריפה על נתניהו: \"החסינות לא מתירה לפרסם שקר ביודעין\"",
-    "date": "2026-12-27T14:15:24+00:00"
    }
   ],
   "ynetnews": [
@@ -153,7 +153,15 @@
   ],
   "fox": [
    {
-    "title": "McDonald's plans to text extended operating hours and a simplified late-night menu in 2027",
+    "title": "Bengals star's mom furious with lack of targets for her son during team's blowout win over Colts",
+    "date": "2026-12-27T18:21:16+00:00"
+   },
+   {
+    "title": "NY Times writer lumps JK Rowling in with Harvey Weinstein, Bill Cosby over transgender views",
+    "date": "2026-12-27T18:20:57+00:00"
+   },
+   {
+    "title": "McDonald's plans to test extended operating hours and a simplified late-night menu in 2027",
     "date": "2026-12-27T18:12:01+00:00"
    },
    {
@@ -191,14 +199,6 @@
    {
     "title": "Patriots vs Jets pick and best bets: Biggest trap game on the Week 16 NFL board",
     "date": "2026-12-27T16:21:23+00:00"
-   },
-   {
-    "title": "Christmas uproar exposes clash between Maldives' religious rules and tourism economy",
-    "date": "2026-12-27T16:17:29+00:00"
-   },
-   {
-    "title": "Betr Promo Code FOXNEWS: Claim a 50% Deposit Match up to $100 + a Mystery Free Entry Ahead of Chiefs vs 49ers",
-    "date": "2026-12-27T16:11:05+00:00"
    }
   ]
  }
