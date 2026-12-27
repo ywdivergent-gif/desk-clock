@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:48:19.359005+00:00",
+ "updated": "2026-12-27T03:53:19.394274+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Pitt player throws wild Superman cheapshot during bowl game scrum, immediately runs away",
+    "date": "2026-12-27T03:45:54+00:00"
+   },
+   {
     "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
     "date": "2026-12-27T02:42:33+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Riley Green has a blunt message for anti-hunting critics leaving nasty comments on his posts",
     "date": "2026-12-26T22:59:36+00:00"
-   },
-   {
-    "title": "Headset outage leads to chaotic ending in Pinstripe Bowl between Northwestern and Virginia",
-    "date": "2026-12-26T22:50:19+00:00"
    }
   ]
  }
