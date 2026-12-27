@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-27T14:23:42.763026+00:00",
+ "updated": "2026-12-27T14:28:42.651854+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "חילופים במועצת הביטחון: ההזדמנות המדינית של ישראל - והשיא השלילי באו\"ם",
+    "date": "2026-12-27T14:21:41+00:00"
+   },
    {
     "title": "רונן בר במתקפה חריפה על נתניהו: \"החסינות לא מתירה לפרסם שקר ביודעין\"",
     "date": "2026-12-27T14:15:24+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט הבהיר בישיבת הממשלה: \"פעם אחרונה שאני מאשר את זה\"",
     "date": "2026-12-27T11:56:29+00:00"
-   },
-   {
-    "title": "גנב כרטיסי אשראי מקשישים ברמב\"ם - ונפסל לצמיתות מעבודה עם חסרי ישע",
-    "date": "2026-12-27T11:48:59+00:00"
    }
   ],
   "ynetnews": [
@@ -107,6 +107,10 @@
     "date": "2026-12-27T14:17:41+00:00"
    },
    {
+    "title": "I’ve worked with over 1,000 kids. The best way to help when your child is nervous—at every age",
+    "date": "2026-12-27T14:15:01+00:00"
+   },
+   {
     "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
     "date": "2026-12-27T13:42:06+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Ecuador landslides triggered by heavy rains kill 17",
     "date": "2026-12-26T06:19:49+00:00"
-   },
-   {
-    "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-    "date": "2026-12-26T06:00:01+00:00"
    }
   ],
   "fox": [
