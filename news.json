@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-27T11:08:31.200524+00:00",
+ "updated": "2026-12-27T11:13:30.576572+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הנתון המדאיג מסקר ההסתדרות - והאיום של בר-דוד: \"מתקרבים להשבתה כללית\"",
+    "date": "2026-12-27T11:03:43+00:00"
+   },
    {
     "title": "אישום: בן 49 מבאר שבע אנס בת 15 בשירותים בקניון - וסיפק לה סמים",
     "date": "2026-12-27T10:50:18+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "כלא בת 14 בדירה 6 ימים: מפקח במשרד החינוך נאשם בחטיפה ותקיפה מינית",
     "date": "2026-12-27T08:59:53+00:00"
-   },
-   {
-    "title": "הרוצח דקר את בן ה-17 בלב ונמלט: \"למה רצחו אותו? מה הוא עשה?\" | תיעוד מזעזע",
-    "date": "2026-12-27T08:39:11+00:00"
    }
   ],
   "ynetnews": [
@@ -103,10 +103,6 @@
   ],
   "cnbc": [
    {
-    "title": "China completes U.S. trade barrier probes, holds back findings",
-    "date": "2026-12-27T10:54:10+00:00"
-   },
-   {
     "title": "Israeli military kills Hezbollah commander, group says",
     "date": "2026-12-27T07:53:10+00:00"
    },
@@ -149,9 +145,21 @@
    {
     "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
     "date": "2026-12-25T16:38:12+00:00"
+   },
+   {
+    "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
+    "date": "2026-12-25T05:49:54+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Drinking on Ozempic or Wegovy? Here's why your regular glass of wine may hit differently",
+    "date": "2026-12-27T11:00:59+00:00"
+   },
+   {
+    "title": "Hunt for fugitive football coach stirs up mountain town mystery of pastor’s son who vanished after murder",
+    "date": "2026-12-27T11:00:54+00:00"
+   },
    {
     "title": "‘Existential threat’ or ‘huge bonus’? High-stakes battle intensifies over who controls future of transit",
     "date": "2026-12-27T10:00:52+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Anthony Richardson's bid to revive his Colts career crashes with a 2026 NFL single-game high in turnovers",
     "date": "2026-12-27T00:52:22+00:00"
-   },
-   {
-    "title": "Illinois defeats UNC in Duke's Mayo Bowl, robbing nation of seeing Bill Belichick take a mayo bath",
-    "date": "2026-12-27T00:37:25+00:00"
-   },
-   {
-    "title": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
-    "date": "2026-12-27T00:30:55+00:00"
    }
   ]
  }
