@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-27T04:58:19.610191+00:00",
+ "updated": "2026-12-27T05:03:19.381501+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בנו של מפקד הלח\"י המיתולוגי: \"אין קשר בין הארגון לנערי הגבעות שששורפים מכוניות\"",
+    "date": "2026-12-27T04:55:22+00:00"
+   },
    {
     "title": "כלואים בלופ / חנוך דאום",
     "date": "2026-12-27T04:33:26+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "דם ליד עמדת הממתקים, מסתור מאחורי המקרר: זירת הירי בבן 10 - ורצח בן 17 בסמוך",
     "date": "2026-12-26T22:56:13+00:00"
-   },
-   {
-    "title": "ניצן אלון יכול להוריד את גובה הלהבות",
-    "date": "2026-12-26T22:43:03+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive",
+    "date": "2026-12-27T04:55:15+00:00"
+   },
+   {
     "title": "Pitt player throws wild Superman cheapshot during bowl game scrum, immediately runs away",
     "date": "2026-12-27T03:45:54+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Photo shows referees missed critical call on Broncos' fumble that sealed Bills comeback win",
     "date": "2026-12-26T23:10:54+00:00"
-   },
-   {
-    "title": "Riley Green has a blunt message for anti-hunting critics leaving nasty comments on his posts",
-    "date": "2026-12-26T22:59:36+00:00"
    }
   ]
  }
