@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-27T14:13:42.893838+00:00",
+ "updated": "2026-12-27T14:18:42.578375+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "קצין בחיל האוויר נאשם: הימר בפולימרקט על תקיפות באיראן - וגרף כ-50 אלף דולר",
+    "date": "2026-12-27T14:12:51+00:00"
+   },
    {
     "title": "נגמרה הפסקת האש של חג המולד: הפיצוצים חזרו לקייב, 10 הרוגים באוקראינה",
     "date": "2026-12-27T14:01:23+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "סוף למשבר במשטרה: יאיר גולן אישר את מרבית המינויים שעיכב בן גביר",
     "date": "2026-12-27T11:26:14+00:00"
-   },
-   {
-    "title": "אישום:  שלף אישה מרכב באיומי סכין, גרר לחדר האשפה - ודרש יחסי מין",
-    "date": "2026-12-27T11:20:15+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Tom Brady drops inspiring message on resilience as calendar gets ready to flip into 2027",
+    "date": "2026-12-27T14:10:19+00:00"
+   },
+   {
     "title": "Bucky Irving states that he'll never play for Buccaneers again in latest cryptic post about his NFL future",
     "date": "2026-12-27T14:08:10+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
     "date": "2026-12-27T12:43:23+00:00"
-   },
-   {
-    "title": "Josh Allen walking away from Ryan Clark on Netflix ignites race debate and anti-Trump tirade from Chris Long",
-    "date": "2026-12-27T12:40:28+00:00"
    }
   ]
  }
