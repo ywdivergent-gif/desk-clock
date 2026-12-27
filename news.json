@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T01:33:19.413533+00:00",
+ "updated": "2026-12-27T01:38:19.660362+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Bengals steamroll the Colts and take control of AFC North while Joe Burrow throws four touchdowns",
+    "date": "2026-12-27T01:25:10+00:00"
+   },
+   {
     "title": "DOJ intensifies criminal probe into Rep Ilhan Omar’s citizenship as relative fights subpoena: report",
     "date": "2026-12-27T01:04:09+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "How the death of bowl season stole another holiday tradition from college football fans",
     "date": "2026-12-26T22:10:10+00:00"
-   },
-   {
-    "title": "Fire rips through retirement home, killing 14 on Christmas Day: report",
-    "date": "2026-12-26T21:17:32+00:00"
    }
   ]
  }
