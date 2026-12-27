@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:43:19.578135+00:00",
+ "updated": "2026-12-27T00:48:19.427276+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Illinois defeats UNC in Duke's Mayo Bowl, robbing nation of seeing Bill Belichick take a mayo bath",
+    "date": "2026-12-27T00:37:25+00:00"
+   },
+   {
     "title": "NY Dem state Sen. Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
     "date": "2026-12-27T00:30:55+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "JK Rowling gushes over HBO's 'Harry Potter' reboot, shuts down casting backlash in Christmas X spree",
     "date": "2026-12-26T20:56:01+00:00"
-   },
-   {
-    "title": "Amid backlash, agent of Packers' Zaire Franklin releases statement saying injury to Bears star not intentional",
-    "date": "2026-12-26T20:54:58+00:00"
    }
   ]
  }
