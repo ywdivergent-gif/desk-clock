@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-27T18:14:03.551759+00:00",
+ "updated": "2026-12-27T18:19:03.687549+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "דוח סודי חושף את כשלי ארה\"ב במלחמה באיראן: \"לא ערוכים לעימות מול סין״",
+    "date": "2026-12-27T18:13:40+00:00"
+   },
    {
     "title": "חיפוש סמוי במחשבים וזיהוי ביומטרי: \"בליץ חקיקה\" נגד ארגוני הפשיעה",
     "date": "2026-12-27T18:01:33+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "רונן בר במתקפה חריפה על נתניהו: \"החסינות לא מתירה לפרסם שקר ביודעין\"",
     "date": "2026-12-27T14:15:24+00:00"
-   },
-   {
-    "title": "קצין בחיל האוויר נאשם: הימר בפולימרקט על תקיפות באיראן - וגרף כ-50 אלף דולר",
-    "date": "2026-12-27T14:12:51+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "McDonald's plans to text extended operating hours and a simplified late-night menu in 2027",
+    "date": "2026-12-27T18:12:01+00:00"
+   },
+   {
     "title": "Trump announces plans to ban money transfers from ‘scammers’ in US to Somalia",
     "date": "2026-12-27T17:53:39+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Betr Promo Code FOXNEWS: Claim a 50% Deposit Match up to $100 + a Mystery Free Entry Ahead of Chiefs vs 49ers",
     "date": "2026-12-27T16:11:05+00:00"
-   },
-   {
-    "title": "California spends billions on 'shadow welfare' for illegal immigrants. Can Trump rein it in?",
-    "date": "2026-12-27T16:00:55+00:00"
    }
   ]
  }
