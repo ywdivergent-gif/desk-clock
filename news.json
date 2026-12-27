@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-27T07:53:30.655548+00:00",
+ "updated": "2026-12-27T07:58:30.875900+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "איזנקוט על ההתפרעויות במחאה נגד ממשלתו: \"נהיה חסרי סבלנות. להורים יש אחריות\"",
+    "title": "איזנקוט: \"נפעל ביד קשה נגד פורעים אלימים. גם להורים יש אחריות\"",
     "date": "2026-12-27T07:45:42+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Israeli military kills Hezbollah commander, group says",
+    "date": "2026-12-27T07:53:10+00:00"
+   },
+   {
     "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
     "date": "2026-12-27T07:11:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
     "date": "2026-12-25T05:49:54+00:00"
-   },
-   {
-    "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
-    "date": "2026-12-25T05:23:17+00:00"
    }
   ],
   "fox": [
