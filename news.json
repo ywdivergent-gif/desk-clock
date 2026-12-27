@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:33:42.645420+00:00",
+ "updated": "2026-12-27T13:38:42.819020+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Your iPhone just got smarter with 5 new Siri tricks",
+    "date": "2026-12-27T13:32:39+00:00"
+   },
+   {
     "title": "Shooting at major NJ mall draws massive police response, yet suspect escapes",
     "date": "2026-12-27T13:02:10+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "San Francisco 49ers are the best team in football and will prove it against the Chiefs",
     "date": "2026-12-27T12:00:41+00:00"
-   },
-   {
-    "title": "Divided government is coming. Here's the resolution America really needs",
-    "date": "2026-12-27T12:00:00+00:00"
    }
   ]
  }
