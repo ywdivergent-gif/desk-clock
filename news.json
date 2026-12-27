@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:48:42.679214+00:00",
+ "updated": "2026-12-27T12:53:43.600679+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
+    "date": "2026-12-27T12:43:23+00:00"
+   },
+   {
+    "title": "Josh Allen walking away from Ryan Clark on Netflix ignites race debate and anti-Trump tirade from Chris Long",
+    "date": "2026-12-27T12:40:28+00:00"
+   },
+   {
     "title": "Blood test giant's data breach exposes 2.45 million patients",
     "date": "2026-12-27T12:19:25+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Pitt player throws wild Superman cheapshot during bowl game scrum, immediately runs away",
     "date": "2026-12-27T03:45:54+00:00"
-   },
-   {
-    "title": "Israeli military targets Hezbollah's chief of staff in major strike south of Beirut",
-    "date": "2026-12-27T02:42:33+00:00"
-   },
-   {
-    "title": "Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite",
-    "date": "2026-12-27T02:11:01+00:00"
    }
   ]
  }
