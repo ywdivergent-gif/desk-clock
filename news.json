@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T00:53:19.408964+00:00",
+ "updated": "2026-12-27T00:58:19.489575+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Anthony Richardson's bid to revive his Colts career crashes with a 2026 NFL single-game high in turnovers",
+    "date": "2026-12-27T00:52:22+00:00"
+   },
+   {
     "title": "Illinois defeats UNC in Duke's Mayo Bowl, robbing nation of seeing Bill Belichick take a mayo bath",
     "date": "2026-12-27T00:37:25+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Couples warned against 5 sneaky relationship habits that erode trust and intimacy",
     "date": "2026-12-26T21:03:47+00:00"
-   },
-   {
-    "title": "JK Rowling gushes over HBO's 'Harry Potter' reboot, shuts down casting backlash in Christmas X spree",
-    "date": "2026-12-26T20:56:01+00:00"
    }
   ]
  }
