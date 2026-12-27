@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-27T07:08:31.140176+00:00",
+ "updated": "2026-12-27T07:13:30.548906+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מפגין נגד הממשלה נאשם בתקיפת שוטר: \"גרם לו לשבר בצלע\"",
+    "date": "2026-12-27T07:05:45+00:00"
+   },
    {
     "title": "לראשונה מספטמבר: אזהרת הפינוי החריגה, אחרי חיסול רמטכ\"ל חיזבאללה",
     "date": "2026-12-27T06:56:46+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "לקראת 3 ימי גשם - ושלג כבד בחרמון: התחזית המלאה",
     "date": "2026-12-27T03:58:29+00:00"
-   },
-   {
-    "title": "הגיעה העת לצאת מהצל של נתניהו",
-    "date": "2026-12-27T03:34:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+    "date": "2026-12-27T07:11:01+00:00"
+   },
+   {
     "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
     "date": "2026-12-27T06:00:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
     "date": "2026-12-25T05:23:17+00:00"
-   },
-   {
-    "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-    "date": "2026-12-25T02:26:05+00:00"
    }
   ],
   "fox": [
