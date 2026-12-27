@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:49:03.589257+00:00",
+ "updated": "2026-12-27T18:54:03.729595+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Livvy Dunne is officially the First Lady of MLB after Paul Skenes popped the question for Christmas",
+    "date": "2026-12-27T18:48:17+00:00"
+   },
+   {
     "title": "DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects",
     "date": "2026-12-27T18:38:14+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Hash marks painted incorrectly on field at the Superdome ahead of Cardinals-Saints, have to be hand-scrubbed",
     "date": "2026-12-27T16:52:14+00:00"
-   },
-   {
-    "title": "South Florida enclave that once belonged to wealthy retirees now has much younger crowd",
-    "date": "2026-12-27T16:48:42+00:00"
    }
   ]
  }
