@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-27T22:44:03.670698+00:00",
+ "updated": "2026-12-27T22:49:03.525204+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "טראמפ ל\"פוקס ניוז\": ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה",
+    "date": "2026-12-27T22:42:35+00:00"
+   },
    {
     "title": "הנתונים נחשפים: 127 שוטרים נפצעו במחאות האופוזיציה, 20 מהם הוכו",
     "date": "2026-12-27T22:30:11+00:00"
@@ -21,10 +25,6 @@
    {
     "title": "אחרי שיאי החום, הגשם חוזר - וגם השלג | התחזית המלאה",
     "date": "2026-12-27T21:06:09+00:00"
-   },
-   {
-    "title": "טראמפ ל\"פוקס ניוז\": ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה",
-    "date": "2026-12-27T21:01:41+00:00"
    },
    {
     "title": "גם אוקראינה סייעה להפיל את אסד: המלחמה החשאית של זלנסקי בפוטין",
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
+    "date": "2026-12-27T22:45:36+00:00"
+   },
+   {
     "title": "Trump says he will let export-control bill become law without his signature",
     "date": "2026-12-27T22:40:57+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
     "date": "2026-12-27T06:00:01+00:00"
-   },
-   {
-    "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-    "date": "2026-12-26T21:04:40+00:00"
    },
    {
     "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
