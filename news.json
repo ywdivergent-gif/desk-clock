@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-27T14:18:42.578375+00:00",
+ "updated": "2026-12-27T14:23:42.763026+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "רונן בר במתקפה חריפה על נתניהו: \"החסינות לא מתירה לפרסם שקר ביודעין\"",
+    "date": "2026-12-27T14:15:24+00:00"
+   },
    {
     "title": "קצין בחיל האוויר נאשם: הימר בפולימרקט על תקיפות באיראן - וגרף כ-50 אלף דולר",
     "date": "2026-12-27T14:12:51+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "גנב כרטיסי אשראי מקשישים ברמב\"ם - ונפסל לצמיתות מעבודה עם חסרי ישע",
     "date": "2026-12-27T11:48:59+00:00"
-   },
-   {
-    "title": "סוף למשבר במשטרה: יאיר גולן אישר את מרבית המינויים שעיכב בן גביר",
-    "date": "2026-12-27T11:26:14+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Santa Claus rally hopes collide with chip export concerns. How we're positioning our portfolio",
+    "date": "2026-12-27T14:17:41+00:00"
+   },
+   {
     "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
     "date": "2026-12-27T13:42:06+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
     "date": "2026-12-26T06:00:01+00:00"
-   },
-   {
-    "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
-    "date": "2026-12-25T16:38:12+00:00"
    }
   ],
   "fox": [
