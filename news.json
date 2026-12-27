@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-27T23:09:03.460013+00:00",
+ "updated": "2026-12-27T23:14:03.607142+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מדוע נכשלה המשטרה",
+    "date": "2026-12-27T23:08:17+00:00"
+   },
    {
     "title": "החיסול, הגינוי והשתיקה",
     "date": "2026-12-27T23:06:46+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אחרי שיאי החום, הגשם חוזר - וגם השלג | התחזית המלאה",
     "date": "2026-12-27T21:06:09+00:00"
-   },
-   {
-    "title": "מאחורי החיסול הדרמטי של רמטכ\"ל חיזבאללה",
-    "date": "2026-12-27T19:53:01+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures were little changed ahead of final trading week of 2026: Live updates",
+    "date": "2026-12-27T23:06:38+00:00"
+   },
+   {
     "title": "Trump says he will let export-control bill become law without his signature",
     "date": "2026-12-27T22:58:31+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Buffett's children remain in control at Berkshire... for now",
     "date": "2026-12-26T13:52:10+00:00"
-   },
-   {
-    "title": "Ecuador landslides triggered by heavy rains kill 17",
-    "date": "2026-12-26T06:19:49+00:00"
    }
   ],
   "fox": [
