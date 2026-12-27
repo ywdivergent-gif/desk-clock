@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:09:03.643696+00:00",
+ "updated": "2026-12-27T19:14:03.579303+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "‘Baywatch’ star Carmen Electra gives blunt warning to reboot cast about iconic red swimsuit",
+    "date": "2026-12-27T19:00:37+00:00"
+   },
+   {
     "title": "Livvy Dunne is officially the First Lady of MLB after Paul Skenes popped the question for Christmas",
     "date": "2026-12-27T18:48:17+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Cuba is watching the skies for the US military, but does Trump have an endgame?",
     "date": "2026-12-27T16:55:10+00:00"
-   },
-   {
-    "title": "Hash marks painted incorrectly on field at the Superdome ahead of Cardinals-Saints, have to be hand-scrubbed",
-    "date": "2026-12-27T16:52:14+00:00"
    }
   ]
  }
