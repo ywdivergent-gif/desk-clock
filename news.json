@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-27T15:58:42.687152+00:00",
+ "updated": "2026-12-27T16:03:42.885695+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "טרגדיה בפלורידה, יום אחרי חג המולד: גבר דקר למוות את אשתו ושלושה מילדיו",
+    "date": "2026-12-27T15:55:18+00:00"
+   },
    {
     "title": "חיים בשכונות המסוכנות בישראל: \"בלילות האנשים סגורים בבתים\"",
     "date": "2026-12-27T14:44:03+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ארה\"ב: \"המשטר בקובה מאבד אחיזה\", הוואנה השיגה כטב\"מים מאיראן: \"לא ניכנע\"",
     "date": "2026-12-27T12:20:40+00:00"
-   },
-   {
-    "title": "העונש שנגזר על המחבל מפרשת הסרסור בסוהרות - שכבר מרצה מאסר עולם",
-    "date": "2026-12-27T12:07:48+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Ex-Olympian, former WWE prospect fires off critical essay about pro wrestling: 'Smut rewarding industry'",
+    "date": "2026-12-27T15:52:32+00:00"
+   },
+   {
+    "title": "Nancy Guthrie's cleared son-in-law recalls final pizza night amid persistent online attacks",
+    "date": "2026-12-27T15:50:23+00:00"
+   },
+   {
+    "title": "Betr Promo Code FOXNEWS: Claim a 50% Deposit Match up to $100 + a Mystery Free Entry",
+    "date": "2026-12-27T15:49:40+00:00"
+   },
+   {
     "title": "Battle-scarred warriors buried with gold, horses reveal violent tale after Rome's fall",
     "date": "2026-12-27T15:00:40+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Four things Marco Rubio says ‘left-wing extremism’ really wants to abolish",
     "date": "2026-12-27T13:57:52+00:00"
-   },
-   {
-    "title": "Your iPhone just got smarter with 5 new Siri tricks",
-    "date": "2026-12-27T13:32:39+00:00"
-   },
-   {
-    "title": "Shooting at major NJ mall draws massive police response, yet suspect escapes",
-    "date": "2026-12-27T13:02:10+00:00"
-   },
-   {
-    "title": "Cuba is not Iran — it is the next Venezuela, and Trump should finish the job",
-    "date": "2026-12-27T13:00:38+00:00"
    }
   ]
  }
