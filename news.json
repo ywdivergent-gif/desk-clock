@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:08:19.384093+00:00",
+ "updated": "2026-12-27T02:13:19.305962+00:00",
  "feeds": {
   "ynet": [
    {
@@ -39,15 +39,15 @@
     "date": "2026-12-26T22:28:53+00:00"
    },
    {
+    "title": "בנו של מפקד הלח\"י: \"אין שום קשר בין הארגון לבין נערי הגבעות שתועדו שורפים מכוניות\"",
+    "date": "2026-12-26T22:00:00+00:00"
+   },
+   {
     "title": "\"צונאמי של קוקאין\" - במחירים שפויים: אירופה הופכת לזירת כנופיות",
     "date": "2026-12-26T22:00:00+00:00"
    },
    {
     "title": "\"השב\"כ צריך להיכנס לתמונה\": התושבים בשכונות המסוכנות ביותר מדברים",
-    "date": "2026-12-26T22:00:00+00:00"
-   },
-   {
-    "title": "בנו של מפקד הלח\"י: \"אין שום קשר בין הארגון לבין נערי הגבעות שתועדו שורפים מכוניות\"",
     "date": "2026-12-26T22:00:00+00:00"
    }
   ],
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Sharks captain Macklin Celebrini addresses controversial Tekashi 6ix9ine locker room visit",
+    "date": "2026-12-27T02:00:15+00:00"
+   },
+   {
     "title": "Bengals steamroll the Colts and take control of AFC North while Joe Burrow throws four touchdowns",
     "date": "2026-12-27T01:25:10+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Sean McVay takes full blame for Rams' loss to Seahawks that put playoff hopes in jeopardy",
     "date": "2026-12-26T22:30:25+00:00"
-   },
-   {
-    "title": "How the death of bowl season stole another holiday tradition from college football fans",
-    "date": "2026-12-26T22:10:10+00:00"
    }
   ]
  }
