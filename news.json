@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T13:38:42.819020+00:00",
+ "updated": "2026-12-27T13:43:42.681011+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+    "date": "2026-12-27T13:42:06+00:00"
+   },
+   {
     "title": "Israeli military kills Hezbollah commander, group says",
     "date": "2026-12-27T07:53:10+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
     "date": "2026-12-25T16:38:12+00:00"
-   },
-   {
-    "title": "Israeli PM Eisenkot speaks with top Democrats Jeffries, Schumer to reset ties",
-    "date": "2026-12-25T05:49:54+00:00"
    }
   ],
   "fox": [
