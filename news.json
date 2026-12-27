@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-27T12:23:42.632554+00:00",
+ "updated": "2026-12-27T12:28:42.416993+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ארה\"ב: \"המשטר בקובה מאבד אחיזה\", הוואנה השיגה כטב\"מים מאיראן: \"לא ניכנע\"",
+    "date": "2026-12-27T12:20:40+00:00"
+   },
    {
     "title": "העונש שנגזר על המחבל מפרשת הסרסור בסוהרות - שכבר מרצה מאסר עולם",
     "date": "2026-12-27T12:07:48+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הרצוג שוחח עם נהגי האוטובוס שהותקפו: \"גל אלימות שוטף את ארצנו\"",
     "date": "2026-12-27T10:48:14+00:00"
-   },
-   {
-    "title": "לפרוץ את גבולות הפעולה: היעד מאחורי חיסול רמטכ\"ל חיזבאללה",
-    "date": "2026-12-27T10:18:40+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Blood test giant's data breach exposes 2.45 million patients",
+    "date": "2026-12-27T12:19:25+00:00"
+   },
+   {
     "title": "WATCH: Smash-and-grabs caught on video show thieves' boldest store break-ins of 2026",
     "date": "2026-12-27T12:00:57+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite",
     "date": "2026-12-27T02:11:01+00:00"
-   },
-   {
-    "title": "Sharks captain Macklin Celebrini addresses controversial Tekashi 6ix9ine locker room visit",
-    "date": "2026-12-27T02:00:15+00:00"
    }
   ]
  }
