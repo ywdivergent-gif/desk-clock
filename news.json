@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T12:58:42.653596+00:00",
+ "updated": "2026-12-27T13:03:42.632245+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Snowboarder who ended long-running Team USA drought explains why he chose to compete for America over Italy",
+    "date": "2026-12-27T12:50:31+00:00"
+   },
+   {
     "title": "Zelenskyy accuses Russia of deadly overnight strikes on energy and residential targets, looks to 'response'",
     "date": "2026-12-27T12:43:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive",
     "date": "2026-12-27T04:55:15+00:00"
-   },
-   {
-    "title": "Pitt player throws wild Superman cheapshot during bowl game scrum, immediately runs away",
-    "date": "2026-12-27T03:45:54+00:00"
    }
   ]
  }
