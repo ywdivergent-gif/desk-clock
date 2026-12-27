@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T23:19:03.756810+00:00",
+ "updated": "2026-12-27T23:24:18.104542+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures were little changed ahead of final trading week of 2026: Live updates",
-    "date": "2026-12-27T23:06:38+00:00"
+    "date": "2026-12-27T23:22:41+00:00"
    },
    {
     "title": "Trump says he will let export-control bill become law without his signature",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Steelers, Patriots hold on to AFC wild-card spots despite putrid offensive performances in Week 16",
+    "date": "2026-12-27T23:17:52+00:00"
+   },
+   {
+    "title": "Florida teen accused of deadly Christmas attack on family after parents try to take away cellphone: report",
+    "date": "2026-12-27T23:10:57+00:00"
+   },
+   {
     "title": "Lauren Boebert trades Congress for Cameo, reveals surprising passion she hopes to pursue for life",
     "date": "2026-12-27T22:45:02+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Minnesota played one of the worst offensive games of the season in ugly Cactus Bowl loss to UCF",
     "date": "2026-12-27T20:34:46+00:00"
-   },
-   {
-    "title": "Morning matcha, evening rosemary: When to drink tea based on your health goals, and what type to reach for",
-    "date": "2026-12-27T19:56:30+00:00"
-   },
-   {
-    "title": "49ers vs Chiefs and Titans vs Raiders picks: The market changed the call on Kansas City",
-    "date": "2026-12-27T19:47:06+00:00"
    }
   ]
  }
