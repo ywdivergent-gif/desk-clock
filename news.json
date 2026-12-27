@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-27T18:39:04.035331+00:00",
+ "updated": "2026-12-27T18:44:03.573495+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ואנס פנה לאיראן: צריך מגעים ישירים \"כדי למנוע הסלמה\" | דיווח",
+    "date": "2026-12-27T18:37:30+00:00"
+   },
    {
     "title": "עוזב את המעון הרשמי: שיירת נתניהו הגיעה לבית ברחוב עזה - לראשונה זה שנה",
     "date": "2026-12-27T18:20:01+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אוטובוס התנגש ברכבים פרטיים ליד נתב\"ג: כביש 1 נחסם לכיוון ת\"א, עומסים במקום",
     "date": "2026-12-27T14:34:59+00:00"
-   },
-   {
-    "title": "חילופים במועצת הביטחון: ההזדמנות המדינית של ישראל - והשיא השלילי באו\"ם",
-    "date": "2026-12-27T14:21:41+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "DOJ says Trump critics are trying to 'judge-shop' to block capital construction projects",
+    "date": "2026-12-27T18:38:14+00:00"
+   },
+   {
     "title": "The nation’s debt tab now costs more than defending the country — and it’s still growing",
     "date": "2026-12-27T18:30:55+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "South Florida enclave that once belonged to wealthy retirees now has much younger crowd",
     "date": "2026-12-27T16:48:42+00:00"
-   },
-   {
-    "title": "ASRA NOMANI: Wife of Islamic scholar says he 'tried to murder me' in chilling court docs",
-    "date": "2026-12-27T16:43:50+00:00"
    }
   ]
  }
