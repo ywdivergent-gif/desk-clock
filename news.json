@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-27T10:08:31.049775+00:00",
+ "updated": "2026-12-27T10:13:30.865770+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"נבחר ציבור אמור לנוע בחופשיות\": הוארך מעצרי החשודים בתקיפה ואיומים נגד שלו וגולן",
+    "date": "2026-12-27T10:02:16+00:00"
+   },
    {
     "title": "לא, זה לא \"רק השוליים\"",
     "date": "2026-12-27T09:32:52+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נוקה מאונס, שוחרר מהכלא – ונהרג עם המשפחה בדרך הביתה",
     "date": "2026-12-27T07:17:14+00:00"
-   },
-   {
-    "title": "כתב אישום ראשון בגל המחאות נגד הממשלה: \"תקף שוטר וגרם לו לשבר בצלעות\"",
-    "date": "2026-12-27T07:05:45+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "‘Existential threat’ or ‘huge bonus’? High-stakes battle intensifies over who controls future of transit",
+    "date": "2026-12-27T10:00:52+00:00"
+   },
+   {
+    "title": "American Culture Quiz: Test yourself on country confessions and breakfast backlash",
+    "date": "2026-12-27T10:00:21+00:00"
+   },
+   {
     "title": "Kirk Cousins 'disastrous' fourth-quarter interception sinks Vikings, Commanders keep playoff hopes alive",
     "date": "2026-12-27T04:55:15+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "NY Dem state Sen Cordell Cleare sued for unpaid rent since 2018 on $583 rent-stabilized Harlem unit: report",
     "date": "2026-12-27T00:30:55+00:00"
-   },
-   {
-    "title": "Democrat warns war with Cuba would be 'illegal and unconstitutional' as US pressure mounts",
-    "date": "2026-12-26T23:27:44+00:00"
-   },
-   {
-    "title": "Photo shows referees missed critical call on Broncos' fumble that sealed Bills comeback win",
-    "date": "2026-12-26T23:10:54+00:00"
    }
   ]
  }
