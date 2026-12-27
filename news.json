@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T02:18:19.577146+00:00",
+ "updated": "2026-12-27T02:23:20.300982+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Illinois man, 23, dies after contracting rare Powassan virus from a single tick bite",
+    "date": "2026-12-27T02:11:01+00:00"
+   },
+   {
     "title": "Sharks captain Macklin Celebrini addresses controversial Tekashi 6ix9ine locker room visit",
     "date": "2026-12-27T02:00:15+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Police find 3 children, woman stabbed to death in Florida apartment complex after 911 call: 'Horrific'",
     "date": "2026-12-26T22:36:45+00:00"
-   },
-   {
-    "title": "Sean McVay takes full blame for Rams' loss to Seahawks that put playoff hopes in jeopardy",
-    "date": "2026-12-26T22:30:25+00:00"
    }
   ]
  }
