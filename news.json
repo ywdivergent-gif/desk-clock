@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-28T17:09:58.790900+00:00",
+ "updated": "2026-12-28T17:14:58.578654+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "היועמ\"שית הגישה מחדש את כתב האישום נגד גוטליב - שתוכל לבקש חסינות שוב",
+    "title": "הורים זעמו - והרשת החרדית לא תנהל את הצהרונים החילוניים בערד",
+    "date": "2026-12-28T17:06:26+00:00"
+   },
+   {
+    "title": "היועמ\"שית הגישה מחדש את כתב האישום נגד גוטליב - שתבקש חסינות שוב",
     "date": "2026-12-28T16:58:06+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "עבר מאות פיגועים והסתיר את מצבו: ניצב בדימוס הוכר כפוסט טראומטי אחרי שנים",
     "date": "2026-12-28T12:09:25+00:00"
-   },
-   {
-    "title": "בגלל איומים מיהודים: אבטחה צמודה לקצין מג\"ב שפועל נגד פשיעה לאומנית ביו\"ש",
-    "date": "2026-12-28T11:52:50+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+    "date": "2026-12-28T17:13:36+00:00"
+   },
+   {
     "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
     "date": "2026-12-28T16:59:21+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Powerful storms bring heavy rain and snow to the U.S. East and West coasts",
     "date": "2026-12-28T16:32:43+00:00"
-   },
-   {
-    "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-    "date": "2026-12-28T16:24:39+00:00"
    },
    {
     "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Ex-Spurs star calls out Knicks' Karl-Anthony Towns for 'incredibly reckless' closeouts on Victor Wembanyama",
+    "date": "2026-12-28T17:07:46+00:00"
+   },
    {
     "title": "The Killers’ Dave Keuning’s wife says home invasion left her 'completely wheelchair-bound' for eight weeks",
     "date": "2026-12-28T16:55:59+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Trump hails 'flawless performance' in Cuba military operation, warns Havana against 'foolish' retaliation",
     "date": "2026-12-28T15:00:22+00:00"
-   },
-   {
-    "title": "Gracie Hunt leads Chiefs back to win column with reminder season isn't over, Abby Summers in uniform & sunsets",
-    "date": "2026-12-28T14:58:30+00:00"
    }
   ]
  }
