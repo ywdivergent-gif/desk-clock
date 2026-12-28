@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:19:45.363656+00:00",
+ "updated": "2026-12-28T12:24:44.988096+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. closes Cuba airspace to commercial flights after attack",
+    "date": "2026-12-28T12:22:41+00:00"
+   },
+   {
     "title": "Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
     "date": "2026-12-28T12:14:32+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "2 big things we're watching in the stock market in the week ahead",
     "date": "2026-12-27T22:30:10+00:00"
-   },
-   {
-    "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
-    "date": "2026-12-27T19:33:03+00:00"
    }
   ],
   "fox": [
