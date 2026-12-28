@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-28T02:59:17.364115+00:00",
+ "updated": "2026-12-28T03:04:17.255984+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אי אפשר עם הרכב, אי אפשר בלעדיו: משבר התחבורה בישראל",
+    "date": "2026-12-28T03:00:00+00:00"
+   },
    {
     "title": "כבת 80 נספתה בשריפה בבית במועצה האזורית זבולון, בדימונה חולצה אישה במצב אנוש",
     "date": "2026-12-28T02:22:37+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "טראמפ ל\"פוקס ניוז\": ביקשתי מאיזנקוט לנרמל את היחסים עם סוריה",
     "date": "2026-12-27T22:42:35+00:00"
-   },
-   {
-    "title": "הנתונים נחשפים: 127 שוטרים נפצעו במחאות האופוזיציה, 20 מהם הוכו",
-    "date": "2026-12-27T22:30:11+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
+    "date": "2026-12-28T02:59:33+00:00"
+   },
+   {
     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
     "date": "2026-12-28T02:29:02+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
     "date": "2026-12-28T01:54:58+00:00"
-   },
-   {
-    "title": "Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
-    "date": "2026-12-28T01:50:33+00:00"
    },
    {
     "title": "Trump says he will let export-control bill become law without his signature",
