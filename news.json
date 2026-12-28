@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T17:19:58.899420+00:00",
+ "updated": "2026-12-28T17:24:58.585994+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Monday: Nvidia, CoreWeave, Coinbase & more",
+    "date": "2026-12-28T17:23:45+00:00"
+   },
+   {
     "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
     "date": "2026-12-28T17:16:45+00:00"
    },
@@ -131,10 +135,6 @@
     "date": "2026-12-28T16:16:31+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Monday: Nvidia, CoreWeave, Coinbase & more",
-    "date": "2026-12-28T16:02:35+00:00"
-   },
-   {
     "title": "Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027",
     "date": "2026-12-28T16:00:01+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Cavaliers look to cover 10.5-point spread against red-hot Celtics in Boston",
+    "date": "2026-12-28T17:22:35+00:00"
+   },
+   {
+    "title": "Army vs. Virginia Tech Military Bowl best bets: service academies just don't lose bowl games",
+    "date": "2026-12-28T17:22:17+00:00"
+   },
    {
     "title": "Ex-Spurs star calls out Knicks' Karl-Anthony Towns for 'incredibly reckless' closeouts on Victor Wembanyama",
     "date": "2026-12-28T17:07:46+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "ASRA NOMANI: Minutes after US strikes on Havana, DSA, Singham-funded network activate 'Hands Off Cuba' protest",
     "date": "2026-12-28T15:09:48+00:00"
-   },
-   {
-    "title": "Fans weigh in on the new 'Harry Potter' TV series and the early verdict is overwhelmingly positive",
-    "date": "2026-12-28T15:07:10+00:00"
-   },
-   {
-    "title": "Trump hails 'flawless performance' in Cuba military operation, warns Havana against 'foolish' retaliation",
-    "date": "2026-12-28T15:00:22+00:00"
    }
   ]
  }
