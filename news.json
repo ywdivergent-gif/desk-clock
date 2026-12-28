@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-28T21:09:58.742259+00:00",
+ "updated": "2026-12-28T21:14:58.829321+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עד 60 מ\"מ בחוף הדרומי בחצי יממה: הגשם יתחזק, אלה השיאניות | התחזית לערב השנה החדשה",
+    "date": "2026-12-28T21:08:26+00:00"
+   },
    {
     "title": "כמה זה עולה לנו: החגיגה הנורבגית בכנסת, המספרים - והציטוטים מהארכיון",
     "date": "2026-12-28T20:59:51+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בת 80 נהרגה מפגיעת אוטובוס בבת ים",
     "date": "2026-12-28T18:56:00+00:00"
-   },
-   {
-    "title": "החוק שנשקל בבית הנבחרים החדש: גם נתניהו ושריו לשעבר עשויים להיחשף לסנקציות",
-    "date": "2026-12-28T18:38:05+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Tennessee Titans linebacker stood in Raiders quarterback's spot in scary scene during Week 16 game",
+    "date": "2026-12-28T21:07:57+00:00"
+   },
+   {
+    "title": "USC's Las Vegas Bowl hopes against Ole Miss in serious jeopardy as Luke Wafle reportedly considering transfer",
+    "date": "2026-12-28T21:06:20+00:00"
+   },
+   {
     "title": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
     "date": "2026-12-28T20:52:52+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Sacramento Kings forced to apologize after making embarrassing mistake during fan giveaway",
     "date": "2026-12-28T19:55:17+00:00"
-   },
-   {
-    "title": "Turn old tapes and photos into digital files you can share with a $10 iMemories kit on sale for Fox readers",
-    "date": "2026-12-28T19:48:37+00:00"
-   },
-   {
-    "title": "Woman went toe-to-toe with a raccoon on Christmas night to save dog the determined animal repeatedly attacked",
-    "date": "2026-12-28T19:13:37+00:00"
    }
   ]
  }
