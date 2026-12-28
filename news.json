@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-28T19:29:58.728281+00:00",
+ "updated": "2026-12-28T19:34:58.610138+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אף תיק הסתה לגזענות לא הגיע לפרקליטות: \"המשטרה לא האח הגדול\"",
+    "date": "2026-12-28T19:27:45+00:00"
+   },
    {
     "title": "נתניהו דורש עוד עבודות מיגון בביתו הפרטי לפני עזיבת המעון מטעם המדינה",
     "date": "2026-12-28T19:11:02+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "האתגר של ראש אכ\"א החדש: למלא את השורות בלי לאבד את מי שכבר בפנים",
     "date": "2026-12-28T15:58:40+00:00"
-   },
-   {
-    "title": "קובה \"מנתקת יחסים\" עם ארה\"ב, טראמפ מאיים בעוד מתקפה \"הרסנית ומוחצת\"",
-    "date": "2026-12-28T15:46:37+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "The biggest winners of the data center backlash are hyperscalers. Here's why",
+    "date": "2026-12-28T19:33:35+00:00"
+   },
+   {
     "title": "Powerful storms bring heavy rain and snow to the U.S. East and West coasts",
     "date": "2026-12-28T19:23:02+00:00"
    },
    {
     "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
     "date": "2026-12-28T19:13:57+00:00"
-   },
-   {
-    "title": "The biggest winners of the data center backlash are hyperscalers. Here's why",
-    "date": "2026-12-28T19:08:17+00:00"
    },
    {
     "title": "The housing market is still struggling, but prices keep rising. Here's why",
