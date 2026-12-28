@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:05:12.604150+00:00",
+ "updated": "2026-12-28T23:10:12.499389+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Tom Cruise nearly traded Hollywood stardom for daytime TV before losing iconic role",
+    "date": "2026-12-28T23:05:16+00:00"
+   },
+   {
     "title": "'The View' host Ana Navarro warns Trump critics to remember Cuban suffering, saying 'there's two sides'",
     "date": "2026-12-28T22:50:47+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
     "date": "2026-12-28T20:52:52+00:00"
-   },
-   {
-    "title": "Taco Bell fans divided as chain adds 3 value menu items under $3, drops 3 staples",
-    "date": "2026-12-28T20:45:23+00:00"
    }
   ]
  }
