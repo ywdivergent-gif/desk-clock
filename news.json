@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:59:45.096231+00:00",
+ "updated": "2026-12-28T13:04:45.794778+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. closes Cuba airspace to commercial flights after attack",
+    "date": "2026-12-28T13:00:02+00:00"
+   },
+   {
     "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
     "date": "2026-12-28T12:48:41+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Dow futures fall 200 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
     "date": "2026-12-28T12:37:58+00:00"
-   },
-   {
-    "title": "U.S. closes Cuba airspace to commercial flights after attack",
-    "date": "2026-12-28T12:25:14+00:00"
    },
    {
     "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Colosseum 'ghost' hole review reopens debate about the emperor Rome tried to erase",
+    "date": "2026-12-28T13:00:16+00:00"
+   },
+   {
+    "title": "Key 2026 White House moments: staff shakeups, foreign policy reset and crushing midterms mark whirlwind year",
+    "date": "2026-12-28T13:00:12+00:00"
+   },
    {
     "title": "Jerry Jones signals changes to come to Cowboys in 2027 after tough loss to Jaguars",
     "date": "2026-12-28T12:48:43+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "NFL to decide whether to discipline Packers' Zaire Franklin after leg-twisting tackle seemed like a dirty play",
     "date": "2026-12-28T11:43:52+00:00"
-   },
-   {
-    "title": "NFL Week 16 Sunday takeaways: Shedeur Sanders got lucky twice and Fernando Mendoza outplayed Cam Ward",
-    "date": "2026-12-28T11:42:33+00:00"
-   },
-   {
-    "title": "Florida repeat offender spared prison time before allegedly murdering mother, 10-year-old son",
-    "date": "2026-12-28T11:00:29+00:00"
    }
   ]
  }
