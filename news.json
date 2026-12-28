@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:49:45.290611+00:00",
+ "updated": "2026-12-28T12:54:45.560268+00:00",
  "feeds": {
   "ynet": [
    {
@@ -27,7 +27,7 @@
     "date": "2026-12-28T10:54:39+00:00"
    },
    {
-    "title": "סגן רה\"מ התפטר מהכנסת: במקומו - הח\"כית הצעירה אי פעם",
+    "title": "גולן וסגן רה\"מ מתפטרים מהכנסת: במקומם - הח\"כית הכי צעירה ומנהיגת המחאה",
     "date": "2026-12-28T10:36:10+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+    "date": "2026-12-28T12:48:41+00:00"
+   },
+   {
     "title": "This unique fintech software stock lagged the market in 2026. Now it could bounce back, Bank of America says",
     "date": "2026-12-28T12:39:50+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "U.S. closes Cuba airspace to commercial flights after attack",
     "date": "2026-12-28T12:25:14+00:00"
-   },
-   {
-    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-    "date": "2026-12-28T12:01:42+00:00"
    },
    {
     "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Jerry Jones signals changes to come to Cowboys in 2027 after tough loss to Jaguars",
+    "date": "2026-12-28T12:48:43+00:00"
+   },
    {
     "title": "World governments react to Trump's Cuba strikes with skepticism, urge no further escalation",
     "date": "2026-12-28T12:44:11+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Florida repeat offender spared prison time before allegedly murdering mother, 10-year-old son",
     "date": "2026-12-28T11:00:29+00:00"
-   },
-   {
-    "title": "Wigs and dresses, 'phantom' day cares and bogus placental bandages: 2026's wildest fraud schemes",
-    "date": "2026-12-28T11:00:26+00:00"
    }
   ]
  }
