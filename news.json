@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-28T18:24:58.687234+00:00",
+ "updated": "2026-12-28T18:29:58.703146+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גולן מגבש מדיניות חדשה לטיפול המשטרה במחאות, זו הבהרת היועמ\"ש במשרדו",
+    "date": "2026-12-28T18:19:42+00:00"
+   },
    {
     "title": "פוטין מודה: \"ירינו בטעות טיל על פינלנד, סליחה\"",
     "date": "2026-12-28T18:05:43+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נתניהו קרא לעצור את האלימות בהפגנות: \"קומץ טרמפיסטים, אולי שתולים\"",
     "date": "2026-12-28T13:24:11+00:00"
-   },
-   {
-    "title": "לראשונה בצה\"ל: אישה תמונה לקצינת תותחנים ראשית",
-    "date": "2026-12-28T13:17:58+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "MICHAEL RUIZ: Idaho victims' friend offers explanation for roommate's delayed 911 call in police video",
+    "date": "2026-12-28T18:24:19+00:00"
+   },
+   {
     "title": "Playoff week chaos: Transfer portal extended amid Trump's college sports bill, Rose Bowl storm, CFP showdowns",
     "date": "2026-12-28T18:01:07+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Shedeur Sanders shares mind-numbing answer when asked about staying in bounds on crucial play in Browns' loss",
     "date": "2026-12-28T15:45:48+00:00"
-   },
-   {
-    "title": "Famed tropical getaway's stark divide exposed by faith crackdown on Christmas",
-    "date": "2026-12-28T15:45:11+00:00"
    }
   ]
  }
