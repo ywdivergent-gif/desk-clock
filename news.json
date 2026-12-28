@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:34:58.610138+00:00",
+ "updated": "2026-12-28T19:39:58.448748+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The housing market is still struggling, but prices keep rising. Here's why",
+    "date": "2026-12-28T19:37:42+00:00"
+   },
+   {
     "title": "The biggest winners of the data center backlash are hyperscalers. Here's why",
     "date": "2026-12-28T19:33:35+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
     "date": "2026-12-28T19:13:57+00:00"
-   },
-   {
-    "title": "The housing market is still struggling, but prices keep rising. Here's why",
-    "date": "2026-12-28T18:35:11+00:00"
    },
    {
     "title": "Stocks making the biggest moves Monday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more",
