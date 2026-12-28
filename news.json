@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:49:58.963868+00:00",
+ "updated": "2026-12-28T21:54:58.931519+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "ChatGPT-suggested hiking shortcut reportedly sends solo hiker toward cliff before devastating 30-foot fall",
+    "date": "2026-12-28T21:46:31+00:00"
+   },
+   {
     "title": "Jake Paul unsure about boxing future after back-to-back knockout losses: 'Can I stay in there?'",
     "date": "2026-12-28T21:36:07+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Washington dad wins $75K settlement after suing school district over son's LGBTQ lessons",
     "date": "2026-12-28T20:10:47+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Lindsay Clancy wants cameras at her retrial — and prosecutors don't",
-    "date": "2026-12-28T20:06:20+00:00"
    }
   ]
  }
