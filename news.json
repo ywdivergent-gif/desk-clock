@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:49:17.441270+00:00",
+ "updated": "2026-12-28T01:54:17.182872+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Japan’s megabanks are betting billions on India’s credit boom",
-    "date": "2026-12-28T01:22:23+00:00"
+    "title": "Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
+    "date": "2026-12-28T01:50:33+00:00"
    },
    {
-    "title": "Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
-    "date": "2026-12-28T01:00:19+00:00"
+    "title": "Japan’s megabanks are betting billions on India’s credit boom",
+    "date": "2026-12-28T01:22:23+00:00"
    },
    {
     "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "After-Christmas wish list: Democrats weigh their most consequential Senate move",
+    "date": "2026-12-28T01:45:05+00:00"
+   },
+   {
     "title": "Did Miami Dolphins purposefully tank for first overall pick in ugly loss to Los Angeles Chargers?",
     "date": "2026-12-28T01:39:11+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Lauren Boebert trades Congress for Cameo, reveals surprising passion she hopes to pursue for life",
     "date": "2026-12-27T22:45:02+00:00"
-   },
-   {
-    "title": "'Making the Band' star dead at 50",
-    "date": "2026-12-27T22:41:22+00:00"
    }
   ]
  }
