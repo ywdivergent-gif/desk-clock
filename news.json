@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:04:58.655065+00:00",
+ "updated": "2026-12-28T19:09:58.587525+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The biggest winners of the data center backlash are hyperscalers. Here's why",
+    "date": "2026-12-28T19:08:17+00:00"
+   },
+   {
     "title": "The housing market is still struggling, but prices keep rising. Here's why",
     "date": "2026-12-28T18:35:11+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
     "date": "2026-12-28T18:11:48+00:00"
-   },
-   {
-    "title": "The biggest winners of the data center backlash are hyperscalers. Here's why",
-    "date": "2026-12-28T18:09:53+00:00"
    },
    {
     "title": "Powerful storms bring heavy rain and snow to the U.S. East and West coasts",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Dangerous medical advice given by digital health tools in Harvard study",
+    "date": "2026-12-28T19:05:54+00:00"
+   },
    {
     "title": "Vance misses second major Trump military briefing in a year after Cuba strikes while Rubio flanks Trump",
     "date": "2026-12-28T19:00:02+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "The Killers’ Dave Keuning’s wife says home invasion left her 'completely wheelchair-bound' for eight weeks",
     "date": "2026-12-28T16:55:59+00:00"
-   },
-   {
-    "title": "Detroit Lions favored to cover spread against New York Giants in Monday Night Football Week 17",
-    "date": "2026-12-28T16:39:07+00:00"
    }
   ]
  }
