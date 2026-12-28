@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-28T15:59:45.495653+00:00",
+ "updated": "2026-12-28T16:04:45.585492+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "האתגר של ראש אכ\"א החדש: למלא את השורות בלי לאבד את מי שכבר בפנים",
+    "date": "2026-12-28T15:58:40+00:00"
+   },
    {
     "title": "קובה \"מנתקת יחסים\" עם ארה\"ב, טראמפ מאיים בעוד מתקפה \"הרסנית ומוחצת\"",
     "date": "2026-12-28T15:46:37+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "32 פצצות על קובה, נשיאה מאיים: \"ארה\"ב גוררת למלחמה, המונים ייהרגו\" | זו מטרת העל של טראמפ",
     "date": "2026-12-28T11:25:26+00:00"
-   },
-   {
-    "title": "הדאחייה על קוצים: חיזבאללה עדיין שותק אחרי חיסול הרמטכ\"ל - אך ריח התבערה באוויר",
-    "date": "2026-12-28T10:54:39+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Monday: Nvidia, CoreWeave, Coinbase & more",
+    "date": "2026-12-28T16:02:35+00:00"
+   },
+   {
     "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
     "date": "2026-12-28T15:54:58+00:00"
    },
@@ -127,10 +131,6 @@
     "date": "2026-12-28T14:33:25+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Monday: Nvidia, CoreWeave, Coinbase & more",
-    "date": "2026-12-28T14:24:24+00:00"
-   },
-   {
     "title": "Trump says he will let export control bill become law without his signature",
     "date": "2026-12-28T14:21:13+00:00"
    },
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "DSA's 3-word response to Cuba strike sparks online blowback as conservatives serve up important 'reminder'",
+    "date": "2026-12-28T16:00:45+00:00"
+   },
+   {
+    "title": "How a federal tech rulebook could bring clarity — and ignite a new oversight fight",
+    "date": "2026-12-28T16:00:05+00:00"
+   },
    {
     "title": "Shedeur Sanders shares mind-numbing answer when asked about staying in bounds on crucial play in Browns' loss",
     "date": "2026-12-28T15:45:48+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "'I'll miss him every day': Clint Eastwood's daughter pays tribute after his death at 96",
     "date": "2026-12-28T13:53:17+00:00"
-   },
-   {
-    "title": "ESPN wrongfully identifies Charlie Woods during Tiger Woods' TGL return: 'That's not me'",
-    "date": "2026-12-28T13:30:03+00:00"
-   },
-   {
-    "title": "Colosseum 'ghost' hole review reopens debate about the emperor Rome tried to erase",
-    "date": "2026-12-28T13:00:16+00:00"
    }
   ]
  }
