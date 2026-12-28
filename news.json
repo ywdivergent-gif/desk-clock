@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-28T20:14:58.825155+00:00",
+ "updated": "2026-12-28T20:19:58.583764+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נער ערבי בילה עם חבריו בת\"א - וסיים עם שיניים שבורות ומעצר: \"לא ידע על הפגנה\"",
+    "date": "2026-12-28T20:09:53+00:00"
+   },
    {
     "title": "עסקת אסירים בין רוסיה לברזיל: כוכבת כדורגל החופים תמורת סוכן המודיעין",
     "date": "2026-12-28T19:59:32+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "היועמ\"שית הגישה מחדש את כתב האישום נגד גוטליב - שתבקש חסינות שוב",
     "date": "2026-12-28T16:58:06+00:00"
-   },
-   {
-    "title": "צה\"ל חנך את הזרוע החדשה: היעד - מיליון רחפנים ועשרות אלפי רובוטים בשדה הקרב",
-    "date": "2026-12-28T16:29:31+00:00"
    }
   ],
   "ynetnews": [
@@ -107,6 +107,10 @@
     "date": "2026-12-28T20:13:00+00:00"
    },
    {
+    "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
+    "date": "2026-12-28T20:02:19+00:00"
+   },
+   {
     "title": "The housing market is still struggling, but prices keep rising. Here's why",
     "date": "2026-12-28T19:56:55+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
     "date": "2026-12-28T16:59:21+00:00"
-   },
-   {
-    "title": "Cuba strike, chip stocks, and initiations — it's a busy Monday for investors",
-    "date": "2026-12-28T16:54:21+00:00"
    }
   ],
   "fox": [
