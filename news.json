@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-28T20:04:58.926746+00:00",
+ "updated": "2026-12-28T20:09:58.656200+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עסקת אסירים בין רוסיה לברזיל: כוכבת כדורגל החופים תמורת סוכן המודיעין",
+    "date": "2026-12-28T19:59:32+00:00"
+   },
    {
     "title": "אף תיק הסתה לגזענות לא הגיע לפרקליטות: \"המשטרה לא האח הגדול\"",
     "date": "2026-12-28T19:27:45+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "צה\"ל חנך את הזרוע החדשה: היעד - מיליון רחפנים ועשרות אלפי רובוטים בשדה הקרב",
     "date": "2026-12-28T16:29:31+00:00"
-   },
-   {
-    "title": "האתגר של ראש אכ\"א החדש: למלא את השורות בלי לאבד את מי שכבר בפנים",
-    "date": "2026-12-28T15:58:40+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Oil futures stabilize after spike following U.S. strike on Cuba",
+    "date": "2026-12-28T20:07:19+00:00"
+   },
+   {
     "title": "The housing market is still struggling, but prices keep rising. Here's why",
     "date": "2026-12-28T19:56:55+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Cuba strike, chip stocks, and initiations — it's a busy Monday for investors",
     "date": "2026-12-28T16:54:21+00:00"
-   },
-   {
-    "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
-    "date": "2026-12-28T16:52:31+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "MICHAEL RUIZ: Lindsay Clancy wants cameras at her retrial — and prosecutors don't",
+    "date": "2026-12-28T20:06:20+00:00"
+   },
+   {
+    "title": "Pablo Torre, Mina Kimes and antisemitism exposed both sides of the culture war | Bobby Burack",
+    "date": "2026-12-28T20:04:23+00:00"
+   },
    {
     "title": "Dak Prescott wants at least one person to stay amid possible sweeping changes coming to the Cowboys",
     "date": "2026-12-28T20:01:41+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Cuba denies developing drone weapons to attack US, calls for emergency UN meeting",
     "date": "2026-12-28T18:33:09+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Idaho victims' friend offers explanation for roommate's delayed 911 call in police video",
-    "date": "2026-12-28T18:24:19+00:00"
-   },
-   {
-    "title": "Playoff week chaos: Transfer portal extended amid Trump's college sports bill, Rose Bowl storm, CFP showdowns",
-    "date": "2026-12-28T18:01:07+00:00"
    }
   ]
  }
