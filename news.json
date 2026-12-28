@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:35:12.649464+00:00",
+ "updated": "2026-12-28T23:40:12.527882+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "S&P 500 futures slip after major averages kick off final trading week of 2026 on a losing note: Live updates",
-    "date": "2026-12-28T23:27:33+00:00"
+    "date": "2026-12-28T23:39:34+00:00"
    },
    {
     "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "BetMGM bonus code FOXNEWS covers your first Lions vs Giants bet up to $1500",
+    "date": "2026-12-28T23:25:52+00:00"
+   },
+   {
     "title": "Tom Cruise nearly traded Hollywood stardom for daytime TV before losing iconic role",
     "date": "2026-12-28T23:05:16+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "USC's Las Vegas Bowl hopes against Ole Miss in serious jeopardy as Luke Wafle reportedly considering transfer",
     "date": "2026-12-28T21:06:20+00:00"
-   },
-   {
-    "title": "Cuba strikes put Russia, China and Iran on notice as Trump revives Monroe Doctrine",
-    "date": "2026-12-28T20:52:52+00:00"
    }
   ]
  }
