@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T04:04:17.256201+00:00",
+ "updated": "2026-12-28T04:09:17.360551+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
+    "date": "2026-12-28T04:04:59+00:00"
+   },
+   {
     "title": "From a Kospi boom to K-pop AI: How the technology reshaped South Korea in 2026",
     "date": "2026-12-28T03:51:54+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
     "date": "2026-12-27T07:11:01+00:00"
-   },
-   {
-    "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-    "date": "2026-12-27T06:00:01+00:00"
    }
   ],
   "fox": [
