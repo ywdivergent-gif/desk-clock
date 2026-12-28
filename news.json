@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-28T19:14:58.584106+00:00",
+ "updated": "2026-12-28T19:19:58.522752+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נתניהו דורש עוד עבודות מיגון בביתו הפרטי לפני עזיבת המעון מטעם המדינה",
+    "date": "2026-12-28T19:11:02+00:00"
+   },
+   {
+    "title": "כוכב רשת מוכר נעצר בחשד לאיומים על אחמד טיבי",
+    "date": "2026-12-28T19:10:24+00:00"
+   },
    {
     "title": "בת 80 נהרגה מפגיעת אוטובוס בבת ים",
     "date": "2026-12-28T18:56:00+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "קובה \"מנתקת יחסים\" עם ארה\"ב, טראמפ מאיים בעוד מתקפה \"הרסנית ומוחצת\"",
     "date": "2026-12-28T15:46:37+00:00"
-   },
-   {
-    "title": "צעדי החירום שמגבש משרד החינוך במאבק בהתעללות בפעוטות: \"לא נשלים עם זה\"",
-    "date": "2026-12-28T15:31:28+00:00"
-   },
-   {
-    "title": "\"דילמה בין קשה - לקשה מנשוא\": בוטלה ההחלטה להרוס את \"בתי העדות\" בניר עוז",
-    "date": "2026-12-28T15:16:14+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+    "date": "2026-12-28T19:13:57+00:00"
+   },
+   {
     "title": "The biggest winners of the data center backlash are hyperscalers. Here's why",
     "date": "2026-12-28T19:08:17+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027",
     "date": "2026-12-28T16:00:01+00:00"
-   },
-   {
-    "title": "Here's when it may make sense to reduce your 401(k) contributions",
-    "date": "2026-12-28T15:15:10+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Woman went toe-to-toe with a raccoon on Christmas night to save dog the determined animal repeatedly attacked",
+    "date": "2026-12-28T19:13:37+00:00"
+   },
    {
     "title": "Mike Florio's Joe Mixon report was so bad that even NBC Sports would've been better off ignoring it",
     "date": "2026-12-28T19:08:19+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Army vs. Virginia Tech Military Bowl best bets: service academies just don't lose bowl games",
     "date": "2026-12-28T17:22:17+00:00"
-   },
-   {
-    "title": "Ex-Spurs star calls out Knicks' Karl-Anthony Towns for 'incredibly reckless' closeouts on Victor Wembanyama",
-    "date": "2026-12-28T17:07:46+00:00"
    }
   ]
  }
