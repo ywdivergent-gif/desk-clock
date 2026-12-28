@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T05:09:32.221343+00:00",
+ "updated": "2026-12-28T05:14:32.075212+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Dak Prescott nearly pulls off a Sunday night miracle against Jaguars before Cowboys defense gives it away",
+    "date": "2026-12-28T05:05:02+00:00"
+   },
+   {
     "title": "Six injured in shooting at California Sikh temple, suspect arrested",
     "date": "2026-12-28T03:23:28+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Times Square's legendary New Year's Eve ball takes on new meaning as countdown to 2027 begins",
     "date": "2026-12-28T00:52:22+00:00"
-   },
-   {
-    "title": "Male suspect, 75, charged in 1970 killing of teen cheerleader found near creek canyon",
-    "date": "2026-12-28T00:02:25+00:00"
    }
   ]
  }
