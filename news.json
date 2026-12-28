@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:25:12.476159+00:00",
+ "updated": "2026-12-28T22:30:12.617983+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "PAUL MAURO: American victims deserve justice. Cuba must return our fugitives",
+    "date": "2026-12-28T22:20:16+00:00"
+   },
+   {
     "title": "ChatGPT-suggested hiking shortcut reportedly sends solo hiker toward cliff before devastating 30-foot fall",
     "date": "2026-12-28T21:46:31+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Little Havana erupts in celebration after Trump strikes Cuba as revelers urge him to finish the job",
     "date": "2026-12-28T20:24:06+00:00"
-   },
-   {
-    "title": "Washington dad wins $75K settlement after suing school district over son's LGBTQ lessons",
-    "date": "2026-12-28T20:10:47+00:00"
    }
   ]
  }
