@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:34:45.580178+00:00",
+ "updated": "2026-12-28T14:39:45.257081+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+    "date": "2026-12-28T14:34:41+00:00"
+   },
+   {
+    "title": "Our top 10 things to watch in the stock market Monday",
+    "date": "2026-12-28T14:33:30+00:00"
+   },
+   {
     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
     "date": "2026-12-28T14:33:25+00:00"
    },
@@ -117,10 +125,6 @@
    {
     "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
     "date": "2026-12-28T14:15:59+00:00"
-   },
-   {
-    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-    "date": "2026-12-28T14:15:27+00:00"
    },
    {
     "title": "From AI bets to oil shocks: turbulent 2026 in six charts",
@@ -145,13 +149,13 @@
    {
     "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
     "date": "2026-12-28T06:00:01+00:00"
-   },
-   {
-    "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-    "date": "2026-12-28T04:04:59+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "President Trump ordered strikes on Cuba. America’s bigger test now lies ahead",
+    "date": "2026-12-28T14:34:35+00:00"
+   },
    {
     "title": "NASCAR driver who gave Dale Earnhardt a shot dies, fans stunned by owner's admission & race wife plays in snow",
     "date": "2026-12-28T14:21:36+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Venezuela pardoned me for crimes I never committed. America saved my life",
     "date": "2026-12-28T12:00:41+00:00"
-   },
-   {
-    "title": "Trump launches ‘precision strike’ in Cuba and more top headlines",
-    "date": "2026-12-28T12:00:34+00:00"
    }
   ]
  }
