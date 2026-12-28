@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T15:09:45.347008+00:00",
+ "updated": "2026-12-28T15:14:45.441626+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
-    "date": "2026-12-28T15:08:28+00:00"
+    "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+    "date": "2026-12-28T15:14:25+00:00"
    },
    {
-    "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-    "date": "2026-12-28T15:08:12+00:00"
+    "title": "FAA bars U.S. commercial flights from Cuba airspace after attack",
+    "date": "2026-12-28T15:08:28+00:00"
    },
    {
     "title": "Disney and General Motors rank among potential buyback winners heading into 2027, says Wolfe Research",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "ASRA NOMANI: Minutes after US strikes on Havana, DSA, Singham-funded network activate 'Hands Off Cuba' protest",
+    "date": "2026-12-28T15:09:48+00:00"
+   },
+   {
     "title": "Fans weigh in on the new 'Harry Potter' TV series and the early verdict is overwhelmingly positive",
     "date": "2026-12-28T15:07:10+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "World governments react to Trump's Cuba strikes with skepticism, urge no further escalation",
     "date": "2026-12-28T12:44:11+00:00"
-   },
-   {
-    "title": "Returning a gift? One wrong call could cost you thousands",
-    "date": "2026-12-28T12:43:07+00:00"
    }
   ]
  }
