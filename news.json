@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T02:49:17.529964+00:00",
+ "updated": "2026-12-28T02:54:17.290443+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Abdul El-Sayed warns against military action in Cuba, vows accountability for 'illegal, unjustifiable wars'",
+    "date": "2026-12-28T02:41:51+00:00"
+   },
+   {
     "title": "Mike Tomlin lays out violent playbook Cowboys should follow as NBC colleagues float his name for head coach",
     "date": "2026-12-28T02:34:00+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Charter bus packed with passengers flips off icy California road and down embankment",
     "date": "2026-12-27T23:31:48+00:00"
-   },
-   {
-    "title": "Steelers, Patriots hold on to AFC wild-card spots despite putrid offensive performances in Week 16",
-    "date": "2026-12-27T23:17:52+00:00"
    }
   ]
  }
