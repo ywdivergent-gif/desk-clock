@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T18:34:58.781574+00:00",
+ "updated": "2026-12-28T18:39:58.720413+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The housing market is still struggling, but prices keep rising. Here's why",
+    "date": "2026-12-28T18:35:11+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Monday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more",
     "date": "2026-12-28T18:21:59+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Here's when it may make sense to reduce your 401(k) contributions",
     "date": "2026-12-28T15:15:10+00:00"
-   },
-   {
-    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-    "date": "2026-12-28T14:33:25+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Popular island hikes tourist tax by up to 567% as locals feel 'crushed by overtourism'",
+    "date": "2026-12-28T18:35:10+00:00"
+   },
+   {
+    "title": "Cuba denies developing drone weapons to attack US, calls for emergency UN meeting",
+    "date": "2026-12-28T18:33:09+00:00"
+   },
    {
     "title": "MICHAEL RUIZ: Idaho victims' friend offers explanation for roommate's delayed 911 call in police video",
     "date": "2026-12-28T18:24:19+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "DSA's 3-word response to Cuba strike sparks online blowback as conservatives serve up important 'reminder'",
     "date": "2026-12-28T16:00:45+00:00"
-   },
-   {
-    "title": "How a federal tech rulebook could bring clarity — and ignite a new oversight fight",
-    "date": "2026-12-28T16:00:05+00:00"
-   },
-   {
-    "title": "Shedeur Sanders shares mind-numbing answer when asked about staying in bounds on crucial play in Browns' loss",
-    "date": "2026-12-28T15:45:48+00:00"
    }
   ]
  }
