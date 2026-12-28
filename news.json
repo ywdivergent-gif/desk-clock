@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T08:59:32.130355+00:00",
+ "updated": "2026-12-28T09:04:32.326196+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Think your taxes are too complicated to file for free? Think again",
+    "date": "2026-12-28T09:00:38+00:00"
+   },
+   {
     "title": "US launches military operation in Cuba after months of Trump pressure on communist regime",
     "date": "2026-12-28T07:17:38+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Dolphins' pass rusher says teammates 'don't give a f— about' the No 1 pick after loss to Chargers",
     "date": "2026-12-28T01:34:43+00:00"
-   },
-   {
-    "title": "Donors replace nearly 1,000 toys stolen from South Dallas church days before Christmas",
-    "date": "2026-12-28T01:22:53+00:00"
    }
   ]
  }
