@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-28T13:39:45.362046+00:00",
+ "updated": "2026-12-28T13:44:45.345159+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עימות בדיון על האלימות בהפגנות: \"אתם מתחמקים מאחריות\"; שב\"כ: \"מה הקשר?\"",
+    "date": "2026-12-28T13:35:58+00:00"
+   },
    {
     "title": "נתניהו קורא לעצור את האלימות בהפגנות: \"קומץ טרמפיסטים, אולי שתולים\"",
     "date": "2026-12-28T13:24:11+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אין שינוי בתוכנית: זה אלוף פיקוד המרכז הבא, שיחליף את הקצין שכ\"ץ הדיח בשידור חי",
     "date": "2026-12-28T09:28:37+00:00"
-   },
-   {
-    "title": "שלג יורד בחרמון, גשם ברחבי הצפון | השיאניות, המכ\"ם - ומה צפוי בהמשך?",
-    "date": "2026-12-28T09:12:23+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-    "date": "2026-12-28T13:39:26+00:00"
+    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+    "date": "2026-12-28T13:44:13+00:00"
    },
    {
-    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-    "date": "2026-12-28T13:39:19+00:00"
+    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "date": "2026-12-28T13:39:26+00:00"
    },
    {
     "title": "Stocks making the biggest moves Monday: Nvidia, CoreWeave, Coinbase & more",
