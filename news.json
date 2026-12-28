@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-28T21:59:58.691333+00:00",
+ "updated": "2026-12-28T22:04:58.948014+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "זהו זמן איראן",
+    "date": "2026-12-28T22:02:00+00:00"
+   },
    {
     "title": "הביקורת על טראמפ בקונגרס ושאלת האיום הישיר: \"נשק מסוכן בקובה? אין שום ראיה\"",
     "date": "2026-12-28T21:55:28+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אנשי איזנקוט ביקרו בבלפור; נתניהו מציב דרישה חדשה לפינוי המעון בירושלים",
     "date": "2026-12-28T19:11:02+00:00"
-   },
-   {
-    "title": "כוכב רשת מוכר נעצר בחשד לאיומים על אחמד טיבי",
-    "date": "2026-12-28T19:10:24+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
-    "date": "2026-12-28T21:22:53+00:00"
+    "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+    "date": "2026-12-28T22:02:35+00:00"
    },
    {
-    "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-    "date": "2026-12-28T21:20:46+00:00"
+    "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
+    "date": "2026-12-28T21:22:53+00:00"
    },
    {
     "title": "Stocks are hit with a double-whammy — plus, our Anthropic investment case",
