@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-28T07:19:32.108385+00:00",
+ "updated": "2026-12-28T07:24:32.153591+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "טראמפ: תקפנו בקובה",
+    "title": "טראמפ בהכרזה דרמטית: תקפנו בקובה",
     "date": "2026-12-28T07:12:10+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+    "date": "2026-12-28T07:21:25+00:00"
+   },
+   {
     "title": "Stock futures fall ahead of final trading week of 2026: Live updates",
     "date": "2026-12-28T06:07:27+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
     "date": "2026-12-27T19:33:03+00:00"
-   },
-   {
-    "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-    "date": "2026-12-27T13:42:06+00:00"
    }
   ],
   "fox": [
