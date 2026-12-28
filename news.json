@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:14:45.608365+00:00",
+ "updated": "2026-12-28T16:19:45.423309+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
+    "date": "2026-12-28T16:16:31+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Monday: Nvidia, CoreWeave, Coinbase & more",
     "date": "2026-12-28T16:02:35+00:00"
    },
@@ -139,10 +143,6 @@
     "date": "2026-12-28T14:21:13+00:00"
    },
    {
-    "title": "From AI bets to oil shocks: turbulent 2026 in six charts",
-    "date": "2026-12-28T13:29:58+00:00"
-   },
-   {
     "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
     "date": "2026-12-28T13:00:41+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Self-driving car with disappearing steering wheel enters production",
+    "date": "2026-12-28T16:12:49+00:00"
+   },
    {
     "title": "DSA's 3-word response to Cuba strike sparks online blowback as conservatives serve up important 'reminder'",
     "date": "2026-12-28T16:00:45+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "NASCAR driver who gave Dale Earnhardt a shot dies, fans stunned by owner's admission & race wife plays in snow",
     "date": "2026-12-28T14:21:36+00:00"
-   },
-   {
-    "title": "'I'll miss him every day': Clint Eastwood's daughter pays tribute after his death at 96",
-    "date": "2026-12-28T13:53:17+00:00"
    }
   ]
  }
