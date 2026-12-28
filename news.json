@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-28T10:39:32.308625+00:00",
+ "updated": "2026-12-28T10:44:32.173346+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "סגן רה\"מ התפטר בחוק הנורבגי: במקומו - חברת הכנסת הצעירה אי פעם",
+    "date": "2026-12-28T10:36:10+00:00"
+   },
    {
     "title": "החלטה דרמטית בפרשת בזק-יס: אלוביץ' זוכה משניים מהאישומים נגדו",
     "date": "2026-12-28T10:04:50+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הפנייה החריגה של המשטרה להורי הקטינים החשודים בהתפרעות - והאזהרה",
     "date": "2026-12-28T06:52:03+00:00"
-   },
-   {
-    "title": "בגזרת סוריה טוענים למחסור בחיילים: \"מוגבלים בגלל בירוקרטיה צה\"לית\"",
-    "date": "2026-12-28T06:17:31+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-    "date": "2026-12-28T10:33:33+00:00"
+    "title": "Stock futures fall at start of final trading week of 2026 as traders weigh Cuba strike: Live updates",
+    "date": "2026-12-28T10:42:20+00:00"
    },
    {
-    "title": "Stock futures fall at start of final trading week of 2026 as traders weigh Cuba strike: Live updates",
-    "date": "2026-12-28T09:59:06+00:00"
+    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+    "date": "2026-12-28T10:33:33+00:00"
    },
    {
     "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
