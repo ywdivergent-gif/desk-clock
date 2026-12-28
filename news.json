@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-28T16:34:46.321185+00:00",
+ "updated": "2026-12-28T16:39:58.815906+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "צה\"ל חנך את הזרוע החדשה: היעד - מיליון רחפנים ועשרות אלפי רובוטים בשדה הקרב",
+    "date": "2026-12-28T16:29:31+00:00"
+   },
    {
     "title": "האתגר של ראש אכ\"א החדש: למלא את השורות בלי לאבד את מי שכבר בפנים",
     "date": "2026-12-28T15:58:40+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "האובססיה של החות'ים לישראל - וה\"ריאיון\" עם נתניהו: \"רודף אחר אשליה\"",
     "date": "2026-12-28T11:33:34+00:00"
-   },
-   {
-    "title": "32 פצצות על קובה, נשיאה מאיים: \"ארה\"ב גוררת למלחמה, המונים ייהרגו\" | זו מטרת העל של טראמפ",
-    "date": "2026-12-28T11:25:26+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "We’re starting positions in what Jim Cramer calls two generational stocks",
+    "date": "2026-12-28T16:39:30+00:00"
+   },
+   {
     "title": "Powerful storms bring heavy rain and snow to the U.S. East and West coasts",
     "date": "2026-12-28T16:32:43+00:00"
    },
@@ -133,10 +137,6 @@
    {
     "title": "Disney and General Motors rank among potential buyback winners heading into 2027, says Wolfe Research",
     "date": "2026-12-28T14:45:27+00:00"
-   },
-   {
-    "title": "Our top 10 things to watch in the stock market Monday",
-    "date": "2026-12-28T14:33:30+00:00"
    },
    {
     "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
