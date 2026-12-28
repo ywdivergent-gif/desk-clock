@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:59:17.042428+00:00",
+ "updated": "2026-12-28T01:04:17.154824+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Stock futures are little changed ahead of final trading week of 2026: Live updates",
-    "date": "2026-12-28T00:10:56+00:00"
+    "title": "Stock futures are slightly lower ahead of final trading week of 2026: Live updates",
+    "date": "2026-12-28T01:00:19+00:00"
    },
    {
     "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Times Square's legendary New Year's Eve ball takes on new meaning as countdown to 2027 begins",
+    "date": "2026-12-28T00:52:22+00:00"
+   },
+   {
     "title": "Male suspect, 75, charged in 1970 killing of teen cheerleader found near creek canyon",
     "date": "2026-12-28T00:02:25+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
     "date": "2026-12-27T21:37:04+00:00"
-   },
-   {
-    "title": "19-year-old Marlins prospect Pedro Montero dies after traffic accident in Dominican Republic",
-    "date": "2026-12-27T21:25:49+00:00"
    }
   ]
  }
