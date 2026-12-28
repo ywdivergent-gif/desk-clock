@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T23:10:12.499389+00:00",
+ "updated": "2026-12-28T23:15:12.672357+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 futures slip after major averages kick off final trading week of 2026 on a losing note: Live updates",
+    "date": "2026-12-28T23:11:45+00:00"
+   },
+   {
     "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
     "date": "2026-12-28T22:49:48+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
     "date": "2026-12-28T17:16:45+00:00"
-   },
-   {
-    "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
-    "date": "2026-12-28T16:59:21+00:00"
    }
   ],
   "fox": [
