@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:59:45.104259+00:00",
+ "updated": "2026-12-28T12:04:45.352007+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+    "date": "2026-12-28T12:01:42+00:00"
+   },
+   {
     "title": "Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
     "date": "2026-12-28T11:36:52+00:00"
    },
    {
     "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
     "date": "2026-12-28T11:00:01+00:00"
-   },
-   {
-    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-    "date": "2026-12-28T10:52:09+00:00"
    },
    {
     "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
@@ -153,6 +153,26 @@
   ],
   "fox": [
    {
+    "title": "Police officers killed in line of duty in 2026 hailed as heroes who saved lives",
+    "date": "2026-12-28T12:00:42+00:00"
+   },
+   {
+    "title": "Venezuela pardoned me for crimes I never committed. America saved my life",
+    "date": "2026-12-28T12:00:41+00:00"
+   },
+   {
+    "title": "Trump launches ‘precision strike’ in Cuba and more top headlines",
+    "date": "2026-12-28T12:00:34+00:00"
+   },
+   {
+    "title": "Cancer survival hits 70% as expert spotlights 5 shifts coming in 2027",
+    "date": "2026-12-28T12:00:19+00:00"
+   },
+   {
+    "title": "From ex-Prince Andrew’s arrest to Harry and Meghan’s ‘royal cosplay’: The biggest royal shockers of 2026",
+    "date": "2026-12-28T12:00:06+00:00"
+   },
+   {
     "title": "NFL to decide whether to discipline Packers' Zaire Franklin after leg-twisting tackle seemed like a dirty play",
     "date": "2026-12-28T11:43:52+00:00"
    },
@@ -179,26 +199,6 @@
    {
     "title": "Americans make tons of time for Harry Potter. But what about the Bible?",
     "date": "2026-12-28T10:00:37+00:00"
-   },
-   {
-    "title": "The five most important words in American politics in 2026 will lead us into 2027",
-    "date": "2026-12-28T10:00:19+00:00"
-   },
-   {
-    "title": "School choice movement must learn some huge lessons from Texas defeat",
-    "date": "2026-12-28T10:00:07+00:00"
-   },
-   {
-    "title": "Think your taxes are too complicated to file for free? Think again",
-    "date": "2026-12-28T09:00:38+00:00"
-   },
-   {
-    "title": "US launches military operation in Cuba after months of Trump pressure on communist regime",
-    "date": "2026-12-28T07:17:38+00:00"
-   },
-   {
-    "title": "Woman killed, 3 teens shot after argument on Baltimore basketball court",
-    "date": "2026-12-28T05:57:53+00:00"
    }
   ]
  }
