@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T14:24:45.708360+00:00",
+ "updated": "2026-12-28T14:29:45.252017+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Monday: Nvidia, CoreWeave, Coinbase & more",
+    "date": "2026-12-28T14:24:24+00:00"
+   },
+   {
     "title": "Trump says he will let export control bill become law without his signature",
     "date": "2026-12-28T14:21:13+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "From AI bets to oil shocks: turbulent 2026 in six charts",
     "date": "2026-12-28T13:29:58+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Monday: Nvidia, CoreWeave, Coinbase & more",
-    "date": "2026-12-28T13:19:31+00:00"
    },
    {
     "title": "Here's when it may make sense to reduce your 401(k) contributions",
