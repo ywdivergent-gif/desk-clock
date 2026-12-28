@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:04:45.352007+00:00",
+ "updated": "2026-12-28T12:09:45.273929+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Ex-NFL wide receiver criticizes Trump administration after US military strikes Cuba",
+    "date": "2026-12-28T12:05:23+00:00"
+   },
+   {
     "title": "Police officers killed in line of duty in 2026 hailed as heroes who saved lives",
     "date": "2026-12-28T12:00:42+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Is whiskey healthy? Beverage expert weighs in on zero-sugar spirit's risks and antioxidants",
     "date": "2026-12-28T11:00:05+00:00"
-   },
-   {
-    "title": "Americans make tons of time for Harry Potter. But what about the Bible?",
-    "date": "2026-12-28T10:00:37+00:00"
    }
   ]
  }
