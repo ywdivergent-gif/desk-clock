@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:29:58.412941+00:00",
+ "updated": "2026-12-28T20:34:59.187366+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Little Havana erupts in celebration after Trump strikes Cuba as revelers urge him to finish the job",
+    "date": "2026-12-28T20:24:06+00:00"
+   },
+   {
     "title": "Washington dad wins $75K settlement after suing school district over son's LGBTQ lessons",
     "date": "2026-12-28T20:10:47+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Venezuela opposition leader Machado throws support behind Trump strikes against Cuba as Democrats push back",
     "date": "2026-12-28T18:57:59+00:00"
-   },
-   {
-    "title": "Popular island hikes tourist tax by up to 567% as locals feel 'crushed by overtourism'",
-    "date": "2026-12-28T18:35:10+00:00"
    }
   ]
  }
