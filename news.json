@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-28T02:29:17.150286+00:00",
+ "updated": "2026-12-28T02:34:17.597016+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "כבת 80 נספתה בשריפה בבית במועצה האזורית זבולון, בדימונה חולצה אישה במצב אנוש",
+    "date": "2026-12-28T02:22:37+00:00"
+   },
    {
     "title": "התפרעויות במודיעין עילית ויידוי אבנים לעבר הכוחות: שוטר וחייל נפצעו, 7 נעצרו",
     "date": "2026-12-28T01:25:10+00:00"
    },
    {
-    "title": "דיווחים בלבנון על פיצוצים בדאחייה, צה\"ל: לא מכירים",
+    "title": "דיווחים בלבנון על פיצוצים בדאחייה, בצה\"ל מכחישים תקיפות ישראליות",
     "date": "2026-12-27T23:42:45+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "הנתונים נחשפים: 127 שוטרים נפצעו במחאות האופוזיציה, 20 מהם הוכו",
     "date": "2026-12-27T22:30:11+00:00"
-   },
-   {
-    "title": "ממחאת הסטודנטים לארמון הנשיאות: פרופסור לכימיה ניצח בבחירות בסרביה",
-    "date": "2026-12-27T21:57:48+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "date": "2026-12-28T02:29:02+00:00"
+   },
+   {
     "title": "Japan’s megabanks are betting billions on India’s credit boom",
     "date": "2026-12-28T02:01:54+00:00"
    },
@@ -143,12 +147,8 @@
     "date": "2026-12-27T06:00:01+00:00"
    },
    {
-    "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-    "date": "2026-12-26T20:05:20+00:00"
-   },
-   {
-    "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
-    "date": "2026-12-26T14:06:01+00:00"
+    "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+    "date": "2026-12-26T21:04:40+00:00"
    }
   ],
   "fox": [
