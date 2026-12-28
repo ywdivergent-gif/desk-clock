@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T03:29:17.185231+00:00",
+ "updated": "2026-12-28T03:34:17.598342+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "7 injured in shooting at California Sikh temple, suspect arrested",
+    "date": "2026-12-28T03:23:28+00:00"
+   },
+   {
+    "title": "Florida woman accused of killing 3-month-old found in toilet in alleged act of ‘spite’",
+    "date": "2026-12-28T03:21:08+00:00"
+   },
+   {
     "title": "Abdul El-Sayed warns against military action in Cuba, vows accountability for 'illegal, unjustifiable wars'",
     "date": "2026-12-28T02:41:51+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Male suspect, 75, charged in 1970 killing of teen cheerleader found near creek canyon",
     "date": "2026-12-28T00:02:25+00:00"
-   },
-   {
-    "title": "Christmas Day travelers stranded hundreds of miles from destination after airport curfew derails flight",
-    "date": "2026-12-27T23:50:37+00:00"
-   },
-   {
-    "title": "Charter bus packed with passengers flips off icy California road and down embankment",
-    "date": "2026-12-27T23:31:48+00:00"
    }
   ]
  }
