@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-28T16:59:58.563594+00:00",
+ "updated": "2026-12-28T17:04:58.845479+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "היועמ\"שית הגישה מחדש את כתב האישום נגד גוטליב - שתוכל לבקש חסינות שוב",
+    "date": "2026-12-28T16:58:06+00:00"
+   },
    {
     "title": "צה\"ל חנך את הזרוע החדשה: היעד - מיליון רחפנים ועשרות אלפי רובוטים בשדה הקרב",
     "date": "2026-12-28T16:29:31+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בגלל איומים מיהודים: אבטחה צמודה לקצין מג\"ב שפועל נגד פשיעה לאומנית ביו\"ש",
     "date": "2026-12-28T11:52:50+00:00"
-   },
-   {
-    "title": "האובססיה של החות'ים לישראל - וה\"ריאיון\" עם נתניהו: \"רודף אחר אשליה\"",
-    "date": "2026-12-28T11:33:34+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nvidia may be a coiled spring. Here's how Mike Khouw is trading it",
+    "date": "2026-12-28T16:59:21+00:00"
+   },
+   {
     "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
     "date": "2026-12-28T16:52:31+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump says he will let export control bill become law without his signature",
     "date": "2026-12-28T14:21:13+00:00"
-   },
-   {
-    "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
-    "date": "2026-12-28T13:00:41+00:00"
    }
   ],
   "fox": [
