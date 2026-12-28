@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T13:29:45.399284+00:00",
+ "updated": "2026-12-28T13:34:45.210868+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,10 +107,6 @@
     "date": "2026-12-28T13:25:15+00:00"
    },
    {
-    "title": "Dow futures fall 200 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
-    "date": "2026-12-28T13:24:59+00:00"
-   },
-   {
     "title": "Stocks making the biggest moves Monday: Nvidia, CoreWeave, Coinbase & more",
     "date": "2026-12-28T13:19:31+00:00"
    },
@@ -149,9 +145,17 @@
    {
     "title": "Japan’s megabanks are betting billions on India’s credit boom",
     "date": "2026-12-28T02:01:54+00:00"
+   },
+   {
+    "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+    "date": "2026-12-28T01:54:58+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "ESPN wrongfully identifies Charlie Woods during Tiger Woods' TGL return: 'That's not me'",
+    "date": "2026-12-28T13:30:03+00:00"
+   },
    {
     "title": "Colosseum 'ghost' hole review reopens debate about the emperor Rome tried to erase",
     "date": "2026-12-28T13:00:16+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "From ex-Prince Andrew’s arrest to Harry and Meghan’s ‘royal cosplay’: The biggest royal shockers of 2026",
     "date": "2026-12-28T12:00:06+00:00"
-   },
-   {
-    "title": "NFL to decide whether to discipline Packers' Zaire Franklin after leg-twisting tackle seemed like a dirty play",
-    "date": "2026-12-28T11:43:52+00:00"
    }
   ]
  }
