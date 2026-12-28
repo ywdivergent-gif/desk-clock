@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T20:09:58.656200+00:00",
+ "updated": "2026-12-28T20:14:58.825155+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Oil futures stabilize after spike following U.S. strike on Cuba",
-    "date": "2026-12-28T20:07:19+00:00"
+    "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
+    "date": "2026-12-28T20:13:00+00:00"
    },
    {
     "title": "The housing market is still struggling, but prices keep rising. Here's why",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Washington dad wins $75K settlement after suing school district over son's LGBTQ lessons",
+    "date": "2026-12-28T20:10:47+00:00"
+   },
+   {
     "title": "MICHAEL RUIZ: Lindsay Clancy wants cameras at her retrial — and prosecutors don't",
     "date": "2026-12-28T20:06:20+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Popular island hikes tourist tax by up to 567% as locals feel 'crushed by overtourism'",
     "date": "2026-12-28T18:35:10+00:00"
-   },
-   {
-    "title": "Cuba denies developing drone weapons to attack US, calls for emergency UN meeting",
-    "date": "2026-12-28T18:33:09+00:00"
    }
   ]
  }
