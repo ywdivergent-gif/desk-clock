@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T00:09:17.060026+00:00",
+ "updated": "2026-12-28T00:14:17.300480+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
-    "date": "2026-12-27T23:54:57+00:00"
+    "title": "Stock futures are little changed ahead of final trading week of 2026: Live updates",
+    "date": "2026-12-28T00:10:56+00:00"
    },
    {
-    "title": "Stock futures were little changed ahead of final trading week of 2026: Live updates",
-    "date": "2026-12-27T23:47:09+00:00"
+    "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+    "date": "2026-12-27T23:54:57+00:00"
    },
    {
     "title": "Trump says he will let export-control bill become law without his signature",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Male suspect, 75, charged in 1970 killing of teen cheerleader found near creek canyon",
+    "date": "2026-12-28T00:02:25+00:00"
+   },
+   {
     "title": "Christmas Day travelers stranded hundreds of miles from destination after airport curfew derails flight",
     "date": "2026-12-27T23:50:37+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "19-year-old Marlins prospect Pedro Montero dies after traffic accident in Dominican Republic",
     "date": "2026-12-27T21:25:49+00:00"
-   },
-   {
-    "title": "Large herd of elk completely takes over a Colorado town and brings the traffic to a grinding halt",
-    "date": "2026-12-27T20:43:48+00:00"
    }
   ]
  }
