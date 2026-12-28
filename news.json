@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-28T22:55:12.987762+00:00",
+ "updated": "2026-12-28T23:00:12.670191+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אחרי ההכרזות החגיגיות: ה\"מוקש\" בדרך ליחסים עם סוריה, והאפשרויות הריאליות שעל הפרק",
+    "date": "2026-12-28T22:52:02+00:00"
+   },
    {
     "title": "בין איילון להר המכוש והדאחייה: האזהרה של איזנקוט והחזיתות הבוערות",
     "date": "2026-12-28T22:39:30+00:00"
@@ -41,10 +45,6 @@
    {
     "title": "נכנס בנקודת שפל: שלושת האתגרים של \"הדובר הלאומי\" הגרי",
     "date": "2026-12-28T20:54:17+00:00"
-   },
-   {
-    "title": "אחרי ההכרזות החגיגיות: ה\"מוקש\" בדרך ליחסים עם סוריה, והאפשרויות הריאליות שעל הפרק",
-    "date": "2026-12-28T20:31:27+00:00"
    },
    {
     "title": "\"השגחה עליונה\": הם קראו לבנם על שם אריאל - וירדן ביבס חילץ אותם מהבוץ | תיעוד",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "'The View' host Ana Navarro warns Trump critics to remember Cuban suffering, saying 'there's two sides'",
+    "date": "2026-12-28T22:50:47+00:00"
+   },
+   {
     "title": "After the Dianna Russini saga, Mike Vrabel is complaining that NFL insiders don't call him enough",
     "date": "2026-12-28T22:46:52+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Taco Bell fans divided as chain adds 3 value menu items under $3, drops 3 staples",
     "date": "2026-12-28T20:45:23+00:00"
-   },
-   {
-    "title": "Sophie Cunningham is feeling the Christmas Blues, Aaron Glenn humiliates Vrabel & Dolphins complete the tank!",
-    "date": "2026-12-28T20:34:06+00:00"
    }
   ]
  }
