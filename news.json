@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T12:29:45.347387+00:00",
+ "updated": "2026-12-28T12:34:45.221527+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
+    "date": "2026-12-28T12:32:50+00:00"
+   },
+   {
+    "title": "This unique fintech software stock lagged the market in 2026. Now it could bounce back, Bank of America says",
+    "date": "2026-12-28T12:30:31+00:00"
+   },
+   {
     "title": "U.S. closes Cuba airspace to commercial flights after attack",
     "date": "2026-12-28T12:25:14+00:00"
    },
    {
     "title": "Stocks making the biggest moves premarket: Nvidia, CoreWeave, Coinbase & more",
     "date": "2026-12-28T12:23:14+00:00"
-   },
-   {
-    "title": "Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
-    "date": "2026-12-28T12:14:32+00:00"
    },
    {
     "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
@@ -145,10 +149,6 @@
    {
     "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
     "date": "2026-12-28T01:54:58+00:00"
-   },
-   {
-    "title": "Trump says he will let export-control bill become law without his signature",
-    "date": "2026-12-27T22:58:31+00:00"
    }
   ],
   "fox": [
