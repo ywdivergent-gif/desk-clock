@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:49:58.735496+00:00",
+ "updated": "2026-12-28T19:54:58.575795+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+    "date": "2026-12-28T19:49:20+00:00"
+   },
+   {
     "title": "The housing market is still struggling, but prices keep rising. Here's why",
     "date": "2026-12-28T19:37:42+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
     "date": "2026-12-28T16:52:31+00:00"
-   },
-   {
-    "title": "Two travel stocks on Josh Brown's list are giving investors a new buying opportunity into 2027",
-    "date": "2026-12-28T16:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Turn old tapes and photos into digital files you can share with a $10 iMemories kit on sale for Fox readers",
+    "date": "2026-12-28T19:48:37+00:00"
+   },
    {
     "title": "Woman went toe-to-toe with a raccoon on Christmas night to save dog the determined animal repeatedly attacked",
     "date": "2026-12-28T19:13:37+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Cavaliers look to cover 10.5-point spread against red-hot Celtics in Boston",
     "date": "2026-12-28T17:22:35+00:00"
-   },
-   {
-    "title": "Army vs. Virginia Tech Military Bowl best bets: service academies just don't lose bowl games",
-    "date": "2026-12-28T17:22:17+00:00"
    }
   ]
  }
