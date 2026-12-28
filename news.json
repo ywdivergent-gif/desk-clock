@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T19:54:58.575795+00:00",
+ "updated": "2026-12-28T19:59:58.550102+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-    "date": "2026-12-28T19:49:20+00:00"
+    "title": "The housing market is still struggling, but prices keep rising. Here's why",
+    "date": "2026-12-28T19:56:55+00:00"
    },
    {
-    "title": "The housing market is still struggling, but prices keep rising. Here's why",
-    "date": "2026-12-28T19:37:42+00:00"
+    "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+    "date": "2026-12-28T19:49:20+00:00"
    },
    {
     "title": "The biggest winners of the data center backlash are hyperscalers. Here's why",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Sacramento Kings forced to apologize after making embarrassing mistake during fan giveaway",
+    "date": "2026-12-28T19:55:17+00:00"
+   },
+   {
     "title": "Turn old tapes and photos into digital files you can share with a $10 iMemories kit on sale for Fox readers",
     "date": "2026-12-28T19:48:37+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Woman traveling home for Christmas killed by police officer in mysterious encounter as family left outraged",
     "date": "2026-12-28T17:43:23+00:00"
-   },
-   {
-    "title": "Cavaliers look to cover 10.5-point spread against red-hot Celtics in Boston",
-    "date": "2026-12-28T17:22:35+00:00"
    }
   ]
  }
