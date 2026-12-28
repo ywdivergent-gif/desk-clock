@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-28T10:09:32.194675+00:00",
+ "updated": "2026-12-28T10:14:32.315831+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "החלטה דרמטית בפרשת בזק-יס: אלוביץ' זוכה משניים מהאישומים נגדו",
+    "date": "2026-12-28T10:04:50+00:00"
+   },
    {
     "title": "אין שינוי בתוכנית: זה אלוף פיקוד המרכז הבא, שיחליף את הקצין שכ\"ץ הדיח בשידור חי",
     "date": "2026-12-28T09:28:37+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בגזרת סוריה טוענים למחסור בחיילים: \"מוגבלים בגלל בירוקרטיה צה\"לית\"",
     "date": "2026-12-28T06:17:31+00:00"
-   },
-   {
-    "title": "בקיבוץ בצפון ובדימונה: שתי נשים נספו בשריפות קטלניות",
-    "date": "2026-12-28T05:56:12+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-    "date": "2026-12-28T10:04:19+00:00"
+    "date": "2026-12-28T10:10:23+00:00"
    },
    {
     "title": "Stock futures fall at start of final trading week of 2026 as traders weigh Cuba strike: Live updates",
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Americans make tons of time for Harry Potter. But what about the Bible?",
+    "date": "2026-12-28T10:00:37+00:00"
+   },
+   {
+    "title": "The five most important words in American politics in 2026 will lead us into 2027",
+    "date": "2026-12-28T10:00:19+00:00"
+   },
+   {
+    "title": "School choice movement must learn some huge lessons from Texas defeat",
+    "date": "2026-12-28T10:00:07+00:00"
+   },
+   {
     "title": "Think your taxes are too complicated to file for free? Think again",
     "date": "2026-12-28T09:00:38+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Zach Ertz still hasn't spoken to Nick Sirianni after Eagles denied him receptions record: report",
     "date": "2026-12-28T02:02:16+00:00"
-   },
-   {
-    "title": "After-Christmas wish list: Democrats weigh their most consequential Senate move",
-    "date": "2026-12-28T01:45:05+00:00"
-   },
-   {
-    "title": "Did Miami Dolphins purposefully tank for first overall pick in ugly loss to Los Angeles Chargers?",
-    "date": "2026-12-28T01:39:11+00:00"
-   },
-   {
-    "title": "Dolphins' pass rusher says teammates 'don't give a f— about' the No 1 pick after loss to Chargers",
-    "date": "2026-12-28T01:34:43+00:00"
    }
   ]
  }
