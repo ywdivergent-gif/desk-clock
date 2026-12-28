@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:14:58.829321+00:00",
+ "updated": "2026-12-28T21:19:58.540336+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
+    "date": "2026-12-28T21:18:42+00:00"
+   },
+   {
     "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
     "date": "2026-12-28T20:13:00+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "Powerful storms bring heavy rain and snow to the U.S. East and West coasts",
     "date": "2026-12-28T19:23:02+00:00"
-   },
-   {
-    "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-    "date": "2026-12-28T19:13:57+00:00"
    },
    {
     "title": "Stocks making the biggest moves Monday: Moderna, Dollar Tree, Coinbase, Norwegian Cruise Line & more",
