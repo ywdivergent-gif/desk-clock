@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-28T09:19:32.214782+00:00",
+ "updated": "2026-12-28T09:24:32.286769+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שלג יורד בחרמון, גשם ברחבי הצפון | השיאניות, המכ\"ם - ומה צפוי בהמשך?",
+    "date": "2026-12-28T09:12:23+00:00"
+   },
    {
     "title": "חנקה פעוטות, הכתה אותם וכלאה בחדר חשוך: האישום המזעזע נגד המטפלת מ\"גן הזוועות\"",
     "date": "2026-12-28T08:54:42+00:00"
@@ -37,10 +41,6 @@
    {
     "title": "בגזרת סוריה טוענים למחסור בחיילים: \"מוגבלים בגלל בירוקרטיה צה\"לית\"",
     "date": "2026-12-28T06:17:31+00:00"
-   },
-   {
-    "title": "שלג יורד בחרמון, גשם עז בחיפה וחשש מהצפות | צפו במכ\"ם",
-    "date": "2026-12-28T06:10:43+00:00"
    },
    {
     "title": "בקיבוץ בצפון ובדימונה: שתי נשים נספו בשריפות קטלניות",
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stock futures fall at start of final trading week of 2026 as traders weigh Cuba strike: Live updates",
-    "date": "2026-12-28T08:57:20+00:00"
+    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+    "date": "2026-12-28T09:22:37+00:00"
    },
    {
-    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-    "date": "2026-12-28T08:06:21+00:00"
+    "title": "Stock futures fall at start of final trading week of 2026 as traders weigh Cuba strike: Live updates",
+    "date": "2026-12-28T08:57:20+00:00"
    },
    {
     "title": "How the world’s super rich are investing in 2027 — and what they’re avoiding",
