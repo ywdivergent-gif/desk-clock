@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-28T12:09:45.273929+00:00",
+ "updated": "2026-12-28T12:14:45.204308+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עבר מאות פיגועים והסתיר את מצבו: ניצב בדימוס הוכר כפוסט טראומטי אחרי שנים",
+    "date": "2026-12-28T12:09:25+00:00"
+   },
    {
     "title": "בגלל איומים מיהודים: אבטחה צמודה לקצין מג\"ב שפועל נגד פשיעה לאומנית ביו\"ש",
     "date": "2026-12-28T11:52:50+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מסמך האזהרה שהסעיר את אמ\"ן - והקשר למבצע ההשפעה הקטארי | התמלילים נחשפים",
     "date": "2026-12-28T08:31:17+00:00"
-   },
-   {
-    "title": "מדיניות לפיד החדשה: הגבלת הפעילות הרשמית מול מפלגות רדיקליות בעולם",
-    "date": "2026-12-28T08:29:03+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-    "date": "2026-12-28T12:01:42+00:00"
+    "title": "Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
+    "date": "2026-12-28T12:13:39+00:00"
    },
    {
-    "title": "Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
-    "date": "2026-12-28T11:36:52+00:00"
+    "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
+    "date": "2026-12-28T12:01:42+00:00"
    },
    {
     "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
