@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:04:45.463782+00:00",
+ "updated": "2026-12-28T11:09:45.075657+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
+    "date": "2026-12-28T11:00:01+00:00"
+   },
+   {
     "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
     "date": "2026-12-28T10:52:09+00:00"
    },
@@ -145,13 +149,25 @@
    {
     "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
     "date": "2026-12-27T19:33:03+00:00"
-   },
-   {
-    "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
-    "date": "2026-12-27T13:42:06+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Florida repeat offender spared prison time before allegedly murdering mother, 10-year-old son",
+    "date": "2026-12-28T11:00:29+00:00"
+   },
+   {
+    "title": "Wigs and dresses, 'phantom' day cares and bogus placental bandages: 2026's wildest fraud schemes",
+    "date": "2026-12-28T11:00:26+00:00"
+   },
+   {
+    "title": "Trump’s Cuba strike draws battle lines between anti-regime lawmakers and growing number of Democrats",
+    "date": "2026-12-28T11:00:12+00:00"
+   },
+   {
+    "title": "Is whiskey healthy? Beverage expert weighs in on zero-sugar spirit's risks and antioxidants",
+    "date": "2026-12-28T11:00:05+00:00"
+   },
    {
     "title": "Americans make tons of time for Harry Potter. But what about the Bible?",
     "date": "2026-12-28T10:00:37+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "Six injured in shooting at California Sikh temple, suspect arrested",
     "date": "2026-12-28T03:23:28+00:00"
-   },
-   {
-    "title": "Florida woman accused of killing 3-month-old found in toilet in alleged act of ‘spite’",
-    "date": "2026-12-28T03:21:08+00:00"
-   },
-   {
-    "title": "Abdul El-Sayed warns against military action in Cuba, vows accountability for 'illegal, unjustifiable wars'",
-    "date": "2026-12-28T02:41:51+00:00"
-   },
-   {
-    "title": "Mike Tomlin lays out violent playbook Cowboys should follow as NBC colleagues float his name for head coach",
-    "date": "2026-12-28T02:34:00+00:00"
-   },
-   {
-    "title": "Zach Ertz still hasn't spoken to Nick Sirianni after Eagles denied him receptions record: report",
-    "date": "2026-12-28T02:02:16+00:00"
    }
   ]
  }
