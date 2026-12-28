@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T16:29:45.607507+00:00",
+ "updated": "2026-12-28T16:34:46.321185+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Powerful storms bring heavy rain and snow to the U.S. East and West coasts",
+    "date": "2026-12-28T16:32:43+00:00"
+   },
+   {
     "title": "FAA bars U.S. commercial flights from Cuban airspace after attack, flights rerouted",
     "date": "2026-12-28T16:27:58+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
     "date": "2026-12-28T13:00:41+00:00"
-   },
-   {
-    "title": "Oil futures stabilize after spike following U.S. strike on Cuba",
-    "date": "2026-12-28T11:53:08+00:00"
    }
   ],
   "fox": [
