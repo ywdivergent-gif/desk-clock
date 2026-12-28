@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T21:44:58.435870+00:00",
+ "updated": "2026-12-28T21:49:58.963868+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Jake Paul unsure about boxing future after back-to-back knockout losses: 'Can I stay in there?'",
+    "date": "2026-12-28T21:36:07+00:00"
+   },
+   {
     "title": "Kyle Shanahan apparently learned nothing from losing a Super Bowl to the Kansas City Chiefs",
     "date": "2026-12-28T21:32:41+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "MICHAEL RUIZ: Lindsay Clancy wants cameras at her retrial — and prosecutors don't",
     "date": "2026-12-28T20:06:20+00:00"
-   },
-   {
-    "title": "Pablo Torre, Mina Kimes and antisemitism exposed both sides of the culture war | Bobby Burack",
-    "date": "2026-12-28T20:04:23+00:00"
    }
   ]
  }
