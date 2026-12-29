@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T21:01:14.974262+00:00",
+ "updated": "2026-12-29T21:06:13.374836+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עוד מלחמה באיראן: הצלחה מבצעית שתוביל שוב לכישלון",
+    "date": "2026-12-29T20:56:49+00:00"
+   },
    {
     "title": "גנבו לה 260 אלף שקל, ואת התרופות של ילדיה: \"במשטרה הציעו לי לעבור דירה\"",
     "date": "2026-12-29T20:13:58+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "תחילה חשדו בתאונת עבודה, ואז התברר החשד: פועל הקריס מבנה במכוון על חברו",
     "date": "2026-12-29T17:04:31+00:00"
-   },
-   {
-    "title": "דיווחים: תקלה במפעל רחפנים גרמה לפיצוץ המסתורי בדאחייה, חיזבאללה חושד במוסד",
-    "date": "2026-12-29T16:43:45+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks falter for a second day as longer-dated Treasury yields rise: Live updates",
-    "date": "2026-12-29T20:46:21+00:00"
+    "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb: Live updates",
+    "date": "2026-12-29T21:05:14+00:00"
    },
    {
     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
