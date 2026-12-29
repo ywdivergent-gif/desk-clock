@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T18:01:13.698875+00:00",
+ "updated": "2026-12-29T18:06:13.786278+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נחל עוז דחה את בקשת עמרי מירן לשמר את ביתו: \"יוצר אצלי רגרסיה, אני לא ישן\"",
+    "date": "2026-12-29T18:00:00+00:00"
+   },
    {
     "title": "\"ספקולציות ללא תשתית ראייתית\": תשובת המדינה על ערעור הליכוד על הבחירות",
     "date": "2026-12-29T17:47:39+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שני נערים נעצרו בחשד לתקיפת נהגי אוטובוס במודיעין עילית",
     "date": "2026-12-29T15:41:56+00:00"
-   },
-   {
-    "title": "צעיר מהנגב נעצר בחשד לאיומים על ח\"כ אלמוג כהן ומשפחתו",
-    "date": "2026-12-29T14:38:32+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Clemson Tigers favored in Pop-Tarts Bowl as Drew Mestemaker's absence reshapes the matchup",
+    "date": "2026-12-29T18:00:34+00:00"
+   },
+   {
+    "title": "US warns tourists to avoid crowds in one country over homemade explosives risk",
+    "date": "2026-12-29T18:00:28+00:00"
+   },
+   {
     "title": "Outgoing Democrat blames mainstream media for trying to 'suppress' Trump impeachment efforts",
     "date": "2026-12-29T17:52:48+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Cowgirl Sophie Cunningham hops back on a horse and plans to ride it into the new year",
     "date": "2026-12-29T17:11:52+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: Lead detective finally describes Bryan Kohberger’s motive",
-    "date": "2026-12-29T17:02:20+00:00"
-   },
-   {
-    "title": "University of Michigan clinician killed in apparently random shooting while visiting family for Christmas",
-    "date": "2026-12-29T16:34:28+00:00"
    }
   ]
  }
