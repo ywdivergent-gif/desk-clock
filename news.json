@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T16:41:13.922607+00:00",
+ "updated": "2026-12-29T16:46:13.851896+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "דיווח: תקלה במפעל רחפנים הובילה לפיצוץ בדאחייה. \"חיזבאללה חושד שסוכן מוסד הצית את המחסן\"",
+    "date": "2026-12-29T16:43:45+00:00"
+   },
    {
     "title": "שוטר נאשם שליטף את ירכה של שוטרת ונישק אותה בניידת, בזמן שקפאה במקומה",
     "date": "2026-12-29T16:35:26+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ביו\"ש טוענים: \"180 כבשים נגנבו מחווה, חלק נשחטו\" | טענת הנגד הפלסטינית - והתיעוד",
     "date": "2026-12-29T12:42:33+00:00"
-   },
-   {
-    "title": "\"אם יפלשו - תהרגו אותי\": הוראת קסטרו בן ה-95, ו\"הכטב\"מים מעלי אקספרס\" של קובה",
-    "date": "2026-12-29T12:36:31+00:00"
    }
   ],
   "ynetnews": [
@@ -119,6 +119,10 @@
     "date": "2026-12-29T16:12:58+00:00"
    },
    {
+    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+    "date": "2026-12-29T16:11:44+00:00"
+   },
+   {
     "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
     "date": "2026-12-29T14:59:51+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
     "date": "2026-12-29T13:11:50+00:00"
-   },
-   {
-    "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-    "date": "2026-12-29T13:00:11+00:00"
    }
   ],
   "fox": [
