@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T02:25:12.902435+00:00",
+ "updated": "2026-12-29T02:30:13.031220+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "California school board member who campaigned on protecting students from ICE resigns amid 32 felony charges",
+    "date": "2026-12-29T02:19:25+00:00"
+   },
+   {
     "title": "NYPD employee accused of rape identified as illegal immigrant following ICE arrest",
     "date": "2026-12-29T02:14:47+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Cuban-born MLB stars Yordan Alvarez and Adrian Morejon voice support after US Cuba strikes",
     "date": "2026-12-29T00:10:59+00:00"
-   },
-   {
-    "title": "Common evening habit could quietly worsen winter depression, wellness expert warns",
-    "date": "2026-12-29T00:07:44+00:00"
    }
   ]
  }
