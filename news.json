@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-29T03:55:12.852641+00:00",
+ "updated": "2026-12-29T04:00:13.059894+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "חשש להצפות במישור החוף הדרומי, הגשם יתחזק לקראת הערב | התחזית לסילבסטר",
+    "title": "קר מהרגיל וחשש להצפות, הגשם יתחזק לקראת הערב | המכ\"ם - והשיאניות",
     "date": "2026-12-29T03:25:57+00:00"
    },
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to the test",
-    "date": "2026-12-29T03:53:29+00:00"
+    "date": "2026-12-29T03:55:19+00:00"
    },
    {
     "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Wife of Mexico soccer star Julian Quinones dies days after couple celebrated Christmas together",
+    "date": "2026-12-29T03:46:16+00:00"
+   },
+   {
     "title": "Carmelo Hayes, Cruz Montana bring tag team gold to 946 as duo stays hot",
     "date": "2026-12-29T02:28:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Buccaneers' Todd Bowles keeping door open on Bucky Irving reunion despite running back's latest social post",
     "date": "2026-12-29T00:28:27+00:00"
-   },
-   {
-    "title": "Luke Wafle wants out, USC has a contract and college football could have its next legal battle",
-    "date": "2026-12-29T00:13:01+00:00"
    }
   ]
  }
