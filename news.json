@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:40:45.913036+00:00",
+ "updated": "2026-12-29T11:45:46.060763+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
+    "date": "2026-12-29T11:42:01+00:00"
+   },
+   {
     "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
     "date": "2026-12-29T11:19:30+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "The housing market is still struggling, but prices keep rising. Here's why",
     "date": "2026-12-28T19:56:55+00:00"
-   },
-   {
-    "title": "The biggest winners of the data center backlash are hyperscalers. Here's why",
-    "date": "2026-12-28T19:33:35+00:00"
    }
   ],
   "fox": [
