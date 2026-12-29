@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:35:46.098954+00:00",
+ "updated": "2026-12-29T12:40:46.140555+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "New York Times likens JK Rowling to sexual predators while ignoring her defense of female athletes",
+    "date": "2026-12-29T12:35:20+00:00"
+   },
+   {
     "title": "Sarah Spain calls Sophie Cunningham a ‘gigantic jacka--’ 12 days after urging respect for WNBA players",
     "date": "2026-12-29T12:10:25+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Whistleblower lawsuit rocks Minnesota as insider exposes disturbing retaliation over fraud warnings: 'Gagged'",
     "date": "2026-12-29T10:00:44+00:00"
-   },
-   {
-    "title": "Trump's Havana strike lights fuse on war powers showdown",
-    "date": "2026-12-29T10:00:38+00:00"
    }
   ]
  }
