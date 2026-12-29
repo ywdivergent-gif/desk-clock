@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:16:13.642540+00:00",
+ "updated": "2026-12-29T16:21:13.578126+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,18 @@
   ],
   "cnbc": [
    {
+    "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
+    "date": "2026-12-29T16:16:00+00:00"
+   },
+   {
+    "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+    "date": "2026-12-29T16:12:58+00:00"
+   },
+   {
+    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+    "date": "2026-12-29T16:11:44+00:00"
+   },
+   {
     "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
     "date": "2026-12-29T15:55:32+00:00"
    },
@@ -137,21 +149,13 @@
    {
     "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
     "date": "2026-12-29T13:11:50+00:00"
-   },
-   {
-    "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
-    "date": "2026-12-29T13:00:11+00:00"
-   },
-   {
-    "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
-    "date": "2026-12-29T12:53:48+00:00"
-   },
-   {
-    "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-    "date": "2026-12-29T12:03:33+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Mother in coma after boyfriend doused her in kerosene, set her on fire on Christmas: police",
+    "date": "2026-12-29T16:13:31+00:00"
+   },
    {
     "title": "Team USA gold medalists light Olympic Cauldron to kick off NHL Winter Classic festivities",
     "date": "2026-12-29T16:10:23+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "America isn't finished, no matter what the merchants of misery say",
     "date": "2026-12-29T14:50:29+00:00"
-   },
-   {
-    "title": "Hackers hide website text to trick AI assistants",
-    "date": "2026-12-29T14:42:31+00:00"
    }
   ]
  }
