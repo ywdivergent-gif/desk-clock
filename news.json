@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T20:21:13.809252+00:00",
+ "updated": "2026-12-29T20:26:13.593219+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גנבו לה 260 אלף שקל, ואת התרופות של ילדיה: \"במשטרה הציעו לי לעבור דירה\"",
+    "date": "2026-12-29T20:13:58+00:00"
+   },
    {
     "title": "עשור אחרי הטבח שזעזע את יפן: הוצא להורג \"מעריץ היטלר\" שרצח 19 אנשים עם מוגבלות",
     "date": "2026-12-29T20:07:11+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "דיווחים: תקלה במפעל רחפנים גרמה לפיצוץ המסתורי בדאחייה, חיזבאללה חושד במוסד",
     "date": "2026-12-29T16:43:45+00:00"
-   },
-   {
-    "title": "שוטר נאשם שליטף את ירכה של שוטרת ונישק אותה בניידת, בזמן שקפאה במקומה",
-    "date": "2026-12-29T16:35:26+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 + a Mystery Free Entry for Lakers vs Rockets",
+    "date": "2026-12-29T20:20:32+00:00"
+   },
+   {
     "title": "Fanatics Sportsbook promo code FOXNEWS: Claim $1000 in FanCash when betting on Mavericks vs Heat",
     "date": "2026-12-29T20:08:55+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Warriors acquire Anthony Davis in blockbuster trade, sending Draymond Green to Wizards: reports",
     "date": "2026-12-29T19:10:19+00:00"
-   },
-   {
-    "title": "Venezuelan illegal immigrant who entered US via Biden program accused of raping autistic Uber passenger",
-    "date": "2026-12-29T19:09:53+00:00"
    }
   ]
  }
