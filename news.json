@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:51:13.732149+00:00",
+ "updated": "2026-12-29T18:56:13.830436+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+    "date": "2026-12-29T18:51:49+00:00"
+   },
+   {
     "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
     "date": "2026-12-29T18:49:15+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
     "date": "2026-12-29T16:12:58+00:00"
-   },
-   {
-    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-    "date": "2026-12-29T16:11:44+00:00"
    }
   ],
   "fox": [
