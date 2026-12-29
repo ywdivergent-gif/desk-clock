@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:20:12.544064+00:00",
+ "updated": "2026-12-29T00:25:12.488024+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
+    "date": "2026-12-29T00:21:14+00:00"
+   },
+   {
     "title": "S&P 500 futures slip after major averages kick off final trading week of 2026 on a losing note: Live updates",
     "date": "2026-12-28T23:49:29+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "From AI bets to oil shocks: Turbulent 2026 in six charts",
     "date": "2026-12-28T17:31:11+00:00"
-   },
-   {
-    "title": "Singapore charges former Nvidia customer Megaspeed over $162 million in alleged criminal proceeds",
-    "date": "2026-12-28T17:16:45+00:00"
    }
   ],
   "fox": [
