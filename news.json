@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T18:56:13.830436+00:00",
+ "updated": "2026-12-29T19:01:13.735200+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Where can you borrow up to $500 fast?",
+    "date": "2026-12-29T18:57:39+00:00"
+   },
+   {
     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
     "date": "2026-12-29T18:51:49+00:00"
    },
@@ -139,10 +143,6 @@
     "date": "2026-12-29T16:55:33+00:00"
    },
    {
-    "title": "Where can you borrow up to $500 fast?",
-    "date": "2026-12-29T16:25:00+00:00"
-   },
-   {
     "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
     "date": "2026-12-29T16:16:00+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Cuba’s drones could threaten US forces even if they can’t reach Florida, experts warn",
+    "date": "2026-12-29T18:55:45+00:00"
+   },
    {
     "title": "DNC picks ex-director of Harris' dark money group for 2028 debates despite new restrictions",
     "date": "2026-12-29T18:45:32+00:00"
@@ -194,10 +198,6 @@
    },
    {
     "title": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
-    "date": "2026-12-29T17:24:38+00:00"
-   },
-   {
-    "title": "Giants' Cam Skattebo reacts to viral confrontation with John Harbaugh, lack of usage in loss to Lions",
     "date": "2026-12-29T17:24:38+00:00"
    }
   ]
