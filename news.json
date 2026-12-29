@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T18:46:13.860285+00:00",
+ "updated": "2026-12-29T18:51:13.732149+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"תשתקי, עלווית מטונפת!\": הנשים שנחטפות ונאנסות בסוריה שאחרי אסד",
+    "date": "2026-12-29T18:41:05+00:00"
+   },
    {
     "title": "נתניהו ביקש מאיזנקוט: \"אל תפגע באבטחה שלי ושל משפחתי\"",
     "date": "2026-12-29T18:33:17+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הדלאי למה בירך, בסין זועמים: ילד בן 11 הוכתר למנהיג הרוחני החדש של מונגוליה",
     "date": "2026-12-29T16:30:11+00:00"
-   },
-   {
-    "title": "האב השכול פרץ בדמעות מול הח\"כ בכנסת: \"אני אמשיך למות עם הכאב\"",
-    "date": "2026-12-29T16:27:44+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
+    "date": "2026-12-29T18:49:15+00:00"
+   },
+   {
     "title": "Moderna wins U.S. appeal, avoids $1.3 billion payment in Arbutus patent settlement",
     "date": "2026-12-29T18:32:46+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
     "date": "2026-12-29T17:56:37+00:00"
-   },
-   {
-    "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
-    "date": "2026-12-29T17:47:36+00:00"
    },
    {
     "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "DNC picks ex-director of Harris' dark money group for 2028 debates despite new restrictions",
+    "date": "2026-12-29T18:45:32+00:00"
+   },
    {
     "title": "Washington Supreme Court commissioner denies emergency bid to keep males out of girls' sports",
     "date": "2026-12-29T18:41:09+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Giants' Cam Skattebo reacts to viral confrontation with John Harbaugh, lack of usage in loss to Lions",
     "date": "2026-12-29T17:24:38+00:00"
-   },
-   {
-    "title": "'I miss the old Hershey's Kisses': Bakers say holiday staple won't melt anymore",
-    "date": "2026-12-29T17:15:36+00:00"
    }
   ]
  }
