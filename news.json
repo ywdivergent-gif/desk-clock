@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-29T12:40:46.140555+00:00",
+ "updated": "2026-12-29T12:45:45.888238+00:00",
  "feeds": {
   "ynet": [
    {
     "title": "\"אם יפלשו - תהרגו אותי\": הוראת קסטרו בן ה-95, ו\"הכטב\"מים מעלי אקספרס\" של קובה",
-    "date": "2026-12-29T12:18:30+00:00"
+    "date": "2026-12-29T12:36:31+00:00"
    },
    {
     "title": "יאיר גולן ביקר במוקד הפרעות בת\"א: \"זה טרור\"",
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Treasury yields rise as investors await Fed Minutes",
+    "date": "2026-12-29T12:41:26+00:00"
+   },
+   {
     "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
     "date": "2026-12-29T12:03:33+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
     "date": "2026-12-29T09:55:34+00:00"
-   },
-   {
-    "title": "Treasury yields rise as investors await Fed Minutes",
-    "date": "2026-12-29T09:23:15+00:00"
    },
    {
     "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
