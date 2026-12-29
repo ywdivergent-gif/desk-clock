@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T22:41:27.655481+00:00",
+ "updated": "2026-12-29T22:46:27.903542+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "משרידי משטר אסד, דרך הזיקה לאיראן: התעצמות חיזבאללה ואיום הנשק הכימי",
+    "date": "2026-12-29T22:40:46+00:00"
+   },
    {
     "title": "חזיז ורע\"מ",
     "date": "2026-12-29T22:03:00+00:00"
@@ -25,10 +29,6 @@
    {
     "title": "\"החות'ים של הקריביים\": העימות על קובה באו\"ם - וההטפה של פוטין: \"הפרת הדין הבינלאומי\"",
     "date": "2026-12-29T21:57:18+00:00"
-   },
-   {
-    "title": "משרידי משטר אסד, דרך הזיקה לאיראן: התעצמות חיזבאללה ואיום הנשק הכימי",
-    "date": "2026-12-29T21:01:15+00:00"
    },
    {
     "title": "עוד תקיפה באיראן תהיה הצלחה מבצעית שתוביל שוב לכישלון",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Dan Le Batard wants his far-left audience to know he still hates Trump, despite his Cuba comments",
+    "date": "2026-12-29T22:32:36+00:00"
+   },
+   {
     "title": "Tuesday NBA best bets: The public is laying points, and the big money is on four underdogs",
     "date": "2026-12-29T22:25:14+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "5 airline crew members flagged in surprise airport drug screening tests",
     "date": "2026-12-29T21:05:30+00:00"
-   },
-   {
-    "title": "Simone Biles flaunts her expensive bag, Dabo Swinney is yearning for Pop-Tarts & a holy Chow!",
-    "date": "2026-12-29T20:54:29+00:00"
    }
   ]
  }
