@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T17:36:13.718276+00:00",
+ "updated": "2026-12-29T17:41:13.883547+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אמילי נהרגה בהתהפכות טרקטורון בבטומי: \"היא שכבה מדממת, לקח זמן עד שהגיעו\"",
+    "date": "2026-12-29T17:35:21+00:00"
+   },
    {
     "title": "איזנקוט במטה שב\"כ: \"יש לי אמון בזיני, ניסיונות להכניס את הארגון לוויכוח הפנימי לא רצויים\"",
     "date": "2026-12-29T17:22:06+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הפקק עמד, נהג המשאית המשיך ב-50 קמ\"ש - ונאשם בגרימת מותן של 3 נשים",
     "date": "2026-12-29T14:30:56+00:00"
-   },
-   {
-    "title": "טבח מזעזע באפריקה: \"ג'יהאדיסטים חטפו 34 נוצרים מכנסייה וערפו את ראשיהם\"",
-    "date": "2026-12-29T14:09:23+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves Tuesday: IonQ, Coinbase, Broadcom & more",
-    "date": "2026-12-29T17:23:31+00:00"
+    "date": "2026-12-29T17:36:09+00:00"
    },
    {
     "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "SEC must prove itself this postseason to avoid ‘overrated’ label in 12-team College Football Playoff era",
+    "date": "2026-12-29T17:31:37+00:00"
+   },
+   {
     "title": "Giants' Cam Skattebo reacts to viral confrontation with John Harbaugh, lack of usage in loss to Lions",
     "date": "2026-12-29T17:24:38+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Mother in coma after boyfriend doused her in kerosene, set her on fire on Christmas: police",
     "date": "2026-12-29T16:13:31+00:00"
-   },
-   {
-    "title": "Team USA gold medalists light Olympic Cauldron to kick off NHL Winter Classic festivities",
-    "date": "2026-12-29T16:10:23+00:00"
    }
   ]
  }
