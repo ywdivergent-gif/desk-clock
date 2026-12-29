@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:11:13.813929+00:00",
+ "updated": "2026-12-29T17:16:13.625600+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Tuesday: IonQ, Coinbase, Broadcom & more",
+    "date": "2026-12-29T17:11:53+00:00"
+   },
+   {
     "title": "Moderna wins U.S. appeal, avoids $1.3 billion payment in Arbutus patent settlement",
     "date": "2026-12-29T17:05:27+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
     "date": "2026-12-29T16:49:39+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Tuesday: IonQ, Coinbase, Broadcom & more",
-    "date": "2026-12-29T16:38:53+00:00"
    },
    {
     "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
