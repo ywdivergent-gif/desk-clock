@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T14:40:46.127239+00:00",
+ "updated": "2026-12-29T14:45:46.511557+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "צעיר מהנגב נעצר בחשד לאיומים על ח\"כ אלמוג כהן ומשפחתו",
+    "date": "2026-12-29T14:38:32+00:00"
+   },
    {
     "title": "הפקק עמד, נהג המשאית המשיך ב-50 קמ\"ש - ונאשם בגרימת מותן של 3 נשים",
     "date": "2026-12-29T14:30:56+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "דוח איכות החיים בישראל: שיא שלילי של שני עשורים במתמטיקה, חריגות במזהמים",
     "date": "2026-12-29T10:59:00+00:00"
-   },
-   {
-    "title": "\"ניצלו בנס\": בנות 9 מצאו רימון רסס ליד גן השעשועים במושב | תיעוד",
-    "date": "2026-12-29T10:56:40+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+    "date": "2026-12-29T14:41:01+00:00"
+   },
+   {
     "title": "Our top 10 things to watch in the stock market Tuesday",
     "date": "2026-12-29T14:16:41+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
     "date": "2026-12-29T13:11:50+00:00"
-   },
-   {
-    "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-    "date": "2026-12-29T13:09:44+00:00"
    },
    {
     "title": "Stocks making the biggest moves premarket: IonQ, Coinbase, Broadcom & more",
