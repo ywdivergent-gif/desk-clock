@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:15:33.672357+00:00",
+ "updated": "2026-12-29T04:20:33.763639+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Detroit Lions have second player hospitalized during a game this season as collision forces safety out of game",
+    "date": "2026-12-29T04:09:00+00:00"
+   },
+   {
     "title": "Illegal immigrant accused of Texas murder had lengthy criminal history and deportation order, DHS says",
     "date": "2026-12-29T03:58:57+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "US forces take out Iranian sea drone suspected of attempting to plant mines in critical waterway",
     "date": "2026-12-29T01:15:45+00:00"
-   },
-   {
-    "title": "Former Detroit reparations official wants $1K payments, citing 'post-traumatic slave syndrome, unpaid invoice'",
-    "date": "2026-12-29T00:39:29+00:00"
    }
   ]
  }
