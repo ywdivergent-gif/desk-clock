@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:36:27.708179+00:00",
+ "updated": "2026-12-29T23:41:28.122093+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
-    "date": "2026-12-29T23:29:24+00:00"
+    "date": "2026-12-29T23:39:28+00:00"
    },
    {
     "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Fanatics Sportsbook promo code FOXNEWS unlocks $1000 FanCash bonus for Lakers vs Rockets",
+    "date": "2026-12-29T23:30:23+00:00"
+   },
+   {
     "title": "BetMGM bonus code FOXNEWS: Cover your first bet on Lakers vs Rockets up to $1500",
     "date": "2026-12-29T23:24:14+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Nicaragua's pro-Marxist-run baseball league expels Cuban player over Instagram post urging freedom for Cuba",
     "date": "2026-12-29T22:05:41+00:00"
-   },
-   {
-    "title": "Boater’s body found in pond on wealthy resort island after Christmas search: report",
-    "date": "2026-12-29T21:55:01+00:00"
    }
   ]
  }
