@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T09:30:33.803935+00:00",
+ "updated": "2026-12-29T09:35:33.819434+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"טייוואן חלק מסין, הפלישה בלתי נמנעת\". ההצהרה הדרמטית של טראמפ - והתקדים המסוכן בקובה",
+    "date": "2026-12-29T09:24:47+00:00"
+   },
    {
     "title": "הפצ\"ר מזהיר מפני התגברות הפשיעה הלאומנית ביו\"ש: \"תופעה חמורה ובזויה\"",
     "date": "2026-12-29T09:20:53+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מחוץ לסטנדרט של ה-OECD, בפער גדול מאירופה: \"כיתות הסרדינים\" של ישראל",
     "date": "2026-12-29T05:07:46+00:00"
-   },
-   {
-    "title": "קר מהרגיל וחשש להצפות, הגשם יתחזק לקראת הערב | המכ\"ם - והשיאניות",
-    "date": "2026-12-29T03:25:57+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Inside the $200 million Texas facility helping NASA prepare to build a home on the moon",
+    "date": "2026-12-29T09:23:58+00:00"
+   },
+   {
     "title": "Satellite imagery reveals damage from US airstrikes on Cuban military targets in Havana",
     "date": "2026-12-29T09:03:17+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Kansas City Chiefs reaffirmed that they're Super Bowl contenders in NFL's ugly Week 16",
     "date": "2026-12-29T01:55:17+00:00"
-   },
-   {
-    "title": "Los Angeles Times reports immigrant smugglers 'struggling' after Trump closed the border",
-    "date": "2026-12-29T01:46:34+00:00"
    }
   ]
  }
