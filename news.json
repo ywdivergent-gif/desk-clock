@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:55:45.847338+00:00",
+ "updated": "2026-12-29T12:00:46.013703+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Inside the financial empire behind Cuba’s communist regime",
+    "date": "2026-12-29T11:54:34+00:00"
+   },
+   {
     "title": "No tip for a cone: Woman rejects $2 checkout prompt at ice cream shop, gets 'scowl'",
     "date": "2026-12-29T11:00:33+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Satellite imagery reveals damage from US airstrikes on Cuban military targets in Havana",
     "date": "2026-12-29T09:03:17+00:00"
-   },
-   {
-    "title": "WATCH: Thousands of communist exiles chant ‘we want to be free from communists,' slander DSA Democrats",
-    "date": "2026-12-29T09:02:47+00:00"
    }
   ]
  }
