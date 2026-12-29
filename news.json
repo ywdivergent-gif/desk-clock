@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T10:20:46.000358+00:00",
+ "updated": "2026-12-29T10:25:46.084234+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מי ראוי לשבת סביב שולחן האמת?",
+    "date": "2026-12-29T10:16:44+00:00"
+   },
    {
     "title": "ניצחון ראשון לגולן בעליון: נדחה הערעור של שרה נתניהו",
     "date": "2026-12-29T10:00:53+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בת 3 מכסה בחול את קבר אביה שנרצח ביריות: \"היא שואלת מתי הוא יחזור\"",
     "date": "2026-12-29T06:13:06+00:00"
-   },
-   {
-    "title": "עם חלונות ממוגני ירי, ג'קוזי ובריכה: המשטרה סגרה את הפנטהאוז של בכרי",
-    "date": "2026-12-29T06:10:39+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
+    "date": "2026-12-29T10:23:53+00:00"
+   },
+   {
     "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
     "date": "2026-12-29T09:55:34+00:00"
    },
@@ -141,10 +145,6 @@
    {
     "title": "The housing market is still struggling, but prices keep rising. Here's why",
     "date": "2026-12-28T19:56:55+00:00"
-   },
-   {
-    "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
-    "date": "2026-12-28T19:49:20+00:00"
    },
    {
     "title": "The biggest winners of the data center backlash are hyperscalers. Here's why",
