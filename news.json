@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T09:25:33.807781+00:00",
+ "updated": "2026-12-29T09:30:33.803935+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הפצ\"ר מזהיר מפני התגברות הפשיעה הלאומנית ביו\"ש: \"תופעה חמורה ובזויה\"",
+    "date": "2026-12-29T09:20:53+00:00"
+   },
    {
     "title": "הציבור הערבי רוצה מחאה או השפעה?",
     "date": "2026-12-29T09:18:18+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "קר מהרגיל וחשש להצפות, הגשם יתחזק לקראת הערב | המכ\"ם - והשיאניות",
     "date": "2026-12-29T03:25:57+00:00"
-   },
-   {
-    "title": "להיות פלסטיני במדינה היהודית: האתגר של ערביי ישראל",
-    "date": "2026-12-29T03:00:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Treasury yields rise as investors await Fed Minutes",
+    "date": "2026-12-29T09:23:15+00:00"
+   },
+   {
     "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
     "date": "2026-12-29T09:05:36+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
     "date": "2026-12-28T19:49:20+00:00"
-   },
-   {
-    "title": "The biggest winners of the data center backlash are hyperscalers. Here's why",
-    "date": "2026-12-28T19:33:35+00:00"
    }
   ],
   "fox": [
