@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:11:14.423891+00:00",
+ "updated": "2026-12-29T16:16:13.642540+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Team USA gold medalists light Olympic Cauldron to kick off NHL Winter Classic festivities",
+    "date": "2026-12-29T16:10:23+00:00"
+   },
+   {
     "title": "Danica McKellar says leaving Los Angeles for Tennessee got her away from 'concrete and honking'",
     "date": "2026-12-29T16:00:05+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Hackers hide website text to trick AI assistants",
     "date": "2026-12-29T14:42:31+00:00"
-   },
-   {
-    "title": "Bengals' Joe Burrow explains how he got trapped underneath American flag before game vs Colts",
-    "date": "2026-12-29T14:12:14+00:00"
    }
   ]
  }
