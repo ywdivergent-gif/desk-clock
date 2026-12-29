@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T15:51:20.076345+00:00",
+ "updated": "2026-12-29T15:56:13.786980+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+    "date": "2026-12-29T15:55:32+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Tuesday: IonQ, Coinbase, Broadcom & more",
     "date": "2026-12-29T15:02:52+00:00"
    },
    {
     "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
     "date": "2026-12-29T14:59:51+00:00"
-   },
-   {
-    "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-    "date": "2026-12-29T14:59:31+00:00"
    },
    {
     "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "ASRA NOMANI: Protest Inc. changes flags as influence network for Cuba mobilizes nationwide",
+    "date": "2026-12-29T15:45:54+00:00"
+   },
    {
     "title": "Ina Garten swears by this $24 olive oil — and it's finally back on Amazon",
     "date": "2026-12-29T15:26:49+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "New 'Harry Potter' show pulls 46.8 million viewers as campaign to undermine J.K. Rowling adaptation fails",
     "date": "2026-12-29T13:53:23+00:00"
-   },
-   {
-    "title": "Iowa coach Kirk Ferentz likens Notre Dame to the Dallas Cowboys ahead of Cotton Bowl showdown",
-    "date": "2026-12-29T13:52:03+00:00"
    }
   ]
  }
