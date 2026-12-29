@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:01:13.735200+00:00",
+ "updated": "2026-12-29T19:06:13.677747+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+    "date": "2026-12-29T19:01:43+00:00"
+   },
+   {
     "title": "Where can you borrow up to $500 fast?",
     "date": "2026-12-29T18:57:39+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
     "date": "2026-12-29T16:16:00+00:00"
-   },
-   {
-    "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-    "date": "2026-12-29T16:12:58+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Miami official who fled Cuba calls on Trump to ‘finish the job’ as city celebrates Havana strikes",
+    "date": "2026-12-29T18:57:07+00:00"
+   },
    {
     "title": "Cuba’s drones could threaten US forces even if they can’t reach Florida, experts warn",
     "date": "2026-12-29T18:55:45+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "SEC must prove itself this postseason to avoid ‘overrated’ label in 12-team College Football Playoff era",
     "date": "2026-12-29T17:31:37+00:00"
-   },
-   {
-    "title": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
-    "date": "2026-12-29T17:24:38+00:00"
    }
   ]
  }
