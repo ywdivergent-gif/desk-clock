@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T20:11:13.770068+00:00",
+ "updated": "2026-12-29T20:16:13.717112+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "עשור אחרי הטבח שזעזע את יפן: הוצא להורג \"מעריץ היטלר\" שרצח 19 אנשים עם מוגבלות",
+    "date": "2026-12-29T20:07:11+00:00"
+   },
    {
     "title": "\"תשתקי, עלווית מטונפת!\": הנשים שנחטפות ונאנסות בסוריה שאחרי אסד",
     "date": "2026-12-29T18:41:05+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "שוטר נאשם שליטף את ירכה של שוטרת ונישק אותה בניידת, בזמן שקפאה במקומה",
     "date": "2026-12-29T16:35:26+00:00"
-   },
-   {
-    "title": "הדלאי למה בירך, בסין זועמים: ילד בן 11 הוכתר למנהיג הרוחני החדש של מונגוליה",
-    "date": "2026-12-29T16:30:11+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Fanatics Sportsbook promo code FOXNEWS: Claim $1000 in FanCash when betting on Mavericks vs Heat",
+    "date": "2026-12-29T20:08:55+00:00"
+   },
+   {
     "title": "Can Trump’s counter-cartel coalition become the new front in isolating Cuba?",
     "date": "2026-12-29T20:03:37+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Venezuelan illegal immigrant who entered US via Biden program accused of raping autistic Uber passenger",
     "date": "2026-12-29T19:09:53+00:00"
-   },
-   {
-    "title": "Clemson AD offers up pathetic reason behind Tigers opting out of sprinkles-themed helmets for Pop-Tarts Bowl",
-    "date": "2026-12-29T19:02:32+00:00"
    }
   ]
  }
