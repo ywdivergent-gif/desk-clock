@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T12:20:46.029475+00:00",
+ "updated": "2026-12-29T12:25:46.778202+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"אם יפלשו - תהרגו אותי\": הוראת קסטרו בן ה-95, ו\"הכטב\"מים מעלי אקספרס\" של קובה",
+    "date": "2026-12-29T12:18:30+00:00"
+   },
    {
     "title": "יאיר גולן ביקר במוקד הפרעות בת\"א: \"זה טרור\"",
     "date": "2026-12-29T11:58:33+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מי ראוי לשבת סביב שולחן האמת?",
     "date": "2026-12-29T10:16:44+00:00"
-   },
-   {
-    "title": "ניצחון ראשון לגולן בעליון: נדחה הערעור של שרה נתניהו",
-    "date": "2026-12-29T10:00:53+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Sarah Spain calls Sophie Cunningham a ‘gigantic jacka--’ 12 days after urging respect for WNBA players",
+    "date": "2026-12-29T12:10:25+00:00"
+   },
+   {
     "title": "Secret of an effective workout has nothing to do with sweat, says gym CEO",
     "date": "2026-12-29T12:00:45+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump's Havana strike lights fuse on war powers showdown",
     "date": "2026-12-29T10:00:38+00:00"
-   },
-   {
-    "title": "Leftist Latin American leaders have ‘vested interest’ in Cuba regime’s survival, expert warns",
-    "date": "2026-12-29T10:00:34+00:00"
    }
   ]
  }
