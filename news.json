@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T18:26:14.035969+00:00",
+ "updated": "2026-12-29T18:31:13.669859+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ההכנות הלקויות, התוכנית הישראלית שלא מומשה | מאחורי הכישלון הצבאי באיראן",
+    "date": "2026-12-29T18:26:05+00:00"
+   },
    {
     "title": "\"ישלם בדם\": איומים על חייו של השר ליברמן",
     "date": "2026-12-29T18:03:37+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ראש המל\"ל ייפגש עם ואנס. דיווח: \"טראמפ עדיין שוקל לחדש את הלחימה עם איראן\"",
     "date": "2026-12-29T16:17:56+00:00"
-   },
-   {
-    "title": "ערבים חוששים לצאת מהבית - כך לא נראית דמוקרטיה",
-    "date": "2026-12-29T15:58:42+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
+    "date": "2026-12-29T18:28:32+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Tuesday: Moderna, Alphabet, SpaceX, Fortinet & more",
     "date": "2026-12-29T17:59:37+00:00"
    },
@@ -131,6 +135,10 @@
     "date": "2026-12-29T16:55:33+00:00"
    },
    {
+    "title": "Where can you borrow up to $500 fast?",
+    "date": "2026-12-29T16:25:00+00:00"
+   },
+   {
     "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
     "date": "2026-12-29T16:16:00+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
     "date": "2026-12-29T16:11:44+00:00"
-   },
-   {
-    "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-    "date": "2026-12-29T14:51:07+00:00"
-   },
-   {
-    "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
-    "date": "2026-12-29T14:12:06+00:00"
    }
   ],
   "fox": [
