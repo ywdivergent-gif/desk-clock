@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-29T17:06:13.875270+00:00",
+ "updated": "2026-12-29T17:11:13.813929+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "דיווח: תקלה במפעל רחפנים הובילה לפיצוץ בדאחייה, \"חיזבאללה חושד שסוכן מוסד הצית את המחסן\"",
+    "title": "תחילה חשדו בתאונת עבודה, ואז התברר החשד: פועל הקריס מבנה במכוון על חברו",
+    "date": "2026-12-29T17:04:31+00:00"
+   },
+   {
+    "title": "דיווחים: תקלה במפעל רחפנים גרמה לפיצוץ המסתורי בדאחייה, חיזבאללה חושד במוסד",
     "date": "2026-12-29T16:43:45+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "כדי להשאיר אותם מחוץ לממשלה: ההצעה של גוש נתניהו לח\"כים מיהדות התורה",
     "date": "2026-12-29T13:44:25+00:00"
-   },
-   {
-    "title": "ביו\"ש טוענים: \"180 כבשים נגנבו מחווה, חלק נשחטו\" | טענת הנגד הפלסטינית - והתיעוד",
-    "date": "2026-12-29T12:42:33+00:00"
    }
   ],
   "ynetnews": [
@@ -107,6 +107,14 @@
     "date": "2026-12-29T17:05:27+00:00"
    },
    {
+    "title": "Cash, paper and landline phones. These stocks win as cyber risks mount in 2027",
+    "date": "2026-12-29T17:01:54+00:00"
+   },
+   {
+    "title": "Amazon shares are doing something unusual",
+    "date": "2026-12-29T16:55:33+00:00"
+   },
+   {
     "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
     "date": "2026-12-29T16:49:39+00:00"
    },
@@ -135,23 +143,19 @@
     "date": "2026-12-29T14:51:07+00:00"
    },
    {
-    "title": "Our top 10 things to watch in the stock market Tuesday",
-    "date": "2026-12-29T14:16:41+00:00"
-   },
-   {
     "title": "Corporate insiders used trusts to avoid gift tax and pass at least $178 billion to heirs, study finds",
     "date": "2026-12-29T14:12:06+00:00"
    },
    {
     "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
     "date": "2026-12-29T14:03:05+00:00"
-   },
-   {
-    "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
-    "date": "2026-12-29T13:40:11+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "MICHAEL RUIZ: Lead detective finally describes Bryan Kohberger’s motive",
+    "date": "2026-12-29T17:02:20+00:00"
+   },
    {
     "title": "University of Michigan clinician killed in apparently random shooting while visiting family for Christmas",
     "date": "2026-12-29T16:34:28+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Jena Sims would like you to focus on her bikini birthday, Diletta Leotta takes blowtorch to Maldives & goals",
     "date": "2026-12-29T15:09:45+00:00"
-   },
-   {
-    "title": "GM wants cars to drive carjackers straight to the police",
-    "date": "2026-12-29T15:02:33+00:00"
    }
   ]
  }
