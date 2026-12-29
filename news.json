@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-29T22:06:27.736762+00:00",
+ "updated": "2026-12-29T22:11:27.879587+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "חזיז ורע\"מ",
+    "date": "2026-12-29T22:03:00+00:00"
+   },
+   {
+    "title": "זמן למעשים, לא להצהרות",
+    "date": "2026-12-29T22:03:00+00:00"
+   },
+   {
+    "title": "איזנקוט 2.0",
+    "date": "2026-12-29T22:02:00+00:00"
+   },
+   {
+    "title": "המלחמה על הישראליות",
+    "date": "2026-12-29T22:02:00+00:00"
+   },
    {
     "title": "המודיעין הישראלי שקיבל טראמפ לפני התקיפה בקובה: \"מאר-א-לאגו על הכוונת\" | דיווח",
     "date": "2026-12-29T22:00:07+00:00"
@@ -33,22 +49,6 @@
    {
     "title": "נתניהו ביקש מאיזנקוט: \"אל תפגע באבטחה שלי ושל משפחתי\"",
     "date": "2026-12-29T18:33:17+00:00"
-   },
-   {
-    "title": "ההכנות הלקויות, התוכנית הישראלית שלא מומשה | מאחורי הכישלון הצבאי באיראן",
-    "date": "2026-12-29T18:26:05+00:00"
-   },
-   {
-    "title": "\"ישלם בדם\": איומים על חייו של השר ליברמן",
-    "date": "2026-12-29T18:03:37+00:00"
-   },
-   {
-    "title": "נחל עוז דחה את בקשת עמרי מירן לשמר את ביתו: \"יוצר אצלי רגרסיה, אני לא ישן\"",
-    "date": "2026-12-29T18:00:00+00:00"
-   },
-   {
-    "title": "\"ספקולציות ללא תשתית ראייתית\": תשובת המדינה על ערעור הליכוד על הבחירות",
-    "date": "2026-12-29T17:47:39+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Nicaragua's pro-Marxist-run baseball league expels Cuban player over Instagram post urging freedom for Cuba",
+    "date": "2026-12-29T22:05:41+00:00"
+   },
+   {
     "title": "Boater’s body found in pond on wealthy resort island after Christmas search: report",
     "date": "2026-12-29T21:55:01+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Cuba weighs ‘military strike against US’ with Iran backing after Trump attack on Havana",
     "date": "2026-12-29T20:33:17+00:00"
-   },
-   {
-    "title": "Moose herd chases off photographers who get too close for comfort and refuse to clear their path",
-    "date": "2026-12-29T20:23:30+00:00"
    }
   ]
  }
