@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T13:45:46.457322+00:00",
+ "updated": "2026-12-29T13:50:46.035038+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "כדי להשאיר אותם מחוץ לממשלה: ההצעה של גוש נתניהו לח\"כים מיהדות התורה",
+    "date": "2026-12-29T13:44:25+00:00"
+   },
    {
     "title": "ביו\"ש טוענים: \"180 כבשים נגנבו מחווה, חלק נשחטו\" | טענת הנגד הפלסטינית - והתיעוד",
     "date": "2026-12-29T12:42:33+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מת מהתקף לב בזמן חיפוש משטרתי בבית בנו: \"נקמו בנו על ההפגנה\"",
     "date": "2026-12-29T10:54:52+00:00"
-   },
-   {
-    "title": "נניח ששמיר טעה ואתה לא מלאך חבלה",
-    "date": "2026-12-29T10:41:40+00:00"
    }
   ],
   "ynetnews": [
@@ -111,6 +111,10 @@
     "date": "2026-12-29T13:16:12+00:00"
    },
    {
+    "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
+    "date": "2026-12-29T13:15:47+00:00"
+   },
+   {
     "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
     "date": "2026-12-29T13:11:50+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
     "date": "2026-12-29T10:23:53+00:00"
-   },
-   {
-    "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
-    "date": "2026-12-29T04:42:42+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power",
+    "date": "2026-12-29T13:45:04+00:00"
+   },
+   {
+    "title": "2027 is almost here: What's the one New Year’s resolution you're actually keeping?",
+    "date": "2026-12-29T13:44:48+00:00"
+   },
    {
     "title": "49ers star's wife critical of officiating in team's loss to Chiefs",
     "date": "2026-12-29T13:25:41+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Lindsay Clancy's holdout juror and Karmelo Anthony's track meet killing drove the biggest trials of 2026",
     "date": "2026-12-29T12:00:04+00:00"
-   },
-   {
-    "title": "Dolphins got answers on Malik Willis; Nick Sirianni talks to upset player; plus pulling O'Connell guru card",
-    "date": "2026-12-29T11:58:26+00:00"
-   },
-   {
-    "title": "Inside the financial empire behind Cuba’s communist regime",
-    "date": "2026-12-29T11:54:34+00:00"
    }
   ]
  }
