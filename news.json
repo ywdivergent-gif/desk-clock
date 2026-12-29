@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:41:13.883547+00:00",
+ "updated": "2026-12-29T17:46:13.914930+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Tuesday: IonQ, Coinbase, Broadcom & more",
-    "date": "2026-12-29T17:36:09+00:00"
+    "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
+    "date": "2026-12-29T17:45:04+00:00"
    },
    {
-    "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
-    "date": "2026-12-29T17:19:09+00:00"
+    "title": "Stocks making the biggest moves midday: Moderna, Alphabet, SpaceX, Fortinet & more",
+    "date": "2026-12-29T17:43:12+00:00"
    },
    {
     "title": "Moderna wins U.S. appeal, avoids $1.3 billion payment in Arbutus patent settlement",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Clock strikes midnight on JJ McCarthy's Cinderella Giants run as QB's season likely over due to injury",
+    "date": "2026-12-29T17:40:02+00:00"
+   },
+   {
     "title": "SEC must prove itself this postseason to avoid ‘overrated’ label in 12-team College Football Playoff era",
     "date": "2026-12-29T17:31:37+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Troy Aikman makes clear on what the next Cowboys head coach has to be after team's dismal year",
     "date": "2026-12-29T16:19:23+00:00"
-   },
-   {
-    "title": "Mother in coma after boyfriend doused her in kerosene, set her on fire on Christmas: police",
-    "date": "2026-12-29T16:13:31+00:00"
    }
   ]
  }
