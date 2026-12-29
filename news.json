@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:05:46.196050+00:00",
+ "updated": "2026-12-29T13:10:46.148400+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Treasury yields rise as investors look ahead to Fed minutes",
-    "date": "2026-12-29T13:04:53+00:00"
+    "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
+    "date": "2026-12-29T13:09:44+00:00"
+   },
+   {
+    "title": "Stocks making the biggest moves premarket: IonQ, Coinbase, Broadcom & more",
+    "date": "2026-12-29T13:07:23+00:00"
    },
    {
     "title": "Blackstone's global co-head of real estate David Levine on what he's buying now",
@@ -145,13 +149,17 @@
    {
     "title": "Tougher U.S. chip curbs put Washington and Beijing’s trade truce to test",
     "date": "2026-12-29T04:42:42+00:00"
-   },
-   {
-    "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
-    "date": "2026-12-28T22:02:35+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Airline denies boarding to 50 passengers after health emergency depletes supplies",
+    "date": "2026-12-29T13:00:39+00:00"
+   },
+   {
+    "title": "Ella Langley describes ‘rough’ early 20s living off of ‘gas station taquitos and tequila’ before mega success",
+    "date": "2026-12-29T13:00:22+00:00"
+   },
    {
     "title": "Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire",
     "date": "2026-12-29T12:50:34+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "No tip for a cone: Woman rejects $2 checkout prompt at ice cream shop, gets 'scowl'",
     "date": "2026-12-29T11:00:33+00:00"
-   },
-   {
-    "title": "Florida HOA dispute ends in holiday homecoming for lawyer jailed 9 months over secret identities",
-    "date": "2026-12-29T11:00:00+00:00"
-   },
-   {
-    "title": "Grieving family digs up 3.82-carat diamond on road-trip stop: ‘Something shiny’",
-    "date": "2026-12-29T10:46:18+00:00"
    }
   ]
  }
