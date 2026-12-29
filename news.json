@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:26:13.814609+00:00",
+ "updated": "2026-12-29T17:31:13.774638+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
+    "date": "2026-12-29T17:24:38+00:00"
+   },
+   {
+    "title": "Giants' Cam Skattebo reacts to viral confrontation with John Harbaugh, lack of usage in loss to Lions",
+    "date": "2026-12-29T17:24:38+00:00"
+   },
+   {
     "title": "'I miss the old Hershey's Kisses': Bakers say holiday staple won't melt anymore",
     "date": "2026-12-29T17:15:36+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Team USA gold medalists light Olympic Cauldron to kick off NHL Winter Classic festivities",
     "date": "2026-12-29T16:10:23+00:00"
-   },
-   {
-    "title": "Danica McKellar says leaving Los Angeles for Tennessee got her away from 'concrete and honking'",
-    "date": "2026-12-29T16:00:05+00:00"
-   },
-   {
-    "title": "ASRA NOMANI: Protest Inc. changes flags as influence network for Cuba mobilizes nationwide",
-    "date": "2026-12-29T15:45:54+00:00"
    }
   ]
  }
