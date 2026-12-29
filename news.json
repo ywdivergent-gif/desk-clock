@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:31:27.942984+00:00",
+ "updated": "2026-12-29T21:36:28.378875+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "What Trump’s Cuba strike could mean for China’s Taiwan plans",
+    "date": "2026-12-29T21:31:47+00:00"
+   },
+   {
     "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb",
     "date": "2026-12-29T21:23:49+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
     "date": "2026-12-29T16:56:12+00:00"
-   },
-   {
-    "title": "Amazon shares are doing something unusual",
-    "date": "2026-12-29T16:55:33+00:00"
    }
   ],
   "fox": [
