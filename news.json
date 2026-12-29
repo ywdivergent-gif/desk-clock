@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:45:46.511557+00:00",
+ "updated": "2026-12-29T14:50:46.278957+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+    "date": "2026-12-29T14:48:03+00:00"
+   },
+   {
     "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-    "date": "2026-12-29T14:41:01+00:00"
+    "date": "2026-12-29T14:45:52+00:00"
    },
    {
     "title": "Our top 10 things to watch in the stock market Tuesday",
@@ -117,10 +121,6 @@
    {
     "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
     "date": "2026-12-29T14:03:05+00:00"
-   },
-   {
-    "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
-    "date": "2026-12-29T13:58:12+00:00"
    },
    {
     "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Hackers hide website text to trick AI assistants",
+    "date": "2026-12-29T14:42:31+00:00"
+   },
    {
     "title": "Bengals' Joe Burrow explains how he got trapped underneath American flag before game vs Colts",
     "date": "2026-12-29T14:12:14+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Warriors' Steve Kerr criticizes US strike on Cuba while admitting he doesn't know a 'whole lot' about country",
     "date": "2026-12-29T12:41:17+00:00"
-   },
-   {
-    "title": "New York Times likens JK Rowling to sexual predators while ignoring her defense of female athletes",
-    "date": "2026-12-29T12:35:20+00:00"
    }
   ]
  }
