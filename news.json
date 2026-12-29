@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T11:05:46.267980+00:00",
+ "updated": "2026-12-29T11:10:45.993777+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ההנחיה החדשה במשטרה נגד קריאות \"מוות לערבים\"",
+    "date": "2026-12-29T11:00:21+00:00"
+   },
    {
     "title": "דוח איכות החיים בישראל: שיא שלילי של שני עשורים במתמטיקה, חריגות במזהמים",
     "date": "2026-12-29T10:59:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הציבור הערבי רוצה מחאה או השפעה?",
     "date": "2026-12-29T09:18:18+00:00"
-   },
-   {
-    "title": "היועמ\"שית קוראת \"לפעול בדחיפות\" נגד המהומות בהפגנות: \"'מוות לערבים' - הסתה מסוכנת\"",
-    "date": "2026-12-29T08:47:32+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "No tip for a cone: Woman rejects $2 checkout prompt at ice cream shop, gets 'scowl'",
+    "date": "2026-12-29T11:00:33+00:00"
+   },
+   {
     "title": "Florida HOA dispute ends in holiday homecoming for lawyer jailed 9 months over secret identities",
     "date": "2026-12-29T11:00:00+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "WATCH: Thousands of communist exiles chant ‘we want to be free from communists,' slander DSA Democrats",
     "date": "2026-12-29T09:02:47+00:00"
-   },
-   {
-    "title": "Blatant no-call hurts Giants' comeback bid as Lions escape with win in primetime: 'I'm shocked'",
-    "date": "2026-12-29T05:03:47+00:00"
    }
   ]
  }
