@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:11:13.546060+00:00",
+ "updated": "2026-12-29T19:16:13.904600+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks falter for a second day as longer-dated Treasury yields rise: Live updates",
+    "date": "2026-12-29T19:13:40+00:00"
+   },
+   {
     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
     "date": "2026-12-29T19:01:43+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
     "date": "2026-12-29T18:51:49+00:00"
-   },
-   {
-    "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
-    "date": "2026-12-29T18:49:15+00:00"
    },
    {
     "title": "Moderna wins U.S. appeal, avoids $1.3 billion payment in Arbutus patent settlement",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Warriors acquire Anthony Davis in blockbuster trade, sending Draymond Green to Wizards: reports",
+    "date": "2026-12-29T19:10:19+00:00"
+   },
+   {
+    "title": "Venezuelan illegal immigrant who entered US via Biden program accused of raping autistic Uber passenger",
+    "date": "2026-12-29T19:09:53+00:00"
+   },
    {
     "title": "Clemson AD offers up pathetic reason behind Tigers opting out of sprinkles-themed helmets for Pop-Tarts Bowl",
     "date": "2026-12-29T19:02:32+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "The tears of joy in Miami tell you everything you need to know about Cuba",
     "date": "2026-12-29T17:52:34+00:00"
-   },
-   {
-    "title": "US ‘can’t rule out’ Iran using Cuba as ‘another launchpad’ for terror plots after Maduro ouster, expert warns",
-    "date": "2026-12-29T17:45:27+00:00"
-   },
-   {
-    "title": "Clock strikes midnight on JJ McCarthy's Cinderella Giants run as QB's season likely over due to injury",
-    "date": "2026-12-29T17:40:02+00:00"
    }
   ]
  }
