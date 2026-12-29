@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-29T22:01:27.852291+00:00",
+ "updated": "2026-12-29T22:06:27.736762+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המודיעין הישראלי שקיבל טראמפ לפני התקיפה בקובה: \"מאר-א-לאגו על הכוונת\" | דיווח",
+    "date": "2026-12-29T22:00:07+00:00"
+   },
+   {
+    "title": "\"החות'ים של הקריביים\": העימות על קובה באו\"ם - וההטפה של פוטין: \"הפרת הדין הבינלאומי\"",
+    "date": "2026-12-29T21:57:18+00:00"
+   },
    {
     "title": "משרידי משטר אסד, דרך הזיקה לאיראן: התעצמות חיזבאללה ואיום הנשק הכימי",
     "date": "2026-12-29T21:01:15+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "\"ספקולציות ללא תשתית ראייתית\": תשובת המדינה על ערעור הליכוד על הבחירות",
     "date": "2026-12-29T17:47:39+00:00"
-   },
-   {
-    "title": "אמילי נהרגה בהתהפכות טרקטורון בבטומי: \"היא שכבה מדממת, לקח זמן עד שהגיעו\"",
-    "date": "2026-12-29T17:35:21+00:00"
-   },
-   {
-    "title": "איזנקוט במטה שב\"כ: \"יש לי אמון בזיני, ניסיונות להכניס את הארגון לוויכוח הפנימי לא רצויים\"",
-    "date": "2026-12-29T17:22:06+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Boater’s body found in pond on wealthy resort island after Christmas search: report",
+    "date": "2026-12-29T21:55:01+00:00"
+   },
+   {
+    "title": "Podcaster clarifies her apology for laughing at morbid Kirk joke was for gun victims, not TPUSA",
+    "date": "2026-12-29T21:54:44+00:00"
+   },
+   {
     "title": "Oregon vs. Houston best bets: Three plays for the Alamo Bowl on Tuesday night",
     "date": "2026-12-29T21:43:45+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Moose herd chases off photographers who get too close for comfort and refuse to clear their path",
     "date": "2026-12-29T20:23:30+00:00"
-   },
-   {
-    "title": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 + a Mystery Free Entry for Lakers vs Rockets",
-    "date": "2026-12-29T20:20:32+00:00"
-   },
-   {
-    "title": "Fanatics Sportsbook promo code FOXNEWS: Claim $1000 in FanCash when betting on Mavericks vs Heat",
-    "date": "2026-12-29T20:08:55+00:00"
    }
   ]
  }
