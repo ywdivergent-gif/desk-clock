@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T19:41:13.830260+00:00",
+ "updated": "2026-12-29T19:46:13.646613+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-    "date": "2026-12-29T19:38:53+00:00"
+    "date": "2026-12-29T19:44:35+00:00"
    },
    {
     "title": "Stocks falter for a second day as longer-dated Treasury yields rise: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "BetMGM bonus code FOXNEWS covers your first Mavericks vs Heat bet up to $1500",
+    "date": "2026-12-29T19:39:47+00:00"
+   },
+   {
     "title": "Arizona Cardinals fire general manager Monti Ossenfort because the NFL is a meritocracy and winning matters",
     "date": "2026-12-29T19:35:48+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Clemson Tigers favored in Pop-Tarts Bowl as Drew Mestemaker's absence reshapes the matchup",
     "date": "2026-12-29T18:00:34+00:00"
-   },
-   {
-    "title": "US warns tourists to avoid crowds in one country over homemade explosives risk",
-    "date": "2026-12-29T18:00:28+00:00"
    }
   ]
  }
