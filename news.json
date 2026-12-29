@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T08:50:33.854854+00:00",
+ "updated": "2026-12-29T08:55:33.981880+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "היועמ\"שית על המהומות בהפגנות: \"יש לפעול בדחיפות. 'מוות לערבים' - הסתה מסוכנת ואסורה\"",
+    "date": "2026-12-29T08:47:32+00:00"
+   },
    {
     "title": "הדורס מקריית אתא שוחרר למעצר בית: \"מצבו הנפשי קשה מאוד\"",
     "date": "2026-12-29T08:36:55+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הביקורת על טראמפ בקונגרס ושאלת האיום הישיר: \"נשק מסוכן בקובה? אין שום ראיה\"",
     "date": "2026-12-28T23:13:09+00:00"
-   },
-   {
-    "title": "אחרי ההכרזות החגיגיות: ה\"מוקש\" בדרך ליחסים עם סוריה, והאפשרויות הריאליות שעל הפרק",
-    "date": "2026-12-28T22:52:02+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
-    "date": "2026-12-29T08:38:02+00:00"
+    "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
+    "date": "2026-12-29T08:50:57+00:00"
    },
    {
-    "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
-    "date": "2026-12-29T07:37:01+00:00"
+    "title": "Trump says Cuba posed ‘direct threat to our homeland’ after U.S. attacks island",
+    "date": "2026-12-29T08:38:02+00:00"
    },
    {
     "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
