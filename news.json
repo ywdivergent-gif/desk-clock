@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T10:00:45.858060+00:00",
+ "updated": "2026-12-29T10:05:46.398612+00:00",
  "feeds": {
   "ynet": [
    {
@@ -107,10 +107,6 @@
     "date": "2026-12-29T09:55:34+00:00"
    },
    {
-    "title": "S&P 500 futures are flat after major averages kick off final trading week of 2026 on a losing note: Live updates",
-    "date": "2026-12-29T09:53:09+00:00"
-   },
-   {
     "title": "Treasury yields rise as investors await Fed Minutes",
     "date": "2026-12-29T09:23:15+00:00"
    },
@@ -127,8 +123,8 @@
     "date": "2026-12-29T04:42:42+00:00"
    },
    {
-    "title": "The Iran war tested crypto. Here's how Dubai and bitcoin fared",
-    "date": "2026-12-29T03:44:43+00:00"
+    "title": "American Airlines pauses Cuba flights until at least Jan. 2, following post-attack ban by FAA",
+    "date": "2026-12-29T01:13:25+00:00"
    },
    {
     "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
@@ -149,6 +145,10 @@
    {
     "title": "U.S. strikes on Cuba disrupted flights. What travel insurance may cover",
     "date": "2026-12-28T19:49:20+00:00"
+   },
+   {
+    "title": "The biggest winners of the data center backlash are hyperscalers. Here's why",
+    "date": "2026-12-28T19:33:35+00:00"
    }
   ],
   "fox": [
