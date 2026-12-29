@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:55:46.203097+00:00",
+ "updated": "2026-12-29T15:00:46.151026+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+    "date": "2026-12-29T14:59:51+00:00"
+   },
+   {
+    "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+    "date": "2026-12-29T14:59:31+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Tuesday: IonQ, Coinbase, Broadcom & more",
     "date": "2026-12-29T14:52:48+00:00"
    },
@@ -113,10 +121,6 @@
    {
     "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
     "date": "2026-12-29T14:51:07+00:00"
-   },
-   {
-    "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
-    "date": "2026-12-29T14:48:03+00:00"
    },
    {
     "title": "Our top 10 things to watch in the stock market Tuesday",
@@ -145,13 +149,17 @@
    {
     "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
     "date": "2026-12-29T12:53:48+00:00"
-   },
-   {
-    "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
-    "date": "2026-12-29T12:03:33+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Reddit users debate the saddest song ever released, from 'Whiskey Lullaby' to 'Nutshell'",
+    "date": "2026-12-29T14:55:09+00:00"
+   },
+   {
+    "title": "America isn't finished, no matter what the merchants of misery say",
+    "date": "2026-12-29T14:50:29+00:00"
+   },
    {
     "title": "Hackers hide website text to trick AI assistants",
     "date": "2026-12-29T14:42:31+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Russia, Ukraine to swap hundreds of prisoners despite unease before next ceasefire",
     "date": "2026-12-29T12:50:34+00:00"
-   },
-   {
-    "title": "Before-and-after images show scale of US bombing raid on naval shipyard in Cuba and more top headlines",
-    "date": "2026-12-29T12:44:17+00:00"
-   },
-   {
-    "title": "Warriors' Steve Kerr criticizes US strike on Cuba while admitting he doesn't know a 'whole lot' about country",
-    "date": "2026-12-29T12:41:17+00:00"
    }
   ]
  }
