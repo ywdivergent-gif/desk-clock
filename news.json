@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-29T16:36:13.814955+00:00",
+ "updated": "2026-12-29T16:41:13.922607+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שוטר נאשם שליטף את ירכה של שוטרת ונישק אותה בניידת, בזמן שקפאה במקומה",
+    "date": "2026-12-29T16:35:26+00:00"
+   },
+   {
+    "title": "הדלאי למה בירך, בסין זועמים: ילד בן 11 הוכתר למנהיג הרוחני החדש של מונגוליה",
+    "date": "2026-12-29T16:30:11+00:00"
+   },
    {
     "title": "האב השכול פרץ בדמעות מול הח\"כ בכנסת: \"אני אמשיך למות עם הכאב\"",
     "date": "2026-12-29T16:27:44+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "\"אם יפלשו - תהרגו אותי\": הוראת קסטרו בן ה-95, ו\"הכטב\"מים מעלי אקספרס\" של קובה",
     "date": "2026-12-29T12:36:31+00:00"
-   },
-   {
-    "title": "יאיר גולן ביקר במוקד הפרעות בת\"א: \"זה טרור\"",
-    "date": "2026-12-29T11:58:33+00:00"
-   },
-   {
-    "title": "\"מסר ברור ומרתיע\": עונש כבד לצעיר שהורשע בריגול לאיראן",
-    "date": "2026-12-29T11:25:45+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Tuesday: IonQ, Coinbase, Broadcom & more",
+    "date": "2026-12-29T16:38:53+00:00"
+   },
+   {
     "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
     "date": "2026-12-29T16:34:18+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
     "date": "2026-12-29T16:12:58+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Tuesday: IonQ, Coinbase, Broadcom & more",
-    "date": "2026-12-29T15:02:52+00:00"
    },
    {
     "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "University of Michigan clinician killed in apparently random shooting while visiting family for Christmas",
+    "date": "2026-12-29T16:34:28+00:00"
+   },
    {
     "title": "Idaho man risks his manhood by peeing on frozen trap to free a snarling mountain lion",
     "date": "2026-12-29T16:30:28+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "GM wants cars to drive carjackers straight to the police",
     "date": "2026-12-29T15:02:33+00:00"
-   },
-   {
-    "title": "Gary Sinise says he’s 'not surprised' Chris Pratt, Mark Wahlberg are vocal about faith: ‘We need God’",
-    "date": "2026-12-29T15:00:30+00:00"
    }
   ]
  }
