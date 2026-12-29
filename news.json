@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:55:46.347538+00:00",
+ "updated": "2026-12-29T14:00:46.116553+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
+    "date": "2026-12-29T14:00:01+00:00"
+   },
+   {
+    "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+    "date": "2026-12-29T13:58:12+00:00"
+   },
+   {
     "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
     "date": "2026-12-29T13:40:11+00:00"
-   },
-   {
-    "title": "Blackstone's global co-head of real estate David Levine on what he's buying now",
-    "date": "2026-12-29T13:16:12+00:00"
-   },
-   {
-    "title": "S&P 500 futures are lower after major averages kick off final trading week of 2026 on a losing note: Live updates",
-    "date": "2026-12-29T13:15:47+00:00"
    },
    {
     "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "New 'Harry Potter' show pulls 46.8 million viewers as campaign to undermine J.K. Rowling adaptation fails",
+    "date": "2026-12-29T13:53:23+00:00"
+   },
+   {
+    "title": "Iowa coach Kirk Ferentz likens Notre Dame to the Dallas Cowboys ahead of Cotton Bowl showdown",
+    "date": "2026-12-29T13:52:03+00:00"
+   },
+   {
     "title": "Fidel Castro's daughter, living in US, reacts to Cuba strike with message to family members in power",
     "date": "2026-12-29T13:45:04+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Sarah Spain calls Sophie Cunningham a ‘gigantic jacka--’ 12 days after urging respect for WNBA players",
     "date": "2026-12-29T12:10:25+00:00"
-   },
-   {
-    "title": "Secret of an effective workout has nothing to do with sweat, says gym CEO",
-    "date": "2026-12-29T12:00:45+00:00"
-   },
-   {
-    "title": "Lindsay Clancy's holdout juror and Karmelo Anthony's track meet killing drove the biggest trials of 2026",
-    "date": "2026-12-29T12:00:04+00:00"
    }
   ]
  }
