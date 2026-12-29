@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-29T21:06:13.374836+00:00",
+ "updated": "2026-12-29T21:11:13.398397+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "עוד מלחמה באיראן: הצלחה מבצעית שתוביל שוב לכישלון",
+    "title": "משרידי משטר אסד, דרך הזיקה לאיראן: התעצמות חיזבאללה ואיום הנשק הכימי",
+    "date": "2026-12-29T21:01:15+00:00"
+   },
+   {
+    "title": "עוד תקיפה באיראן תהיה הצלחה מבצעית שתוביל שוב לכישלון",
     "date": "2026-12-29T20:56:49+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "איזנקוט במטה שב\"כ: \"יש לי אמון בזיני, ניסיונות להכניס את הארגון לוויכוח הפנימי לא רצויים\"",
     "date": "2026-12-29T17:22:06+00:00"
-   },
-   {
-    "title": "תחילה חשדו בתאונת עבודה, ואז התברר החשד: פועל הקריס מבנה במכוון על חברו",
-    "date": "2026-12-29T17:04:31+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb: Live updates",
-    "date": "2026-12-29T21:05:14+00:00"
+    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
+    "date": "2026-12-29T21:08:46+00:00"
    },
    {
-    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-    "date": "2026-12-29T19:44:35+00:00"
+    "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb: Live updates",
+    "date": "2026-12-29T21:05:14+00:00"
    },
    {
     "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "5 airline crew members flagged in surprise airport drug screening tests",
+    "date": "2026-12-29T21:05:30+00:00"
+   },
+   {
     "title": "Simone Biles flaunts her expensive bag, Dabo Swinney is yearning for Pop-Tarts & a holy Chow!",
     "date": "2026-12-29T20:54:29+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Betr promo code FOXNEWS: Get a 50% deposit match up to $100 + a Mystery Free Entry ahead of Mavericks-Heat",
     "date": "2026-12-29T19:55:48+00:00"
-   },
-   {
-    "title": "Shame-O-Meter: Rating Pop-Tarts Bowl foods on how much shame you'd feel after eating them",
-    "date": "2026-12-29T19:55:09+00:00"
    }
   ]
  }
