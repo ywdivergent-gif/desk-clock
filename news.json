@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:16:13.625600+00:00",
+ "updated": "2026-12-29T17:21:13.824212+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
+    "date": "2026-12-29T17:19:09+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Tuesday: IonQ, Coinbase, Broadcom & more",
     "date": "2026-12-29T17:11:53+00:00"
    },
@@ -111,16 +115,8 @@
     "date": "2026-12-29T17:05:27+00:00"
    },
    {
-    "title": "Cash, paper and landline phones. These stocks win as cyber risks mount in 2027",
-    "date": "2026-12-29T17:01:54+00:00"
-   },
-   {
     "title": "Amazon shares are doing something unusual",
     "date": "2026-12-29T16:55:33+00:00"
-   },
-   {
-    "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
-    "date": "2026-12-29T16:49:39+00:00"
    },
    {
     "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
@@ -149,9 +145,25 @@
    {
     "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
     "date": "2026-12-29T14:03:05+00:00"
+   },
+   {
+    "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
+    "date": "2026-12-29T13:40:11+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "'I miss the old Hershey's Kisses': Bakers say holiday staple won't melt anymore",
+    "date": "2026-12-29T17:15:36+00:00"
+   },
+   {
+    "title": "Undersized minor league hockey player takes shocking win in wild fight against 6'7\" opponent",
+    "date": "2026-12-29T17:12:24+00:00"
+   },
+   {
+    "title": "Cowgirl Sophie Cunningham hops back on a horse and plans to ride it into the new year",
+    "date": "2026-12-29T17:11:52+00:00"
+   },
    {
     "title": "MICHAEL RUIZ: Lead detective finally describes Bryan Kohberger’s motive",
     "date": "2026-12-29T17:02:20+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "ASRA NOMANI: Protest Inc. changes flags as influence network for Cuba mobilizes nationwide",
     "date": "2026-12-29T15:45:54+00:00"
-   },
-   {
-    "title": "Ina Garten swears by this $24 olive oil — and it's finally back on Amazon",
-    "date": "2026-12-29T15:26:49+00:00"
-   },
-   {
-    "title": "Giants' Malik Nabers says it was 'clear as day' his jersey was grabbed as late no-call helps Lions in win",
-    "date": "2026-12-29T15:25:26+00:00"
-   },
-   {
-    "title": "Jena Sims would like you to focus on her bikini birthday, Diletta Leotta takes blowtorch to Maldives & goals",
-    "date": "2026-12-29T15:09:45+00:00"
    }
   ]
  }
