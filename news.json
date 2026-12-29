@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T09:10:33.802080+00:00",
+ "updated": "2026-12-29T09:15:33.795721+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Satellite imagery reveals damage from US airstrikes on Cuban military targets in Havana",
+    "date": "2026-12-29T09:03:17+00:00"
+   },
+   {
+    "title": "WATCH: Thousands of communist exiles chant ‘we want to be free from communists,' slander DSA Democrats",
+    "date": "2026-12-29T09:02:47+00:00"
+   },
+   {
     "title": "Blatant no-call hurts Giants' comeback bid as Lions escape with win in primetime: 'I'm shocked'",
     "date": "2026-12-29T05:03:47+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Los Angeles Times reports immigrant smugglers 'struggling' after Trump closed the border",
     "date": "2026-12-29T01:46:34+00:00"
-   },
-   {
-    "title": "After US strikes on Havana, Florida official warns drone danger is far from over",
-    "date": "2026-12-29T01:33:55+00:00"
-   },
-   {
-    "title": "'Yellowstone' actor, who played rancher Wade Morrow, dead at 80",
-    "date": "2026-12-29T01:30:14+00:00"
    }
   ]
  }
