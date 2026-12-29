@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T13:35:46.157203+00:00",
+ "updated": "2026-12-29T13:40:45.987848+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
+    "date": "2026-12-29T13:40:11+00:00"
+   },
+   {
     "title": "Blackstone's global co-head of real estate David Levine on what he's buying now",
     "date": "2026-12-29T13:16:12+00:00"
    },
@@ -121,10 +125,6 @@
    {
     "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
     "date": "2026-12-29T13:00:11+00:00"
-   },
-   {
-    "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
-    "date": "2026-12-29T12:59:59+00:00"
    },
    {
     "title": "China reportedly scoops up U.S. soybeans, nears 25-million-ton purchase target",
