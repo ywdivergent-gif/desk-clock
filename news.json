@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T17:21:13.824212+00:00",
+ "updated": "2026-12-29T17:26:13.814609+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "איזנקוט במטה שב\"כ: \"יש לי אמון בזיני, ניסיונות להכניס את הארגון לוויכוח הפנימי לא רצויים\"",
+    "date": "2026-12-29T17:22:06+00:00"
+   },
    {
     "title": "תחילה חשדו בתאונת עבודה, ואז התברר החשד: פועל הקריס מבנה במכוון על חברו",
     "date": "2026-12-29T17:04:31+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "טבח מזעזע באפריקה: \"ג'יהאדיסטים חטפו 34 נוצרים מכנסייה וערפו את ראשיהם\"",
     "date": "2026-12-29T14:09:23+00:00"
-   },
-   {
-    "title": "כדי להשאיר אותם מחוץ לממשלה: ההצעה של גוש נתניהו לח\"כים מיהדות התורה",
-    "date": "2026-12-29T13:44:25+00:00"
    }
   ],
   "ynetnews": [
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Tuesday: IonQ, Coinbase, Broadcom & more",
+    "date": "2026-12-29T17:23:31+00:00"
+   },
+   {
     "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
     "date": "2026-12-29T17:19:09+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Tuesday: IonQ, Coinbase, Broadcom & more",
-    "date": "2026-12-29T17:11:53+00:00"
-   },
-   {
     "title": "Moderna wins U.S. appeal, avoids $1.3 billion payment in Arbutus patent settlement",
     "date": "2026-12-29T17:05:27+00:00"
+   },
+   {
+    "title": "If you trade on prediction markets, avoid these 4 types of wagers, experts say",
+    "date": "2026-12-29T16:56:12+00:00"
    },
    {
     "title": "Amazon shares are doing something unusual",
@@ -145,10 +149,6 @@
    {
     "title": "Starbucks to test new food items in 2027 as turnaround gains steam",
     "date": "2026-12-29T14:03:05+00:00"
-   },
-   {
-    "title": "BTIG slashes Coinbase share price target 29%, citing security concerns and weak crypto prices",
-    "date": "2026-12-29T13:40:11+00:00"
    }
   ],
   "fox": [
