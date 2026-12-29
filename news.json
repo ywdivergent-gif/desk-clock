@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T14:50:46.278957+00:00",
+ "updated": "2026-12-29T14:55:46.203097+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,20 @@
   ],
   "cnbc": [
    {
-    "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
-    "date": "2026-12-29T14:48:03+00:00"
+    "title": "Stocks making the biggest moves Tuesday: IonQ, Coinbase, Broadcom & more",
+    "date": "2026-12-29T14:52:48+00:00"
    },
    {
     "title": "Treasury yields rise, leaving 10-year yield above 5%, as investors look ahead to Fed minutes",
-    "date": "2026-12-29T14:45:52+00:00"
+    "date": "2026-12-29T14:52:04+00:00"
+   },
+   {
+    "title": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
+    "date": "2026-12-29T14:51:07+00:00"
+   },
+   {
+    "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
+    "date": "2026-12-29T14:48:03+00:00"
    },
    {
     "title": "Our top 10 things to watch in the stock market Tuesday",
@@ -131,10 +139,6 @@
     "date": "2026-12-29T13:11:50+00:00"
    },
    {
-    "title": "Stocks making the biggest moves premarket: IonQ, Coinbase, Broadcom & more",
-    "date": "2026-12-29T13:07:23+00:00"
-   },
-   {
     "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
     "date": "2026-12-29T13:00:11+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "From the jet fuel crunch to AI frenzy: 8 charts that defined the year in global markets",
     "date": "2026-12-29T12:03:33+00:00"
-   },
-   {
-    "title": "Amazon, Meta, Shopify: A look at some of Wall Street analysts' favorite stocks heading into 2027",
-    "date": "2026-12-29T11:42:01+00:00"
    }
   ],
   "fox": [
