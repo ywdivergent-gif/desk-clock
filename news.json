@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:46:13.914930+00:00",
+ "updated": "2026-12-29T17:51:13.695931+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
-    "date": "2026-12-29T17:45:04+00:00"
+    "date": "2026-12-29T17:47:36+00:00"
    },
    {
     "title": "Stocks making the biggest moves midday: Moderna, Alphabet, SpaceX, Fortinet & more",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "US ‘can’t rule out’ Iran using Cuba as ‘another launchpad’ for terror plots after Maduro ouster, expert warns",
+    "date": "2026-12-29T17:45:27+00:00"
+   },
+   {
     "title": "Clock strikes midnight on JJ McCarthy's Cinderella Giants run as QB's season likely over due to injury",
     "date": "2026-12-29T17:40:02+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Bryson DeChambeau set to toss out LIV Golf bankruptcy claim in good faith move for unpaid vendors",
     "date": "2026-12-29T16:27:37+00:00"
-   },
-   {
-    "title": "Troy Aikman makes clear on what the next Cowboys head coach has to be after team's dismal year",
-    "date": "2026-12-29T16:19:23+00:00"
    }
   ]
  }
