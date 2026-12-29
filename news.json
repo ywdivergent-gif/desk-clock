@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-29T16:21:13.578126+00:00",
+ "updated": "2026-12-29T16:26:14.012325+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ראש המל\"ל ייפגש עם ואנס. דיווח: \"טראמפ עדיין שוקל לחדש את הלחימה עם איראן\"",
+    "date": "2026-12-29T16:17:56+00:00"
+   },
    {
     "title": "ערבים חוששים לצאת מהבית - כך לא נראית דמוקרטיה",
     "date": "2026-12-29T15:58:42+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "צעירה ישראלית נהרגה בתאונת טרקטורון בבטומי",
     "date": "2026-12-29T11:19:37+00:00"
-   },
-   {
-    "title": "תפסיקו לעבוד ותתחילו לעשות פוליטיקה",
-    "date": "2026-12-29T11:09:03+00:00"
    }
   ],
   "ynetnews": [
@@ -103,20 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks falter for a second day as Treasury yields rise: Live updates",
+    "date": "2026-12-29T16:18:24+00:00"
+   },
+   {
     "title": "Cyber stocks are up on Alphabet's AI breach — plus, our next moves on Anthropic, SpaceX",
     "date": "2026-12-29T16:16:00+00:00"
    },
    {
     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
     "date": "2026-12-29T16:12:58+00:00"
-   },
-   {
-    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-    "date": "2026-12-29T16:11:44+00:00"
-   },
-   {
-    "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-    "date": "2026-12-29T15:55:32+00:00"
    },
    {
     "title": "Stocks making the biggest moves Tuesday: IonQ, Coinbase, Broadcom & more",
@@ -149,9 +145,17 @@
    {
     "title": "Cuba posed ‘direct threat to our homeland’, says Trump after U.S. attacks island",
     "date": "2026-12-29T13:11:50+00:00"
+   },
+   {
+    "title": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+    "date": "2026-12-29T13:00:11+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Troy Aikman makes clear on what the next Cowboys head coach has to be after team's dismal year",
+    "date": "2026-12-29T16:19:23+00:00"
+   },
    {
     "title": "Mother in coma after boyfriend doused her in kerosene, set her on fire on Christmas: police",
     "date": "2026-12-29T16:13:31+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Reddit users debate the saddest song ever released, from 'Whiskey Lullaby' to 'Nutshell'",
     "date": "2026-12-29T14:55:09+00:00"
-   },
-   {
-    "title": "America isn't finished, no matter what the merchants of misery say",
-    "date": "2026-12-29T14:50:29+00:00"
    }
   ]
  }
