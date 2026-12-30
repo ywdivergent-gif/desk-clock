@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:32:25.097097+00:00",
+ "updated": "2026-12-30T16:37:25.769597+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
+    "date": "2026-12-30T16:37:05+00:00"
+   },
+   {
+    "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+    "date": "2026-12-30T16:36:06+00:00"
+   },
+   {
     "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
     "date": "2026-12-30T16:26:04+00:00"
    },
    {
     "title": "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'",
     "date": "2026-12-30T16:18:18+00:00"
-   },
-   {
-    "title": "Stocks fall as traders brace for Fed minutes: Live updates",
-    "date": "2026-12-30T16:09:35+00:00"
    },
    {
     "title": "Restaurant bankruptcies hit record high in 2026",
@@ -145,13 +149,13 @@
    {
     "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
     "date": "2026-12-30T13:48:53+00:00"
-   },
-   {
-    "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-    "date": "2026-12-30T13:48:35+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Kick-start your fitness goals with $71 off these rarely discounted BowFlex dumbbells",
+    "date": "2026-12-30T16:33:41+00:00"
+   },
    {
     "title": "Lawyer for Oregon cop who killed woman traveling for holidays says key facts haven’t been released yet",
     "date": "2026-12-30T16:27:54+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Arizona State pays tribute to Molly Miller with midseason fit check, Ali Larter in Cabo for holidays & sunsets",
     "date": "2026-12-30T15:18:10+00:00"
-   },
-   {
-    "title": "Dem governor snubs teachers unions and draws fire for joining Trump-backed program",
-    "date": "2026-12-30T15:17:24+00:00"
    }
   ]
  }
