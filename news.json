@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:02:25.776337+00:00",
+ "updated": "2026-12-30T15:07:25.504228+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "China’s closest spy foothold to US soil comes into focus after Trump's Cuba strikes",
+    "date": "2026-12-30T14:54:01+00:00"
+   },
+   {
     "title": "How ordinary savers built a $1M net worth through 401k contributions and compound interest",
     "date": "2026-12-30T14:41:39+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Resurfaced report exposes Cuba's decades-long US espionage, links to terror and more top headlines",
     "date": "2026-12-30T12:24:39+00:00"
-   },
-   {
-    "title": "New York Giants fans suddenly have Aaron Rodgers fever, but no one beyond John Harbaugh knows if it is serious",
-    "date": "2026-12-30T12:06:20+00:00"
    }
   ]
  }
