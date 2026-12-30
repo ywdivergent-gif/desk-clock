@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:22:25.105310+00:00",
+ "updated": "2026-12-30T19:27:25.585580+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,15 +104,15 @@
   "cnbc": [
    {
     "title": "Treasury yields inch lower as investors assess Fed minutes",
-    "date": "2026-12-30T19:21:35+00:00"
+    "date": "2026-12-30T19:23:38+00:00"
+   },
+   {
+    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+    "date": "2026-12-30T19:22:34+00:00"
    },
    {
     "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
     "date": "2026-12-30T19:20:59+00:00"
-   },
-   {
-    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-    "date": "2026-12-30T19:13:20+00:00"
    },
    {
     "title": "Google says the Gemini hack was material. It hasn’t said why",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Updated Super Bowl odds before Week 17: Who to buy, who to sell and what Week 16 changed",
+    "date": "2026-12-30T19:23:32+00:00"
+   },
+   {
+    "title": "DEPROGRAMMED: Witchcraft promised them freedom. They say Jesus was the one who delivered it",
+    "date": "2026-12-30T19:20:22+00:00"
+   },
+   {
     "title": "Why one bettor is backing the Trojans over Purdue in hoops despite a tough Big Ten road schedule ahead",
     "date": "2026-12-30T18:59:36+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Five NYPD officers responding to 911 call injured during apparent stabbing",
     "date": "2026-12-30T16:58:15+00:00"
-   },
-   {
-    "title": "MICHAEL RUIZ: NYPD slams serial killer fears as 'conspiracy theory' ahead of New Year's Eve ball drop",
-    "date": "2026-12-30T16:57:14+00:00"
-   },
-   {
-    "title": "You bought WHAT in 2026? Shop Fox readers' most-loved finds",
-    "date": "2026-12-30T16:45:45+00:00"
    }
   ]
  }
