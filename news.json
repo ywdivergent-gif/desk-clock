@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T06:21:59.067684+00:00",
+ "updated": "2026-12-30T06:26:59.067590+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המוסד מגייס: לארגון הביון דרוש סוכן נסיעות",
+    "date": "2026-12-30T06:18:09+00:00"
+   },
    {
     "title": "\"למנוע ממנו להגיע לכנסת, הוא מטמא אותה\": המינוי של סגן השר והסערה בישר",
     "date": "2026-12-30T06:15:03+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "לא מפתיע שאולטראס מעורבים בהפרות הסדר האלימות",
     "date": "2026-12-29T23:10:00+00:00"
-   },
-   {
-    "title": "\"החות'ים של הקריביים\": העימות על קובה באו\"ם - וההטפה של פוטין: \"הפרת הדין הבינלאומי\"",
-    "date": "2026-12-29T22:54:02+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+    "date": "2026-12-30T06:23:11+00:00"
+   },
+   {
     "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
     "date": "2026-12-30T06:07:04+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
     "date": "2026-12-29T19:27:36+00:00"
-   },
-   {
-    "title": "Where can you borrow up to $500 fast?",
-    "date": "2026-12-29T18:57:39+00:00"
    }
   ],
   "fox": [
