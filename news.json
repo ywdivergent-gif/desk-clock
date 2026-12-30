@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:22:13.307782+00:00",
+ "updated": "2026-12-30T13:27:13.069043+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+    "date": "2026-12-30T13:25:54+00:00"
+   },
+   {
+    "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+    "date": "2026-12-30T13:25:09+00:00"
+   },
+   {
     "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
     "date": "2026-12-30T13:15:44+00:00"
    },
    {
-    "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-    "date": "2026-12-30T13:15:01+00:00"
-   },
-   {
     "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
     "date": "2026-12-30T13:12:43+00:00"
-   },
-   {
-    "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-    "date": "2026-12-30T13:09:55+00:00"
    },
    {
     "title": "Stocks making the biggest moves premarket: Johnson & Johnson, Okta, NRG & more",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "US sees nearly 10,000 measles cases in 2026, with reports in all but 5 states",
+    "date": "2026-12-30T13:21:32+00:00"
+   },
    {
     "title": "New music from Zach Bryan appears imminent as singer shares mysterious teaser for upcoming song",
     "date": "2026-12-30T13:10:11+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Democrats prepare to flex newfound power with threat to defund Trump's wars",
     "date": "2026-12-30T11:00:53+00:00"
-   },
-   {
-    "title": "Trump’s warning shot: Will Cuba’s military turn against the reigning communist regime?",
-    "date": "2026-12-30T11:00:38+00:00"
    }
   ]
  }
