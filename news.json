@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T14:47:25.623004+00:00",
+ "updated": "2026-12-30T14:52:25.710449+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "ביום שחשוד נוסף נעצר אחרי 25 שנה, אחיו של מוטי התייצב מול הרוצח: \"הרג משפחה שלמה\"",
+    "date": "2026-12-30T14:46:30+00:00"
+   },
    {
     "title": "תקיפה חריגה בלבנון: צה\"ל תקף אוטובוס במרחק כ-130 ק\"מ מהגבול | תיעוד",
     "date": "2026-12-30T14:37:34+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "יו\"ר ועדת החוקה למשפחות שכולות והלומי קרב: זמן הדיבור שלכם בדיונים יוגבל",
     "date": "2026-12-30T11:37:36+00:00"
-   },
-   {
-    "title": "אליסף פרץ בשיחות סגורות: \"ללכת לסיעת יחיד זו אפשרות יותר מסבירה מבחינתי\"",
-    "date": "2026-12-30T11:14:13+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "How ordinary savers built a $1M net worth through 401k contributions and compound interest",
+    "date": "2026-12-30T14:41:39+00:00"
+   },
+   {
     "title": "Air Force stuns Utah after one of the most bizarre buzzer-beater finishes you'll ever see in college hoops",
     "date": "2026-12-30T14:07:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "New York Giants fans suddenly have Aaron Rodgers fever, but no one beyond John Harbaugh knows if it is serious",
     "date": "2026-12-30T12:06:20+00:00"
-   },
-   {
-    "title": "The hatred that drives terrorism",
-    "date": "2026-12-30T12:00:51+00:00"
    }
   ]
  }
