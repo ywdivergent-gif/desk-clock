@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:17:26.021485+00:00",
+ "updated": "2026-12-30T19:22:25.105310+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-    "date": "2026-12-30T19:13:20+00:00"
-   },
-   {
-    "title": "Stocks fall for third day on tech weakness; Dow slides 500 points: Live updates",
-    "date": "2026-12-30T19:08:07+00:00"
-   },
-   {
     "title": "Treasury yields inch lower as investors assess Fed minutes",
-    "date": "2026-12-30T19:04:02+00:00"
+    "date": "2026-12-30T19:21:35+00:00"
    },
    {
     "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-    "date": "2026-12-30T18:32:33+00:00"
+    "date": "2026-12-30T19:20:59+00:00"
+   },
+   {
+    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+    "date": "2026-12-30T19:13:20+00:00"
    },
    {
     "title": "Google says the Gemini hack was material. It hasn’t said why",
@@ -149,6 +145,10 @@
    {
     "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
     "date": "2026-12-30T16:39:00+00:00"
+   },
+   {
+    "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+    "date": "2026-12-30T16:35:48+00:00"
    }
   ],
   "fox": [
