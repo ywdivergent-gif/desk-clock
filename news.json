@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T05:41:59.133820+00:00",
+ "updated": "2026-12-30T05:46:59.056340+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המודיעין הישראלי שקיבל טראמפ לפני התקיפה בקובה: \"מאר-א-לאגו על הכוונת\"",
+    "date": "2026-12-30T05:40:45+00:00"
+   },
    {
     "title": "האם לבנון בדרך למלחמת אזרחים נוספת?",
     "date": "2026-12-30T04:41:55+00:00"
@@ -33,10 +37,6 @@
    {
     "title": "\"תאונה מזעזעת\": שני הרוגים בהתהפכות רכב בעוטף עזה",
     "date": "2026-12-30T01:07:56+00:00"
-   },
-   {
-    "title": "המודיעין הישראלי שקיבל טראמפ לפני התקיפה בקובה: \"מאר-א-לאגו על הכוונת\" | דיווח",
-    "date": "2026-12-30T00:29:43+00:00"
    },
    {
     "title": "לא מפתיע שאולטראס מעורבים בהפרות הסדר האלימות",
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
+    "date": "2026-12-30T05:42:45+00:00"
+   },
+   {
     "title": "Stock futures slightly higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
     "date": "2026-12-30T05:31:38+00:00"
    },
    {
     "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
     "date": "2026-12-30T04:51:27+00:00"
-   },
-   {
-    "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
-    "date": "2026-12-30T04:38:07+00:00"
    },
    {
     "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
