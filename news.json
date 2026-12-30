@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T21:27:54.340510+00:00",
+ "updated": "2026-12-30T21:32:54.311773+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "קשיש נספה בשריפה בדירה באשדוד",
+    "date": "2026-12-30T21:26:25+00:00"
+   },
    {
     "title": "דרמה בקונגרס היהודי העולמי: הנשיא פורש לאחר כ-20 שנה, מאבק ירושה פרץ בארגון",
     "date": "2026-12-30T21:02:18+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "לקראת מוצ\"ש: המשטרה הציבה גדרות תיל מסביב לאיילון - והצטיידה במערכת AI",
     "date": "2026-12-30T17:47:57+00:00"
-   },
-   {
-    "title": "הליכוד פרסם סרטון מהבית שנתניהו לא פינה: \"דירה קטנה וצנועה שכעת הוא ישכור על חשבונו\"",
-    "date": "2026-12-30T17:31:14+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Colorado volleyball player pulled from school after trans athlete saga as judge blocks girls sports measure",
+    "date": "2026-12-30T21:20:22+00:00"
+   },
+   {
+    "title": "Wildlife biologist Wes Larson debunks the most common bear safety myths before your next hike",
+    "date": "2026-12-30T21:20:11+00:00"
+   },
+   {
+    "title": "Fanatics Sportsbook promo code FOXNEWS unlocks $1000 in FanCash for Celtics vs Bulls, 76ers vs Suns",
+    "date": "2026-12-30T21:19:46+00:00"
+   },
+   {
     "title": "Sports media's biggest winners in 2026, from Pat McAfee to rising stars",
     "date": "2026-12-30T21:16:25+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Livvy Dunne shows off her giant diamond from Paul Skenes & a Florida fisherman goes full WWE",
     "date": "2026-12-30T20:39:23+00:00"
-   },
-   {
-    "title": "Best sportsbook promos for the Vrbo Fiesta Bowl: $2000+ up for grabs for Miami-Utah Two Heisman finalists, two",
-    "date": "2026-12-30T20:34:37+00:00"
-   },
-   {
-    "title": "AI giant Anthropic offers up to $295K for job preparing ‘rapid-response’ to ‘right-of-center critics’",
-    "date": "2026-12-30T20:32:17+00:00"
-   },
-   {
-    "title": "Utah vs. Miami prediction and best bets: full game plays plus two Devon Dampier props",
-    "date": "2026-12-30T20:31:36+00:00"
    }
   ]
  }
