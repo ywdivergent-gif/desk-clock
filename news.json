@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:17:25.237213+00:00",
+ "updated": "2026-12-30T18:22:25.309487+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
+    "date": "2026-12-30T18:14:38+00:00"
+   },
+   {
     "title": "Stocks fall for third day on tech weakness; Dow slides 400 points: Live updates",
     "date": "2026-12-30T18:02:25+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'",
     "date": "2026-12-30T16:18:18+00:00"
-   },
-   {
-    "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
-    "date": "2026-12-30T15:35:46+00:00"
    }
   ],
   "fox": [
