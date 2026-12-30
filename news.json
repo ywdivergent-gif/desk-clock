@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T21:02:54.765132+00:00",
+ "updated": "2026-12-30T21:07:54.355049+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "דרמה בקונגרס היהודי העולמי: הנשיא פורש לאחר כ-20 שנה, מאבק ירושה פרץ בארגון",
+    "date": "2026-12-30T21:02:18+00:00"
+   },
    {
     "title": "טראמפ מכנס דיון על איראן, כוננות גבוהה בישראל עקב הערכות שארה\"ב עשויה לתקוף בקרוב",
     "date": "2026-12-30T20:19:13+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הליכוד פרסם סרטון מהבית שנתניהו לא פינה: \"דירה קטנה וצנועה שכעת הוא ישכור על חשבונו\"",
     "date": "2026-12-30T17:31:14+00:00"
-   },
-   {
-    "title": "נתניהו לאיזנקוט: \"לא לוותר על הפלת המשטר באיראן, התוכנית מוכנה\"",
-    "date": "2026-12-30T16:59:10+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "BetMGM bonus code FOXNEWS covers your first NBA bet up to $1500 on Celtics vs Bulls, 76ers vs Suns",
+    "date": "2026-12-30T21:03:16+00:00"
+   },
+   {
+    "title": "Vitamin D linked to lower cancer death risk — but only for one specific group",
+    "date": "2026-12-30T20:59:42+00:00"
+   },
+   {
+    "title": "Wanted: Feds offer up to $20K reward in FBI manhunt for at-large Brooklyn J train stabbing suspect",
+    "date": "2026-12-30T20:55:59+00:00"
+   },
+   {
     "title": "Eagles great Jason Kelce suggests team mishandled Zach Ertz's pursuit of franchise record",
     "date": "2026-12-30T20:45:48+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Raiders quarterback Fernando Mendoza speaks out on Cuba after US strike on Havana port: 'Free Cuba'",
     "date": "2026-12-30T20:12:08+00:00"
-   },
-   {
-    "title": "5 wild cruise disputes that led to bans, crackdowns and big problems in 2026",
-    "date": "2026-12-30T20:01:04+00:00"
-   },
-   {
-    "title": "Chaotic treetop brawl erupts between leopards fighting over dinner on South African reserve",
-    "date": "2026-12-30T20:00:01+00:00"
-   },
-   {
-    "title": "Aaron Rodgers' brother, Jordan, urges the Giants to sign the four-time MVP after JJ McCarthy's injury",
-    "date": "2026-12-30T19:52:35+00:00"
    }
   ]
  }
