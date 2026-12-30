@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T16:42:25.404292+00:00",
+ "updated": "2026-12-30T16:47:25.436884+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "התרגיל של ברקת שעשוי לסייע לקואליציה",
+    "date": "2026-12-30T16:41:05+00:00"
+   },
    {
     "title": "נהג אוטובוס שהותקף: \"אני כבר אחרי 3 ניתוחים, אבל מה שהכי כואב לי זה הלב\"",
     "date": "2026-12-30T16:05:53+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "כבר לא נהג ומומחה: איראן משנה גרסה על החיסול - ומאשימה לראשונה את ישראל",
     "date": "2026-12-30T12:02:23+00:00"
-   },
-   {
-    "title": "מעצר האמריקני בישראל והביקורת בארה\"ב: \"איזו בעלת ברית חוטפת אזרחים?\"",
-    "date": "2026-12-30T11:45:32+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-    "date": "2026-12-30T16:39:00+00:00"
+    "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
+    "date": "2026-12-30T16:44:03+00:00"
    },
    {
-    "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
-    "date": "2026-12-30T16:37:23+00:00"
+    "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+    "date": "2026-12-30T16:39:00+00:00"
    },
    {
     "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
@@ -153,7 +153,11 @@
   ],
   "fox": [
    {
-    "title": "Cyclist calls cops on driver, then dash cam changes everything",
+    "title": "Mike Waltz clashes with CNN host over 'laughable' idea Cuba wasn't a threat before strikes",
+    "date": "2026-12-30T16:40:02+00:00"
+   },
+   {
+    "title": "Cyclist calls cops on driver, then dashcam changes everything",
     "date": "2026-12-30T16:36:58+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Schumer snubs El-Sayed, gives Fetterman key position the incoming Dem wanted",
     "date": "2026-12-30T15:42:08+00:00"
-   },
-   {
-    "title": "You're doing holiday appetizers and cocktails all wrong, experts say",
-    "date": "2026-12-30T15:41:08+00:00"
    }
   ]
  }
