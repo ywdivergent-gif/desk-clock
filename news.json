@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T00:06:27.734306+00:00",
+ "updated": "2026-12-30T00:11:27.917981+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Roger Goodell sends memo praising Chargers and Dolphins for competing despite 2027 NFL Draft stakes",
+    "date": "2026-12-30T00:03:37+00:00"
+   },
+   {
     "title": "Detroit reparations plan proposes housing grants and community art initiatives, but funding remains unclear",
     "date": "2026-12-30T00:00:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Tuesday NBA best bets: The public is laying points, and the big money is on four underdogs",
     "date": "2026-12-29T22:25:14+00:00"
-   },
-   {
-    "title": "Dan Dakich lays into Warriors coach Steve Kerr, others for criticizing President Trump's Cuba strikes",
-    "date": "2026-12-29T22:14:57+00:00"
    }
   ]
  }
