@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:47:54.321383+00:00",
+ "updated": "2026-12-30T23:52:54.296535+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
+    "date": "2026-12-30T23:45:09+00:00"
+   },
+   {
     "title": "Hazardous materials fire in Texas forces evacuation orders as black smoke fills sky",
     "date": "2026-12-30T23:37:45+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "'Surrender? Never': Defiant Cuban dictator mocks Trump, claims US bombed 'pots and pans'",
     "date": "2026-12-30T22:21:33+00:00"
-   },
-   {
-    "title": "Ex-lawyer at elite firm WilmerHale targeted US officials for Chinese intelligence, whereabouts unknown",
-    "date": "2026-12-30T22:12:40+00:00"
    }
   ]
  }
