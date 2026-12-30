@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-30T04:41:59.200494+00:00",
+ "updated": "2026-12-30T04:46:59.001904+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "האם לבנון בדרך למלחמת אזרחים נוספת?",
+    "date": "2026-12-30T04:41:55+00:00"
+   },
    {
     "title": "המאבק של נפגעות קסטיאל הוביל לשינוי: \"הגלגל לא חזר אחורה - אבל זו התחלה\"",
     "date": "2026-12-30T04:08:39+00:00"
    },
    {
-    "title": "מזג האוויר: הגשמים ייחלשו בהדרגה | התחזית לערב השנה האזרחית החדשה",
+    "title": "מהפך במזג האוויר: שיאנית הגשם של המערכת - ומה צפוי בפתח 2027 | התחזית",
     "date": "2026-12-30T03:59:38+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "משרידי משטר אסד, דרך הזיקה לאיראן: התעצמות חיזבאללה ואיום הנשק הכימי",
     "date": "2026-12-29T22:40:46+00:00"
-   },
-   {
-    "title": "חזיז ורע\"מ",
-    "date": "2026-12-29T22:03:00+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Lions coach Dan Campbell reveals Isaac TeSlaa was benched for team rules violation ahead of win over Giants",
+    "date": "2026-12-30T04:40:04+00:00"
+   },
+   {
     "title": "Pope Leo XIV's Vatican household welcomes a 6-month-old Chow Chow puppy named Max",
     "date": "2026-12-30T04:26:43+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NBA's Terance Mann allegedly wired $120,000 to alleged Ponzi scheme operator later found dead in pool",
     "date": "2026-12-30T01:45:20+00:00"
-   },
-   {
-    "title": "Kentucky QB Kenny Minchey drops transfer portal bombshell before bowl game, sets up potential contract fight",
-    "date": "2026-12-30T01:36:45+00:00"
    }
   ]
  }
