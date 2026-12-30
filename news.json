@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:17:25.451929+00:00",
+ "updated": "2026-12-30T20:22:25.497576+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "NFL Network's Jane Slater rips Cowboys' locker room culture, then retracts key detail about George Pickens",
+    "date": "2026-12-30T20:15:02+00:00"
+   },
+   {
+    "title": "Raiders quarterback Fernando Mendoza speaks out on Cuba after US strike on Havana port: 'Free Cuba'",
+    "date": "2026-12-30T20:12:08+00:00"
+   },
+   {
     "title": "5 wild cruise disputes that led to bans, crackdowns and big problems in 2026",
     "date": "2026-12-30T20:01:04+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "DAVID MARCUS: What Chomsky and ball bearings tell us about so-called AI’s future",
     "date": "2026-12-30T18:27:45+00:00"
-   },
-   {
-    "title": "NYPD chief: Iran war keeps 'threat environment' high ahead of Times Square New Year’s Eve celebration",
-    "date": "2026-12-30T18:23:10+00:00"
-   },
-   {
-    "title": "NYC radio host Peter Rosenberg gets emotionally triggered by Boomer Esiason's American flag hat",
-    "date": "2026-12-30T17:50:27+00:00"
    }
   ]
  }
