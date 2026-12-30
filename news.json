@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:22:25.445752+00:00",
+ "updated": "2026-12-30T17:27:24.998490+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Stocks making the biggest moves Wednesday: Johnson & Johnson, Okta, NRG & more",
-    "date": "2026-12-30T17:09:58+00:00"
+    "date": "2026-12-30T17:26:49+00:00"
+   },
+   {
+    "title": "Google says the Gemini hack was material. It hasn’t said why",
+    "date": "2026-12-30T17:20:35+00:00"
    },
    {
     "title": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
@@ -115,8 +119,16 @@
     "date": "2026-12-30T17:05:46+00:00"
    },
    {
+    "title": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
+    "date": "2026-12-30T16:43:50+00:00"
+   },
+   {
     "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
     "date": "2026-12-30T16:39:00+00:00"
+   },
+   {
+    "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
+    "date": "2026-12-30T16:35:48+00:00"
    },
    {
     "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
@@ -135,23 +147,15 @@
     "date": "2026-12-30T15:35:46+00:00"
    },
    {
-    "title": "Our top 10 things to watch in the stock market Wednesday",
-    "date": "2026-12-30T14:17:33+00:00"
-   },
-   {
     "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
     "date": "2026-12-30T14:09:48+00:00"
-   },
-   {
-    "title": "After years of waiting, some rare disease patients got first treatments this year",
-    "date": "2026-12-30T14:07:31+00:00"
-   },
-   {
-    "title": "Reckitt to pay up to $425 million to settle over 15,000 U.S. baby formula claims",
-    "date": "2026-12-30T14:04:39+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Armed attack threats prompt urgent US warning to travelers: 'Develop contingency plans'",
+    "date": "2026-12-30T17:23:54+00:00"
+   },
    {
     "title": "Five NYPD officers responding to 911 call injured during apparent stabbing",
     "date": "2026-12-30T16:58:15+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Florida readies pardon-proof Raúl Castro case if brought to US, probes DSA-Cuba ties",
     "date": "2026-12-30T15:56:51+00:00"
-   },
-   {
-    "title": "‘Game of Thrones’ star defends joining Harry Potter, calls for ‘nuance’ in Rowling trans debate",
-    "date": "2026-12-30T15:54:05+00:00"
    }
   ]
  }
