@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T17:47:25.774194+00:00",
+ "updated": "2026-12-30T17:52:25.221750+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לקראת מוצ\"ש: המשטרה הציבה גדרות תיל מסביב לאיילון - והצטיידה במערכת AI",
+    "date": "2026-12-30T17:47:57+00:00"
+   },
    {
     "title": "הליכוד פרסם סרטון מהבית שנתניהו לא פינה: \"דירה קטנה וצנועה שכעת הוא ישכור על חשבונו\"",
     "date": "2026-12-30T17:31:14+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "לפני הפסקת האש: 12 הרוגים ברוסיה, ירי טילים כבד על אוקראינה, 223 נלכדו במכרה",
     "date": "2026-12-30T13:10:36+00:00"
-   },
-   {
-    "title": "גויסו באמצע הלילה, שוחררו מהרגע להרגע - ונפגעו כלכלית: \"היחס לכלבים טוב יותר\"",
-    "date": "2026-12-30T12:56:31+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Restaurant bankruptcies hit record high in 2026",
-    "date": "2026-12-30T17:39:28+00:00"
+    "title": "Stocks making the biggest moves Wednesday: SpaceX, Okta, United Airlines, Snap & more",
+    "date": "2026-12-30T17:51:39+00:00"
    },
    {
-    "title": "Stocks making the biggest moves midday: SpaceX, Okta, United Airlines, Snap & more",
-    "date": "2026-12-30T17:30:54+00:00"
+    "title": "Stocks fall for third day on tech weakness; Dow slides 400 points: Live updates",
+    "date": "2026-12-30T17:51:07+00:00"
+   },
+   {
+    "title": "Restaurant bankruptcies hit record high in 2026",
+    "date": "2026-12-30T17:39:28+00:00"
    },
    {
     "title": "Google says the Gemini hack was material. It hasn’t said why",
@@ -117,10 +121,6 @@
    {
     "title": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
     "date": "2026-12-30T17:09:19+00:00"
-   },
-   {
-    "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
-    "date": "2026-12-30T17:05:46+00:00"
    },
    {
     "title": "Palo Alto hits a record, shrugs off a downgrade — plus, a big win for GE Vernova",
