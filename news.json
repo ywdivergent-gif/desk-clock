@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:52:25.171568+00:00",
+ "updated": "2026-12-30T15:57:25.658903+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Guilty pleas pile up across MLB and NBA as FBI gambling investigations reach sentencing phase",
+    "date": "2026-12-30T15:53:06+00:00"
+   },
+   {
+    "title": "Fans were breaking out pitchforks and torches after ESPN cut away from Pop-Tarts Bowl's 'Snackrifice'",
+    "date": "2026-12-30T15:44:55+00:00"
+   },
+   {
     "title": "Schumer snubs El-Sayed, gives Fetterman key position the incoming Dem wanted",
     "date": "2026-12-30T15:42:08+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Cathy Engelbert accuses 'The Athletic' of trying to create controversy in an interview that created none",
     "date": "2026-12-30T13:49:51+00:00"
-   },
-   {
-    "title": "Meta urges iPhone owners to update over dangerous malware",
-    "date": "2026-12-30T13:41:02+00:00"
-   },
-   {
-    "title": "US sees nearly 10,000 measles cases in 2026, with reports in all but 5 states",
-    "date": "2026-12-30T13:21:32+00:00"
    }
   ]
  }
