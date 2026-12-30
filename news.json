@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T04:06:59.145446+00:00",
+ "updated": "2026-12-30T04:11:59.033888+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אושר החוק שיתן במה לקורבן: \"האפשרות להשמיע את קולנו - בעלת השפעה גדולה\"",
+    "date": "2026-12-30T04:06:52+00:00"
+   },
    {
     "title": "מזג האוויר: הגשמים ייחלשו בהדרגה | התחזית לערב השנה האזרחית החדשה",
     "date": "2026-12-30T03:59:38+00:00"
@@ -44,10 +48,6 @@
    },
    {
     "title": "חזיז ורע\"מ",
-    "date": "2026-12-29T22:03:00+00:00"
-   },
-   {
-    "title": "זמן למעשים, לא להצהרות",
     "date": "2026-12-29T22:03:00+00:00"
    }
   ],
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
-    "date": "2026-12-30T03:52:15+00:00"
+    "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+    "date": "2026-12-30T04:09:25+00:00"
    },
    {
     "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Kentucky's Me'Arah O'Neal, daughter of Shaquille O'Neal, drops career-high with Hall of Fame father courtside",
+    "date": "2026-12-30T04:00:47+00:00"
+   },
+   {
     "title": "ASRA NOMANI: White House invokes report on Cuba's decades-long 'political terrorism' against US",
     "date": "2026-12-30T03:07:41+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
     "date": "2026-12-30T01:32:20+00:00"
-   },
-   {
-    "title": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
-    "date": "2026-12-30T01:22:47+00:00"
    }
   ]
  }
