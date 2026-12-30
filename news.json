@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-30T01:36:27.848199+00:00",
+ "updated": "2026-12-30T01:41:27.710197+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "שני הרוגים בהתהפכות רכב בעוטף עזה",
+    "title": "\"תאונה מזעזעת\": שני הרוגים בהתהפכות רכב בעוטף עזה",
     "date": "2026-12-30T01:07:56+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
+    "date": "2026-12-30T01:22:47+00:00"
+   },
+   {
     "title": "Christians found beheaded in Mozambique after jihadists raid pre-Christmas church service",
     "date": "2026-12-30T01:15:20+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Montana hunter mauled by grizzly bear made it home for Christmas and isn't giving up hunting",
     "date": "2026-12-29T23:12:20+00:00"
-   },
-   {
-    "title": "Ms Rachel sued by ex-business partners, say they developed 'Songs for Littles' together before her viral fame",
-    "date": "2026-12-29T23:00:41+00:00"
    }
   ]
  }
