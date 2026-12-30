@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T12:17:13.051072+00:00",
+ "updated": "2026-12-30T12:22:13.501698+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+    "date": "2026-12-30T12:17:09+00:00"
+   },
+   {
     "title": "The 2027 chart outlook: Markets show signs of improvement, but they're not out of the woods",
     "date": "2026-12-30T12:05:08+00:00"
    },
@@ -111,8 +115,8 @@
     "date": "2026-12-30T12:00:01+00:00"
    },
    {
-    "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-    "date": "2026-12-30T11:49:32+00:00"
+    "title": "After years of waiting, some rare disease patients got first treatments this year",
+    "date": "2026-12-30T11:00:02+00:00"
    },
    {
     "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
@@ -145,10 +149,6 @@
    {
     "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
     "date": "2026-12-30T04:51:27+00:00"
-   },
-   {
-    "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-    "date": "2026-12-29T22:24:58+00:00"
    }
   ],
   "fox": [
