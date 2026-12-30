@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T01:06:28.177928+00:00",
+ "updated": "2026-12-30T01:11:28.047007+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "שני הרוגים בהתהפכות רכב בעוטף עזה",
+    "date": "2026-12-30T01:07:56+00:00"
+   },
    {
     "title": "המודיעין הישראלי שקיבל טראמפ לפני התקיפה בקובה: \"מאר-א-לאגו על הכוונת\" | דיווח",
     "date": "2026-12-30T00:29:43+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "גנבו לה 260 אלף שקל, ואת התרופות של ילדיה: \"במשטרה הציעו לי לעבור דירה\"",
     "date": "2026-12-29T20:13:58+00:00"
-   },
-   {
-    "title": "עשור אחרי הטבח שזעזע את יפן: הוצא להורג \"מעריץ היטלר\" שרצח 19 אנשים עם מוגבלות",
-    "date": "2026-12-29T20:07:11+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Democratic Socialists of America accuses Trump of 'committing genocide' against Cuba after military strikes",
+    "date": "2026-12-30T01:06:29+00:00"
+   },
+   {
     "title": "Giants coach John Harbaugh leaves room for possible Jaxson Dart return after JJ McCarthy injury",
     "date": "2026-12-30T00:22:43+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Team Canada hockey player gets cheered on by his third-grade teacher, and she has the Internet's attention",
     "date": "2026-12-29T22:52:58+00:00"
-   },
-   {
-    "title": "Folarin Balogun's red card reversal had 'negative impact' on USA's World Cup run, team's ex-coach says",
-    "date": "2026-12-29T22:51:10+00:00"
    }
   ]
  }
