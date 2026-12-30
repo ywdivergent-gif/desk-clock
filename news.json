@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:41:27.710197+00:00",
+ "updated": "2026-12-30T01:46:28.019041+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+    "date": "2026-12-30T01:46:12+00:00"
+   },
+   {
     "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
     "date": "2026-12-30T00:24:26+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Stocks making the biggest moves Tuesday: Moderna, Alphabet, SpaceX, Fortinet & more",
     "date": "2026-12-29T17:59:37+00:00"
-   },
-   {
-    "title": "I'm buying Ferrari stock for a competitive edge few companies can match",
-    "date": "2026-12-29T17:58:57+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Kentucky QB Kenny Minchey drops transfer portal bombshell before bowl game, sets up potential contract fight",
+    "date": "2026-12-30T01:36:45+00:00"
+   },
+   {
+    "title": "US strike on Cuba shipyard crushed Iran-style drone blockade in Florida Strait, expert says",
+    "date": "2026-12-30T01:32:20+00:00"
+   },
    {
     "title": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
     "date": "2026-12-30T01:22:47+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "BetMGM bonus code FOXNEWS: Cover your first bet on Lakers vs Rockets up to $1500",
     "date": "2026-12-29T23:24:14+00:00"
-   },
-   {
-    "title": "Jerry Jones guarantees changes are coming to the Cowboys amid disappointing season",
-    "date": "2026-12-29T23:22:50+00:00"
-   },
-   {
-    "title": "Montana hunter mauled by grizzly bear made it home for Christmas and isn't giving up hunting",
-    "date": "2026-12-29T23:12:20+00:00"
    }
   ]
  }
