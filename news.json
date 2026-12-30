@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:27:25.789172+00:00",
+ "updated": "2026-12-30T16:32:25.097097+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
+    "date": "2026-12-30T16:26:04+00:00"
+   },
+   {
     "title": "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'",
     "date": "2026-12-30T16:18:18+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
     "date": "2026-12-30T13:48:35+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Wednesday: Johnson & Johnson, Okta, NRG & more",
-    "date": "2026-12-30T13:42:47+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Lawyer for Oregon cop who killed woman traveling for holidays says key facts haven’t been released yet",
+    "date": "2026-12-30T16:27:54+00:00"
+   },
    {
     "title": "Trump’s Cuba strikes fuel Kim Jong Un’s case for expanding North Korea’s nuclear arsenal",
     "date": "2026-12-30T16:04:25+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Dem governor snubs teachers unions and draws fire for joining Trump-backed program",
     "date": "2026-12-30T15:17:24+00:00"
-   },
-   {
-    "title": "China’s closest spy foothold to US soil comes into focus after Trump's Cuba strikes",
-    "date": "2026-12-30T14:54:01+00:00"
    }
   ]
  }
