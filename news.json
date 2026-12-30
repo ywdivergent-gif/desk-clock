@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:56:28.005655+00:00",
+ "updated": "2026-12-30T00:01:27.876893+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+    "date": "2026-12-29T23:59:49+00:00"
+   },
+   {
     "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
     "date": "2026-12-29T23:48:19+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "I'm buying Ferrari stock for a competitive edge few companies can match",
     "date": "2026-12-29T17:58:57+00:00"
-   },
-   {
-    "title": "Blackstone’s new real estate co-chief explains how to make data centers a safe bet",
-    "date": "2026-12-29T17:56:37+00:00"
    }
   ],
   "fox": [
