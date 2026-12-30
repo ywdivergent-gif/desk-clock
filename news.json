@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T22:52:54.416507+00:00",
+ "updated": "2026-12-30T22:57:54.290116+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "דרמה בקונגרס היהודי העולמי: הנשיא פורש לאחר כ-20 שנה, מאבק ירושה פרץ בארגון",
+    "date": "2026-12-30T22:49:27+00:00"
+   },
    {
     "title": "קשיש נספה בשריפה בדירה באשדוד",
     "date": "2026-12-30T22:43:49+00:00"
@@ -33,10 +37,6 @@
    {
     "title": "סוגיית  ה-11 באוקטובר",
     "date": "2026-12-30T22:02:00+00:00"
-   },
-   {
-    "title": "דרמה בקונגרס היהודי העולמי: הנשיא פורש לאחר כ-20 שנה, מאבק ירושה פרץ בארגון",
-    "date": "2026-12-30T21:02:18+00:00"
    },
    {
     "title": "מנהלים בפנייה דחופה לשרת החינוך: \"בטלי את ההגבלות על לקויי הלמידה בבגרות\"",
@@ -107,6 +107,10 @@
     "date": "2026-12-30T22:21:39+00:00"
    },
    {
+    "title": "Dow drops nearly 500 points as tech weakness drags market to a third losing day",
+    "date": "2026-12-30T21:35:09+00:00"
+   },
+   {
     "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
     "date": "2026-12-30T21:17:47+00:00"
    },
@@ -135,10 +139,6 @@
     "date": "2026-12-30T18:14:38+00:00"
    },
    {
-    "title": "The market is shifting away from growth stocks. Here's what to watch in 2027",
-    "date": "2026-12-30T18:00:01+00:00"
-   },
-   {
     "title": "Stocks making the biggest moves Wednesday: SpaceX, Okta, United Airlines, Snap & more",
     "date": "2026-12-30T17:51:39+00:00"
    },
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "NFL hands out punishment to Packers' Zaire Franklin for late leg twist that injured Bears star RB: report",
+    "date": "2026-12-30T22:50:09+00:00"
+   },
    {
     "title": "LeBron James to celebrate 42nd birthday vs Suns amid record 24th NBA season as 76ers look to end title drought",
     "date": "2026-12-30T22:39:19+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Pope faces backlash over Cuba remarks as critics spotlight slaughtered Christians",
     "date": "2026-12-30T21:33:28+00:00"
-   },
-   {
-    "title": "Betr promo code FOXNEWS: 50% deposit match up to $100 + a Mystery Free Entry for Miami vs Utah, Fiesta Bowl",
-    "date": "2026-12-30T21:29:03+00:00"
    }
   ]
  }
