@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T11:42:13.342547+00:00",
+ "updated": "2026-12-30T11:47:13.144934+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "יו\"ר ועדת החוקה למשפחות שכולות והלומי קרב: זמן הדיבור שלכם בדיונים יוגבל",
+    "date": "2026-12-30T11:37:36+00:00"
+   },
    {
     "title": "אליסף פרץ בשיחות סגורות: \"ללכת לסיעת יחיד זו אפשרות יותר מסבירה מבחינתי\"",
     "date": "2026-12-30T11:14:13+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "עם רעלות פנים ורוגטקה: 5 צעירים נעצרו במגרש מכוניות של פלסטינים ליד בית אל",
     "date": "2026-12-30T08:06:18+00:00"
-   },
-   {
-    "title": "25 שנה אחרי: נעצר חשוד נוסף במעורבות בפיגוע החטיפה והרצח בחולות קיסריה",
-    "date": "2026-12-30T07:47:44+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Seattle schools chief questions how biological males competing in girls' sports is hurting girls",
+    "date": "2026-12-30T11:39:24+00:00"
+   },
+   {
     "title": "Democrats prepare to flex newfound power with threat to defund Trump's wars",
     "date": "2026-12-30T11:00:53+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
     "date": "2026-12-30T05:42:09+00:00"
-   },
-   {
-    "title": "Lions coach Dan Campbell reveals Isaac TeSlaa was benched for team rules violation ahead of win over Giants",
-    "date": "2026-12-30T04:40:04+00:00"
    }
   ]
  }
