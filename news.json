@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:21:59.038503+00:00",
+ "updated": "2026-12-30T03:26:58.872032+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "ASRA NOMANI: White House invokes report on Cuba's decades-long 'political terrorism' against US",
+    "date": "2026-12-30T03:07:41+00:00"
+   },
+   {
     "title": "Chevy Chase apologizes for missing 'National Lampoon Live' show: 'On the mend still'",
     "date": "2026-12-30T03:02:20+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Finland shoots down nuclear-capable Russian missile in first since WWII amid Putin warning",
     "date": "2026-12-30T01:22:47+00:00"
-   },
-   {
-    "title": "Christians found beheaded in Mozambique after jihadists raid pre-Christmas church service",
-    "date": "2026-12-30T01:15:20+00:00"
    }
   ]
  }
