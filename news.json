@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T16:07:25.540793+00:00",
+ "updated": "2026-12-30T16:12:25.252616+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נהג אוטובוס שהותקף: \"אני כבר אחרי 3 ניתוחים, אבל מה שהכי כואב לי זה הלב\"",
+    "date": "2026-12-30T16:05:53+00:00"
+   },
    {
     "title": "במשטרה ביקשו לפתוח 132 חקירות הסתה, הבכיר הודה: \"רף האלימות חריג מאוד\"",
     "date": "2026-12-30T15:20:00+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "כבר לא נהג ומומחה: איראן משנה גרסה על החיסול - ומאשימה לראשונה את ישראל",
     "date": "2026-12-30T12:02:23+00:00"
-   },
-   {
-    "title": "מעצר האמריקני בישראל והביקורת בארה\"ב: \"איזו בעלת ברית חוטפת אזרחים?\"",
-    "date": "2026-12-30T11:45:32+00:00"
    }
   ],
   "ynetnews": [
@@ -103,20 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks fall as traders brace for Fed minutes: Live updates",
+    "date": "2026-12-30T16:09:35+00:00"
+   },
+   {
     "title": "Restaurant bankruptcies hit record high in 2026",
     "date": "2026-12-30T16:05:16+00:00"
    },
    {
-    "title": "Stocks fall as traders brace for Fed minutes: Live updates",
-    "date": "2026-12-30T16:01:41+00:00"
+    "title": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
+    "date": "2026-12-30T15:45:07+00:00"
    },
    {
     "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
     "date": "2026-12-30T15:35:46+00:00"
-   },
-   {
-    "title": "Microsoft AI chief warns of risks: What you need to know",
-    "date": "2026-12-30T15:12:34+00:00"
    },
    {
     "title": "Our top 10 things to watch in the stock market Wednesday",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Trump’s Cuba strikes fuel Kim Jong Un’s case for expanding North Korea’s nuclear arsenal",
+    "date": "2026-12-30T16:04:25+00:00"
+   },
    {
     "title": "FLASHBACK: Inside AOC's Soros-backed trip through Latin America — from luxury hotels to communist meetings",
     "date": "2026-12-30T16:00:58+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "China’s closest spy foothold to US soil comes into focus after Trump's Cuba strikes",
     "date": "2026-12-30T14:54:01+00:00"
-   },
-   {
-    "title": "How ordinary savers built a $1M net worth through 401k contributions and compound interest",
-    "date": "2026-12-30T14:41:39+00:00"
    }
   ]
  }
