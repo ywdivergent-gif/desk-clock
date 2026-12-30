@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:32:13.060098+00:00",
+ "updated": "2026-12-30T10:37:13.189556+00:00",
  "feeds": {
   "ynet": [
    {
@@ -143,18 +143,22 @@
     "date": "2026-12-30T04:51:27+00:00"
    },
    {
-    "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-    "date": "2026-12-29T21:53:43+00:00"
+    "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
+    "date": "2026-12-29T22:24:58+00:00"
    },
    {
-    "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-    "date": "2026-12-29T21:08:46+00:00"
+    "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+    "date": "2026-12-29T21:53:43+00:00"
    }
   ],
   "fox": [
    {
     "title": "Joy Reid’s debate with AI chatbot shows the left’s anger when it can’t censor",
     "date": "2026-12-30T10:00:51+00:00"
+   },
+   {
+    "title": "Cuba's fight for freedom is a story I understand. I lived it in East Germany",
+    "date": "2026-12-30T10:00:18+00:00"
    },
    {
     "title": "Free speech, gun rights and healthcare praised by refugees who slammed leftists for oppressing those freedoms",
@@ -195,10 +199,6 @@
    {
     "title": "‘Hypocrisy’ and ‘double standard’ of ‘No Kings’ and Free Palestine crowd called out by Democrat voters",
     "date": "2026-12-30T02:42:19+00:00"
-   },
-   {
-    "title": "Former NFL defensive end Jonathan Massaquoi dead at 38, Atlanta Falcons solemnly announce",
-    "date": "2026-12-30T02:40:06+00:00"
    }
   ]
  }
