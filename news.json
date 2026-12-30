@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:47:25.436884+00:00",
+ "updated": "2026-12-30T16:52:25.688661+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Wednesday: Johnson & Johnson, Okta, NRG & more",
+    "date": "2026-12-30T16:51:22+00:00"
+   },
+   {
     "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
-    "date": "2026-12-30T16:44:03+00:00"
+    "date": "2026-12-30T16:49:08+00:00"
    },
    {
     "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
@@ -145,13 +149,13 @@
    {
     "title": "Reckitt to pay up to $425 million to settle over 15,000 U.S. baby formula claims",
     "date": "2026-12-30T14:04:39+00:00"
-   },
-   {
-    "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-    "date": "2026-12-30T13:48:53+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "You bought WHAT in 2026? Shop Fox readers' most-loved finds",
+    "date": "2026-12-30T16:45:45+00:00"
+   },
    {
     "title": "Mike Waltz clashes with CNN host over 'laughable' idea Cuba wasn't a threat before strikes",
     "date": "2026-12-30T16:40:02+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Fans were breaking out pitchforks and torches after ESPN cut away from Pop-Tarts Bowl's 'Snackrifice'",
     "date": "2026-12-30T15:44:55+00:00"
-   },
-   {
-    "title": "Schumer snubs El-Sayed, gives Fetterman key position the incoming Dem wanted",
-    "date": "2026-12-30T15:42:08+00:00"
    }
   ]
  }
