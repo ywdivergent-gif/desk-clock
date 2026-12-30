@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T19:42:25.174976+00:00",
+ "updated": "2026-12-30T19:47:25.801844+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "חילופי אש בין צה\"ל לחמושים בסוריה, ללא נפגעים: \"פתחו עלינו באש\"",
+    "date": "2026-12-30T19:40:03+00:00"
+   },
    {
     "title": "הקריאות והשלטים הגזעניים נגד רה\"מ: \"איזנקוף, מרוקקי\"",
     "date": "2026-12-30T19:36:24+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "חשיפה: פיקוד העורף מגבש תוכנית להגנה מנשק כימי מאיראן; צה\"ל: אין איום מיידי",
     "date": "2026-12-30T16:52:58+00:00"
-   },
-   {
-    "title": "התרגיל של ברקת שעשוי לסייע לקואליציה",
-    "date": "2026-12-30T16:41:05+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
-    "date": "2026-12-30T19:40:20+00:00"
+    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+    "date": "2026-12-30T19:43:41+00:00"
    },
    {
-    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-    "date": "2026-12-30T19:30:33+00:00"
+    "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
+    "date": "2026-12-30T19:43:26+00:00"
    },
    {
     "title": "Treasury yields inch lower as investors assess Fed minutes",
