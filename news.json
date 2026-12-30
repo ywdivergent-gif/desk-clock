@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:02:24.985237+00:00",
+ "updated": "2026-12-30T16:07:25.540793+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Restaurant bankruptcies hit record high in 2026",
+    "date": "2026-12-30T16:05:16+00:00"
+   },
+   {
     "title": "Stocks fall as traders brace for Fed minutes: Live updates",
     "date": "2026-12-30T16:01:41+00:00"
    },
@@ -111,12 +115,8 @@
     "date": "2026-12-30T15:35:46+00:00"
    },
    {
-    "title": "Where investors see opportunity in commercial real estate in 2027",
-    "date": "2026-12-30T15:15:09+00:00"
-   },
-   {
-    "title": "Restaurant bankruptcies hit record high in 2026",
-    "date": "2026-12-30T14:42:56+00:00"
+    "title": "Microsoft AI chief warns of risks: What you need to know",
+    "date": "2026-12-30T15:12:34+00:00"
    },
    {
     "title": "Our top 10 things to watch in the stock market Wednesday",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "FLASHBACK: Inside AOC's Soros-backed trip through Latin America — from luxury hotels to communist meetings",
+    "date": "2026-12-30T16:00:58+00:00"
+   },
+   {
+    "title": "Monica Lewinsky gets candid on ‘very dark moments’ nearly 30 years after Bill Clinton affair",
+    "date": "2026-12-30T16:00:24+00:00"
+   },
    {
     "title": "Florida readies pardon-proof Raúl Castro case if brought to US, probes DSA-Cuba ties",
     "date": "2026-12-30T15:56:51+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "How ordinary savers built a $1M net worth through 401k contributions and compound interest",
     "date": "2026-12-30T14:41:39+00:00"
-   },
-   {
-    "title": "Air Force stuns Utah after one of the most bizarre buzzer-beater finishes you'll ever see in college hoops",
-    "date": "2026-12-30T14:07:21+00:00"
-   },
-   {
-    "title": "Taylor Swift, Zendaya and Lainey Wilson top the celebrity weddings that defined 2026",
-    "date": "2026-12-30T14:00:13+00:00"
    }
   ]
  }
