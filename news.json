@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-30T16:57:25.165537+00:00",
+ "updated": "2026-12-30T17:02:25.119079+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נתניהו לאיזנקוט: \"לא לוותר על הפלת המשטר באיראן, התוכנית מוכנה\"",
+    "date": "2026-12-30T16:59:10+00:00"
+   },
+   {
+    "title": "בריטניה מאוהבת בלארי החתול הקשיש, אך רה\"מ רוצה כלב: \"מחכה שהוא ימות\"",
+    "date": "2026-12-30T16:54:48+00:00"
+   },
    {
     "title": "חשיפה: פיקוד העורף מגבש תוכנית להגנה מנשק כימי מאיראן; צה\"ל: אין איום מיידי",
     "date": "2026-12-30T16:52:58+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "לפיד מחזיר את השגריר באמירויות יוסי שלי ויבחן את המשך כהונתו",
     "date": "2026-12-30T12:55:46+00:00"
-   },
-   {
-    "title": "הרב שפרסם מאמר בעיתון סעודי: \"הכרה בשאיפות הפלסטיניות תספיק לנורמליזציה\"",
-    "date": "2026-12-30T12:44:09+00:00"
-   },
-   {
-    "title": "שרי החוץ של גרמניה, אוסטריה והודו יגיעו לישראל",
-    "date": "2026-12-30T12:18:03+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Wednesday: Johnson & Johnson, Okta, NRG & more",
-    "date": "2026-12-30T16:51:22+00:00"
+    "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
+    "date": "2026-12-30T17:01:00+00:00"
    },
    {
-    "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
-    "date": "2026-12-30T16:49:08+00:00"
+    "title": "Stocks making the biggest moves Wednesday: Johnson & Johnson, Okta, NRG & more",
+    "date": "2026-12-30T16:58:33+00:00"
    },
    {
     "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Five NYPD officers responding to 911 call injured during apparent stabbing",
+    "date": "2026-12-30T16:58:15+00:00"
+   },
+   {
+    "title": "MICHAEL RUIZ: NYPD slams serial killer fears as 'conspiracy theory' ahead of New Year's Eve ball drop",
+    "date": "2026-12-30T16:57:14+00:00"
+   },
+   {
     "title": "You bought WHAT in 2026? Shop Fox readers' most-loved finds",
     "date": "2026-12-30T16:45:45+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "‘Game of Thrones’ star defends joining Harry Potter, calls for ‘nuance’ in Rowling trans debate",
     "date": "2026-12-30T15:54:05+00:00"
-   },
-   {
-    "title": "Guilty pleas pile up across MLB and NBA as FBI gambling investigations reach sentencing phase",
-    "date": "2026-12-30T15:53:06+00:00"
-   },
-   {
-    "title": "Fans were breaking out pitchforks and torches after ESPN cut away from Pop-Tarts Bowl's 'Snackrifice'",
-    "date": "2026-12-30T15:44:55+00:00"
    }
   ]
  }
