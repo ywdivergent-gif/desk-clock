@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T13:12:13.139727+00:00",
+ "updated": "2026-12-30T13:17:13.223770+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לפני הפסקת האש: 12 הרוגים ברוסיה, ירי טילים כבד על אוקראינה, 223 נלכדו במכרה",
+    "date": "2026-12-30T13:10:36+00:00"
+   },
    {
     "title": "גויסו באמצע הלילה, שוחררו מהרגע להרגע - ונפגעו כלכלית: \"היחס לכלבים טוב יותר\"",
     "date": "2026-12-30T12:56:31+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מידע פנימי דלף? המהמרים המסתוריים ש\"ניחשו\" תקיפה בקובה וגרפו 143,000$",
     "date": "2026-12-30T10:47:57+00:00"
-   },
-   {
-    "title": "איזנקוט: אין שיח על נסיגה מסוריה",
-    "date": "2026-12-30T10:41:00+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+    "date": "2026-12-30T13:12:43+00:00"
+   },
+   {
     "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
     "date": "2026-12-30T13:09:55+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "The 2027 chart outlook: Markets show signs of improvement, but they're not out of the woods",
     "date": "2026-12-30T12:05:08+00:00"
-   },
-   {
-    "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-    "date": "2026-12-30T12:00:01+00:00"
    },
    {
     "title": "After years of waiting, some rare disease patients got first treatments this year",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "New music from Zach Bryan appears imminent as singer shares mysterious teaser for upcoming song",
+    "date": "2026-12-30T13:10:11+00:00"
+   },
    {
     "title": "Democrats attack Trump over Cuba strike after Clinton, Obama, Biden also bypassed Congress",
     "date": "2026-12-30T13:00:42+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Trump’s warning shot: Will Cuba’s military turn against the reigning communist regime?",
     "date": "2026-12-30T11:00:38+00:00"
-   },
-   {
-    "title": "Frustrated diners may face even more fees at restaurants when they tap to pay",
-    "date": "2026-12-30T11:00:27+00:00"
    }
   ]
  }
