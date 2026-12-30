@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T15:37:25.554647+00:00",
+ "updated": "2026-12-30T15:42:25.422118+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
+    "date": "2026-12-30T15:35:46+00:00"
+   },
+   {
     "title": "Stocks seesaw as traders brace for Fed minutes: Live updates",
     "date": "2026-12-30T15:17:29+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
     "date": "2026-12-30T13:33:31+00:00"
-   },
-   {
-    "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-    "date": "2026-12-30T13:25:09+00:00"
    }
   ],
   "fox": [
