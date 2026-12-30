@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:37:54.459045+00:00",
+ "updated": "2026-12-30T23:42:54.279547+00:00",
  "feeds": {
   "ynet": [
    {
@@ -39,16 +39,16 @@
     "date": "2026-12-30T22:02:00+00:00"
    },
    {
+    "title": "\"מעל לכל מחלוקת\": החיבור המפתיע בכנסת למען שיקום הצפון",
+    "date": "2026-12-30T22:00:00+00:00"
+   },
+   {
     "title": "מנהלים בפנייה דחופה לשרת החינוך: \"בטלי את ההגבלות על לקויי הלמידה בבגרות\"",
     "date": "2026-12-30T19:49:06+00:00"
    },
    {
     "title": "דיווח על הרוג סורי בחילופי אש בין צה\"ל לחמושים בדרום סוריה: \"ירו עלינו\"",
     "date": "2026-12-30T19:40:03+00:00"
-   },
-   {
-    "title": "הקריאות והשלטים הגזעניים נגד רה\"מ: \"איזנקוף, מרוקקי\"",
-    "date": "2026-12-30T19:36:24+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Hazardous materials fire in Texas forces evacuation orders as black smoke fills sky",
+    "date": "2026-12-30T23:37:45+00:00"
+   },
+   {
     "title": "Shedeur Sanders scolds reporters for asking Browns teammate ‘tough questions’ and struggles with an easy one",
     "date": "2026-12-30T23:29:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ex-lawyer at elite firm WilmerHale targeted US officials for Chinese intelligence, whereabouts unknown",
     "date": "2026-12-30T22:12:40+00:00"
-   },
-   {
-    "title": "Incredibly rare white humpback whale puts on a spectacular show off the coast of Hawaii",
-    "date": "2026-12-30T22:04:29+00:00"
    }
   ]
  }
