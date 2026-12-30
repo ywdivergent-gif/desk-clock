@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:42:25.630973+00:00",
+ "updated": "2026-12-30T18:47:25.905223+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Leavitt calls out negative media coverage of Cuba strikes, says press has ‘no line’ when attacking Trump",
+    "date": "2026-12-30T18:34:46+00:00"
+   },
+   {
     "title": "DAVID MARCUS: What Chomsky and ball bearings tell us about so-called AI’s future",
     "date": "2026-12-30T18:27:45+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Kick-start your fitness goals with $71 off these rarely discounted BowFlex dumbbells",
     "date": "2026-12-30T16:33:41+00:00"
-   },
-   {
-    "title": "Lawyer for Oregon cop who killed woman traveling for holidays says key facts haven’t been released yet",
-    "date": "2026-12-30T16:27:54+00:00"
    }
   ]
  }
