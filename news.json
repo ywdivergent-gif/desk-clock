@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:02:13.433750+00:00",
+ "updated": "2026-12-30T14:07:13.382573+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Reckitt to pay up to $425 million to settle over 15,000 U.S. baby formula claims",
+    "date": "2026-12-30T14:04:39+00:00"
+   },
+   {
     "title": "After years of waiting, some rare disease patients got first treatments this year",
     "date": "2026-12-30T13:58:56+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "Moderna avoids $1.3 billion payout in Covid vaccine patent case",
     "date": "2026-12-30T10:17:05+00:00"
-   },
-   {
-    "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
-    "date": "2026-12-30T10:13:40+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Taylor Swift, Zendaya and Lainey Wilson top the celebrity weddings that defined 2026",
+    "date": "2026-12-30T14:00:13+00:00"
+   },
+   {
+    "title": "Nikki Haley speaks out against Cuba strike, says GOP must 'focus on what makes our party strong'",
+    "date": "2026-12-30T13:58:19+00:00"
+   },
    {
     "title": "Cathy Engelbert accuses 'The Athletic' of trying to create controversy in an interview that created none",
     "date": "2026-12-30T13:49:51+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Your morning supplement routine could be causing a ‘traffic jam’ in your gut",
     "date": "2026-12-30T12:00:49+00:00"
-   },
-   {
-    "title": "The Maldives has a ‘Bud Light’ moment over its shocking war on Christmas",
-    "date": "2026-12-30T12:00:32+00:00"
-   },
-   {
-    "title": "Young woman vanished, then her home was torched – 12 years later an arrest reignites family’s hope for justice",
-    "date": "2026-12-30T12:00:05+00:00"
    }
   ]
  }
