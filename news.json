@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:32:54.391464+00:00",
+ "updated": "2026-12-30T23:37:54.459045+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
-    "date": "2026-12-30T23:30:35+00:00"
+    "date": "2026-12-30T23:34:30+00:00"
    },
    {
     "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Shedeur Sanders scolds reporters for asking Browns teammate ‘tough questions’ and struggles with an easy one",
+    "date": "2026-12-30T23:29:21+00:00"
+   },
+   {
     "title": "Detroit reparations official cites 'wealth gap, slavery' as cause for cash checks to Black Americans",
     "date": "2026-12-30T23:23:06+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Incredibly rare white humpback whale puts on a spectacular show off the coast of Hawaii",
     "date": "2026-12-30T22:04:29+00:00"
-   },
-   {
-    "title": "Malik Beasley, already facing jail time for rigging own NBA performances, hit with new seven-figure lawsuit",
-    "date": "2026-12-30T22:02:37+00:00"
    }
   ]
  }
