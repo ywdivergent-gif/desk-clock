@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:02:25.287413+00:00",
+ "updated": "2026-12-30T20:07:25.633053+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-30T19:49:06+00:00"
    },
    {
-    "title": "חילופי אש בין צה\"ל לחמושים בסוריה, ללא נפגעים: \"ירו עלינו\"",
+    "title": "חילופי אש בין צה\"ל לחמושים בדרום סוריה, ללא נפגעים: \"ירו עלינו\"",
     "date": "2026-12-30T19:40:03+00:00"
    },
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "5 wild cruise disputes that led to bans, crackdowns and big problems in 2026",
+    "date": "2026-12-30T20:01:04+00:00"
+   },
+   {
+    "title": "Chaotic treetop brawl erupts between leopards fighting over dinner on South African reserve",
+    "date": "2026-12-30T20:00:01+00:00"
+   },
+   {
     "title": "Aaron Rodgers' brother, Jordan, urges the Giants to sign the four-time MVP after JJ McCarthy's injury",
     "date": "2026-12-30T19:52:35+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "NYC radio host Peter Rosenberg gets emotionally triggered by Boomer Esiason's American flag hat",
     "date": "2026-12-30T17:50:27+00:00"
-   },
-   {
-    "title": "Trump speaks with Putin as Russia and Ukraine begin massive New Year prisoner swap",
-    "date": "2026-12-30T17:30:37+00:00"
-   },
-   {
-    "title": "Armed attack threats prompt urgent US warning to travelers: 'Develop contingency plans'",
-    "date": "2026-12-30T17:23:54+00:00"
    }
   ]
  }
