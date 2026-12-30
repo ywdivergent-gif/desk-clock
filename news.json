@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:27:13.127164+00:00",
+ "updated": "2026-12-30T10:32:13.060098+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+    "date": "2026-12-30T10:31:09+00:00"
+   },
+   {
     "title": "Moderna avoids $1.3 billion payout in Covid vaccine patent case",
     "date": "2026-12-30T10:17:05+00:00"
    },
@@ -137,10 +141,6 @@
    {
     "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
     "date": "2026-12-30T04:51:27+00:00"
-   },
-   {
-    "title": "Anthropic ends Claude data collection test from desktops after privacy backlash",
-    "date": "2026-12-29T22:24:58+00:00"
    },
    {
     "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
