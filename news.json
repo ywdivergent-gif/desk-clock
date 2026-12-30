@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:57:25.635250+00:00",
+ "updated": "2026-12-30T20:02:25.287413+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-30T19:49:06+00:00"
    },
    {
-    "title": "חילופי אש בין צה\"ל לחמושים בסוריה, ללא נפגעים: \"פתחו עלינו באש\"",
+    "title": "חילופי אש בין צה\"ל לחמושים בסוריה, ללא נפגעים: \"ירו עלינו\"",
     "date": "2026-12-30T19:40:03+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
+    "date": "2026-12-30T19:58:18+00:00"
+   },
+   {
     "title": "Prediction market traders are split on rate outlook for 2027",
     "date": "2026-12-30T19:47:49+00:00"
    },
@@ -143,15 +147,15 @@
     "date": "2026-12-30T17:39:28+00:00"
    },
    {
-    "title": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
-    "date": "2026-12-30T17:09:19+00:00"
-   },
-   {
     "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
     "date": "2026-12-30T16:39:00+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Aaron Rodgers' brother, Jordan, urges the Giants to sign the four-time MVP after JJ McCarthy's injury",
+    "date": "2026-12-30T19:52:35+00:00"
+   },
    {
     "title": "Updated Super Bowl odds before Week 17: Who to buy, who to sell and what Week 16 changed",
     "date": "2026-12-30T19:23:32+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Armed attack threats prompt urgent US warning to travelers: 'Develop contingency plans'",
     "date": "2026-12-30T17:23:54+00:00"
-   },
-   {
-    "title": "Five NYPD officers responding to 911 call injured during apparent stabbing",
-    "date": "2026-12-30T16:58:15+00:00"
    }
   ]
  }
