@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T14:27:13.731242+00:00",
+ "updated": "2026-12-30T14:32:13.392392+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nasdaq rises, led by tech, as traders await Fed minutes: Live updates",
+    "date": "2026-12-30T14:30:32+00:00"
+   },
+   {
     "title": "Our top 10 things to watch in the stock market Wednesday",
     "date": "2026-12-30T14:17:33+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Reckitt to pay up to $425 million to settle over 15,000 U.S. baby formula claims",
     "date": "2026-12-30T14:04:39+00:00"
-   },
-   {
-    "title": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-    "date": "2026-12-30T13:55:04+00:00"
    },
    {
     "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
