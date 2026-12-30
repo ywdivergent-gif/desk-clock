@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T19:47:25.801844+00:00",
+ "updated": "2026-12-30T19:52:25.256998+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מנהלים בפנייה דחופה לשרת החינוך: \"בטלי את ההגבלות על לקויי הלמידה בבגרות\"",
+    "date": "2026-12-30T19:49:06+00:00"
+   },
    {
     "title": "חילופי אש בין צה\"ל לחמושים בסוריה, ללא נפגעים: \"פתחו עלינו באש\"",
     "date": "2026-12-30T19:40:03+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בריטניה מאוהבת בלארי החתול הקשיש, אך רה\"מ רוצה כלב: \"מחכה שהוא ימות\"",
     "date": "2026-12-30T16:54:48+00:00"
-   },
-   {
-    "title": "חשיפה: פיקוד העורף מגבש תוכנית להגנה מנשק כימי מאיראן; צה\"ל: אין איום מיידי",
-    "date": "2026-12-30T16:52:58+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Prediction market traders are split on rate outlook for 2027",
+    "date": "2026-12-30T19:47:49+00:00"
+   },
+   {
     "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
     "date": "2026-12-30T19:43:41+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
     "date": "2026-12-30T16:39:00+00:00"
-   },
-   {
-    "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
-    "date": "2026-12-30T16:35:48+00:00"
    }
   ],
   "fox": [
