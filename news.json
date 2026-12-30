@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T16:37:25.769597+00:00",
+ "updated": "2026-12-30T16:42:25.404292+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
-    "date": "2026-12-30T16:37:05+00:00"
+    "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+    "date": "2026-12-30T16:39:00+00:00"
    },
    {
-    "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
-    "date": "2026-12-30T16:36:06+00:00"
+    "title": "Stocks fall for a third day as SpaceX pressures tech trade; Wall Street awaits Fed minutes: Live updates",
+    "date": "2026-12-30T16:37:23+00:00"
    },
    {
     "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Cyclist calls cops on driver, then dash cam changes everything",
+    "date": "2026-12-30T16:36:58+00:00"
+   },
+   {
     "title": "Kick-start your fitness goals with $71 off these rarely discounted BowFlex dumbbells",
     "date": "2026-12-30T16:33:41+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "You're doing holiday appetizers and cocktails all wrong, experts say",
     "date": "2026-12-30T15:41:08+00:00"
-   },
-   {
-    "title": "Arizona State pays tribute to Molly Miller with midseason fit check, Ali Larter in Cabo for holidays & sunsets",
-    "date": "2026-12-30T15:18:10+00:00"
    }
   ]
  }
