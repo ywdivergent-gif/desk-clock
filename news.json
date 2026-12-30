@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T05:46:59.056340+00:00",
+ "updated": "2026-12-30T05:51:59.005207+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
+    "date": "2026-12-30T05:42:09+00:00"
+   },
+   {
     "title": "Lions coach Dan Campbell reveals Isaac TeSlaa was benched for team rules violation ahead of win over Giants",
     "date": "2026-12-30T04:40:04+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Bears coach Ben Johnson has blunt reaction to Packers' Zaire Franklin's leg twist that injured star RB",
     "date": "2026-12-30T01:52:52+00:00"
-   },
-   {
-    "title": "NBA's Terance Mann allegedly wired $120,000 to alleged Ponzi scheme operator later found dead in pool",
-    "date": "2026-12-30T01:45:20+00:00"
    }
   ]
  }
