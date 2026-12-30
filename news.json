@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:57:13.305515+00:00",
+ "updated": "2026-12-30T14:02:13.433750+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "After years of waiting, some rare disease patients got first treatments this year",
+    "date": "2026-12-30T13:58:56+00:00"
+   },
+   {
     "title": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
     "date": "2026-12-30T13:55:04+00:00"
    },
@@ -133,10 +137,6 @@
    {
     "title": "The 2027 chart outlook: Markets show signs of improvement, but they're not out of the woods",
     "date": "2026-12-30T12:05:08+00:00"
-   },
-   {
-    "title": "After years of waiting, some rare disease patients got first treatments this year",
-    "date": "2026-12-30T11:00:02+00:00"
    },
    {
     "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
