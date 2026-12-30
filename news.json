@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T20:12:25.092544+00:00",
+ "updated": "2026-12-30T20:17:25.451929+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
+    "date": "2026-12-30T20:12:57+00:00"
+   },
+   {
     "title": "Coinbase chief security officer on Christmas Day hacks: There was no access to customer accounts",
     "date": "2026-12-30T19:58:18+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
     "date": "2026-12-30T19:43:26+00:00"
-   },
-   {
-    "title": "Treasury yields inch lower as investors assess Fed minutes",
-    "date": "2026-12-30T19:23:38+00:00"
    },
    {
     "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
