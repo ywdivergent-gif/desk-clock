@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:16:27.991596+00:00",
+ "updated": "2026-12-30T01:21:28.236918+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Christians found beheaded in Mozambique after jihadists raid pre-Christmas church service",
+    "date": "2026-12-30T01:15:20+00:00"
+   },
+   {
     "title": "Democratic Socialists of America accuses Trump of 'committing genocide' against Cuba after military strikes",
     "date": "2026-12-30T01:06:29+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ms Rachel sued by ex-business partners, say they developed 'Songs for Littles' together before her viral fame",
     "date": "2026-12-29T23:00:41+00:00"
-   },
-   {
-    "title": "Team Canada hockey player gets cheered on by his third-grade teacher, and she has the Internet's attention",
-    "date": "2026-12-29T22:52:58+00:00"
    }
   ]
  }
