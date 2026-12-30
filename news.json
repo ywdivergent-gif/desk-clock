@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T22:37:54.411758+00:00",
+ "updated": "2026-12-30T22:42:54.381955+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "פוטין איים להשמיד לו לוויינים: \"כך הפך אילון מאסק למעצמת-על של איש אחד\"",
+    "date": "2026-12-30T22:31:40+00:00"
+   },
    {
     "title": "כוננות גבוהה בישראל: טראמפ מכנס דיון על איראן ושוקל לתקוף בימים הקרובים",
     "date": "2026-12-30T22:28:49+00:00"
@@ -25,10 +29,6 @@
    {
     "title": "סוגיית  ה-11 באוקטובר",
     "date": "2026-12-30T22:02:00+00:00"
-   },
-   {
-    "title": "פוטין איים להשמיד לו לוויינים: \"כך הפך אילון מאסק למעצמת-על של איש אחד\"",
-    "date": "2026-12-30T21:56:11+00:00"
    },
    {
     "title": "קשיש נספה בשריפה בדירה באשדוד",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "LeBron James to celebrate 42nd birthday vs Suns amid record 24th NBA season as 76ers look to end title drought",
+    "date": "2026-12-30T22:39:19+00:00"
+   },
+   {
     "title": "Carville demands Dems impeach Trump 'pronto' or he will 'destroy the country,' despite previous skepticism",
     "date": "2026-12-30T22:24:24+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Betr promo code FOXNEWS: 50% deposit match up to $100 + a Mystery Free Entry for Miami vs Utah, Fiesta Bowl",
     "date": "2026-12-30T21:29:03+00:00"
-   },
-   {
-    "title": "Colorado volleyball player pulled from school after trans athlete saga as judge blocks girls sports measure",
-    "date": "2026-12-30T21:20:22+00:00"
    }
   ]
  }
