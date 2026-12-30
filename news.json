@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T11:47:13.144934+00:00",
+ "updated": "2026-12-30T11:52:13.171103+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+    "date": "2026-12-30T11:49:32+00:00"
+   },
+   {
     "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
     "date": "2026-12-30T10:31:09+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
     "date": "2026-12-30T10:13:40+00:00"
-   },
-   {
-    "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-    "date": "2026-12-30T10:13:13+00:00"
    },
    {
     "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
