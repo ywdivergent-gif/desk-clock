@@ -1,13 +1,17 @@
 {
- "updated": "2026-12-30T19:02:25.668797+00:00",
+ "updated": "2026-12-30T19:07:25.572040+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "סרטון AI איראני חדש: טראמפ \"נרצח\" בבית הלבן",
+    "date": "2026-12-30T19:00:14+00:00"
+   },
    {
     "title": "בלבנון טוענים שלא היה נשק על האוטובוס שהותקף בצפון המדינה; \"2 סורים נעצרו\"",
     "date": "2026-12-30T18:47:17+00:00"
    },
    {
-    "title": "נשיא העליון לשב\"כ: \"התנכלות לפלסטינים ביו\"ש - טרור. הגיעה העת למעצרים מינהליים\"",
+    "title": "נשיא העליון קורא למעצרים מינהליים: \"התנכלות לפלסטינים ביו\"ש - טרור\"",
     "date": "2026-12-30T18:36:11+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "במשטרה ביקשו לפתוח 132 חקירות הסתה, הבכיר הודה: \"רף האלימות חריג מאוד\"",
     "date": "2026-12-30T15:20:00+00:00"
-   },
-   {
-    "title": "ביום שחשוד נוסף נעצר אחרי 25 שנה, אחיו של מוטי התייצב מול הרוצח: \"הרג משפחה שלמה\"",
-    "date": "2026-12-30T14:46:30+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks fall for third day on tech weakness; Dow slides 500 points: Live updates",
+    "date": "2026-12-30T19:05:05+00:00"
+   },
+   {
+    "title": "Treasury yields inch lower as investors assess Fed minutes",
+    "date": "2026-12-30T19:04:02+00:00"
+   },
+   {
     "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
     "date": "2026-12-30T18:32:33+00:00"
    },
@@ -113,10 +121,6 @@
    {
     "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
     "date": "2026-12-30T18:14:38+00:00"
-   },
-   {
-    "title": "Stocks fall for third day on tech weakness; Dow slides 400 points: Live updates",
-    "date": "2026-12-30T18:02:25+00:00"
    },
    {
     "title": "The market is shifting away from growth stocks. Here's what to watch in 2027",
@@ -145,13 +149,13 @@
    {
     "title": "How Trump is wielding Venezuela's oil to push for regime change in Cuba",
     "date": "2026-12-30T16:35:48+00:00"
-   },
-   {
-    "title": "Kering CEO de Meo apologizes after calling Gucci's top clients 'crazies'",
-    "date": "2026-12-30T16:18:18+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Why one bettor is backing the Trojans over Purdue in hoops despite a tough Big Ten road schedule ahead",
+    "date": "2026-12-30T18:59:36+00:00"
+   },
    {
     "title": "Undefeated Utah Utes face Miami Hurricanes in Vrbo Fiesta Bowl college football playoff clash",
     "date": "2026-12-30T18:46:01+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "You bought WHAT in 2026? Shop Fox readers' most-loved finds",
     "date": "2026-12-30T16:45:45+00:00"
-   },
-   {
-    "title": "Mike Waltz clashes with CNN host over 'laughable' idea Cuba wasn't a threat before strikes",
-    "date": "2026-12-30T16:40:02+00:00"
    }
   ]
  }
