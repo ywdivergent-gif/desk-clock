@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:47:13.370953+00:00",
+ "updated": "2026-12-30T13:52:13.987897+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
+    "date": "2026-12-30T13:48:53+00:00"
+   },
+   {
+    "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+    "date": "2026-12-30T13:48:35+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: Johnson & Johnson, Okta, NRG & more",
     "date": "2026-12-30T13:42:47+00:00"
    },
@@ -123,10 +131,6 @@
     "date": "2026-12-30T13:15:44+00:00"
    },
    {
-    "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
-    "date": "2026-12-30T13:12:43+00:00"
-   },
-   {
     "title": "The 2027 chart outlook: Markets show signs of improvement, but they're not out of the woods",
     "date": "2026-12-30T12:05:08+00:00"
    },
@@ -143,15 +147,15 @@
     "date": "2026-12-30T10:17:05+00:00"
    },
    {
-    "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-    "date": "2026-12-30T10:15:02+00:00"
-   },
-   {
     "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
     "date": "2026-12-30T10:13:40+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Meta urges iPhone owners to update over dangerous malware",
+    "date": "2026-12-30T13:41:02+00:00"
+   },
    {
     "title": "US sees nearly 10,000 measles cases in 2026, with reports in all but 5 states",
     "date": "2026-12-30T13:21:32+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Seattle schools chief questions how biological males competing in girls' sports is hurting girls",
     "date": "2026-12-30T11:39:24+00:00"
-   },
-   {
-    "title": "Democrats prepare to flex newfound power with threat to defund Trump's wars",
-    "date": "2026-12-30T11:00:53+00:00"
    }
   ]
  }
