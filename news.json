@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:32:13.674033+00:00",
+ "updated": "2026-12-30T13:37:13.115319+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
+    "date": "2026-12-30T13:33:31+00:00"
+   },
+   {
     "title": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
     "date": "2026-12-30T13:28:21+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
     "date": "2026-12-30T10:13:40+00:00"
-   },
-   {
-    "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
-    "date": "2026-12-30T07:50:23+00:00"
    }
   ],
   "fox": [
