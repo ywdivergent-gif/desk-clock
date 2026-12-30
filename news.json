@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T15:17:25.083030+00:00",
+ "updated": "2026-12-30T15:22:25.429583+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "במשטרה ביקשו לפתוח 132 חקירות הסתה, הבכיר הודה: \"רף אלימות כזה לא ראיתי\"",
+    "date": "2026-12-30T15:20:00+00:00"
+   },
    {
     "title": "ביום שחשוד נוסף נעצר אחרי 25 שנה, אחיו של מוטי התייצב מול הרוצח: \"הרג משפחה שלמה\"",
     "date": "2026-12-30T14:46:30+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מעצר האמריקני בדרך לירדן והביקורת בארה\"ב: \"איזו בעלת ברית חוטפת אזרחים?\"",
     "date": "2026-12-30T11:45:32+00:00"
-   },
-   {
-    "title": "יו\"ר ועדת החוקה למשפחות שכולות והלומי קרב: זמן הדיבור שלכם בדיונים יוגבל",
-    "date": "2026-12-30T11:37:36+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Where investors see opportunity in commercial real estate in 2027",
-    "date": "2026-12-30T15:15:09+00:00"
+    "title": "Stocks seesaw as traders brace for Fed minutes: Live updates",
+    "date": "2026-12-30T15:17:29+00:00"
    },
    {
-    "title": "Stocks seesaw as traders brace for Fed minutes: Live updates",
-    "date": "2026-12-30T14:58:51+00:00"
+    "title": "Where investors see opportunity in commercial real estate in 2027",
+    "date": "2026-12-30T15:15:09+00:00"
    },
    {
     "title": "Restaurant bankruptcies hit record high in 2026",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Arizona State pays tribute to Molly Miller with midseason fit check, Ali Larter in Cabo for holidays & sunsets",
+    "date": "2026-12-30T15:18:10+00:00"
+   },
+   {
+    "title": "Dem governor snubs teachers unions and draws fire for joining Trump-backed program",
+    "date": "2026-12-30T15:17:24+00:00"
+   },
+   {
     "title": "China’s closest spy foothold to US soil comes into focus after Trump's Cuba strikes",
     "date": "2026-12-30T14:54:01+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Democrats attack Trump over Cuba strike after Clinton, Obama, Biden also bypassed Congress",
     "date": "2026-12-30T13:00:42+00:00"
-   },
-   {
-    "title": "MIKE DAVIS: Sen Slotkin's 'Reform the Court Act' is a judicial heist",
-    "date": "2026-12-30T12:56:38+00:00"
-   },
-   {
-    "title": "Resurfaced report exposes Cuba's decades-long US espionage, links to terror and more top headlines",
-    "date": "2026-12-30T12:24:39+00:00"
    }
   ]
  }
