@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T10:12:13.410443+00:00",
+ "updated": "2026-12-30T10:17:13.042050+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,20 +103,28 @@
   ],
   "cnbc": [
    {
+    "title": "Moderna avoids $1.3 billion payout in Covid vaccine patent case",
+    "date": "2026-12-30T10:17:05+00:00"
+   },
+   {
+    "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
+    "date": "2026-12-30T10:15:02+00:00"
+   },
+   {
+    "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
+    "date": "2026-12-30T10:13:40+00:00"
+   },
+   {
+    "title": "Stock futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+    "date": "2026-12-30T10:13:13+00:00"
+   },
+   {
     "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
     "date": "2026-12-30T09:57:05+00:00"
    },
    {
-    "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
-    "date": "2026-12-30T08:25:15+00:00"
-   },
-   {
     "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. Customers could face longer waits",
     "date": "2026-12-30T07:50:23+00:00"
-   },
-   {
-    "title": "Treasury yields edge higher ahead of Fed minutes, as traders weigh a January hike",
-    "date": "2026-12-30T07:49:43+00:00"
    },
    {
     "title": "The boldest bitcoin predictions for 2027 are in — from $25,000 to $150,000",
@@ -125,10 +133,6 @@
    {
     "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
     "date": "2026-12-30T06:23:11+00:00"
-   },
-   {
-    "title": "From diamonds to wine, luxury investments are in a downturn — but 'emotional dividends' are paying out",
-    "date": "2026-12-30T06:00:01+00:00"
    },
    {
     "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
@@ -145,10 +149,6 @@
    {
     "title": "Google says attacker stole code of Gemini AI models in cyber breach",
     "date": "2026-12-29T21:08:46+00:00"
-   },
-   {
-    "title": "What new memory price forecasts mean for Micron — plus, Starbucks experiments",
-    "date": "2026-12-29T19:27:36+00:00"
    }
   ],
   "fox": [
