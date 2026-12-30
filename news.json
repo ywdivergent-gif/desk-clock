@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T13:52:13.987897+00:00",
+ "updated": "2026-12-30T13:57:13.305515+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
+    "date": "2026-12-30T13:55:04+00:00"
+   },
+   {
     "title": "Trump's Cuba strikes raise stakes for Rubio in 2028",
     "date": "2026-12-30T13:48:53+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Oracle lines up to $15.7 billion from Broadcom for OpenAI chips, report says",
     "date": "2026-12-30T13:33:31+00:00"
-   },
-   {
-    "title": "S&P 500 futures edge higher as Santa rally wavers, traders brace for Fed minutes: Live updates",
-    "date": "2026-12-30T13:28:21+00:00"
    },
    {
     "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Cathy Engelbert accuses 'The Athletic' of trying to create controversy in an interview that created none",
+    "date": "2026-12-30T13:49:51+00:00"
+   },
    {
     "title": "Meta urges iPhone owners to update over dangerous malware",
     "date": "2026-12-30T13:41:02+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Young woman vanished, then her home was torched – 12 years later an arrest reignites family’s hope for justice",
     "date": "2026-12-30T12:00:05+00:00"
-   },
-   {
-    "title": "Seattle schools chief questions how biological males competing in girls' sports is hurting girls",
-    "date": "2026-12-30T11:39:24+00:00"
    }
   ]
  }
