@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T03:26:58.872032+00:00",
+ "updated": "2026-12-30T03:31:59.012941+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,16 @@
   ],
   "cnbc": [
    {
-    "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
-    "date": "2026-12-30T03:07:50+00:00"
+    "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
+    "date": "2026-12-30T03:27:58+00:00"
    },
    {
-    "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
-    "date": "2026-12-30T02:46:25+00:00"
+    "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
+    "date": "2026-12-30T03:26:36+00:00"
+   },
+   {
+    "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN condemns American strikes",
+    "date": "2026-12-30T03:07:50+00:00"
    },
    {
     "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
@@ -145,10 +149,6 @@
    {
     "title": "The Saver’s Match starts in 2027. Here's who can get up to $1,000 for retirement",
     "date": "2026-12-29T18:28:32+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Tuesday: Moderna, Alphabet, SpaceX, Fortinet & more",
-    "date": "2026-12-29T17:59:37+00:00"
    }
   ],
   "fox": [
