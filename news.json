@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-30T09:02:13.037343+00:00",
+ "updated": "2026-12-30T09:07:13.298254+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בלי אף מילה מהרשויות על גבורת הנוסעים: טייס פליי דובאי הואשם בעבירות טרור",
+    "date": "2026-12-30T09:00:18+00:00"
+   },
    {
     "title": "בדרך להשגת מטוסי ה-F-35, טורקיה הודיעה לארה\"ב: \"נפטרנו מה-S-400 של רוסיה\"",
     "date": "2026-12-30T08:49:51+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "המאבק של נפגעות קסטיאל הוביל לשינוי: \"הגלגל לא חזר אחורה - אבל זו התחלה\"",
     "date": "2026-12-30T04:08:39+00:00"
-   },
-   {
-    "title": "מהפך במזג האוויר: שיאנית הגשם של המערכת - ומה צפוי בפתח 2027 | התחזית",
-    "date": "2026-12-30T03:59:38+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Resurfaced report exposes Cuba's decades-long US espionage, links to terror and guerrilla warfare",
+    "date": "2026-12-30T09:00:27+00:00"
+   },
+   {
     "title": "Judge rules charging $100K a month for early access to Trump's Truth Social posts is likely unconstitutional",
     "date": "2026-12-30T05:42:09+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Tiki Barber issues blunt warning about Malik Nabers' NFL future after costly drops in Giants' loss to Lions",
     "date": "2026-12-30T02:04:05+00:00"
-   },
-   {
-    "title": "Bears coach Ben Johnson has blunt reaction to Packers' Zaire Franklin's leg twist that injured star RB",
-    "date": "2026-12-30T01:52:52+00:00"
    }
   ]
  }
