@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:57:25.401771+00:00",
+ "updated": "2026-12-30T18:02:25.105588+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "The market is shifting away from growth stocks. Here's what to watch in 2027",
+    "date": "2026-12-30T18:00:01+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Wednesday: SpaceX, Okta, United Airlines, Snap & more",
     "date": "2026-12-30T17:51:39+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Fundstrat’s Tom Lee says the Fed could be less hawkish than Wall Street thinks in 2027, boosting stocks",
     "date": "2026-12-30T15:35:46+00:00"
-   },
-   {
-    "title": "NRG Energy to build $3.2 billion Texas plant under 15-year AI hyperscaler deal",
-    "date": "2026-12-30T14:09:48+00:00"
    }
   ],
   "fox": [
