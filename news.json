@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:12:54.434764+00:00",
+ "updated": "2026-12-31T00:17:54.324768+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Bijan Robinson commits to Week 17 comeback despite Falcons being out of playoff contention: 'I'm ready to go'",
+    "date": "2026-12-31T00:12:54+00:00"
+   },
+   {
+    "title": "Trump's immigration crackdown goes beyond the border as legal victories could cement policy legacy",
+    "date": "2026-12-31T00:11:42+00:00"
+   },
+   {
     "title": "NYC LGBTQ bar apologizes for airing 'Harry Potter' as staff get 'death threats' over JK Rowling backlash",
     "date": "2026-12-31T00:00:42+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "LeBron James to celebrate 42nd birthday vs Suns amid record 24th NBA season as 76ers look to end title drought",
     "date": "2026-12-30T22:39:19+00:00"
-   },
-   {
-    "title": "Carville demands Dems impeach Trump 'pronto' or he will 'destroy the country,' despite previous skepticism",
-    "date": "2026-12-30T22:24:24+00:00"
-   },
-   {
-    "title": "USA Hockey voices support for Protect College Sports Act that will have a massive impact on college hockey",
-    "date": "2026-12-30T22:23:26+00:00"
    }
   ]
  }
