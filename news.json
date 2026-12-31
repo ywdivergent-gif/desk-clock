@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:48:41.875632+00:00",
+ "updated": "2026-12-31T23:53:41.940471+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+    "date": "2026-12-31T23:47:54+00:00"
+   },
+   {
     "title": "Trump hikes Canada auto tariffs to 35%",
     "date": "2026-12-31T23:22:08+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
     "date": "2026-12-31T17:45:33+00:00"
-   },
-   {
-    "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-    "date": "2026-12-31T17:37:44+00:00"
    }
   ],
   "fox": [
