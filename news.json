@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:48:42.691673+00:00",
+ "updated": "2026-12-31T20:53:42.195495+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+    "date": "2026-12-31T20:48:50+00:00"
+   },
+   {
     "title": "Dow tumbles nearly 500 points in final session of the year, S&P 500's 2026 gain cut to less than 7%: Live updates",
     "date": "2026-12-31T20:39:17+00:00"
    },
@@ -117,10 +121,6 @@
    {
     "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
     "date": "2026-12-31T19:21:31+00:00"
-   },
-   {
-    "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
-    "date": "2026-12-31T19:05:04+00:00"
    },
    {
     "title": "Investor Dan Niles likes these four stocks in 2027 — and cash. Here's why",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Hilary Duff leads America into 2027 with a workout that leaves suburban moms sweating",
+    "date": "2026-12-31T20:40:01+00:00"
+   },
    {
     "title": "Yes, the Giants reportedly explored a reunion with Daniel Jones as they search for another quarterback",
     "date": "2026-12-31T20:11:45+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Lindsey Vonn trades in hard launch bikini for PDA on the slopes, New Year's Eve red flag & surprise divorces",
     "date": "2026-12-31T19:05:34+00:00"
-   },
-   {
-    "title": "'Dune: Part Three' star Anya Taylor-Joy sizzles in sheer black dress during NYC outing",
-    "date": "2026-12-31T19:03:51+00:00"
    }
   ]
  }
