@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:18:23.213439+00:00",
+ "updated": "2026-12-31T11:23:23.182414+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Massive winter storm slams Southern California after bringing blizzard conditions to mountains",
+    "date": "2026-12-31T11:17:52+00:00"
+   },
+   {
     "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates",
     "date": "2026-12-31T10:58:01+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026",
     "date": "2026-12-30T20:26:14+00:00"
-   },
-   {
-    "title": "Prediction market traders are split on rate outlook for 2027",
-    "date": "2026-12-30T19:47:49+00:00"
    }
   ],
   "fox": [
