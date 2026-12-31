@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:53:35.043241+00:00",
+ "updated": "2026-12-31T16:58:34.898055+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,11 +7,11 @@
     "date": "2026-12-31T16:44:46+00:00"
    },
    {
-    "title": "\"הצבא כולו מאחוריהם\": גיבוי מהרמטכ\"ל למג\"דים שנחקרו על \"נוהל יתוש\" - וגם לפצ\"ר",
+    "title": "\"הצבא כולו מאחוריהם, נאסר להשתמש בנוהל יתוש\": גיבוי מהרמטכ\"ל למג\"דים - וגם לפצ\"ר",
     "date": "2026-12-31T16:33:20+00:00"
    },
    {
-    "title": "תינוקת מתה באיכילוב, החשד: נדבקה בחיידק אלים",
+    "title": "תינוקת מתה, החשד: נדבקה בחיידק אלים",
     "date": "2026-12-31T16:10:04+00:00"
    },
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Dow tumbles 500 points during final session, S&P 500 2026 gain cut to less than 6%: Live updates",
+    "date": "2026-12-31T16:58:18+00:00"
+   },
+   {
+    "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+    "date": "2026-12-31T16:56:01+00:00"
+   },
+   {
     "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
     "date": "2026-12-31T16:52:54+00:00"
    },
@@ -139,16 +147,8 @@
     "date": "2026-12-31T13:28:05+00:00"
    },
    {
-    "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-    "date": "2026-12-31T13:11:15+00:00"
-   },
-   {
     "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
     "date": "2026-12-31T12:27:24+00:00"
-   },
-   {
-    "title": "Massive winter storm slams Southern California after bringing blizzard conditions to mountains",
-    "date": "2026-12-31T11:17:52+00:00"
    }
   ],
   "fox": [
