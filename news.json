@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-31T15:43:34.988690+00:00",
+ "updated": "2026-12-31T15:48:35.535393+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בעוטף עזה החלו בספירה לאחור: \"נותרו 12 שבועות לפירוק חמאס מנשקו\"",
+    "date": "2026-12-31T15:40:28+00:00"
+   },
    {
     "title": "בעקבות פירוק מאחז: פורעים השחיתו רכבי פלסטינים וחסמו כביש בשומרון",
     "date": "2026-12-31T15:28:08+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ההיערכות למחאות בתל אביב: כוח השיטור לא יוגדל, אך הפריסה בשטח תשתנה",
     "date": "2026-12-31T12:53:19+00:00"
-   },
-   {
-    "title": "בקריאות \"געוואלד\" נגד הגיוס: כ-200 חרדים מפגינים מול הבקו\"ם",
-    "date": "2026-12-31T11:59:01+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Mindy Kaling deletes Christmas photo showing her watching new HBO 'Harry Potter' series",
+    "date": "2026-12-31T15:33:56+00:00"
+   },
+   {
+    "title": "Ravens vs Bengals game preview as Baltimore's struggles without Lamar Jackson continue at 5-9-1",
+    "date": "2026-12-31T15:33:46+00:00"
+   },
+   {
     "title": "Rick Pitino calls out his 'weakest' St John's team after Red Storm's ugly blowout loss to Providence",
     "date": "2026-12-31T15:26:51+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Budget breakfast haul: 4 Dollar Tree meals for under $2 per serving",
     "date": "2026-12-31T14:00:47+00:00"
-   },
-   {
-    "title": "Hollywood stars who died in 2026: PHOTOS",
-    "date": "2026-12-31T14:00:00+00:00"
-   },
-   {
-    "title": "Country music star Parker McCollum harvests monster whitetail deer after braving Kansas winds and rain",
-    "date": "2026-12-31T13:32:13+00:00"
    }
   ]
  }
