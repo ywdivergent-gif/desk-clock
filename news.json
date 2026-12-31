@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:13:35.541505+00:00",
+ "updated": "2026-12-31T14:18:35.176705+00:00",
  "feeds": {
   "ynet": [
    {
@@ -7,7 +7,7 @@
     "date": "2026-12-31T14:00:44+00:00"
    },
    {
-    "title": "\"בלב בסיס חצרים, ממצלמות השב\"כ\": התיעודים שפרסמו ההאקרים האיראנים",
+    "title": "\"בסיס חצרים - ממצלמות השב\"כ\": התיעודים שפרסמו ההאקרים האיראנים",
     "date": "2026-12-31T13:58:50+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Cuban dissident's disappearance raises red flags as repression surges after US strikes",
+    "date": "2026-12-31T14:02:51+00:00"
+   },
+   {
     "title": "Budget breakfast haul: 4 Dollar Tree meals for under $2 per serving",
     "date": "2026-12-31T14:00:47+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Some anti-aging fads may be overhyped and best avoided in 2027, pharmacists warn",
     "date": "2026-12-31T12:00:54+00:00"
-   },
-   {
-    "title": "Fifty-two years after mom vanished, college helps put name to serial killer's confession",
-    "date": "2026-12-31T12:00:45+00:00"
    }
   ]
  }
