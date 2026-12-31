@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-31T20:43:42.587583+00:00",
+ "updated": "2026-12-31T20:48:42.691673+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "התרופה שכמעט שלחה ישראלי ל-5 שנים בכלא הבלארוסי - והסיוע מבן של שר בכיר",
+    "date": "2026-12-31T20:44:29+00:00"
+   },
    {
     "title": "הלקח של טייוואן מ-7/10: \"כשסין מאיימת לפלוש - היא מתכוונת לזה\"",
     "date": "2026-12-31T20:06:30+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "כומר פרו-ישראלי נספה בשריפה בקוריאה, בקהילה חושדים שנרצח",
     "date": "2026-12-31T17:29:58+00:00"
-   },
-   {
-    "title": "רוביו מהמר על קובה, ואנס נעלם ושותק: מה תעשה התקיפה למרוץ הנשיאות של 2028",
-    "date": "2026-12-31T16:59:30+00:00"
    }
   ],
   "ynetnews": [
@@ -107,6 +107,10 @@
     "date": "2026-12-31T20:39:17+00:00"
    },
    {
+    "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
+    "date": "2026-12-31T20:36:46+00:00"
+   },
+   {
     "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
     "date": "2026-12-31T19:29:07+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
     "date": "2026-12-31T16:20:58+00:00"
-   },
-   {
-    "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-    "date": "2026-12-31T15:23:57+00:00"
    }
   ],
   "fox": [
