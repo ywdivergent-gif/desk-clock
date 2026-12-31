@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:28:35.116602+00:00",
+ "updated": "2026-12-31T17:33:35.024387+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks making the biggest moves Thursday: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
-    "date": "2026-12-31T17:24:35+00:00"
+    "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
+    "date": "2026-12-31T17:33:05+00:00"
    },
    {
-    "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
-    "date": "2026-12-31T17:19:25+00:00"
+    "title": "Stocks making the biggest moves Thursday: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
+    "date": "2026-12-31T17:30:32+00:00"
    },
    {
     "title": "Copper prices surge as Trump puts 15% tariff on refined product",
@@ -153,11 +153,15 @@
   ],
   "fox": [
    {
+    "title": "Dr. Oz takes to the streets to confront providers, deliver warnings over alleged healthcare fraud",
+    "date": "2026-12-31T17:26:05+00:00"
+   },
+   {
     "title": "Putin rallies troops as 'sons and daughters of the Fatherland,' vows victory in defiant New Year's address",
     "date": "2026-12-31T17:11:56+00:00"
    },
    {
-    "title": "No. 24 Arizona State Break Program Record Winning Streak With 16th-Straight W",
+    "title": "No. 24 Arizona State Breaks Program Record Winning Streak With 16th-Straight W",
     "date": "2026-12-31T16:57:50+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Jelly Roll says he’s 'tired' of having 'man boobs’ as he recommits to weight loss journey after a setback",
     "date": "2026-12-31T16:00:05+00:00"
-   },
-   {
-    "title": "USC Trojans football takes on Ole Miss Rebels in Las Vegas Bowl with key opt outs on both sides",
-    "date": "2026-12-31T15:58:25+00:00"
    }
   ]
  }
