@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T22:28:42.031798+00:00",
+ "updated": "2026-12-31T22:33:41.882366+00:00",
  "feeds": {
   "ynet": [
    {
@@ -111,12 +111,12 @@
     "date": "2026-12-31T21:43:00+00:00"
    },
    {
-    "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
-    "date": "2026-12-31T21:18:51+00:00"
-   },
-   {
     "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
     "date": "2026-12-31T21:18:13+00:00"
+   },
+   {
+    "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+    "date": "2026-12-31T21:03:49+00:00"
    },
    {
     "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Uber driver admits targeting elderly passenger in shocking $26K credit card scam, police say",
+    "date": "2026-12-31T22:22:25+00:00"
+   },
    {
     "title": "'It's a boy': Ronda Rousey and husband Travis Browne expecting their first son together",
     "date": "2026-12-31T22:15:19+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Zendaya, Margot Robbie and Nicole Kidman lead 2026's standout red carpet looks",
     "date": "2026-12-31T21:00:46+00:00"
-   },
-   {
-    "title": "KASH PATEL: We overhauled the FBI from top to bottom, and it’s paying off",
-    "date": "2026-12-31T20:58:18+00:00"
    }
   ]
  }
