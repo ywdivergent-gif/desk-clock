@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-31T19:33:42.512387+00:00",
+ "updated": "2026-12-31T19:38:42.234667+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "\"ת\"א תושבת\": הקריאה להעברת מחאות ללב העיר - וטענת מארגן ההפגנה המרכזית",
+    "date": "2026-12-31T19:27:36+00:00"
+   },
    {
     "title": "הסכמי ההשתלות הסודיים שמסעירים את ארה\"ב - והקשר הישראלי",
     "date": "2026-12-31T18:27:41+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "תינוקת מתה, החשד: נדבקה בחיידק אלים",
     "date": "2026-12-31T16:10:04+00:00"
-   },
-   {
-    "title": "בעוטף עזה החלו בספירה לאחור: \"נותרו 12 שבועות לפירוק חמאס מנשקו\"",
-    "date": "2026-12-31T15:40:28+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Nebraska QB Anthony Colandrea suffers 33-yard sack running for his life against Florida in Reliaquest Bowl",
+    "date": "2026-12-31T19:32:38+00:00"
+   },
+   {
     "title": "Knicks coach Mike Brown goes ballistic on referees after ejection, says he felt 'disrespected'",
     "date": "2026-12-31T19:19:01+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "In Memoriam 2026: Honoring Mike Ditka, Lou Holtz, Tom Jackson and the sports legends who left legacies",
     "date": "2026-12-31T18:20:46+00:00"
-   },
-   {
-    "title": "Treasury touts Trump Accounts’ ‘groundbreaking’ success with $15B contributed to US children",
-    "date": "2026-12-31T18:11:01+00:00"
    }
   ]
  }
