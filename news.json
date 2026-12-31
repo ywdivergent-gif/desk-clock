@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:58:09.204383+00:00",
+ "updated": "2026-12-31T06:03:08.501403+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
+    "date": "2026-12-31T06:00:01+00:00"
+   },
+   {
     "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
     "date": "2026-12-31T05:39:43+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Prediction market traders are split on rate outlook for 2027",
     "date": "2026-12-30T19:47:49+00:00"
-   },
-   {
-    "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
-    "date": "2026-12-30T19:43:26+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Beat the winter chill with these popular $50 ski jackets from Amazon",
+    "date": "2026-12-31T05:50:46+00:00"
+   },
    {
     "title": "Utah keeps undefeated season alive, routs Miami in Fiesta Bowl to reach CFP semifinals",
     "date": "2026-12-31T04:26:19+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
     "date": "2026-12-31T01:25:04+00:00"
-   },
-   {
-    "title": "Rose Parade delayed for first time in 137 years over storm, while Texas-Wake Forest game stays on tap",
-    "date": "2026-12-31T01:14:49+00:00"
    }
   ]
  }
