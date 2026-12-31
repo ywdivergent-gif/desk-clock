@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:23:23.381215+00:00",
+ "updated": "2026-12-31T10:28:23.745639+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+    "date": "2026-12-31T10:23:42+00:00"
+   },
+   {
     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
     "date": "2026-12-31T10:17:27+00:00"
    },
@@ -127,10 +131,6 @@
     "date": "2026-12-31T02:42:53+00:00"
    },
    {
-    "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-    "date": "2026-12-31T00:40:17+00:00"
-   },
-   {
     "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
     "date": "2026-12-30T23:13:14+00:00"
    },
@@ -143,12 +143,12 @@
     "date": "2026-12-30T21:17:47+00:00"
    },
    {
-    "title": "Prediction market traders are split on rate outlook for 2027",
-    "date": "2026-12-30T19:47:49+00:00"
+    "title": "Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026",
+    "date": "2026-12-30T20:26:14+00:00"
    },
    {
-    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-    "date": "2026-12-30T19:43:41+00:00"
+    "title": "Prediction market traders are split on rate outlook for 2027",
+    "date": "2026-12-30T19:47:49+00:00"
    }
   ],
   "fox": [
