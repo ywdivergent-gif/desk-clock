@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-31T14:38:35.176584+00:00",
+ "updated": "2026-12-31T14:43:35.260351+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "אירוע חריג בנתב\"ג: רכב ניסה לפרוץ מחסום - המאבטחים פתחו באש",
+    "title": "איזנקוט הודיע: אלו חברי הוועדה שידונו גם באבטחת נתניהו ומשפחתו",
+    "date": "2026-12-31T14:36:31+00:00"
+   },
+   {
+    "title": "אירוע חריג בנתב\"ג: רכב ניסה לפרוץ מחסום פנימי - המאבטחים פתחו באש",
     "date": "2026-12-31T14:25:48+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "העולם מקבל את 2027: בסידני כבר חגגו, הפוגה באוקראינה, חשש מ\"נקמה איראנית\" בניו יורק",
     "date": "2026-12-31T11:33:39+00:00"
-   },
-   {
-    "title": "\"הציתו פחים ברחובות, כדי להטיל אימה\": אישום ראשון נגד נערים בהפגנות בת\"א",
-    "date": "2026-12-31T11:30:14+00:00"
    }
   ],
   "ynetnews": [
@@ -104,11 +104,19 @@
   "cnbc": [
    {
     "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-    "date": "2026-12-31T14:38:01+00:00"
+    "date": "2026-12-31T14:38:59+00:00"
    },
    {
     "title": "Stocks making the biggest moves Thursday: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
     "date": "2026-12-31T14:28:53+00:00"
+   },
+   {
+    "title": "Our top 10 things to watch in the stock market Thursday",
+    "date": "2026-12-31T14:07:36+00:00"
+   },
+   {
+    "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
+    "date": "2026-12-31T14:00:49+00:00"
    },
    {
     "title": "Nike: Just buy it — for less, says Mike Khouw",
@@ -141,17 +149,17 @@
    {
     "title": "Massive winter storm slams Southern California after bringing blizzard conditions to mountains",
     "date": "2026-12-31T11:17:52+00:00"
-   },
-   {
-    "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
-    "date": "2026-12-31T10:33:09+00:00"
-   },
-   {
-    "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-    "date": "2026-12-31T10:17:27+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "10 worst passwords of 2026 revealed. Is yours on the list?",
+    "date": "2026-12-31T14:28:54+00:00"
+   },
+   {
+    "title": "Cuban exile living in Florida recalls life without milk, phones: 'Communism steals our freedoms'",
+    "date": "2026-12-31T14:28:04+00:00"
+   },
    {
     "title": "OutKick's winners and losers of 2026: From Sophie Cunningham and US hockey gold to Mike McCarthy",
     "date": "2026-12-31T14:23:28+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "NBA should move games off Christmas Day after NFL ratings domination | BOBBY BURACK",
     "date": "2026-12-31T12:16:05+00:00"
-   },
-   {
-    "title": "Bessent says US grounded flights to leave IRGC-linked travelers stranded after vacation and more top headlines",
-    "date": "2026-12-31T12:04:02+00:00"
-   },
-   {
-    "title": "Millionaire Costco cashier knows more about building wealth than the Democrats",
-    "date": "2026-12-31T12:00:58+00:00"
    }
   ]
  }
