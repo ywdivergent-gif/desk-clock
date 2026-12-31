@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:28:34.889146+00:00",
+ "updated": "2026-12-31T16:33:35.329711+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,10 +103,6 @@
   ],
   "cnbc": [
    {
-    "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-    "date": "2026-12-31T16:20:46+00:00"
-   },
-   {
     "title": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
     "date": "2026-12-31T16:15:11+00:00"
    },
@@ -149,6 +145,10 @@
    {
     "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
     "date": "2026-12-31T12:29:06+00:00"
+   },
+   {
+    "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+    "date": "2026-12-31T12:27:24+00:00"
    }
   ],
   "fox": [
