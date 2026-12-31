@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:03:35.033836+00:00",
+ "updated": "2026-12-31T17:08:35.915544+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Copper prices surge as Trump puts 15% tariff on refined product",
+    "date": "2026-12-31T17:07:37+00:00"
+   },
+   {
     "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
     "date": "2026-12-31T17:03:21+00:00"
    },
@@ -111,8 +115,8 @@
     "date": "2026-12-31T17:03:15+00:00"
    },
    {
-    "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-    "date": "2026-12-31T16:59:16+00:00"
+    "title": "Energy investing outlook for 2027: Four themes to watch",
+    "date": "2026-12-31T17:02:05+00:00"
    },
    {
     "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
@@ -145,10 +149,6 @@
    {
     "title": "Stocks making the biggest moves Thursday: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
     "date": "2026-12-31T14:28:53+00:00"
-   },
-   {
-    "title": "Nike: Just buy it — for less, says Mike Khouw",
-    "date": "2026-12-31T13:28:05+00:00"
    }
   ],
   "fox": [
