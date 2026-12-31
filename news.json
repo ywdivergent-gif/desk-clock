@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:02:54.459958+00:00",
+ "updated": "2026-12-31T02:07:54.401653+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "China's factory activity contracts for a third straight month",
-    "date": "2026-12-31T02:01:50+00:00"
+    "date": "2026-12-31T02:05:34+00:00"
    },
    {
     "title": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Stephen A Smith calls out Michelle Obama for lecturing Black men about who they should vote for",
+    "date": "2026-12-31T01:58:18+00:00"
+   },
+   {
     "title": "Three teams in the AP Top 25 went 25-0 at home, so naturally they're ditching their Adidas basketballs",
     "date": "2026-12-31T01:40:01+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Oregon QB Dylan Raiola expected to enter transfer portal, has yet to inform Ducks coaches of his decision",
     "date": "2026-12-30T23:50:11+00:00"
-   },
-   {
-    "title": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
-    "date": "2026-12-30T23:45:09+00:00"
    }
   ]
  }
