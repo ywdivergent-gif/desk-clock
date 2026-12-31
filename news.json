@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-31T19:38:42.234667+00:00",
+ "updated": "2026-12-31T19:43:42.287003+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "\"ת\"א תושבת\": הקריאה להעברת מחאות ללב העיר - וטענת מארגן ההפגנה המרכזית",
+    "title": "\"משנים כיוון\": הקריאה להעברת מחאות ללב ת\"א - וטענת מארגן ההפגנה המרכזית",
     "date": "2026-12-31T19:27:36+00:00"
    },
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "At least 22 USA TODAY stories cited a misleading figure for transgender participation in school sports",
+    "date": "2026-12-31T19:39:14+00:00"
+   },
+   {
     "title": "Nebraska QB Anthony Colandrea suffers 33-yard sack running for his life against Florida in Reliaquest Bowl",
     "date": "2026-12-31T19:32:38+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Michelle Pfeiffer loves loose black turtlenecks — we found one for $20",
     "date": "2026-12-31T18:23:10+00:00"
-   },
-   {
-    "title": "In Memoriam 2026: Honoring Mike Ditka, Lou Holtz, Tom Jackson and the sports legends who left legacies",
-    "date": "2026-12-31T18:20:46+00:00"
    }
   ]
  }
