@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:37:54.797175+00:00",
+ "updated": "2026-12-31T01:42:54.437585+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "China's factory activity contracts for a third straight month",
+    "date": "2026-12-31T01:38:29+00:00"
+   },
+   {
     "title": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
     "date": "2026-12-31T00:44:00+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "In-person career fairs in the age of AI: Why college kids will wait hours to talk to a human",
     "date": "2026-12-30T18:14:38+00:00"
-   },
-   {
-    "title": "The market is shifting away from growth stocks. Here's what to watch in 2027",
-    "date": "2026-12-30T18:00:01+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Three teams in the AP Top 25 went 25-0 at home, so naturally they're ditching their Adidas basketballs",
+    "date": "2026-12-31T01:40:01+00:00"
+   },
    {
     "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
     "date": "2026-12-31T01:26:12+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Trump convenes national security meeting at Mar-a-Lago to weigh Iran move",
     "date": "2026-12-30T23:45:09+00:00"
-   },
-   {
-    "title": "Hazardous materials fire in Texas forces evacuation orders as black smoke fills sky",
-    "date": "2026-12-30T23:37:45+00:00"
    }
   ]
  }
