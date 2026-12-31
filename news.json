@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:13:23.011084+00:00",
+ "updated": "2026-12-31T10:18:23.310554+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+    "date": "2026-12-31T10:17:27+00:00"
+   },
+   {
     "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
     "date": "2026-12-31T08:40:01+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
     "date": "2026-12-31T05:39:43+00:00"
-   },
-   {
-    "title": "Trump signs legislation to ban Chinese cars through at least 2042",
-    "date": "2026-12-31T05:07:09+00:00"
    },
    {
     "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
