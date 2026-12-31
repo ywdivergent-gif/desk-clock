@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:18:34.926508+00:00",
+ "updated": "2026-12-31T15:23:35.273992+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
+    "date": "2026-12-31T15:22:57+00:00"
+   },
+   {
     "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
     "date": "2026-12-31T15:12:39+00:00"
    },
@@ -139,10 +143,6 @@
     "date": "2026-12-31T12:27:24+00:00"
    },
    {
-    "title": "You may qualify for more student loan assistance at work in 2027. Here's how",
-    "date": "2026-12-31T12:00:01+00:00"
-   },
-   {
     "title": "U.S. stocks outperformed the rest of the world in 2026. Will they keep dominating in 2027?",
     "date": "2026-12-31T11:45:01+00:00"
    },
@@ -152,6 +152,18 @@
    }
   ],
   "fox": [
+   {
+    "title": "One of the best players in the NFL is somehow not a Pro Bowler and fans are rightfully disgusted and appalled",
+    "date": "2026-12-31T15:15:09+00:00"
+   },
+   {
+    "title": "Fox News ‘Antisemitism Exposed’ Newsletter: Windy City windbag hates on Israel",
+    "date": "2026-12-31T15:11:49+00:00"
+   },
+   {
+    "title": "Torrie Wilson geared up for New Year in nothing but lights, Alessandra Ambrosio surfs & Ric Flair is alive",
+    "date": "2026-12-31T15:07:21+00:00"
+   },
    {
     "title": "Florida flexes financial muscle against European nations over anti-Israel boycotts",
     "date": "2026-12-31T14:36:57+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Powerful pharaoh's true burial chamber found hidden behind rubble after 4,500 years",
     "date": "2026-12-31T13:00:29+00:00"
-   },
-   {
-    "title": "‘Desperate for normal’: Obama spotlights rising Dem stars amid calls to dial down drama for 2028",
-    "date": "2026-12-31T13:00:03+00:00"
-   },
-   {
-    "title": "Trans sprinter ranks first among Massachusetts girls in 55-meter dash, would rank 632nd among boys",
-    "date": "2026-12-31T12:59:32+00:00"
-   },
-   {
-    "title": "FTC sues Roblox and its CEO over child safety concerns",
-    "date": "2026-12-31T12:20:32+00:00"
    }
   ]
  }
