@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-31T21:08:41.870180+00:00",
+ "updated": "2026-12-31T21:13:41.932151+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "DNA מבקבוקי מים וסכיני גילוח מהאשפה: המרטש מתחנת הרכבת נתפס אחרי 33 שנה",
+    "date": "2026-12-31T21:03:30+00:00"
+   },
    {
     "title": "העולם מקבל את 2027: זיקוקים מסידני עד בנגקוק, חשש מ\"נקמה איראנית\" בניו יורק",
     "date": "2026-12-31T20:56:46+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "בהלה בצרפת: צעקות \"אללהו אכבר\" ובריחה המונית בקתדרלת שטרסבורג",
     "date": "2026-12-31T17:35:23+00:00"
-   },
-   {
-    "title": "כומר פרו-ישראלי נספה בשריפה בקוריאה, בקהילה חושדים שנרצח",
-    "date": "2026-12-31T17:29:58+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
-    "date": "2026-12-31T21:03:49+00:00"
+    "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%: Live updates",
+    "date": "2026-12-31T21:13:05+00:00"
    },
    {
-    "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%: Live updates",
-    "date": "2026-12-31T21:03:14+00:00"
+    "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+    "date": "2026-12-31T21:03:49+00:00"
    },
    {
     "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
