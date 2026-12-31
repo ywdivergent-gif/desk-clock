@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T04:33:08.721324+00:00",
+ "updated": "2026-12-31T04:38:08.276600+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Utah keeps undefeated season alive, routs Miami in Fiesta Bowl to reach CFP semifinals",
+    "date": "2026-12-31T04:26:19+00:00"
+   },
+   {
     "title": "Hochul, Mamdani announce $1.9M push to challenge ICE detentions in federal court",
     "date": "2026-12-31T04:24:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Rose Parade delayed for first time in 137 years over storm, while Texas-Wake Forest game stays on tap",
     "date": "2026-12-31T01:14:49+00:00"
-   },
-   {
-    "title": "Democrats 'heading for conflict' over Fetterman on Foreign Relations Committee, CNN analyst warns",
-    "date": "2026-12-31T00:38:56+00:00"
    }
   ]
  }
