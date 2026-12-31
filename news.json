@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-31T12:03:23.228943+00:00",
+ "updated": "2026-12-31T12:08:23.380914+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בקריאות \"געוואלד\" נגד הגיוס: כ-200 חרדים מפגינים מול הבקו\"ם",
+    "date": "2026-12-31T11:59:01+00:00"
+   },
    {
     "title": "ועדת זכויות הילד אינה ועדת נערי הגבעות",
     "date": "2026-12-31T11:49:14+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אחרי התנגדות למינויו במשרד הרווחה: התפקיד החדש של הח\"כ הנורבגי מיהדות התורה",
     "date": "2026-12-31T09:12:58+00:00"
-   },
-   {
-    "title": "עיריות במרכז פותחות מקלטים: \"צירוף נסיבות וסימנים גלויים שמחייבים ערנות\"",
-    "date": "2026-12-31T09:11:51+00:00"
    }
   ],
   "ynetnews": [
@@ -104,7 +104,11 @@
   "cnbc": [
    {
     "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates",
-    "date": "2026-12-31T12:01:21+00:00"
+    "date": "2026-12-31T12:05:37+00:00"
+   },
+   {
+    "title": "You may qualify for more student loan assistance at work in 2027. Here's how",
+    "date": "2026-12-31T12:00:01+00:00"
    },
    {
     "title": "U.S. stocks outperformed the rest of the world in 2026. Will they keep dominating in 2027?",
@@ -145,13 +149,13 @@
    {
     "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
     "date": "2026-12-30T23:13:14+00:00"
-   },
-   {
-    "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-    "date": "2026-12-30T22:21:39+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Bessent says US grounded flights to leave IRGC-linked travelers stranded after vacation and more top headlines",
+    "date": "2026-12-31T12:04:02+00:00"
+   },
    {
     "title": "Millionaire Costco cashier knows more about building wealth than the Democrats",
     "date": "2026-12-31T12:00:58+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Inside Cuba: Residents describe life under communist rule, see hope after Trump’s airstrikes",
     "date": "2026-12-31T10:03:00+00:00"
-   },
-   {
-    "title": "Elon Musk’s greatest gift to America’s children didn’t come in SpaceX stock",
-    "date": "2026-12-31T10:00:55+00:00"
    }
   ]
  }
