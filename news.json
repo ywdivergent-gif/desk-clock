@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-31T21:03:42.409113+00:00",
+ "updated": "2026-12-31T21:08:41.870180+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "העולם מקבל את 2027: זיקוקים מסידני עד בנגקוק, חשש מ\"נקמה איראנית\" בניו יורק",
+    "date": "2026-12-31T20:56:46+00:00"
+   },
    {
     "title": "התרופה שכמעט שלחה ישראלי ל-5 שנים בכלא הבלארוסי - והסיוע מבן של שר בכיר",
     "date": "2026-12-31T20:44:29+00:00"
@@ -25,10 +29,6 @@
    {
     "title": "הסכמי ההשתלות הסודיים שמסעירים את ארה\"ב - והקשר הישראלי",
     "date": "2026-12-31T18:27:41+00:00"
-   },
-   {
-    "title": "העולם מקבל את 2027: זיקוקים מסידני עד בנגקוק, חשש מ\"נקמה איראנית\" בניו יורק",
-    "date": "2026-12-31T18:22:20+00:00"
    },
    {
     "title": "מחיפה ועד מצפה רמון: הפגנות נגד הממשלה בשורת מוקדים",
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%: Live updates",
-    "date": "2026-12-31T21:03:14+00:00"
+    "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+    "date": "2026-12-31T21:03:49+00:00"
    },
    {
-    "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
-    "date": "2026-12-31T21:03:12+00:00"
+    "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%: Live updates",
+    "date": "2026-12-31T21:03:14+00:00"
    },
    {
     "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Zendaya, Margot Robbie and Nicole Kidman lead 2026's standout red carpet looks",
+    "date": "2026-12-31T21:00:46+00:00"
+   },
+   {
+    "title": "KASH PATEL: We overhauled the FBI from top to bottom, and it’s paying off",
+    "date": "2026-12-31T20:58:18+00:00"
+   },
+   {
     "title": "Hilary Duff leads America into 2027 with a workout that leaves suburban moms sweating",
     "date": "2026-12-31T20:40:01+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Knicks coach Mike Brown goes ballistic on referees after ejection, says he felt 'disrespected'",
     "date": "2026-12-31T19:19:01+00:00"
-   },
-   {
-    "title": "Sudden cardiac arrest symptoms are missed by most people, doctors warn",
-    "date": "2026-12-31T19:05:58+00:00"
-   },
-   {
-    "title": "Lindsey Vonn trades in hard launch bikini for PDA on the slopes, New Year's Eve red flag & surprise divorces",
-    "date": "2026-12-31T19:05:34+00:00"
    }
   ]
  }
