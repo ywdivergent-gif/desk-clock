@@ -1,9 +1,13 @@
 {
- "updated": "2026-12-31T16:48:35.476926+00:00",
+ "updated": "2026-12-31T16:53:35.043241+00:00",
  "feeds": {
   "ynet": [
    {
-    "title": "גיבוי מהרמטכ\"ל למג\"דים שנחקרו על \"נוהל יתוש\": \"הצבא כולו עומד מאחוריהם\"",
+    "title": "\"פלומבו הרס\" עם דגל אש\"ף ביד: המשחק של נערי הגבעות נגד קצין מג\"ב המאוים",
+    "date": "2026-12-31T16:44:46+00:00"
+   },
+   {
+    "title": "\"הצבא כולו מאחוריהם\": גיבוי מהרמטכ\"ל למג\"דים שנחקרו על \"נוהל יתוש\" - וגם לפצ\"ר",
     "date": "2026-12-31T16:33:20+00:00"
    },
    {
@@ -45,10 +49,6 @@
    {
     "title": "\"בסיס חצרים - ממצלמות השב\"כ\": התיעודים שפרסמו ההאקרים האיראנים",
     "date": "2026-12-31T13:58:50+00:00"
-   },
-   {
-    "title": "מנסור עבאס בכתבת שער בעיתון איטלקי: \"חמאס ארגון טרור, חד-משמעית\"",
-    "date": "2026-12-31T13:40:47+00:00"
    }
   ],
   "ynetnews": [
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-    "date": "2026-12-31T16:41:58+00:00"
+    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+    "date": "2026-12-31T16:52:54+00:00"
    },
    {
     "title": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
@@ -127,10 +127,6 @@
     "date": "2026-12-31T15:23:57+00:00"
    },
    {
-    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-    "date": "2026-12-31T15:12:39+00:00"
-   },
-   {
     "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
     "date": "2026-12-31T14:38:59+00:00"
    },
@@ -147,8 +143,12 @@
     "date": "2026-12-31T13:11:15+00:00"
    },
    {
-    "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
-    "date": "2026-12-31T12:29:06+00:00"
+    "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+    "date": "2026-12-31T12:27:24+00:00"
+   },
+   {
+    "title": "Massive winter storm slams Southern California after bringing blizzard conditions to mountains",
+    "date": "2026-12-31T11:17:52+00:00"
    }
   ],
   "fox": [
