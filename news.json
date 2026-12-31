@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:28:23.481448+00:00",
+ "updated": "2026-12-31T13:33:23.403182+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Nike: Just buy it — for less, says Mike Khouw",
+    "date": "2026-12-31T13:28:05+00:00"
+   },
+   {
     "title": "Copper prices surge as Trump puts 15% tariff on refined product",
     "date": "2026-12-31T13:11:15+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
     "date": "2026-12-31T06:00:01+00:00"
-   },
-   {
-    "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
-    "date": "2026-12-31T05:39:43+00:00"
    }
   ],
   "fox": [
