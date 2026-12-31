@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:23:35.229628+00:00",
+ "updated": "2026-12-31T16:28:34.889146+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+    "date": "2026-12-31T16:20:46+00:00"
+   },
+   {
+    "title": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
+    "date": "2026-12-31T16:15:11+00:00"
+   },
+   {
     "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
     "date": "2026-12-31T16:06:09+00:00"
    },
@@ -131,10 +139,6 @@
     "date": "2026-12-31T14:28:53+00:00"
    },
    {
-    "title": "Our top 10 things to watch in the stock market Thursday",
-    "date": "2026-12-31T14:07:36+00:00"
-   },
-   {
     "title": "Nike: Just buy it — for less, says Mike Khouw",
     "date": "2026-12-31T13:28:05+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
     "date": "2026-12-31T12:29:06+00:00"
-   },
-   {
-    "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
-    "date": "2026-12-31T12:27:24+00:00"
    }
   ],
   "fox": [
