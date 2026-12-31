@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:13:23.069372+00:00",
+ "updated": "2026-12-31T12:18:23.139954+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "NBA should move games off Christmas Day after NFL ratings domination | BOBBY BURACK",
+    "date": "2026-12-31T12:16:05+00:00"
+   },
+   {
     "title": "Bessent says US grounded flights to leave IRGC-linked travelers stranded after vacation and more top headlines",
     "date": "2026-12-31T12:04:02+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "‘Historic moments’: María Corina Machado credits Trump's foreign policy for opening to free Cuba, Venezuela",
     "date": "2026-12-31T11:00:13+00:00"
-   },
-   {
-    "title": "Inside Cuba: Residents describe life under communist rule, see hope after Trump’s airstrikes",
-    "date": "2026-12-31T10:03:00+00:00"
    }
   ]
  }
