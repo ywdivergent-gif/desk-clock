@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:02:54.405840+00:00",
+ "updated": "2026-12-31T00:07:54.353355+00:00",
  "feeds": {
   "ynet": [
    {
@@ -143,15 +143,19 @@
     "date": "2026-12-30T18:00:01+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Wednesday: SpaceX, Okta, United Airlines, Snap & more",
-    "date": "2026-12-30T17:51:39+00:00"
-   },
-   {
     "title": "Restaurant bankruptcies hit record high in 2026",
     "date": "2026-12-30T17:39:28+00:00"
+   },
+   {
+    "title": "Trump says patience with 'Cuban dictatorship is not unlimited' as UN chief condemns American strikes",
+    "date": "2026-12-30T16:39:00+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "NYC LGBTQ bar apologizes for airing 'Harry Potter' as staff get 'death threats' over JK Rowling backlash",
+    "date": "2026-12-31T00:00:42+00:00"
+   },
    {
     "title": "Oregon QB Dylan Raiola expected to enter transfer portal, has yet to inform Ducks coaches of his decision",
     "date": "2026-12-30T23:50:11+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "USA Hockey voices support for Protect College Sports Act that will have a massive impact on college hockey",
     "date": "2026-12-30T22:23:26+00:00"
-   },
-   {
-    "title": "Aaron Glenn shuts down calls to start Cade Klubnik over Geno Smith for Jets: 'Why would we disrespect him?'",
-    "date": "2026-12-30T22:22:31+00:00"
    }
   ]
  }
