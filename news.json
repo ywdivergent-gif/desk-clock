@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-31T17:38:35.349528+00:00",
+ "updated": "2026-12-31T17:43:34.792279+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "בהלה בצרפת: צעקות \"אללהו אכבר\" ובריחה המונית בקתדרלת שטרסבורג",
+    "date": "2026-12-31T17:35:23+00:00"
+   },
    {
     "title": "כומר פרו-ישראלי נספה בשריפה בקוריאה, בקהילה חושדים שנרצח",
     "date": "2026-12-31T17:29:58+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אירוע חריג בנתב\"ג: רכב פרץ את שער הכניסה - מאבטחים ירו לעברו בתום מרדף",
     "date": "2026-12-31T14:25:48+00:00"
-   },
-   {
-    "title": "הרופאים נאבקו שבוע על חייו: נקבע מותו של שי בן ה-14 שנפגע בתאונת הקורקינטים",
-    "date": "2026-12-31T14:15:50+00:00"
    }
   ],
   "ynetnews": [
@@ -153,7 +153,7 @@
   ],
   "fox": [
    {
-    "title": "Dr. Oz takes to the streets to confront providers, deliver warnings over alleged healthcare fraud",
+    "title": "Dr Oz takes to the streets to confront providers, deliver warnings over alleged healthcare fraud",
     "date": "2026-12-31T17:26:05+00:00"
    },
    {
