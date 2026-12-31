@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:43:41.824493+00:00",
+ "updated": "2026-12-31T23:48:41.875632+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "USA TODAY updates 22 stories after OutKick exposes misleading transgender athlete statistic",
+    "date": "2026-12-31T23:38:26+00:00"
+   },
+   {
+    "title": "Tourism surges 94% at once-isolated coastal hot spot despite 'increased caution' advisory",
+    "date": "2026-12-31T23:37:48+00:00"
+   },
+   {
     "title": "ParlayPlay Promo Code FOXNEWS: $100 Deposit Match + a Free Pick Ahead of Bengals vs Ravens",
     "date": "2026-12-31T23:32:52+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "California city treasurer floats idea of opening 'government-owned community restaurants'",
     "date": "2026-12-31T22:53:00+00:00"
-   },
-   {
-    "title": "Falcons release former first-round pick James Pearce Jr after practice fight with veteran Za'Darius Smith",
-    "date": "2026-12-31T22:42:13+00:00"
-   },
-   {
-    "title": "Take the 2027 OutKick OutDoors Challenge: 12 outdoor adventures to tackle in the new year",
-    "date": "2026-12-31T22:35:07+00:00"
    }
   ]
  }
