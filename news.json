@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:23:35.273992+00:00",
+ "updated": "2026-12-31T15:28:35.161539+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,12 @@
   ],
   "cnbc": [
    {
+    "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
+    "date": "2026-12-31T15:27:24+00:00"
+   },
+   {
     "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-    "date": "2026-12-31T15:22:57+00:00"
+    "date": "2026-12-31T15:23:57+00:00"
    },
    {
     "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
@@ -145,10 +149,6 @@
    {
     "title": "U.S. stocks outperformed the rest of the world in 2026. Will they keep dominating in 2027?",
     "date": "2026-12-31T11:45:01+00:00"
-   },
-   {
-    "title": "Massive winter storm slams Southern California after bringing blizzard conditions to mountains",
-    "date": "2026-12-31T11:17:52+00:00"
    }
   ],
   "fox": [
