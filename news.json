@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:13:08.607661+00:00",
+ "updated": "2026-12-31T02:18:08.687360+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Cowboys star George Pickens fined $100,000 for violating the league's media policy: reports",
+    "date": "2026-12-31T02:12:55+00:00"
+   },
+   {
+    "title": "Santos goalkeeper Diogenes Vinicius da Silva among four lost in Brazil boating accident",
+    "date": "2026-12-31T02:12:32+00:00"
+   },
+   {
     "title": "Stephen A Smith calls out Michelle Obama for lecturing Black men about who they should vote for",
     "date": "2026-12-31T01:58:18+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Trump's immigration crackdown goes beyond the border; legal victories could cement policy legacy",
     "date": "2026-12-31T00:11:42+00:00"
-   },
-   {
-    "title": "NYC LGBTQ bar apologizes for airing 'Harry Potter'; staffers get 'death threats' over JK Rowling backlash",
-    "date": "2026-12-31T00:00:42+00:00"
-   },
-   {
-    "title": "Oregon QB Dylan Raiola expected to enter transfer portal, has yet to inform Ducks coaches of his decision",
-    "date": "2026-12-30T23:50:11+00:00"
    }
   ]
  }
