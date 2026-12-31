@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:38:34.959248+00:00",
+ "updated": "2026-12-31T15:43:34.988690+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Rick Pitino calls out his 'weakest' St John's team after Red Storm's ugly blowout loss to Providence",
+    "date": "2026-12-31T15:26:51+00:00"
+   },
+   {
     "title": "One of the best players in the NFL is somehow not a Pro Bowler and fans are rightfully disgusted and appalled",
     "date": "2026-12-31T15:15:09+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Country music star Parker McCollum harvests monster whitetail deer after braving Kansas winds and rain",
     "date": "2026-12-31T13:32:13+00:00"
-   },
-   {
-    "title": "Powerful pharaoh's true burial chamber found hidden behind rubble after 4,500 years",
-    "date": "2026-12-31T13:00:29+00:00"
    }
   ]
  }
