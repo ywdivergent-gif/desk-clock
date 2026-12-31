@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T06:28:08.609096+00:00",
+ "updated": "2026-12-31T06:33:08.536381+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "במחאה נגד גיוס חרדים: עימותים עם שוטרים בתל השומר, מפגינים חסמו חיילים",
+    "date": "2026-12-31T06:27:38+00:00"
+   },
+   {
+    "title": "אישה נפלה מגובה של כ-7 קומות בבת ים, מצבה אנוש",
+    "date": "2026-12-31T06:25:34+00:00"
+   },
    {
     "title": "\"הוא הזמין את כולם\": 10 חודשים לאחר החיסול, איראן חושדת ביועץ הכי קרוב לחמינאי",
     "date": "2026-12-31T06:18:49+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "קשיש נספה בשריפה בדירה באשדוד",
     "date": "2026-12-30T22:43:49+00:00"
-   },
-   {
-    "title": "פוטין איים להשמיד לו לוויינים: \"כך הפך אילון מאסק למעצמת-על של איש אחד\"",
-    "date": "2026-12-30T22:31:40+00:00"
-   },
-   {
-    "title": "כוננות גבוהה בישראל: טראמפ כינס דיון על איראן ושוקל לתקוף בימים הקרובים",
-    "date": "2026-12-30T22:28:49+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
+    "date": "2026-12-31T06:25:10+00:00"
+   },
+   {
     "title": "Beat the winter chill with these popular $50 ski jackets from Amazon",
     "date": "2026-12-31T05:50:46+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
     "date": "2026-12-31T01:26:12+00:00"
-   },
-   {
-    "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
-    "date": "2026-12-31T01:25:04+00:00"
    }
   ]
  }
