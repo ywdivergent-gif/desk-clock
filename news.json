@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T14:33:35.291805+00:00",
+ "updated": "2026-12-31T14:38:35.176584+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+    "date": "2026-12-31T14:38:01+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Thursday: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
     "date": "2026-12-31T14:28:53+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Trump signs legislation to ban Chinese cars through at least 2042",
     "date": "2026-12-31T10:17:27+00:00"
-   },
-   {
-    "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
-    "date": "2026-12-31T06:00:01+00:00"
    }
   ],
   "fox": [
