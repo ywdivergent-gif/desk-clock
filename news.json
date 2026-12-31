@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:43:23.503594+00:00",
+ "updated": "2026-12-31T11:48:23.063442+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "U.S. stocks outperformed the rest of the world in 2026. Will they keep dominating in 2027?",
+    "date": "2026-12-31T11:45:01+00:00"
+   },
+   {
     "title": "Massive winter storm slams Southern California after bringing blizzard conditions to mountains",
     "date": "2026-12-31T11:17:52+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
     "date": "2026-12-30T22:21:39+00:00"
-   },
-   {
-    "title": "Bank of America's Subramanian kept her head while many around her lost theirs calling the S&P 500 in 2026",
-    "date": "2026-12-30T20:26:14+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Caitlin Clark is the face of the WNBA, but many in the sports media wish it were Paige Bueckers",
+    "date": "2026-12-31T11:41:35+00:00"
+   },
    {
     "title": "How to avoid a New Year's Day hangover — and the drinks experts say to skip",
     "date": "2026-12-31T11:00:46+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
     "date": "2026-12-31T06:25:10+00:00"
-   },
-   {
-    "title": "Beat the winter chill with these popular $50 ski jackets from Amazon",
-    "date": "2026-12-31T05:50:46+00:00"
    }
   ]
  }
