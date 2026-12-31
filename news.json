@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:53:42.839481+00:00",
+ "updated": "2026-12-31T19:58:42.396863+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
+    "date": "2026-12-31T19:57:40+00:00"
+   },
+   {
     "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
     "date": "2026-12-31T19:29:07+00:00"
    },
    {
     "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
     "date": "2026-12-31T19:21:31+00:00"
-   },
-   {
-    "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
-    "date": "2026-12-31T19:16:44+00:00"
    },
    {
     "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Anti-Trump protesters blame US for Cuba’s lack of freedom, call criticism of communist rulers ‘absurd’",
+    "date": "2026-12-31T19:45:50+00:00"
+   },
    {
     "title": "At least 22 USA TODAY stories cited a misleading figure for transgender participation in school sports",
     "date": "2026-12-31T19:39:14+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Incoming socialist Dem blames US bombs for East LA’s scorching summers amid Cuba strikes",
     "date": "2026-12-31T18:31:50+00:00"
-   },
-   {
-    "title": "Michelle Pfeiffer loves loose black turtlenecks — we found one for $20",
-    "date": "2026-12-31T18:23:10+00:00"
    }
   ]
  }
