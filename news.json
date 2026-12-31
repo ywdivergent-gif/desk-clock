@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:43:08.629239+00:00",
+ "updated": "2026-12-31T02:48:08.618061+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "China's factory activity contracts for a third straight month",
-    "date": "2026-12-31T02:42:53+00:00"
+    "title": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
+    "date": "2026-12-31T02:46:35+00:00"
    },
    {
-    "title": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
-    "date": "2026-12-31T01:56:47+00:00"
+    "title": "China's factory activity contracts for a third straight month",
+    "date": "2026-12-31T02:42:53+00:00"
    },
    {
     "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
@@ -153,7 +153,11 @@
   ],
   "fox": [
    {
-    "title": "Biden admin let deported Uber driver fly back into US before teen assault charges: DHS",
+    "title": "Chicago mayor faces backlash over remarks Jewish leaders call antisemitic",
+    "date": "2026-12-31T02:45:01+00:00"
+   },
+   {
+    "title": "Biden administration let deported Uber driver fly back into US before teen assault charges: DHS",
     "date": "2026-12-31T02:32:49+00:00"
    },
    {
@@ -195,10 +199,6 @@
    {
     "title": "Taiwan confirms F-16s that caught fire in Arizona ground crash belong to its air force",
     "date": "2026-12-31T00:17:20+00:00"
-   },
-   {
-    "title": "Bijan Robinson commits to Week 17 comeback despite Falcons being out of playoff contention: 'I'm ready to go'",
-    "date": "2026-12-31T00:12:54+00:00"
    }
   ]
  }
