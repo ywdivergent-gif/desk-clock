@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:23:34.981089+00:00",
+ "updated": "2026-12-31T17:28:35.116602+00:00",
  "feeds": {
   "ynet": [
    {
@@ -35,7 +35,7 @@
     "date": "2026-12-31T14:43:59+00:00"
    },
    {
-    "title": "איזנקוט הודיע: אלו חברי הוועדה שידונו גם באבטחת נתניהו ומשפחתו",
+    "title": "חברי הוועדה שידונו באבטחת נתניהו ומשפחתו, ותגובת הליכוד: \"איזנקוט מסכן את חייו\"",
     "date": "2026-12-31T14:36:31+00:00"
    },
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Thursday: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
+    "date": "2026-12-31T17:24:35+00:00"
+   },
+   {
     "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
     "date": "2026-12-31T17:19:25+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
     "date": "2026-12-31T15:27:24+00:00"
-   },
-   {
-    "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
-    "date": "2026-12-31T15:23:57+00:00"
    }
   ],
   "fox": [
