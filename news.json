@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-31T20:08:42.266996+00:00",
+ "updated": "2026-12-31T20:13:42.315770+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הלקח של טייוואן מ-7/10: \"כשסין מאיימת לפלוש - היא מתכוונת לזה\"",
+    "date": "2026-12-31T20:06:30+00:00"
+   },
    {
     "title": "טראמפ מאשר: \"קיבלתי מודיעין ישראלי שקובה עלולה לשגר כטב\"מים לאחוזה שלי\"",
     "date": "2026-12-31T19:56:47+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "רוביו מהמר על קובה, ואנס נעלם ושותק: מה תעשה התקיפה למרוץ הנשיאות של 2028",
     "date": "2026-12-31T16:59:30+00:00"
-   },
-   {
-    "title": "\"פלומבו הרס\" עם דגל אש\"ף ביד: המשחק של נערי הגבעות נגד קצין מג\"ב המאוים",
-    "date": "2026-12-31T16:44:46+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,18 @@
   ],
   "fox": [
    {
+    "title": "Florida woman and her parents found murdered in their home days after Christmas; police ask for help",
+    "date": "2026-12-31T20:01:54+00:00"
+   },
+   {
+    "title": "Virginia governor declares state of emergency as cyberattacks plague government agencies",
+    "date": "2026-12-31T20:01:22+00:00"
+   },
+   {
+    "title": "Sports media's biggest losers in 2026, from Dianna Russini to Ryan Clark | Bobby Burack",
+    "date": "2026-12-31T20:00:04+00:00"
+   },
+   {
     "title": "New report just made Tampa Bay Lightning's job harder when it comes to trading Nikita Kucherov",
     "date": "2026-12-31T19:56:46+00:00"
    },
@@ -187,18 +199,6 @@
    {
     "title": "Megadeth frontman Dave Mustaine discovered throat cancer after dentist visit for mouth pain",
     "date": "2026-12-31T19:00:25+00:00"
-   },
-   {
-    "title": "The politicians who lost their careers to scandal in 2026",
-    "date": "2026-12-31T19:00:17+00:00"
-   },
-   {
-    "title": "Bryan Kohberger's family questioned whether he committed Idaho college murders before arrest: FBI interview",
-    "date": "2026-12-31T18:53:04+00:00"
-   },
-   {
-    "title": "Save money on grocery waste with this hands-free vacuum sealer that’s on sale",
-    "date": "2026-12-31T18:32:32+00:00"
    }
   ]
  }
