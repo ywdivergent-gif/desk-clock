@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T18:28:34.967668+00:00",
+ "updated": "2026-12-31T18:33:35.032455+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הסכמי ההשתלות הסודיים שמסעירים את ארה\"ב - והקשר הישראלי",
+    "date": "2026-12-31T18:27:41+00:00"
+   },
+   {
+    "title": "העולם מקבל את 2027: זיקוקים מסידני עד בנגקוק, חשש מ\"נקמה איראנית\" בניו יורק",
+    "date": "2026-12-31T18:22:20+00:00"
+   },
    {
     "title": "מחיפה ועד מצפה רמון: הפגנות נגד הממשלה בשורת מוקדים",
     "date": "2026-12-31T18:18:44+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "בעוטף עזה החלו בספירה לאחור: \"נותרו 12 שבועות לפירוק חמאס מנשקו\"",
     "date": "2026-12-31T15:40:28+00:00"
-   },
-   {
-    "title": "בעקבות פירוק מאחז: פורעים השחיתו רכבי פלסטינים וחסמו כביש בשומרון",
-    "date": "2026-12-31T15:28:08+00:00"
-   },
-   {
-    "title": "האינדיקציות שמעידות שאנחנו מתקרבים למלחמה עם איראן - ואלה שלא",
-    "date": "2026-12-31T15:04:10+00:00"
    }
   ],
   "ynetnews": [
@@ -135,10 +135,6 @@
     "date": "2026-12-31T17:02:05+00:00"
    },
    {
-    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-    "date": "2026-12-31T16:52:54+00:00"
-   },
-   {
     "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
     "date": "2026-12-31T16:20:58+00:00"
    },
@@ -147,8 +143,12 @@
     "date": "2026-12-31T16:15:11+00:00"
    },
    {
-    "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
-    "date": "2026-12-31T16:06:09+00:00"
+    "title": "Josh Brown says this 'toll booth' stock is breaking out right as 2026 wraps up",
+    "date": "2026-12-31T16:00:01+00:00"
+   },
+   {
+    "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
+    "date": "2026-12-31T15:23:57+00:00"
    }
   ],
   "fox": [
