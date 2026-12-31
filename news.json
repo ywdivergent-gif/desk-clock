@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T09:53:23.231604+00:00",
+ "updated": "2026-12-31T09:58:23.484246+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "From heaven or right next door? Why a stranger could be your angel",
+    "date": "2026-12-31T09:50:52+00:00"
+   },
+   {
     "title": "Massachusetts lawmakers advance bill to shield records days before transparency mandate takes effect",
     "date": "2026-12-31T07:54:49+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Stephen A Smith calls out Michelle Obama for lecturing Black men about who they should vote for",
     "date": "2026-12-31T01:58:18+00:00"
-   },
-   {
-    "title": "Three teams in the AP Top 25 went 25-0 at home, so naturally they're ditching their Adidas basketballs",
-    "date": "2026-12-31T01:40:01+00:00"
    }
   ]
  }
