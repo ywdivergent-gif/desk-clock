@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T13:33:23.403182+00:00",
+ "updated": "2026-12-31T13:38:23.159803+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Country music star Parker McCollum harvests monster whitetail deer after braving Kansas winds and rain",
+    "date": "2026-12-31T13:32:13+00:00"
+   },
+   {
     "title": "Powerful pharaoh's true burial chamber found hidden behind rubble after 4,500 years",
     "date": "2026-12-31T13:00:29+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Caitlin Clark is the face of the WNBA, but many in the sports media wish it were Paige Bueckers",
     "date": "2026-12-31T11:41:35+00:00"
-   },
-   {
-    "title": "How to avoid a New Year's Day hangover — and the drinks experts say to skip",
-    "date": "2026-12-31T11:00:46+00:00"
    }
   ]
  }
