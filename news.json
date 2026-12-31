@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:18:35.021892+00:00",
+ "updated": "2026-12-31T19:23:35.125040+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,20 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks drop on final day of 2026. Plus, how our portfolio may change in 2027",
+    "date": "2026-12-31T19:21:39+00:00"
+   },
+   {
+    "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
+    "date": "2026-12-31T19:21:31+00:00"
+   },
+   {
     "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
     "date": "2026-12-31T19:16:44+00:00"
+   },
+   {
+    "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
+    "date": "2026-12-31T19:05:04+00:00"
    },
    {
     "title": "Investor Dan Niles likes these four stocks in 2027 — and cash. Here's why",
@@ -117,14 +129,6 @@
    {
     "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
     "date": "2026-12-31T18:06:35+00:00"
-   },
-   {
-    "title": "Copper prices surge as Trump puts 15% tariff on refined product",
-    "date": "2026-12-31T18:04:43+00:00"
-   },
-   {
-    "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
-    "date": "2026-12-31T17:56:19+00:00"
    },
    {
     "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
@@ -141,10 +145,6 @@
    {
     "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
     "date": "2026-12-31T16:20:58+00:00"
-   },
-   {
-    "title": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
-    "date": "2026-12-31T16:15:11+00:00"
    },
    {
     "title": "Your boss can put $5,400 toward your student loans in 2027. Here's what to know",
