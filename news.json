@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-31T15:08:35.647108+00:00",
+ "updated": "2026-12-31T15:13:35.464115+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "האינדיקציות שמעידות שאנחנו מתקרבים למלחמה עם איראן - ואלה שלא",
+    "date": "2026-12-31T15:04:10+00:00"
+   },
    {
     "title": "מהפכה על הפסים: הדוח שממליץ להעביר את הפעלת הרכבת לזכיינים פרטיים",
     "date": "2026-12-31T14:43:59+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "ועדת זכויות הילד אינה ועדת נערי הגבעות",
     "date": "2026-12-31T11:49:14+00:00"
-   },
-   {
-    "title": "אח שכול התפרץ לעבר השרה שירה שפירא ברמלה: \"תומכת טרור\"",
-    "date": "2026-12-31T11:36:09+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
+    "date": "2026-12-31T15:12:39+00:00"
+   },
+   {
     "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
     "date": "2026-12-31T14:38:59+00:00"
    },
@@ -125,10 +129,6 @@
    {
     "title": "Copper prices surge as Trump puts 15% tariff on refined product",
     "date": "2026-12-31T13:11:15+00:00"
-   },
-   {
-    "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
-    "date": "2026-12-31T13:02:21+00:00"
    },
    {
     "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
