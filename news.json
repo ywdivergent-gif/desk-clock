@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-31T21:33:42.026265+00:00",
+ "updated": "2026-12-31T21:38:41.898355+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "2027 כאן: התיעודים המרהיבים ממופעי הזיקוקים ברחבי העולם",
+    "date": "2026-12-31T21:29:57+00:00"
+   },
    {
     "title": "DNA מבקבוקי מים וסכיני גילוח מהאשפה: המרטש מתחנת הרכבת נתפס אחרי 33 שנה",
     "date": "2026-12-31T21:03:30+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "סבב לחימה נוסף באיראן: בין הישגים צבאיים לתכלית אסטרטגית",
     "date": "2026-12-31T18:14:01+00:00"
-   },
-   {
-    "title": "בהלה בצרפת: צעקות \"אללהו אכבר\" ובריחה המונית בקתדרלת שטרסבורג",
-    "date": "2026-12-31T17:35:23+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,22 @@
   ],
   "fox": [
    {
+    "title": "Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
+    "date": "2026-12-31T21:30:52+00:00"
+   },
+   {
+    "title": "Don't let Big AI labs and Democrats turn safety panic into total control",
+    "date": "2026-12-31T21:30:52+00:00"
+   },
+   {
+    "title": "From the Knicks' 29-point comeback to Lane Kiffin's return to Ole Miss, we ranked the top games of 2026",
+    "date": "2026-12-31T21:30:03+00:00"
+   },
+   {
+    "title": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
+    "date": "2026-12-31T21:28:10+00:00"
+   },
+   {
     "title": "Ranking the most disappointing teams from each Power 4 conference for the 2026 college football season",
     "date": "2026-12-31T21:23:18+00:00"
    },
@@ -183,22 +199,6 @@
    {
     "title": "Florida woman and her parents found murdered in their home days after Christmas; police ask for help",
     "date": "2026-12-31T20:01:54+00:00"
-   },
-   {
-    "title": "Virginia governor declares state of emergency as cyberattacks plague government agencies",
-    "date": "2026-12-31T20:01:22+00:00"
-   },
-   {
-    "title": "Sports media's biggest losers in 2026, from Dianna Russini to Ryan Clark | Bobby Burack",
-    "date": "2026-12-31T20:00:04+00:00"
-   },
-   {
-    "title": "New report just made Tampa Bay Lightning's job harder when it comes to trading Nikita Kucherov",
-    "date": "2026-12-31T19:56:46+00:00"
-   },
-   {
-    "title": "Anti-Trump protesters blame US for Cuba’s lack of freedom, call criticism of communist rulers ‘absurd’",
-    "date": "2026-12-31T19:45:50+00:00"
    }
   ]
  }
