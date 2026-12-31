@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T16:03:35.401411+00:00",
+ "updated": "2026-12-31T16:08:35.138939+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
+    "date": "2026-12-31T16:06:09+00:00"
+   },
+   {
     "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
     "date": "2026-12-31T15:27:24+00:00"
    },
@@ -127,10 +131,6 @@
     "date": "2026-12-31T14:07:36+00:00"
    },
    {
-    "title": "Forget AI. This ETF that tracks oil shipping costs was the best trade of 2026",
-    "date": "2026-12-31T14:00:49+00:00"
-   },
-   {
     "title": "Nike: Just buy it — for less, says Mike Khouw",
     "date": "2026-12-31T13:28:05+00:00"
    },
@@ -152,6 +152,22 @@
    }
   ],
   "fox": [
+   {
+    "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
+    "date": "2026-12-31T16:00:50+00:00"
+   },
+   {
+    "title": "Jelly Roll says he’s 'tired' of having 'man boobs’ as he recommits to weight loss journey after a setback",
+    "date": "2026-12-31T16:00:05+00:00"
+   },
+   {
+    "title": "USC Trojans football takes on Ole Miss Rebels in Las Vegas Bowl with key opt outs on both sides",
+    "date": "2026-12-31T15:58:25+00:00"
+   },
+   {
+    "title": "Lions wide receiver Isaac TeSlaa says he got benched after sleeping through his alarm",
+    "date": "2026-12-31T15:56:52+00:00"
+   },
    {
     "title": "Ella Langley says she's leaving impostor syndrome behind after record-breaking 2026 country music run",
     "date": "2026-12-31T15:46:05+00:00"
@@ -183,22 +199,6 @@
    {
     "title": "Florida flexes financial muscle against European nations over anti-Israel boycotts",
     "date": "2026-12-31T14:36:57+00:00"
-   },
-   {
-    "title": "10 worst passwords of 2026 revealed. Is yours on the list?",
-    "date": "2026-12-31T14:28:54+00:00"
-   },
-   {
-    "title": "Cuban exile living in Florida recalls life without milk, phones: 'Communism steals our freedoms'",
-    "date": "2026-12-31T14:28:04+00:00"
-   },
-   {
-    "title": "OutKick's winners and losers of 2026: From Sophie Cunningham and US hockey gold to Mike McCarthy",
-    "date": "2026-12-31T14:23:28+00:00"
-   },
-   {
-    "title": "Cuban dissident's disappearance raises red flags as repression surges after US strikes",
-    "date": "2026-12-31T14:02:51+00:00"
    }
   ]
  }
