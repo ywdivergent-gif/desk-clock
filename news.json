@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:18:35.197729+00:00",
+ "updated": "2026-12-31T17:23:34.981089+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
+    "date": "2026-12-31T17:19:25+00:00"
+   },
+   {
     "title": "Copper prices surge as Trump puts 15% tariff on refined product",
     "date": "2026-12-31T17:08:51+00:00"
    },
    {
     "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
     "date": "2026-12-31T17:03:21+00:00"
-   },
-   {
-    "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
-    "date": "2026-12-31T17:03:15+00:00"
    },
    {
     "title": "Energy investing outlook for 2027: Four themes to watch",
@@ -152,6 +152,10 @@
    }
   ],
   "fox": [
+   {
+    "title": "Putin rallies troops as 'sons and daughters of the Fatherland,' vows victory in defiant New Year's address",
+    "date": "2026-12-31T17:11:56+00:00"
+   },
    {
     "title": "No. 24 Arizona State Break Program Record Winning Streak With 16th-Straight W",
     "date": "2026-12-31T16:57:50+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "USC Trojans football takes on Ole Miss Rebels in Las Vegas Bowl with key opt outs on both sides",
     "date": "2026-12-31T15:58:25+00:00"
-   },
-   {
-    "title": "Lions wide receiver Isaac TeSlaa says he got benched after sleeping through his alarm",
-    "date": "2026-12-31T15:56:52+00:00"
    }
   ]
  }
