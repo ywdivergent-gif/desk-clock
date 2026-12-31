@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:43:34.792279+00:00",
+ "updated": "2026-12-31T17:48:35.056835+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
-    "date": "2026-12-31T17:37:44+00:00"
+    "title": "Stocks making the biggest moves Thursday: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
+    "date": "2026-12-31T17:44:20+00:00"
    },
    {
-    "title": "Stocks making the biggest moves Thursday: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
-    "date": "2026-12-31T17:36:50+00:00"
+    "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
+    "date": "2026-12-31T17:37:44+00:00"
    },
    {
     "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "'Drop the gun!': Police bodycam captures fatal Nashville stairwell shooting after woman shot in jaw",
+    "date": "2026-12-31T17:38:42+00:00"
+   },
+   {
     "title": "Dr Oz takes to the streets to confront providers, deliver warnings over alleged healthcare fraud",
     "date": "2026-12-31T17:26:05+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
     "date": "2026-12-31T16:00:50+00:00"
-   },
-   {
-    "title": "Jelly Roll says he’s 'tired' of having 'man boobs’ as he recommits to weight loss journey after a setback",
-    "date": "2026-12-31T16:00:05+00:00"
    }
   ]
  }
