@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-31T14:43:35.260351+00:00",
+ "updated": "2026-12-31T14:48:35.019597+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מהפכה על הפסים: הדוח שממליץ להעביר את הפעלת הרכבת לזכיינים פרטיים",
+    "date": "2026-12-31T14:43:59+00:00"
+   },
    {
     "title": "איזנקוט הודיע: אלו חברי הוועדה שידונו גם באבטחת נתניהו ומשפחתו",
     "date": "2026-12-31T14:36:31+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "אח שכול התפרץ לעבר השרה שירה שפירא ברמלה: \"תומכת טרור\"",
     "date": "2026-12-31T11:36:09+00:00"
-   },
-   {
-    "title": "העולם מקבל את 2027: בסידני כבר חגגו, הפוגה באוקראינה, חשש מ\"נקמה איראנית\" בניו יורק",
-    "date": "2026-12-31T11:33:39+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Florida flexes financial muscle against European nations over anti-Israel boycotts",
+    "date": "2026-12-31T14:36:57+00:00"
+   },
+   {
     "title": "10 worst passwords of 2026 revealed. Is yours on the list?",
     "date": "2026-12-31T14:28:54+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "FTC sues Roblox and its CEO over child safety concerns",
     "date": "2026-12-31T12:20:32+00:00"
-   },
-   {
-    "title": "NBA should move games off Christmas Day after NFL ratings domination | BOBBY BURACK",
-    "date": "2026-12-31T12:16:05+00:00"
    }
   ]
  }
