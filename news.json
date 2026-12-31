@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T02:38:08.645411+00:00",
+ "updated": "2026-12-31T02:43:08.629239+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "China's factory activity contracts for a third straight month",
-    "date": "2026-12-31T02:05:34+00:00"
+    "date": "2026-12-31T02:42:53+00:00"
    },
    {
     "title": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Biden admin let deported Uber driver fly back into US before teen assault charges: DHS",
+    "date": "2026-12-31T02:32:49+00:00"
+   },
+   {
     "title": "Cowboys star George Pickens fined $100,000 for violating the league's media policy: reports",
     "date": "2026-12-31T02:12:55+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Bijan Robinson commits to Week 17 comeback despite Falcons being out of playoff contention: 'I'm ready to go'",
     "date": "2026-12-31T00:12:54+00:00"
-   },
-   {
-    "title": "Trump's immigration crackdown goes beyond the border; legal victories could cement policy legacy",
-    "date": "2026-12-31T00:11:42+00:00"
    }
   ]
  }
