@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:43:23.521852+00:00",
+ "updated": "2026-12-31T10:48:22.998778+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates",
+    "date": "2026-12-31T10:44:20+00:00"
+   },
+   {
     "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
     "date": "2026-12-31T10:34:24+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Prediction market traders are split on rate outlook for 2027",
     "date": "2026-12-30T19:47:49+00:00"
-   },
-   {
-    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-    "date": "2026-12-30T19:43:41+00:00"
    }
   ],
   "fox": [
