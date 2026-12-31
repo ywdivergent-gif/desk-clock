@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T10:08:23.455420+00:00",
+ "updated": "2026-12-31T10:13:23.011084+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Inside Cuba: Residents describe life under communist rule, see hope after Trump’s airstrikes",
+    "date": "2026-12-31T10:03:00+00:00"
+   },
+   {
     "title": "Elon Musk’s greatest gift to America’s children didn’t come in SpaceX stock",
     "date": "2026-12-31T10:00:55+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Biden administration let deported Uber driver fly back into US before teen assault charges: DHS",
     "date": "2026-12-31T02:32:49+00:00"
-   },
-   {
-    "title": "Cowboys star George Pickens fined $100,000 for violating the league's media policy: reports",
-    "date": "2026-12-31T02:12:55+00:00"
    }
   ]
  }
