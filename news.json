@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:18:41.730232+00:00",
+ "updated": "2026-12-31T21:23:41.975733+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%: Live updates",
-    "date": "2026-12-31T21:17:52+00:00"
+    "date": "2026-12-31T21:21:09+00:00"
    },
    {
     "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
@@ -135,6 +135,10 @@
     "date": "2026-12-31T18:06:35+00:00"
    },
    {
+    "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
+    "date": "2026-12-31T17:45:33+00:00"
+   },
+   {
     "title": "Hassett says cyber risks have dropped even as NSA urges faster security upgrades",
     "date": "2026-12-31T17:37:44+00:00"
    },
@@ -143,15 +147,15 @@
     "date": "2026-12-31T17:03:21+00:00"
    },
    {
-    "title": "Energy investing outlook for 2027: Four themes to watch",
-    "date": "2026-12-31T17:02:05+00:00"
-   },
-   {
     "title": "New Medicaid work requirements are about to go into effect. Many states are not ready",
     "date": "2026-12-31T16:20:58+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "DAVID MARCUS: Former Trump aide Caputo hires Ed Martin as left wing lawfare escalates",
+    "date": "2026-12-31T21:08:42+00:00"
+   },
    {
     "title": "Zendaya, Margot Robbie and Nicole Kidman lead 2026's standout red carpet looks",
     "date": "2026-12-31T21:00:46+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Nebraska QB Anthony Colandrea suffers 33-yard sack running for his life against Florida in Reliaquest Bowl",
     "date": "2026-12-31T19:32:38+00:00"
-   },
-   {
-    "title": "Knicks coach Mike Brown goes ballistic on referees after ejection, says he felt 'disrespected'",
-    "date": "2026-12-31T19:19:01+00:00"
    }
   ]
  }
