@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T20:13:42.315770+00:00",
+ "updated": "2026-12-31T20:18:42.793480+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Yes, the Giants reportedly explored a reunion with Daniel Jones as they search for another quarterback",
+    "date": "2026-12-31T20:11:45+00:00"
+   },
+   {
     "title": "Florida woman and her parents found murdered in their home days after Christmas; police ask for help",
     "date": "2026-12-31T20:01:54+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "'Dune: Part Three' star Anya Taylor-Joy sizzles in sheer black dress during NYC outing",
     "date": "2026-12-31T19:03:51+00:00"
-   },
-   {
-    "title": "Megadeth frontman Dave Mustaine discovered throat cancer after dentist visit for mouth pain",
-    "date": "2026-12-31T19:00:25+00:00"
    }
   ]
  }
