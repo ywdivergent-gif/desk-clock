@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-31T23:03:41.940546+00:00",
+ "updated": "2026-12-31T23:08:41.867559+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "2027 כאן: התיעודים המרהיבים ממופעי הזיקוקים ברחבי העולם",
+    "date": "2026-12-31T23:01:38+00:00"
+   },
    {
     "title": "מפת הכוחות האמריקניים - והתמונות מהר המכוש: \"איראן מנסה לסכל תקיפה קרקעית\"",
     "date": "2026-12-31T22:57:06+00:00"
@@ -44,10 +48,6 @@
    },
    {
     "title": "קללות, איומים ברצח והשוואה לנאצים: ההודעות הפרטיות שגורמים קיצוניים שולחים לשרים וח\"כים",
-    "date": "2026-12-31T22:00:00+00:00"
-   },
-   {
-    "title": "מהי הדוקטרינה שגרמה לטראמפ להפציץ בקובה, ומי הבאה בתור",
     "date": "2026-12-31T22:00:00+00:00"
    }
   ],
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "CBS reporter Jenny Dell puts away an absurd number of tacos during Old El Paso Sun Bowl",
+    "date": "2026-12-31T23:02:11+00:00"
+   },
+   {
+    "title": "Washington, DC murder rates fall 28% as public safety deputy mayor credits federal surge",
+    "date": "2026-12-31T23:00:51+00:00"
+   },
+   {
     "title": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 + a Mystery Free Entry before Bengals-Ravens",
     "date": "2026-12-31T22:57:23+00:00"
    },
@@ -185,20 +193,12 @@
     "date": "2026-12-31T22:00:00+00:00"
    },
    {
-    "title": "Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
-    "date": "2026-12-31T21:30:52+00:00"
-   },
-   {
     "title": "Don't let Big AI labs and Democrats turn safety panic into total control",
     "date": "2026-12-31T21:30:52+00:00"
    },
    {
-    "title": "From the Knicks' 29-point comeback to Lane Kiffin's return to Ole Miss, we ranked the top games of 2026",
-    "date": "2026-12-31T21:30:03+00:00"
-   },
-   {
-    "title": "Trump names Lee Zeldin acting UN ambassador as Mike Waltz moves to White House press secretary",
-    "date": "2026-12-31T21:28:10+00:00"
+    "title": "Cuba activates nationwide defense system as regime vows to 'die here if necessary' after US strike",
+    "date": "2026-12-31T21:30:52+00:00"
    }
   ]
  }
