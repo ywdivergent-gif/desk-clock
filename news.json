@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:17:54.324768+00:00",
+ "updated": "2026-12-31T00:22:54.516480+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Taiwan confirms F-16s that caught fire in Arizona ground crash belong to its air force",
+    "date": "2026-12-31T00:17:20+00:00"
+   },
+   {
     "title": "Bijan Robinson commits to Week 17 comeback despite Falcons being out of playoff contention: 'I'm ready to go'",
     "date": "2026-12-31T00:12:54+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "NFL hands out punishment to Packers' Zaire Franklin for late leg twist that injured Bears star RB: report",
     "date": "2026-12-30T22:50:09+00:00"
-   },
-   {
-    "title": "LeBron James to celebrate 42nd birthday vs Suns amid record 24th NBA season as 76ers look to end title drought",
-    "date": "2026-12-30T22:39:19+00:00"
    }
   ]
  }
