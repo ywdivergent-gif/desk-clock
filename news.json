@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T11:58:23.215299+00:00",
+ "updated": "2026-12-31T12:03:23.228943+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates",
+    "date": "2026-12-31T12:01:21+00:00"
+   },
+   {
     "title": "U.S. stocks outperformed the rest of the world in 2026. Will they keep dominating in 2027?",
     "date": "2026-12-31T11:45:01+00:00"
    },
    {
     "title": "Massive winter storm slams Southern California after bringing blizzard conditions to mountains",
     "date": "2026-12-31T11:17:52+00:00"
-   },
-   {
-    "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates",
-    "date": "2026-12-31T10:58:01+00:00"
    },
    {
     "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
@@ -153,6 +153,22 @@
   ],
   "fox": [
    {
+    "title": "Millionaire Costco cashier knows more about building wealth than the Democrats",
+    "date": "2026-12-31T12:00:58+00:00"
+   },
+   {
+    "title": "Some anti-aging fads may be overhyped and best avoided in 2027, pharmacists warn",
+    "date": "2026-12-31T12:00:54+00:00"
+   },
+   {
+    "title": "Fifty-two years after mom vanished, college helps put name to serial killer's confession",
+    "date": "2026-12-31T12:00:45+00:00"
+   },
+   {
+    "title": "Former MLB star Alex Rodriguez's ex-financial advisor died following dispute with JPMorgan: report",
+    "date": "2026-12-31T11:58:32+00:00"
+   },
+   {
     "title": "Caitlin Clark is the face of the WNBA, but many in the sports media wish it were Paige Bueckers",
     "date": "2026-12-31T11:41:35+00:00"
    },
@@ -183,22 +199,6 @@
    {
     "title": "Elon Musk’s greatest gift to America’s children didn’t come in SpaceX stock",
     "date": "2026-12-31T10:00:55+00:00"
-   },
-   {
-    "title": "Mamdani picks a fight with Amazon. New Yorkers could get the legal bill",
-    "date": "2026-12-31T10:00:00+00:00"
-   },
-   {
-    "title": "From heaven or right next door? Why a stranger could be your angel",
-    "date": "2026-12-31T09:50:52+00:00"
-   },
-   {
-    "title": "Massachusetts lawmakers advance bill to shield records days before transparency mandate takes effect",
-    "date": "2026-12-31T07:54:49+00:00"
-   },
-   {
-    "title": "Treasury Secretary Scott Bessent says US worked with Thailand to strand IRGC-linked travelers",
-    "date": "2026-12-31T06:25:10+00:00"
    }
   ]
  }
