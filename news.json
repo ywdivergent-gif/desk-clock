@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-31T10:03:23.327369+00:00",
+ "updated": "2026-12-31T10:08:23.455420+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "פנייה לבג\"ץ: להאריך את הצו המונע את הפחתת תקופות שירות החרדים",
+    "date": "2026-12-31T10:04:32+00:00"
+   },
+   {
+    "title": "רצח בתל שבע; הממשלה תקים ועדת שרים למאבק בפשיעה בחברה הערבית",
+    "date": "2026-12-31T10:02:12+00:00"
+   },
    {
     "title": "ספינות המלחמה שבדרך למזה\"ת - והאיום מטהרן: \"מוכנים למלחמה יותר מאי פעם\"",
     "date": "2026-12-31T09:18:42+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "קושנר צפוי להגיע לישראל בשבוע הבא, על הפרק: פגישות עם איזנקוט וליברמן",
     "date": "2026-12-31T07:38:21+00:00"
-   },
-   {
-    "title": "אוטובוס התיירים הידרדר 50 מטר בשלג: 23 הרוגים באסון בטורקיה",
-    "date": "2026-12-31T06:53:32+00:00"
-   },
-   {
-    "title": "במחאה נגד גיוס חרדים: עימותים עם שוטרים בתל השומר, מפגינים חסמו חיילים",
-    "date": "2026-12-31T06:27:38+00:00"
    }
   ],
   "ynetnews": [
@@ -103,10 +103,6 @@
   ],
   "cnbc": [
    {
-    "title": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
-    "date": "2026-12-31T08:59:05+00:00"
-   },
-   {
     "title": "Oil prices jump on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
     "date": "2026-12-31T08:40:01+00:00"
    },
@@ -135,10 +131,6 @@
     "date": "2026-12-31T00:40:17+00:00"
    },
    {
-    "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
-    "date": "2026-12-31T00:24:13+00:00"
-   },
-   {
     "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
     "date": "2026-12-30T23:13:14+00:00"
    },
@@ -149,6 +141,14 @@
    {
     "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
     "date": "2026-12-30T21:17:47+00:00"
+   },
+   {
+    "title": "Prediction market traders are split on rate outlook for 2027",
+    "date": "2026-12-30T19:47:49+00:00"
+   },
+   {
+    "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+    "date": "2026-12-30T19:43:41+00:00"
    }
   ],
   "fox": [
