@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-31T16:13:35.200217+00:00",
+ "updated": "2026-12-31T16:18:35.151090+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "תינוקת מתה באיכילוב, החשד: נדבקה בחיידק אלים",
+    "date": "2026-12-31T16:10:04+00:00"
+   },
    {
     "title": "בעוטף עזה החלו בספירה לאחור: \"נותרו 12 שבועות לפירוק חמאס מנשקו\"",
     "date": "2026-12-31T15:40:28+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "16 החקירות על \"נוהל יתוש\", ועצומת קציני המילואים: \"אתם מפרקים את הצבא!\"",
     "date": "2026-12-31T13:18:43+00:00"
-   },
-   {
-    "title": "ההיערכות למחאות בתל אביב: כוח השיטור לא יוגדל, אך הפריסה בשטח תשתנה",
-    "date": "2026-12-31T12:53:19+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Olympic triumph, baseball heartbreak and World Cup drama: Team USA’s 2026 in review during America250",
+    "date": "2026-12-31T16:02:27+00:00"
+   },
+   {
     "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
     "date": "2026-12-31T16:00:50+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Torrie Wilson geared up for New Year in nothing but lights, Alessandra Ambrosio surfs & Ric Flair is alive",
     "date": "2026-12-31T15:07:21+00:00"
-   },
-   {
-    "title": "Florida flexes financial muscle against European nations over anti-Israel boycotts",
-    "date": "2026-12-31T14:36:57+00:00"
    }
   ]
  }
