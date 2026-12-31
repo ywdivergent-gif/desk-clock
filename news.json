@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T00:37:55.421856+00:00",
+ "updated": "2026-12-31T00:42:54.364558+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Judge rejects Google, Meta, TikTok bid to block California youth social media law",
+    "date": "2026-12-31T00:40:17+00:00"
+   },
+   {
     "title": "Inside India newsletter: Gold’s worst drop since 2013 puts India’s booming loan industry at risk",
     "date": "2026-12-31T00:24:13+00:00"
    },
@@ -145,13 +149,17 @@
    {
     "title": "The market is shifting away from growth stocks. Here's what to watch in 2027",
     "date": "2026-12-30T18:00:01+00:00"
-   },
-   {
-    "title": "Restaurant bankruptcies hit record high in 2026",
-    "date": "2026-12-30T17:39:28+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Democrats 'heading for conflict' over Fetterman on Foreign Relations Committee, CNN analyst warns",
+    "date": "2026-12-31T00:38:56+00:00"
+   },
+   {
+    "title": "Jets quarterback Geno Smith calls out Patriots defender for hit that knocked him out of game",
+    "date": "2026-12-31T00:38:37+00:00"
+   },
    {
     "title": "Taiwan confirms F-16s that caught fire in Arizona ground crash belong to its air force",
     "date": "2026-12-31T00:17:20+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "Bucky Irving implores followers to 'quit all the rumors,' gives new commitment to Buccaneers",
     "date": "2026-12-30T23:18:52+00:00"
-   },
-   {
-    "title": "From ‘unequivocally’ untouchable to suspended without pay: Lightning pull the plug on Nikita Kucherov",
-    "date": "2026-12-30T23:00:29+00:00"
-   },
-   {
-    "title": "NFL hands out punishment to Packers' Zaire Franklin for late leg twist that injured Bears star RB: report",
-    "date": "2026-12-30T22:50:09+00:00"
    }
   ]
  }
