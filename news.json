@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T19:28:42.518718+00:00",
+ "updated": "2026-12-31T19:33:42.512387+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,8 +103,8 @@
   ],
   "cnbc": [
    {
-    "title": "Stocks drop on final day of 2026. Plus, how our portfolio may change in 2027",
-    "date": "2026-12-31T19:21:39+00:00"
+    "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+    "date": "2026-12-31T19:29:07+00:00"
    },
    {
     "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Knicks coach Mike Brown goes ballistic on referees after ejection, says he felt 'disrespected'",
+    "date": "2026-12-31T19:19:01+00:00"
+   },
+   {
     "title": "Sudden cardiac arrest symptoms are missed by most people, doctors warn",
     "date": "2026-12-31T19:05:58+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Treasury touts Trump Accounts’ ‘groundbreaking’ success with $15B contributed to US children",
     "date": "2026-12-31T18:11:01+00:00"
-   },
-   {
-    "title": "These matching sets have that 'rich mom' look—and start at just $20",
-    "date": "2026-12-31T17:56:32+00:00"
    }
   ]
  }
