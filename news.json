@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-31T18:23:34.925916+00:00",
+ "updated": "2026-12-31T18:28:34.967668+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "מחיפה ועד מצפה רמון: הפגנות נגד הממשלה בשורת מוקדים",
+    "date": "2026-12-31T18:18:44+00:00"
+   },
    {
     "title": "מתקפת נתניהו על חברי הוועדה שתבחן את אבטחתו, ודבריהם: \"נשרת את הממלכה\"",
     "date": "2026-12-31T18:14:19+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "האינדיקציות שמעידות שאנחנו מתקרבים למלחמה עם איראן - ואלה שלא",
     "date": "2026-12-31T15:04:10+00:00"
-   },
-   {
-    "title": "מהפכה על הפסים: הדוח שממליץ להעביר את הפעלת הרכבת לזכיינים פרטיים",
-    "date": "2026-12-31T14:43:59+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "In Memoriam 2026: Honoring Mike Ditka, Lou Holtz, Tom Jackson and the sports legends who left legacies",
+    "date": "2026-12-31T18:20:46+00:00"
+   },
+   {
     "title": "Treasury touts Trump Accounts’ ‘groundbreaking’ success with $15B contributed to US children",
     "date": "2026-12-31T18:11:01+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Organize your closet instantly: These six storage bins are less than $3 each",
     "date": "2026-12-31T16:13:44+00:00"
-   },
-   {
-    "title": "If Trump strikes Iran again, securing the Strait of Hormuz must come first",
-    "date": "2026-12-31T16:09:22+00:00"
    }
   ]
  }
