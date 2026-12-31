@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:32:54.409694+00:00",
+ "updated": "2026-12-31T01:37:54.797175+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Rubio kept secret backchannel to Castro family open after bombs fell on Havana shipyard",
+    "date": "2026-12-31T01:26:12+00:00"
+   },
+   {
+    "title": "Dramatic video shows military plane slamming into buildings near Ecuador airport",
+    "date": "2026-12-31T01:25:04+00:00"
+   },
+   {
     "title": "Rose Parade delayed for first time in 137 years over storm, while Texas-Wake Forest game stays on tap",
     "date": "2026-12-31T01:14:49+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Hazardous materials fire in Texas forces evacuation orders as black smoke fills sky",
     "date": "2026-12-30T23:37:45+00:00"
-   },
-   {
-    "title": "Shedeur Sanders scolds reporters for asking Browns teammate ‘tough questions’ and struggles with an easy one",
-    "date": "2026-12-30T23:29:21+00:00"
-   },
-   {
-    "title": "Detroit reparations official cites 'wealth gap, slavery' as cause for cash checks to Black Americans",
-    "date": "2026-12-30T23:23:06+00:00"
    }
   ]
  }
