@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T12:23:23.409252+00:00",
+ "updated": "2026-12-31T12:28:23.403651+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,14 @@
   ],
   "cnbc": [
    {
+    "title": "Bombshell court ruling takes down one of crypto’s hottest trades",
+    "date": "2026-12-31T12:27:24+00:00"
+   },
+   {
+    "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+    "date": "2026-12-31T12:26:03+00:00"
+   },
+   {
     "title": "Stock futures fall as traders limp into final trading day of 2026: Live updates",
     "date": "2026-12-31T12:22:56+00:00"
    },
@@ -141,14 +149,6 @@
    {
     "title": "Crypto hack losses more than tripled to a record high in 2026 with overall theft at $10 billion",
     "date": "2026-12-31T03:26:20+00:00"
-   },
-   {
-    "title": "China's factory activity contracts for a third straight month",
-    "date": "2026-12-31T02:42:53+00:00"
-   },
-   {
-    "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-    "date": "2026-12-30T23:13:14+00:00"
    }
   ],
   "fox": [
