@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T05:08:08.489248+00:00",
+ "updated": "2026-12-31T05:13:08.613623+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Trump signs legislation to ban Chinese cars through at least 2042",
+    "date": "2026-12-31T05:07:09+00:00"
+   },
+   {
     "title": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
     "date": "2026-12-31T04:26:13+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Elon Musk disputes a New York Times article that's pressuring SpaceX stock",
     "date": "2026-12-30T19:43:26+00:00"
-   },
-   {
-    "title": "Google says the Gemini hack was material. It hasn’t said why",
-    "date": "2026-12-30T18:24:15+00:00"
    }
   ],
   "fox": [
