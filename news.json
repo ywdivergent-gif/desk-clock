@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T01:17:54.429193+00:00",
+ "updated": "2026-12-31T01:22:54.352371+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Rose Parade delayed for first time in 137 years over storm, while Texas-Wake Forest game stays on tap",
+    "date": "2026-12-31T01:14:49+00:00"
+   },
+   {
     "title": "Democrats 'heading for conflict' over Fetterman on Foreign Relations Committee, CNN analyst warns",
     "date": "2026-12-31T00:38:56+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Detroit reparations official cites 'wealth gap, slavery' as cause for cash checks to Black Americans",
     "date": "2026-12-30T23:23:06+00:00"
-   },
-   {
-    "title": "Bucky Irving implores followers to 'quit all the rumors,' gives new commitment to Buccaneers",
-    "date": "2026-12-30T23:18:52+00:00"
    }
   ]
  }
