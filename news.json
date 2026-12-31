@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-31T14:28:34.966313+00:00",
+ "updated": "2026-12-31T14:33:35.291805+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אירוע חריג בנתב\"ג: רכב ניסה לפרוץ מחסום - המאבטחים פתחו באש",
+    "date": "2026-12-31T14:25:48+00:00"
+   },
    {
     "title": "הרופאים נאבקו שבוע על חייו: נקבע מותו של שי בן ה-14 שנפגע בתאונת הקורקינטים",
     "date": "2026-12-31T14:15:50+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"הציתו פחים ברחובות, כדי להטיל אימה\": אישום ראשון נגד נערים בהפגנות בת\"א",
     "date": "2026-12-31T11:30:14+00:00"
-   },
-   {
-    "title": "פחות בוחרים לעזוב, המאזן עדיין שלילי | סוף 2026, כמה אנשים חיים בישראל?",
-    "date": "2026-12-31T10:58:07+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Stocks making the biggest moves Thursday: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
+    "date": "2026-12-31T14:28:53+00:00"
+   },
+   {
     "title": "Nike: Just buy it — for less, says Mike Khouw",
     "date": "2026-12-31T13:28:05+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Oil prices jump 6% on report Trump is weighing major new strikes on Iran, heads for biggest annual gain in 5 years",
     "date": "2026-12-31T13:02:21+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves premarket: Freeport-McMoRan, ConocoPhillips, United Airlines & more",
-    "date": "2026-12-31T12:31:34+00:00"
    },
    {
     "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
