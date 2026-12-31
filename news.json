@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T18:33:35.032455+00:00",
+ "updated": "2026-12-31T18:38:35.189354+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Dow tumbles 500 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
+    "date": "2026-12-31T18:37:15+00:00"
+   },
+   {
     "title": "Stocks making the biggest moves Thursday: Moderna, Freeport-McMoRan, Anthropic, United Airlines & more",
     "date": "2026-12-31T18:23:08+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Copper prices surge as Trump puts 15% tariff on refined product",
     "date": "2026-12-31T18:04:43+00:00"
-   },
-   {
-    "title": "Dow tumbles 600 points during final session, S&P 500's 2026 gain cut to less than 6%: Live updates",
-    "date": "2026-12-31T18:04:39+00:00"
    },
    {
     "title": "A way to generate extra income as Magnificent Seven stocks lose momentum",
@@ -152,6 +152,14 @@
    }
   ],
   "fox": [
+   {
+    "title": "Incoming socialist Dem blames US bombs for East LA’s scorching summers amid Cuba strikes",
+    "date": "2026-12-31T18:31:50+00:00"
+   },
+   {
+    "title": "Michelle Pfeiffer loves loose black turtlenecks — we found one for $20",
+    "date": "2026-12-31T18:23:10+00:00"
+   },
    {
     "title": "In Memoriam 2026: Honoring Mike Ditka, Lou Holtz, Tom Jackson and the sports legends who left legacies",
     "date": "2026-12-31T18:20:46+00:00"
@@ -191,14 +199,6 @@
    {
     "title": "The best vacuum deals for keeping your home clean, up to 58% off",
     "date": "2026-12-31T16:38:42+00:00"
-   },
-   {
-    "title": "Ilhan Omar shredded for essay vowing to ‘survive’ growing scandal, multiple investigations",
-    "date": "2026-12-31T16:36:26+00:00"
-   },
-   {
-    "title": "Organize your closet instantly: These six storage bins are less than $3 each",
-    "date": "2026-12-31T16:13:44+00:00"
    }
   ]
  }
