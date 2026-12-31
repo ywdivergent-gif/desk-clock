@@ -1,7 +1,11 @@
 {
- "updated": "2026-12-31T19:58:42.396863+00:00",
+ "updated": "2026-12-31T20:03:42.585697+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "טראמפ מאשר: \"קיבלתי מודיעין ישראלי שקובה עלולה לשגר כטב\"מים לאחוזה שלי\"",
+    "date": "2026-12-31T19:56:47+00:00"
+   },
    {
     "title": "הכול תלוי בטראמפ: הדריכות בישראל - ומפת הכוחות האמריקניים מול איראן",
     "date": "2026-12-31T19:41:47+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"פלומבו הרס\" עם דגל אש\"ף ביד: המשחק של נערי הגבעות נגד קצין מג\"ב המאוים",
     "date": "2026-12-31T16:44:46+00:00"
-   },
-   {
-    "title": "\"הצבא כולו מאחוריהם, נאסר להשתמש בנוהל יתוש\": גיבוי מהרמטכ\"ל למג\"דים - וגם לפצ\"ר",
-    "date": "2026-12-31T16:33:20+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "New report just made Tampa Bay Lightning's job harder when it comes to trading Nikita Kucherov",
+    "date": "2026-12-31T19:56:46+00:00"
+   },
+   {
     "title": "Anti-Trump protesters blame US for Cuba’s lack of freedom, call criticism of communist rulers ‘absurd’",
     "date": "2026-12-31T19:45:50+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Save money on grocery waste with this hands-free vacuum sealer that’s on sale",
     "date": "2026-12-31T18:32:32+00:00"
-   },
-   {
-    "title": "Incoming socialist Dem blames US bombs for East LA’s scorching summers amid Cuba strikes",
-    "date": "2026-12-31T18:31:50+00:00"
    }
   ]
  }
