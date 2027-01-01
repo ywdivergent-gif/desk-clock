@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:59:16.594673+00:00",
+ "updated": "2027-01-01T20:04:16.901217+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Fanatics Sportsbook promo code FOXNEWS: $1000 in FanCash available on New Year's Day for BYU vs Georgia",
+    "date": "2027-01-01T19:46:30+00:00"
+   },
+   {
     "title": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 + a Mystery Free Entry ahead of BYU vs Georgia",
     "date": "2027-01-01T19:37:02+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY",
     "date": "2027-01-01T17:33:33+00:00"
-   },
-   {
-    "title": "Common day-one treadmill mistake could derail your New Year's workout",
-    "date": "2027-01-01T17:21:00+00:00"
    }
   ]
  }
