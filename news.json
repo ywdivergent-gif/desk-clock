@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:44:07.305884+00:00",
+ "updated": "2027-01-01T13:49:07.421340+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "ASRA NOMANI: Why anti-American network bans saying 'Cuba' in fundraising efforts",
+    "date": "2027-01-01T13:37:55+00:00"
+   },
+   {
     "title": "2026 year in review: Looking back at the biggest stories and moments that defined OutKick",
     "date": "2027-01-01T13:29:46+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ohio clears way for Ten Commandments in classrooms as Charlie Kirk’s legacy enters a new chapter",
     "date": "2027-01-01T11:00:26+00:00"
-   },
-   {
-    "title": "Firebrands, newcomers and dark horses: Political rising stars in both parties to watch heading into 2027",
-    "date": "2027-01-01T10:00:44+00:00"
    }
   ]
  }
