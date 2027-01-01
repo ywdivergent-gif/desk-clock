@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T21:09:16.121088+00:00",
+ "updated": "2027-01-01T21:14:16.957018+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Will DC's crime turnaround hit a socialist wall when the new mayor takes office?",
+    "date": "2027-01-01T21:00:25+00:00"
+   },
+   {
     "title": "Baylor's Micah Gifford issues apology for brutal curb stomp during Texas Bowl brawl, transfers",
     "date": "2027-01-01T20:52:23+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Jemele Hill brings up Fox News in a 17-minute video asking if Caitlin Clark is a 'coach killer'",
     "date": "2027-01-01T19:03:18+00:00"
-   },
-   {
-    "title": "Clint Eastwood's ex-wife post first and last photos with the actor in moving Instagram tribute after his death",
-    "date": "2027-01-01T18:54:18+00:00"
    }
   ]
  }
