@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:04:16.168138+00:00",
+ "updated": "2027-01-01T23:09:16.825343+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Tom Brady pledges to make ultra rare Fernando Mendoza card the most valuable of all-time",
+    "date": "2027-01-01T23:00:04+00:00"
+   },
+   {
+    "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
+    "date": "2027-01-01T22:59:50+00:00"
+   },
+   {
     "title": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
     "date": "2027-01-01T22:42:23+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Brandon Boone, Aaron Boone's 21-year-old son, named youngest GM in college football history at UTEP",
     "date": "2027-01-01T20:45:21+00:00"
-   },
-   {
-    "title": "Utah's Jackson Bennee shares cool moment with cop at Winter Classic after whirlwind Fiesta Bowl",
-    "date": "2027-01-01T20:21:17+00:00"
-   },
-   {
-    "title": "Donald Trump rings in the new year calling on Democrats and Republicans to 'unify' in 2027",
-    "date": "2027-01-01T20:17:55+00:00"
    }
   ]
  }
