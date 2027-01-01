@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:24:07.692940+00:00",
+ "updated": "2027-01-01T15:29:07.414118+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "San Francisco Chronicle's new series on trans athletes ignores the girls fighting for fair competition",
+    "date": "2027-01-01T15:16:46+00:00"
+   },
+   {
     "title": "Mark Wahlberg admits past workouts made him a ‘crash dummy’ after string of painful injuries",
     "date": "2027-01-01T15:00:46+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Ilhan Omar probe: Everything you need to know about the case against the progressive lawmaker",
     "date": "2027-01-01T13:00:05+00:00"
-   },
-   {
-    "title": "Archaeologists unearth mysterious figure buried under city tied to Apostle Paul",
-    "date": "2027-01-01T13:00:04+00:00"
    }
   ]
  }
