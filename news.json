@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:44:07.532600+00:00",
+ "updated": "2027-01-01T15:49:07.516113+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Caleb Williams makes Pro Bowl after Lions fans campaign to cost the Bears an extra $14 million",
+    "date": "2027-01-01T15:34:25+00:00"
+   },
+   {
     "title": "Rose Bowl field looks like an ocean as biblical rains hit Pasadena before College Football Playoff game",
     "date": "2027-01-01T15:31:47+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Cotton Bowl tickets remain the CFP’s most expensive as Notre Dame, Iowa quarterfinal kickoff nears",
     "date": "2027-01-01T13:46:08+00:00"
-   },
-   {
-    "title": "Could AI crack encryption that protects your money?",
-    "date": "2027-01-01T13:42:33+00:00"
    }
   ]
  }
