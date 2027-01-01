@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:09:16.825343+00:00",
+ "updated": "2027-01-01T23:14:16.440516+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
+    "date": "2027-01-01T23:13:07+00:00"
+   },
+   {
     "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
     "date": "2027-01-01T21:01:48+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
     "date": "2026-12-31T20:36:46+00:00"
-   },
-   {
-    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-    "date": "2026-12-31T20:07:56+00:00"
    }
   ],
   "fox": [
