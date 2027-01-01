@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:23:41.958569+00:00",
+ "updated": "2027-01-01T00:28:41.768364+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "White House axes State Dept aide after AmericaFest stint with Iran critic McEntee",
+    "date": "2027-01-01T00:22:20+00:00"
+   },
+   {
     "title": "Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off'",
     "date": "2027-01-01T00:13:50+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "How to bet on the NHL Winter Classic and claim $2000+ in sportsbook promos",
     "date": "2026-12-31T23:06:40+00:00"
-   },
-   {
-    "title": "CBS reporter Jenny Dell puts away an absurd number of tacos during Old El Paso Sun Bowl",
-    "date": "2026-12-31T23:02:11+00:00"
    }
   ]
  }
