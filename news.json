@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T05:03:50.965075+00:00",
+ "updated": "2027-01-01T05:08:50.909052+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Bengals clinch AFC North title with dramatic overtime win over Ravens on New Year's Eve",
+    "date": "2027-01-01T04:55:14+00:00"
+   },
+   {
     "title": "California Supreme Court blocks Newsom's death row clemency push",
     "date": "2027-01-01T03:54:38+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Arch Manning dodges transfer portal questions as College Football Playoff looms for Texas",
     "date": "2027-01-01T00:10:11+00:00"
-   },
-   {
-    "title": "Economist argues reparations to Blacks are 'an investment' that would benefit the US, not 'charity'",
-    "date": "2026-12-31T23:49:24+00:00"
    }
   ]
  }
