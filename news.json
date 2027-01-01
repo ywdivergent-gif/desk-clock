@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:13:42.034599+00:00",
+ "updated": "2027-01-01T00:18:41.881467+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Arch Manning dodges transfer portal questions as College Football Playoff looms for Texas",
+    "date": "2027-01-01T00:10:11+00:00"
+   },
+   {
     "title": "Economist argues reparations to Blacks are 'an investment' that would benefit the US, not 'charity'",
     "date": "2026-12-31T23:49:24+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Washington, DC, murder rates fall 28%, and public safety deputy mayor credits federal surge",
     "date": "2026-12-31T23:00:51+00:00"
-   },
-   {
-    "title": "Betr promo code FOXNEWS unlocks a 50% deposit match up to $100 + a Mystery Free Entry before Bengals-Ravens",
-    "date": "2026-12-31T22:57:23+00:00"
    }
   ]
  }
