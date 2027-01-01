@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:34:16.160395+00:00",
+ "updated": "2027-01-01T23:39:16.709129+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Kristaps Porzingis fires back after Mike Dunleavy Jr criticizes his absence from Warriors this season",
+    "date": "2027-01-01T23:29:24+00:00"
+   },
+   {
     "title": "Decayed relic washes up on beach, sparking bomb-squad rush and fresh warnings",
     "date": "2027-01-01T23:20:28+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump boasts US ‘won the war in Venezuela in 48 minutes,’ secured 65B barrels of oil in New Year’s message",
     "date": "2027-01-01T21:56:37+00:00"
-   },
-   {
-    "title": "Fantasy football owners can exhale as Jahmyr Gibbs 'good to go' for Lions vs Bears NFC North title game",
-    "date": "2027-01-01T21:22:08+00:00"
    }
   ]
  }
