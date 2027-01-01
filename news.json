@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:29:16.848574+00:00",
+ "updated": "2027-01-01T23:34:16.160395+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "JetBlue flight lands in Florida with nose gear up, U.S. FAA says",
+    "date": "2027-01-01T23:31:41+00:00"
+   },
+   {
     "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
     "date": "2027-01-01T23:13:07+00:00"
    },
@@ -145,13 +149,13 @@
    {
     "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
     "date": "2026-12-31T21:03:49+00:00"
-   },
-   {
-    "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
-    "date": "2026-12-31T20:36:46+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Decayed relic washes up on beach, sparking bomb-squad rush and fresh warnings",
+    "date": "2027-01-01T23:20:28+00:00"
+   },
    {
     "title": "Frankie Valli's brother says he knew legend was 'failing' in one of their final conversations together",
     "date": "2027-01-01T23:17:51+00:00"
@@ -195,10 +199,6 @@
    {
     "title": "Fantasy football owners can exhale as Jahmyr Gibbs 'good to go' for Lions vs Bears NFC North title game",
     "date": "2027-01-01T21:22:08+00:00"
-   },
-   {
-    "title": "Touchdown scare forces nearly 200 off Boeing 737 after landing gear gives way",
-    "date": "2027-01-01T21:17:00+00:00"
    }
   ]
  }
