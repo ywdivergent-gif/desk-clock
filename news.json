@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:53:51.011323+00:00",
+ "updated": "2027-01-01T01:58:51.030307+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "California Gov. Gavin Newsom opts state into Trump's federal scholarship tax credit program",
+    "date": "2027-01-01T01:50:40+00:00"
+   },
+   {
+    "title": "UCLA QB Ty Dieffenbach exits Sun Bowl with injury after Bruins' once promising season ends in CFP heartbreak",
+    "date": "2027-01-01T01:48:43+00:00"
+   },
+   {
     "title": "Nirvana co-founder mocks socialism as 'hipster thing' among US activists, politicians",
     "date": "2027-01-01T01:08:42+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "ParlayPlay Promo Code FOXNEWS: $100 Deposit Match + a Free Pick Ahead of Bengals vs Ravens",
     "date": "2026-12-31T23:32:52+00:00"
-   },
-   {
-    "title": "Best sportsbook promos for Bengals vs Ravens: $2000+ available from the leading sportsbooks",
-    "date": "2026-12-31T23:26:35+00:00"
-   },
-   {
-    "title": "Trump signs sweeping aviation safety reforms after DC midair crash killed 67, exposed failures",
-    "date": "2026-12-31T23:20:55+00:00"
    }
   ]
  }
