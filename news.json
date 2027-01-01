@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:19:07.684593+00:00",
+ "updated": "2027-01-01T14:24:07.454079+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
+    "date": "2027-01-01T14:21:05+00:00"
+   },
+   {
     "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
     "date": "2027-01-01T14:12:09+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
     "date": "2026-12-31T20:07:56+00:00"
-   },
-   {
-    "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
-    "date": "2026-12-31T19:29:07+00:00"
    }
   ],
   "fox": [
