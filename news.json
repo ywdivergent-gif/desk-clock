@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:24:00.344990+00:00",
+ "updated": "2027-01-01T11:29:00.174774+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Fox News Digital's News Quiz: January 1, 2027",
+    "date": "2027-01-01T11:19:01+00:00"
+   },
+   {
     "title": "Karmelo Anthony pardon petition fuels Texas Republican's warning over incoming governor's crime policies",
     "date": "2027-01-01T11:00:44+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Bengals clinch AFC North title with dramatic overtime win over Ravens on New Year's Eve",
     "date": "2027-01-01T04:55:14+00:00"
-   },
-   {
-    "title": "California Supreme Court blocks Newsom's death row clemency push",
-    "date": "2027-01-01T03:54:38+00:00"
    }
   ]
  }
