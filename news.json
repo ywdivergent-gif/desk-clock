@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:39:00.191444+00:00",
+ "updated": "2027-01-01T11:44:00.739496+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes",
+    "date": "2027-01-01T11:30:10+00:00"
+   },
+   {
     "title": "Fox News Digital's News Quiz: January 1, 2027",
     "date": "2027-01-01T11:19:01+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "New Year’s twice: 37 flights cross the clock from 2027 back to 2026",
     "date": "2027-01-01T06:11:47+00:00"
-   },
-   {
-    "title": "Bengals clinch AFC North title with dramatic overtime win over Ravens on New Year's Eve",
-    "date": "2027-01-01T04:55:14+00:00"
    }
   ]
  }
