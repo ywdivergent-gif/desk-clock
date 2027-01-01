@@ -1,7 +1,11 @@
 {
- "updated": "2027-01-01T15:34:07.417292+00:00",
+ "updated": "2027-01-01T15:39:07.620952+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "למה דווקא עכשיו? חלון ההזדמנויות לתקיפה - והפעמים הרבות שטראמפ התחרט",
+    "date": "2027-01-01T15:28:37+00:00"
+   },
    {
     "title": "מתי הגשם יחזור - ואיתו קור עז | התחזית המלאה והשיאים של 2026",
     "date": "2027-01-01T15:10:55+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "גבר טבע למוות בחוף בנהריה",
     "date": "2027-01-01T09:27:08+00:00"
-   },
-   {
-    "title": "שוב תקיפת נהגי אוטובוס ערבים: \"מפגינים קיללו אותי והשליכו אבנים\" | תיעוד",
-    "date": "2027-01-01T08:59:25+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Rose Bowl field looks like an ocean as biblical rains hit Pasadena before College Football Playoff game",
+    "date": "2027-01-01T15:31:47+00:00"
+   },
+   {
     "title": "Betr promo code FOXNEWS: Enter code FOXNEWS for a 50% deposit match up to $100 + a Mystery Free Entry",
     "date": "2027-01-01T15:28:10+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Could AI crack encryption that protects your money?",
     "date": "2027-01-01T13:42:33+00:00"
-   },
-   {
-    "title": "ASRA NOMANI: Why anti-American network bans saying 'Cuba' in fundraising efforts",
-    "date": "2027-01-01T13:37:55+00:00"
    }
   ]
  }
