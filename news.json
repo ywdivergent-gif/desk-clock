@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T01:13:51.226834+00:00",
+ "updated": "2027-01-01T01:18:51.057868+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Nirvana co-founder mocks socialism as 'hipster thing' among US activists, politicians",
+    "date": "2027-01-01T01:08:42+00:00"
+   },
+   {
     "title": "No 21 Ole Miss rallies from early double-digit deficit to defeat No 12 USC in the Las Vegas Bowl",
     "date": "2027-01-01T00:43:56+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump signs sweeping aviation safety reforms after DC midair crash killed 67, exposed failures",
     "date": "2026-12-31T23:20:55+00:00"
-   },
-   {
-    "title": "Fanatics Sportsbook promo code FOXNEWS: Claim $1000 in FanCash when betting on Bengals vs Ravens",
-    "date": "2026-12-31T23:17:56+00:00"
    }
   ]
  }
