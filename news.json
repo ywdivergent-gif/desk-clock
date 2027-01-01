@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:49:00.032901+00:00",
+ "updated": "2027-01-01T10:54:00.357287+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
+    "date": "2027-01-01T10:53:21+00:00"
+   },
+   {
     "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
     "date": "2027-01-01T08:05:30+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Investor Dan Niles likes these four stocks in 2027 — and cash. Here's why",
     "date": "2026-12-31T18:48:04+00:00"
-   },
-   {
-    "title": "Stocks making the biggest moves Thursday: Moderna, Freeport-McMoRan, Anthropic, United Airlines & more",
-    "date": "2026-12-31T18:23:08+00:00"
    }
   ],
   "fox": [
