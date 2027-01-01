@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T08:04:00.616021+00:00",
+ "updated": "2027-01-01T08:09:00.238198+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,6 +104,10 @@
   "cnbc": [
    {
     "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+    "date": "2027-01-01T08:05:30+00:00"
+   },
+   {
+    "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
     "date": "2027-01-01T05:01:01+00:00"
    },
    {
@@ -145,10 +149,6 @@
    {
     "title": "Stocks making the biggest moves Thursday: Moderna, Freeport-McMoRan, Anthropic, United Airlines & more",
     "date": "2026-12-31T18:23:08+00:00"
-   },
-   {
-    "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
-    "date": "2026-12-31T18:06:35+00:00"
    }
   ],
   "fox": [
