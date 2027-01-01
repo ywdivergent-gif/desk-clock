@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T17:29:07.429982+00:00",
+ "updated": "2027-01-01T17:34:07.598453+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-    "date": "2027-01-01T17:28:55+00:00"
+    "date": "2027-01-01T17:29:19+00:00"
    },
    {
     "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Common day-one treadmill mistake could derail your New Year's workout",
+    "date": "2027-01-01T17:21:00+00:00"
+   },
+   {
     "title": "Elizabeth Hurley, Heidi Klum and Sofía Vergara draw praise for ageless looks in 2026 swimsuit photos",
     "date": "2027-01-01T17:00:21+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
     "date": "2027-01-01T15:53:18+00:00"
-   },
-   {
-    "title": "Caleb Williams makes Pro Bowl after Lions fans campaign to cost the Bears an extra $14 million",
-    "date": "2027-01-01T15:34:25+00:00"
    }
   ]
  }
