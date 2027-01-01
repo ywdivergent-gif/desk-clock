@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T09:59:00.558096+00:00",
+ "updated": "2027-01-01T10:04:00.365531+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "How woke Hollywood intends to butcher the shows and movies you love",
+    "date": "2027-01-01T09:50:14+00:00"
+   },
+   {
     "title": "Gun rights group asks court to overturn NY's 'unconstitutional' subway gun ban",
     "date": "2027-01-01T07:00:15+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
     "date": "2027-01-01T00:28:50+00:00"
-   },
-   {
-    "title": "White House axes State Department aide after AmericaFest stint with Iran critic McEntee",
-    "date": "2027-01-01T00:22:20+00:00"
    }
   ]
  }
