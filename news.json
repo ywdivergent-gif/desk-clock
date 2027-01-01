@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:44:16.954627+00:00",
+ "updated": "2027-01-01T23:49:16.473779+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,16 +103,16 @@
   ],
   "cnbc": [
    {
+    "title": "Trump says the U.S. has launched airstrikes against Iran",
+    "date": "2027-01-01T23:48:43+00:00"
+   },
+   {
     "title": "JetBlue flight lands in Florida with nose gear up, U.S. FAA says",
     "date": "2027-01-01T23:31:41+00:00"
    },
    {
     "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
     "date": "2027-01-01T23:13:07+00:00"
-   },
-   {
-    "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
-    "date": "2027-01-01T21:01:48+00:00"
    },
    {
     "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
@@ -131,10 +131,6 @@
     "date": "2027-01-01T10:53:21+00:00"
    },
    {
-    "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-    "date": "2027-01-01T08:05:30+00:00"
-   },
-   {
     "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
     "date": "2027-01-01T05:01:01+00:00"
    },
@@ -149,6 +145,10 @@
    {
     "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
     "date": "2026-12-31T21:03:49+00:00"
+   },
+   {
+    "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
+    "date": "2026-12-31T20:36:46+00:00"
    }
   ],
   "fox": [
