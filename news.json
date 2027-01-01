@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:49:07.248420+00:00",
+ "updated": "2027-01-01T12:54:07.684330+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Second baby Jesus statue stolen in NYC as NYPD hate crime unit hunts Central Park culprit",
+    "date": "2027-01-01T12:43:38+00:00"
+   },
+   {
     "title": "Heart surgery, addiction and homelessness led retired NYPD detective to life-saving faith discovery",
     "date": "2027-01-01T12:00:55+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
     "date": "2027-01-01T10:00:05+00:00"
-   },
-   {
-    "title": "How woke Hollywood intends to butcher the shows and movies you love",
-    "date": "2027-01-01T09:50:14+00:00"
    }
   ]
  }
