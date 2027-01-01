@@ -1,7 +1,11 @@
 {
- "updated": "2027-01-01T18:19:07.633326+00:00",
+ "updated": "2027-01-01T18:24:07.460908+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הרצח והאונס של בת ה-12: \"האמא צרחה - 'חיה טרפה את הבת שלי!'\" | קשה לקריאה",
+    "date": "2027-01-01T18:19:57+00:00"
+   },
    {
     "title": "בלי \"איום מיידי\": מכתב המודיעין האמריקני לקונגרס על קובה - והמדינות שסייעו לה",
     "date": "2027-01-01T17:54:44+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "\"מאמין שש\"ס ייכנסו לממשלה אחרי חוק הגיוס\"",
     "date": "2027-01-01T12:30:21+00:00"
-   },
-   {
-    "title": "גזענים עלייך, ישראל",
-    "date": "2027-01-01T12:23:18+00:00"
    }
   ],
   "ynetnews": [
@@ -111,10 +111,6 @@
     "date": "2027-01-01T17:22:10+00:00"
    },
    {
-    "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
-    "date": "2027-01-01T14:21:05+00:00"
-   },
-   {
     "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
     "date": "2027-01-01T14:12:09+00:00"
    },
@@ -139,19 +135,35 @@
     "date": "2026-12-31T23:22:08+00:00"
    },
    {
-    "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
-    "date": "2026-12-31T21:18:13+00:00"
-   },
-   {
     "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
     "date": "2026-12-31T21:03:49+00:00"
    },
    {
     "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
     "date": "2026-12-31T20:36:46+00:00"
+   },
+   {
+    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
+    "date": "2026-12-31T20:07:56+00:00"
+   },
+   {
+    "title": "Our top and bottom 3 stocks this year — and what the laggards need to get back on track",
+    "date": "2026-12-31T19:29:07+00:00"
    }
   ],
   "fox": [
+   {
+    "title": "Idaho man who peed on trap to free mountain lion makes chilling discovery on his trail cameras",
+    "date": "2027-01-01T18:15:37+00:00"
+   },
+   {
+    "title": "Andy Cohen declares 'MAGA is dead,' squashes 5-year de Blasio grudge",
+    "date": "2027-01-01T18:13:58+00:00"
+   },
+   {
+    "title": "'Harry Potter' critic removes negative Rotten Tomatoes review after admitting to not watching the show",
+    "date": "2027-01-01T18:09:39+00:00"
+   },
    {
     "title": "3 injured after reported box truck explosion in Manhattan, FDNY says",
     "date": "2027-01-01T17:33:33+00:00"
@@ -187,18 +199,6 @@
    {
     "title": "Five bold predictions for 2027, from Bill Belichick coaching the Cowboys to an alien betting scandal",
     "date": "2027-01-01T16:00:59+00:00"
-   },
-   {
-    "title": "Top 5 Capitol Hill immigration blowups of 2026: From Republican infighting to sanctuary city clashes",
-    "date": "2027-01-01T16:00:23+00:00"
-   },
-   {
-    "title": "Fanatics Sportsbook promo code FOXNEWS: Claim $1000 in FanCash when betting on the Cotton Bowl",
-    "date": "2027-01-01T15:56:47+00:00"
-   },
-   {
-    "title": "Dave Chappelle says he 'never worried about AI' and urges people to 'believe in the future'",
-    "date": "2027-01-01T15:55:15+00:00"
    }
   ]
  }
