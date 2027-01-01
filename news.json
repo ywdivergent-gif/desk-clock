@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:59:00.253372+00:00",
+ "updated": "2027-01-01T08:04:00.616021+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+    "date": "2027-01-01T05:01:01+00:00"
+   },
+   {
     "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
     "date": "2026-12-31T23:47:54+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "2027 housing market forecast: Mortgage rates, home prices and the AI wild card",
     "date": "2026-12-31T18:06:35+00:00"
-   },
-   {
-    "title": "Houthis deploy mines at oil chokepoint in southern Red Sea, Saudi military says",
-    "date": "2026-12-31T17:45:33+00:00"
    }
   ],
   "fox": [
