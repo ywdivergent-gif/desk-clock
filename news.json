@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:39:16.920030+00:00",
+ "updated": "2027-01-01T19:44:16.260869+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "BetMGM bonus code FOXNEWS: Claim $1500 in First Bet Cover for the BYU vs Georgia Peach Bowl",
+    "date": "2027-01-01T19:25:11+00:00"
+   },
+   {
     "title": "Rose Bowl Game postponed for first time in history as storms and flooding hit Pasadena",
     "date": "2027-01-01T19:08:32+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Elizabeth Hurley, Heidi Klum and Sofía Vergara draw praise for ageless looks in 2026 swimsuit photos",
     "date": "2027-01-01T17:00:21+00:00"
-   },
-   {
-    "title": "Texas Longhorns favored over Wake Forest Demon Deacons in Rose Bowl with serious rain concerns",
-    "date": "2027-01-01T17:00:12+00:00"
    }
   ]
  }
