@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T19:09:16.465598+00:00",
+ "updated": "2027-01-01T19:14:16.236456+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Jemele Hill brings up Fox News in a 17-minute video asking if Caitlin Clark is a 'coach killer'",
+    "date": "2027-01-01T19:03:18+00:00"
+   },
+   {
     "title": "Clint Eastwood's ex-wife post first and last photos with the actor in moving Instagram tribute after his death",
     "date": "2027-01-01T18:54:18+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "From midnight grapes to smashed pomegranates: 3 foods said to bring good luck in a new year",
     "date": "2027-01-01T16:35:19+00:00"
-   },
-   {
-    "title": "Inside BYU’s Atlanta invasion: Family, football, a Waffle House and a dream of taking down Georgia",
-    "date": "2027-01-01T16:33:18+00:00"
    }
   ]
  }
