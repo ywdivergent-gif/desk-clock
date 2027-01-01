@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T14:04:07.642603+00:00",
+ "updated": "2027-01-01T14:09:07.478833+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "How to claim your child’s Trump Account and request $1,000",
+    "date": "2027-01-01T13:56:06+00:00"
+   },
+   {
     "title": "Cotton Bowl tickets remain the CFP’s most expensive as Notre Dame, Iowa quarterfinal kickoff nears",
     "date": "2027-01-01T13:46:08+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fox News Digital's News Quiz: January 1, 2027",
     "date": "2027-01-01T11:19:01+00:00"
-   },
-   {
-    "title": "Karmelo Anthony pardon petition fuels Texas Republican's warning over incoming governor's crime policies",
-    "date": "2027-01-01T11:00:44+00:00"
    }
   ]
  }
