@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:04:00.431496+00:00",
+ "updated": "2027-01-01T12:09:00.487294+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Heart surgery, addiction and homelessness led retired NYPD detective to life-saving faith discovery",
+    "date": "2027-01-01T12:00:55+00:00"
+   },
+   {
+    "title": "Navy veteran dies nearly 2 years after alleged bus beatdown in another public transit killing in city",
+    "date": "2027-01-01T12:00:22+00:00"
+   },
+   {
     "title": "Slovenian PM who endured communist rule takes on Macron, European critics of Trump’s Cuba strikes",
     "date": "2027-01-01T11:30:10+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "How woke Hollywood intends to butcher the shows and movies you love",
     "date": "2027-01-01T09:50:14+00:00"
-   },
-   {
-    "title": "Gun rights group asks court to overturn NY's 'unconstitutional' subway gun ban",
-    "date": "2027-01-01T07:00:15+00:00"
-   },
-   {
-    "title": "New Year’s twice: 37 flights cross the clock from 2027 back to 2026",
-    "date": "2027-01-01T06:11:47+00:00"
    }
   ]
  }
