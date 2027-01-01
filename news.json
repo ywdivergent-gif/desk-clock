@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:49:07.516113+00:00",
+ "updated": "2027-01-01T15:54:07.695231+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+    "date": "2027-01-01T15:49:29+00:00"
+   },
+   {
     "title": "Anthropic to audit data practices, vendor ties after privacy incidents",
     "date": "2027-01-01T14:21:05+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
     "date": "2026-12-31T20:36:46+00:00"
-   },
-   {
-    "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-    "date": "2026-12-31T20:07:56+00:00"
    }
   ],
   "fox": [
