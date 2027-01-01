@@ -1,7 +1,15 @@
 {
- "updated": "2027-01-01T03:28:51.278587+00:00",
+ "updated": "2027-01-01T03:33:51.198018+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "חמישה חוקים לנגב",
+    "date": "2027-01-01T03:30:00+00:00"
+   },
+   {
+    "title": "בפרקליטות נערכים: תביעות אזרחיות יוגשו נגד המתפרעים בהפגנות",
+    "date": "2027-01-01T03:19:55+00:00"
+   },
    {
     "title": "השגריר האמריקני החדש באו\"ם: היהודי שרצה לעצור את המימון",
     "date": "2027-01-01T03:07:06+00:00"
@@ -40,14 +48,6 @@
    },
    {
     "title": "איך נראים החיים החדשים של יוצאי כתות?",
-    "date": "2026-12-31T22:00:00+00:00"
-   },
-   {
-    "title": "לזכר בתו שנרצחה: דיויד לובין הקים את הסניף הראשון של יד לבנים בארה\"ב",
-    "date": "2026-12-31T22:00:00+00:00"
-   },
-   {
-    "title": "שופל המדרגה: השב\"כ בראשות דוד זיני נכשל בהתמודדות עם הטרור היהודי, שגולש מהגבעות",
     "date": "2026-12-31T22:00:00+00:00"
    }
   ],
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
+    "date": "2027-01-01T03:21:01+00:00"
+   },
+   {
     "title": "WATCH: Three women stroll into wrong Texas home, then apologize to doorbell camera in viral video",
     "date": "2027-01-01T02:11:45+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "USA TODAY updates 22 stories after OutKick exposes misleading transgender athlete statistic",
     "date": "2026-12-31T23:38:26+00:00"
-   },
-   {
-    "title": "Tourism surges 94% at once-isolated coastal hot spot despite 'increased caution' advisory",
-    "date": "2026-12-31T23:37:48+00:00"
    }
   ]
  }
