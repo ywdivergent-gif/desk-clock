@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T00:43:41.861984+00:00",
+ "updated": "2027-01-01T00:48:41.947730+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "No 21 Ole Miss rallies from early double-digit deficit to defeat No 12 USC in the Las Vegas Bowl",
+    "date": "2027-01-01T00:43:56+00:00"
+   },
+   {
     "title": "Trump turns sights on Cuba's communist allies in America, invoking decades-old Cold War law",
     "date": "2027-01-01T00:28:50+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Fanatics Sportsbook promo code FOXNEWS: Claim $1000 in FanCash when betting on Bengals vs Ravens",
     "date": "2026-12-31T23:17:56+00:00"
-   },
-   {
-    "title": "BetMGM bonus code FOXNEWS: Cover your first Bengals vs Ravens bet up to $1500",
-    "date": "2026-12-31T23:10:47+00:00"
    }
   ]
  }
