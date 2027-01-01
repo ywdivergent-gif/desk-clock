@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:09:16.368717+00:00",
+ "updated": "2027-01-01T20:14:16.623606+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Jane Seymour credits Dick Van Dyke, 101, for the aging lesson she still uses",
+    "date": "2027-01-01T20:00:48+00:00"
+   },
+   {
     "title": "Fanatics Sportsbook promo code FOXNEWS: $1000 in FanCash available on New Year's Day for BYU vs Georgia",
     "date": "2027-01-01T19:46:30+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "'Harry Potter' critic removes negative Rotten Tomatoes review after admitting to not watching the show",
     "date": "2027-01-01T18:09:39+00:00"
-   },
-   {
-    "title": "Box truck explodes in Manhattan on New Year's Day, multiple hospitalized: FDNY",
-    "date": "2027-01-01T17:33:33+00:00"
    }
   ]
  }
