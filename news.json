@@ -1,7 +1,11 @@
 {
- "updated": "2027-01-01T16:39:07.528593+00:00",
+ "updated": "2027-01-01T16:44:07.518593+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "המתקפה של יפה בן דויד על שרת האוצר: \"אסון חינוכי וחברתי\"",
+    "date": "2027-01-01T16:33:18+00:00"
+   },
    {
     "title": "\"כל החלומות נזרקו לפח\": הבית הסודי בתל אביב שאליו ברחו יהודים, ערבים ופלסטינים",
     "date": "2027-01-01T15:57:32+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "רוני נפלה אל מותה כשניסתה לחלץ חתול: \"אהבה חיות, היה ברור שזה מה שתעשה\"",
     "date": "2027-01-01T10:19:57+00:00"
-   },
-   {
-    "title": "מפקד מרחב איילון: \"המשטרה לא יכולה להיות בכל מקום. עם כל הכבוד, איפה ההורים?\"",
-    "date": "2027-01-01T09:32:45+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "From midnight grapes to smashed pomegranates: 3 foods said to bring good luck in a new year",
+    "date": "2027-01-01T16:35:19+00:00"
+   },
+   {
     "title": "Inside BYU’s Atlanta invasion: Family, football, a Waffle House and a dream of taking down Georgia",
     "date": "2027-01-01T16:33:18+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Betr promo code FOXNEWS: Enter code FOXNEWS for a 50% deposit match up to $100 + a Mystery Free Entry",
     "date": "2027-01-01T15:28:10+00:00"
-   },
-   {
-    "title": "Louie Pérez, co-founder of Los Lobos and ‘La Bamba’ hitmaker, dead at 73, band announces",
-    "date": "2027-01-01T15:26:05+00:00"
    }
   ]
  }
