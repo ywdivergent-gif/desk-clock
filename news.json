@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:49:07.421340+00:00",
+ "updated": "2027-01-01T13:54:07.521634+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Cotton Bowl tickets remain the CFP’s most expensive as Notre Dame, Iowa quarterfinal kickoff nears",
+    "date": "2027-01-01T13:46:08+00:00"
+   },
+   {
+    "title": "Could AI crack encryption that protects your money?",
+    "date": "2027-01-01T13:42:33+00:00"
+   },
+   {
     "title": "ASRA NOMANI: Why anti-American network bans saying 'Cuba' in fundraising efforts",
     "date": "2027-01-01T13:37:55+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Karmelo Anthony pardon petition fuels Texas Republican's warning over incoming governor's crime policies",
     "date": "2027-01-01T11:00:44+00:00"
-   },
-   {
-    "title": "Nutrition coach says one cheap breakfast staple is worth eating every single day",
-    "date": "2027-01-01T11:00:37+00:00"
-   },
-   {
-    "title": "Ohio clears way for Ten Commandments in classrooms as Charlie Kirk’s legacy enters a new chapter",
-    "date": "2027-01-01T11:00:26+00:00"
    }
   ]
  }
