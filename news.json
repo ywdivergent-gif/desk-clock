@@ -1,7 +1,11 @@
 {
- "updated": "2027-01-01T13:39:07.414152+00:00",
+ "updated": "2027-01-01T13:44:07.305884+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הפגישה החשאית של המשטרה עם רבני הציונות הדתית - וההאשמות על ההפגנות",
+    "date": "2027-01-01T13:38:56+00:00"
+   },
    {
     "title": "איזנקוט לקראת סופ\"ש מתוח: \"נקבל החלטות בשום שכל ותוך מלאכת מחשבת\"",
     "date": "2027-01-01T13:00:40+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "המדינה לבג\"ץ: לקראת המחאות במוצ\"ש - המשטרה הצטיידה ברימוני הלם מסוג חדש",
     "date": "2027-01-01T08:43:41+00:00"
-   },
-   {
-    "title": "\"יימח שמה, בע\"ה שבת אחרונה שלה במשרד\": ההסתה נגד השרה שהציתה סערה ברכבת",
-    "date": "2027-01-01T08:25:34+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "2026 year in review: Looking back at the biggest stories and moments that defined OutKick",
+    "date": "2027-01-01T13:29:46+00:00"
+   },
+   {
     "title": "Ilhan Omar probe: Everything you need to know about the case against the progressive lawmaker",
     "date": "2027-01-01T13:00:05+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Firebrands, newcomers and dark horses: Political rising stars in both parties to watch heading into 2027",
     "date": "2027-01-01T10:00:44+00:00"
-   },
-   {
-    "title": "I decided to make 2026 as difficult as possible. Here’s what I learned the hard way",
-    "date": "2027-01-01T10:00:36+00:00"
    }
   ]
  }
