@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T20:29:16.996265+00:00",
+ "updated": "2027-01-01T20:34:16.834617+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Donald Trump rings in the new year calling on Democrats and Republicans to 'unify' in 2027",
+    "date": "2027-01-01T20:17:55+00:00"
+   },
+   {
+    "title": "Lifetime ban on cigarette sales officially takes hold in nationwide crackdown",
+    "date": "2027-01-01T20:14:58+00:00"
+   },
+   {
     "title": "Jane Seymour credits Dick Van Dyke, 101, for the aging lesson she still uses",
     "date": "2027-01-01T20:00:48+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Idaho man who peed on trap to free mountain lion makes chilling discovery on his trail cameras",
     "date": "2027-01-01T18:15:37+00:00"
-   },
-   {
-    "title": "Andy Cohen declares 'MAGA is dead,' squashes 5-year de Blasio grudge",
-    "date": "2027-01-01T18:13:58+00:00"
-   },
-   {
-    "title": "'Harry Potter' critic removes negative Rotten Tomatoes review after admitting to not watching the show",
-    "date": "2027-01-01T18:09:39+00:00"
    }
   ]
  }
