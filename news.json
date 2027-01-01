@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T13:09:07.583489+00:00",
+ "updated": "2027-01-01T13:14:07.509958+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Ilhan Omar probe: Everything you need to know about the case against the progressive lawmaker",
+    "date": "2027-01-01T13:00:05+00:00"
+   },
+   {
+    "title": "Archaeologists unearth mysterious figure buried under city tied to Apostle Paul",
+    "date": "2027-01-01T13:00:04+00:00"
+   },
+   {
     "title": "Second baby Jesus statue stolen in NYC as NYPD hate crime unit hunts Central Park culprit",
     "date": "2027-01-01T12:43:38+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "I decided to make 2026 as difficult as possible. Here’s what I learned the hard way",
     "date": "2027-01-01T10:00:36+00:00"
-   },
-   {
-    "title": "When did getting free money become politically incorrect?",
-    "date": "2027-01-01T10:00:36+00:00"
-   },
-   {
-    "title": "Xi renews Taiwan reunification push as questions mount over Washington’s resolve to confront China",
-    "date": "2027-01-01T10:00:05+00:00"
    }
   ]
  }
