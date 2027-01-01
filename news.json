@@ -1,7 +1,11 @@
 {
- "updated": "2027-01-01T23:14:16.440516+00:00",
+ "updated": "2027-01-01T23:19:16.216369+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "אזעקה עם פתיחת המערכה: אלו הנחיות פיקוד העורף",
+    "date": "2027-01-01T23:13:06+00:00"
+   },
    {
     "title": "מבוקשת בגרמניה: החשודה בתכנון מתקפת הסייבר ההיסטורית נגד סופרמרקטים באירופה",
     "date": "2027-01-01T21:55:56+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "המתקפה של יפה בן דויד על שרת האוצר: \"אסון חינוכי וחברתי\"",
     "date": "2027-01-01T16:33:18+00:00"
-   },
-   {
-    "title": "\"כל החלומות נזרקו לפח\": הבית הסודי בתל אביב שאליו ברחו יהודים, ערבים ופלסטינים",
-    "date": "2027-01-01T15:57:32+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "'Landman' star Michelle Randolph welcomes the new year with a new bikini photo",
+    "date": "2027-01-01T23:03:00+00:00"
+   },
+   {
+    "title": "Giants claim Carson Wentz off waivers, adding another ex-Vikings QB after JJ McCarthy's thumb injury",
+    "date": "2027-01-01T23:02:28+00:00"
+   },
+   {
     "title": "Tom Brady pledges to make ultra rare Fernando Mendoza card the most valuable of all-time",
     "date": "2027-01-01T23:00:04+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Will DC's crime turnaround hit a socialist wall when the new mayor takes office?",
     "date": "2027-01-01T21:00:25+00:00"
-   },
-   {
-    "title": "Baylor's Micah Gifford issues apology for brutal curb stomp during Texas Bowl brawl, transfers",
-    "date": "2027-01-01T20:52:23+00:00"
-   },
-   {
-    "title": "Brandon Boone, Aaron Boone's 21-year-old son, named youngest GM in college football history at UTEP",
-    "date": "2027-01-01T20:45:21+00:00"
    }
   ]
  }
