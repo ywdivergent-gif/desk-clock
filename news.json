@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:54:07.684330+00:00",
+ "updated": "2027-01-01T12:59:07.410837+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+    "date": "2027-01-01T11:00:01+00:00"
+   },
+   {
     "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
     "date": "2027-01-01T10:53:21+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "Copper prices jump the most since July 2025 after Trump’s 15% tariff",
     "date": "2026-12-31T19:21:31+00:00"
-   },
-   {
-    "title": "Investor Dan Niles likes these four stocks in 2027 — and cash. Here's why",
-    "date": "2026-12-31T18:48:04+00:00"
    }
   ],
   "fox": [
