@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:09:00.254419+00:00",
+ "updated": "2027-01-01T07:14:00.841374+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Gun rights group asks court to overturn NY's 'unconstitutional' subway gun ban",
+    "date": "2027-01-01T07:00:15+00:00"
+   },
+   {
     "title": "New Year’s twice: 37 flights cross the clock from 2027 back to 2026",
     "date": "2027-01-01T06:11:47+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "White House axes State Department aide after AmericaFest stint with Iran critic McEntee",
     "date": "2027-01-01T00:22:20+00:00"
-   },
-   {
-    "title": "Iran says revenge for Khamenei killing is 'certain' as Trump weighs Tehran 'dust-off'",
-    "date": "2027-01-01T00:13:50+00:00"
    }
   ]
  }
