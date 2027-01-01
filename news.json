@@ -1,7 +1,11 @@
 {
- "updated": "2027-01-01T04:03:51.074217+00:00",
+ "updated": "2027-01-01T04:08:50.993535+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "113 חללים ב-2026: הנתונים הקשים - ואיך בצה\"ל מנסים לשנות את התמונה",
+    "date": "2027-01-01T04:01:16+00:00"
+   },
    {
     "title": "הבעיה היא לא חסימת הכבישים",
     "date": "2027-01-01T03:46:00+00:00"
@@ -44,10 +48,6 @@
    },
    {
     "title": "היא התכוננה להביט למחבל בעיניים ולהטיח בו הכול. בסוף החליטה לוותר",
-    "date": "2026-12-31T22:01:00+00:00"
-   },
-   {
-    "title": "חסידי גור קנו את הקניון, והוא הפך למראה של עיר שלמה: \"כל חנות שנייה של חילונים נסגרת\"",
     "date": "2026-12-31T22:01:00+00:00"
    }
   ],
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "California Supreme Court blocks Newsom's death row clemency push",
+    "date": "2027-01-01T03:54:38+00:00"
+   },
+   {
     "title": "World rings in 2027 as celebrations span the globe from the Pacific to Times Square",
     "date": "2027-01-01T03:21:01+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Economist argues reparations to Blacks are 'an investment' that would benefit the US, not 'charity'",
     "date": "2026-12-31T23:49:24+00:00"
-   },
-   {
-    "title": "USA TODAY updates 22 stories after OutKick exposes misleading transgender athlete statistic",
-    "date": "2026-12-31T23:38:26+00:00"
    }
   ]
  }
