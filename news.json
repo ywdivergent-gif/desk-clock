@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T15:29:07.414118+00:00",
+ "updated": "2027-01-01T15:34:07.417292+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Betr promo code FOXNEWS: Enter code FOXNEWS for a 50% deposit match up to $100 + a Mystery Free Entry",
+    "date": "2027-01-01T15:28:10+00:00"
+   },
+   {
+    "title": "Louie Pérez, co-founder of Los Lobos and ‘La Bamba’ hitmaker, dead at 73, band announces",
+    "date": "2027-01-01T15:26:05+00:00"
+   },
+   {
     "title": "San Francisco Chronicle's new series on trans athletes ignores the girls fighting for fair competition",
     "date": "2027-01-01T15:16:46+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "ASRA NOMANI: Why anti-American network bans saying 'Cuba' in fundraising efforts",
     "date": "2027-01-01T13:37:55+00:00"
-   },
-   {
-    "title": "2026 year in review: Looking back at the biggest stories and moments that defined OutKick",
-    "date": "2027-01-01T13:29:46+00:00"
-   },
-   {
-    "title": "Ilhan Omar probe: Everything you need to know about the case against the progressive lawmaker",
-    "date": "2027-01-01T13:00:05+00:00"
    }
   ]
  }
