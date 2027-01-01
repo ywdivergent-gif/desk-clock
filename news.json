@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T22:54:16.268435+00:00",
+ "updated": "2027-01-01T22:59:16.394535+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
+    "date": "2027-01-01T22:42:23+00:00"
+   },
+   {
     "title": "China finally releases 'Dune: Part 3' after sending censorship message",
     "date": "2027-01-01T22:04:11+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Donald Trump rings in the new year calling on Democrats and Republicans to 'unify' in 2027",
     "date": "2027-01-01T20:17:55+00:00"
-   },
-   {
-    "title": "Lifetime ban on cigarette sales officially takes hold in nationwide crackdown",
-    "date": "2027-01-01T20:14:58+00:00"
    }
   ]
  }
