@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:04:23.411502+00:00",
+ "updated": "2027-01-02T03:09:23.556637+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,14 @@
   ],
   "fox": [
    {
+    "title": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
+    "date": "2027-01-02T03:00:56+00:00"
+   },
+   {
+    "title": "ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes",
+    "date": "2027-01-02T02:54:48+00:00"
+   },
+   {
     "title": "‘Worrisome’ intelligence on Iran’s alleged fentanyl weapons plans preceded Trump’s new strikes",
     "date": "2027-01-02T01:26:32+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "Giants claim Carson Wentz off waivers, adding another ex-Vikings QB after JJ McCarthy's thumb injury",
     "date": "2027-01-01T23:02:28+00:00"
-   },
-   {
-    "title": "Tom Brady pledges to make ultra rare Fernando Mendoza card the most valuable of all-time",
-    "date": "2027-01-01T23:00:04+00:00"
-   },
-   {
-    "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
-    "date": "2027-01-01T22:59:50+00:00"
    }
   ]
  }
