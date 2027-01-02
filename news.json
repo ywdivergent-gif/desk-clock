@@ -1,7 +1,15 @@
 {
- "updated": "2027-01-02T13:49:39.452047+00:00",
+ "updated": "2027-01-02T13:54:39.576495+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נעים קאסם מאיים: נגיב על חיסולו של רמטכ\"ל חיזבאללה",
+    "date": "2027-01-02T13:48:56+00:00"
+   },
+   {
+    "title": "איזנקוט הציג את מטרות המלחמה: \"מערכה ממוקדת, אבל יכולה להתפתח\"",
+    "date": "2027-01-02T13:44:52+00:00"
+   },
    {
     "title": "טראמפ אומר לקפוץ, ישראל שואלת \"כמה גבוה\"",
     "date": "2027-01-02T13:27:44+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "טראמפ רוצה לסיים, ישראל תישאר כנראה עם האיום",
     "date": "2027-01-02T09:19:22+00:00"
-   },
-   {
-    "title": "הבכירים שהיו יעדי התקיפה לצד חמינאי הבן: אלו שאושר מותם – ומי שלכאורה שרד",
-    "date": "2027-01-02T09:11:01+00:00"
-   },
-   {
-    "title": "שני פצועים בזירת נפילה במזרח ירושלים, כל המקומות הקדושים נסגרו למתפללים",
-    "date": "2027-01-02T08:51:06+00:00"
    }
   ],
   "ynetnews": [
@@ -111,10 +111,6 @@
     "date": "2027-01-02T10:42:00+00:00"
    },
    {
-    "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
-    "date": "2027-01-02T10:28:23+00:00"
-   },
-   {
     "title": "Domain experts: How industry experience can help you land your dream AI job",
     "date": "2027-01-02T05:01:01+00:00"
    },
@@ -125,6 +121,10 @@
    {
     "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
     "date": "2027-01-01T23:13:07+00:00"
+   },
+   {
+    "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+    "date": "2027-01-01T21:01:48+00:00"
    },
    {
     "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
@@ -143,12 +143,12 @@
     "date": "2027-01-01T10:53:21+00:00"
    },
    {
-    "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
-    "date": "2027-01-01T05:01:01+00:00"
+    "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
+    "date": "2027-01-01T08:05:30+00:00"
    },
    {
-    "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
-    "date": "2026-12-31T23:47:54+00:00"
+    "title": "The strongest El Niño in decades is set to push up shipping and food prices in 2027",
+    "date": "2027-01-01T05:01:01+00:00"
    }
   ],
   "fox": [
