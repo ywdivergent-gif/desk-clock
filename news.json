@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T01:39:23.374634+00:00",
+ "updated": "2027-01-02T01:44:23.547730+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "‘Very serious and worrisome’ intelligence, weeks of deliberations preceded Trump’s new Iran strikes",
+    "date": "2027-01-02T01:26:32+00:00"
+   },
+   {
     "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
     "date": "2027-01-02T01:11:40+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "US launches new strikes against Iran after Trump-Eisenkot talks, escalating pressure on Tehran",
     "date": "2027-01-01T22:59:50+00:00"
-   },
-   {
-    "title": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
-    "date": "2027-01-01T22:42:23+00:00"
    }
   ]
  }
