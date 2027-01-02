@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:29:23.447806+00:00",
+ "updated": "2027-01-02T00:34:23.267553+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Democrats furious, promise swift response after Trump renews Iran strikes",
+    "date": "2027-01-02T00:23:08+00:00"
+   },
+   {
     "title": "Kristaps Porzingis fires back after Mike Dunleavy Jr criticizes his absence from Warriors this season",
     "date": "2027-01-01T23:29:24+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Martina Navratilova, Riley Gaines react to Colorado girl being pulled from school after trans volleyball saga",
     "date": "2027-01-01T22:02:08+00:00"
-   },
-   {
-    "title": "Trump boasts US ‘won the war in Venezuela in 48 minutes,’ secured 65B barrels of oil in New Year’s message",
-    "date": "2027-01-01T21:56:37+00:00"
    }
   ]
  }
