@@ -1,7 +1,15 @@
 {
- "updated": "2027-01-02T08:54:31.246794+00:00",
+ "updated": "2027-01-02T08:59:32.450659+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "פצוע קשה בזירת נפילה במזרח ירושלים, כל המקומות הקדושים נסגרו למתפללים",
+    "date": "2027-01-02T08:51:06+00:00"
+   },
+   {
+    "title": "\"מחכים לתוצאות\": ניסיון החיסול של חמינאי הבן - והפרטים על מטס \"פרא\"",
+    "date": "2027-01-02T08:47:08+00:00"
+   },
    {
     "title": "כטב\"מים משוטטים צדים אתרי שיגור | מפת התקיפות באיראן",
     "date": "2027-01-02T07:55:48+00:00"
@@ -41,14 +49,6 @@
    {
     "title": "איזנקוט בהצהרה ראשונה: \"הגיע הזמן לייצר מציאות חדשה במזרח התיכון\"",
     "date": "2027-01-02T00:23:16+00:00"
-   },
-   {
-    "title": "המבצע סוכם בפגישה במאר-א-לאגו; היעדים: מטרות גרעין ופרויקט הנשק הכימי",
-    "date": "2027-01-02T00:06:31+00:00"
-   },
-   {
-    "title": "ההסלמה מול איראן: המרחב האווירי של ישראל נסגר",
-    "date": "2027-01-01T23:27:36+00:00"
    }
   ],
   "ynetnews": [
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+    "date": "2027-01-02T08:56:20+00:00"
+   },
+   {
     "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
     "date": "2027-01-02T08:16:55+00:00"
    },
@@ -145,10 +149,6 @@
    {
     "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
     "date": "2026-12-31T21:03:49+00:00"
-   },
-   {
-    "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
-    "date": "2026-12-31T20:36:46+00:00"
    }
   ],
   "fox": [
