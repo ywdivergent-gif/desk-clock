@@ -1,7 +1,11 @@
 {
- "updated": "2027-01-02T09:24:30.771966+00:00",
+ "updated": "2027-01-02T09:29:31.014538+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "טראמפ רוצה לסיים, ישראל תישאר כנראה עם האיום",
+    "date": "2027-01-02T09:19:22+00:00"
+   },
    {
     "title": "הבכירים שהיו יעדי התקיפה לצד חמינאי הבן: אלו שאושר מותם – ומי שלכאורה שרד",
     "date": "2027-01-02T09:11:01+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "הדמוקרטים מאיימים לכפות על טראמפ את סיום המבצע: \"כבר בשבוע הבא\"",
     "date": "2027-01-02T00:49:20+00:00"
-   },
-   {
-    "title": "איזנקוט בהצהרה ראשונה: \"הגיע הזמן לייצר מציאות חדשה במזרח התיכון\"",
-    "date": "2027-01-02T00:23:16+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-    "date": "2027-01-02T08:56:20+00:00"
+    "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+    "date": "2027-01-02T09:28:20+00:00"
    },
    {
-    "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-    "date": "2027-01-02T08:16:55+00:00"
+    "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+    "date": "2027-01-02T08:56:20+00:00"
    },
    {
     "title": "JetBlue flight lands in Florida with nose gear up",
