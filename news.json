@@ -1,7 +1,11 @@
 {
- "updated": "2027-01-02T15:34:39.519683+00:00",
+ "updated": "2027-01-02T15:39:39.947420+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "נתניהו: \"ישראל חייבת להשלים גם את הפעולה שתביא להפלת המשטר\"",
+    "date": "2027-01-02T15:34:41+00:00"
+   },
    {
     "title": "מתכונת חירום בתחבורה הציבורית: צמצום הפעילות - והשבתת הרכבת הקלה בגוש דן",
     "date": "2027-01-02T14:45:51+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "צה\"ל תקף את אתר העשרת האורניום בנתנז: \"איראן פעלה בחשאי לשיקומו\"",
     "date": "2027-01-02T11:26:21+00:00"
-   },
-   {
-    "title": "ירי איראני לכל המזרח התיכון: הרוג בדובאי, טילים על סעודיה, פיצוצים מקטאר עד ירדן",
-    "date": "2027-01-02T11:06:35+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-    "date": "2027-01-02T15:22:08+00:00"
+    "title": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+    "date": "2027-01-02T15:38:37+00:00"
    },
    {
-    "title": "Trump says Iran war will continue until U.S. has ‘total victory’",
-    "date": "2027-01-02T15:20:17+00:00"
+    "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+    "date": "2027-01-02T15:22:08+00:00"
    },
    {
     "title": "Highly successful people achieve more by ‘doing less,’ says Harvard-trained psychologist",
