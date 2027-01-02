@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:24:31.020225+00:00",
+ "updated": "2027-01-02T06:29:30.891037+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Israel braces for prolonged Iran war but rules out regime change as military objective",
+    "date": "2027-01-02T17:01:14+00:00"
+   },
+   {
     "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
     "date": "2027-01-02T04:16:13+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Frankie Valli's brother says he knew legend was 'failing' in one of their final conversations together",
     "date": "2027-01-01T23:17:51+00:00"
-   },
-   {
-    "title": "Lions linebacker Jack Campbell delivers positive update on neck injury that left teammates in tears",
-    "date": "2027-01-01T23:16:00+00:00"
    }
   ]
  }
