@@ -1,7 +1,11 @@
 {
- "updated": "2027-01-02T17:14:39.316109+00:00",
+ "updated": "2027-01-02T17:19:39.831630+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "הטיל יורט, איראן טוענת שהחריבה בסיס בקפריסין. מקרון שולח ספינת מלחמה להגנת האי",
+    "date": "2027-01-02T17:13:15+00:00"
+   },
    {
     "title": "המרחב האווירי של ישראל ייפתח ממחר | כך יפעל נתב\"ג במתכונת מצומצמת",
     "date": "2027-01-02T16:56:01+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "נעים קאסם מאיים: נגיב על חיסולו של רמטכ\"ל חיזבאללה",
     "date": "2027-01-02T13:48:56+00:00"
-   },
-   {
-    "title": "בישראל מעריכים כי המבצע יימשך לפחות שבוע, איזנקוט הציג את המטרות: \"מערכה שיכולה להתפתח\"",
-    "date": "2027-01-02T13:44:52+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "NFL nightmare is that all 14 playoff teams are decided this weekend, turning final week into exhibition games",
+    "date": "2027-01-02T17:03:06+00:00"
+   },
+   {
     "title": "Israel braces for prolonged Iran war but rules out regime change as military objective",
     "date": "2027-01-02T17:01:14+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Cruise tipping backlash grows as daily fees climb to $25 per person: 'Sick of all this'",
     "date": "2027-01-02T15:00:13+00:00"
-   },
-   {
-    "title": "BYU fans engage in very weird behavior at Peach Bowl that has college football fans bewildered",
-    "date": "2027-01-02T14:52:49+00:00"
    }
   ]
  }
