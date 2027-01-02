@@ -1,7 +1,11 @@
 {
- "updated": "2027-01-02T16:44:41.117710+00:00",
+ "updated": "2027-01-02T16:49:39.676197+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לפיד הזהיר את נציגויות ישראל ברחבי העולם: \"רמת האיום עלתה\"",
+    "date": "2027-01-02T16:42:23+00:00"
+   },
    {
     "title": "התשה איראנית מהרגע הראשון: שיא האזעקות בגוש דן | הנתונים של הלילה הקשה",
     "date": "2027-01-02T16:14:17+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "טראמפ אומר לקפוץ, ישראל שואלת \"כמה גבוה\"",
     "date": "2027-01-02T13:27:44+00:00"
-   },
-   {
-    "title": "המבצע באיראן נולד בפסגת מאר-א-לאגו, איזנקוט מקדם אסטרטגיה אחרת | פרשנות",
-    "date": "2027-01-02T12:37:02+00:00"
    }
   ],
   "ynetnews": [
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
-    "date": "2027-01-02T16:18:39+00:00"
+    "title": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
+    "date": "2027-01-02T16:47:40+00:00"
    },
    {
-    "title": "Iran war will continue until U.S. has ‘total victory,’ Trump says",
-    "date": "2027-01-02T15:51:44+00:00"
+    "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
+    "date": "2027-01-02T16:18:39+00:00"
    },
    {
     "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
