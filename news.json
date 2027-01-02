@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T03:39:23.354826+00:00",
+ "updated": "2027-01-02T03:44:23.608697+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
+    "date": "2027-01-02T03:29:27+00:00"
+   },
+   {
     "title": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
     "date": "2027-01-02T03:00:56+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "'Landman' star Michelle Randolph welcomes the new year with a new bikini photo",
     "date": "2027-01-01T23:03:00+00:00"
-   },
-   {
-    "title": "Giants claim Carson Wentz off waivers, adding another ex-Vikings QB after JJ McCarthy's thumb injury",
-    "date": "2027-01-01T23:02:28+00:00"
    }
   ]
  }
