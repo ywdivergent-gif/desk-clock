@@ -1,7 +1,11 @@
 {
- "updated": "2027-01-02T01:14:23.490178+00:00",
+ "updated": "2027-01-02T01:19:23.266959+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "לראשונה באיראן, ובפעם השנייה אי פעם: ארה\"ב השתמשה ב\"אם כל הפצצות\"",
+    "date": "2027-01-02T01:12:54+00:00"
+   },
    {
     "title": "אין לימודים, עבודה רק במקומות חיוניים: אלו הנחיות פיקוד העורף",
     "date": "2027-01-02T01:06:16+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "דגל \"ישראל\" עורר סערה בסוריה: \"מייצג את המדינה הדרוזית\"",
     "date": "2027-01-01T19:26:10+00:00"
-   },
-   {
-    "title": "כך הושמדו 300 מיליון דולר: תיעוד דרמטי של הפגיעה במלחמה ב\"עיניים\" של ארה\"ב",
-    "date": "2027-01-01T19:19:34+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Israeli warplanes target Iran's Supreme Leader Mojtaba Khamenei's Mashhad bunker, other top regime officials",
+    "date": "2027-01-02T01:11:40+00:00"
+   },
+   {
     "title": "BYU came to Atlanta chasing a miracle — Georgia made sure the fairytale ended, and now awaits its next victim",
     "date": "2027-01-02T00:38:43+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "JetBlue flight evacuated on runway at Florida airport after nose gear collapse while landing",
     "date": "2027-01-01T22:42:23+00:00"
-   },
-   {
-    "title": "China finally releases 'Dune: Part 3' after sending censorship message",
-    "date": "2027-01-01T22:04:11+00:00"
    }
   ]
  }
