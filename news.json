@@ -1,7 +1,11 @@
 {
- "updated": "2027-01-02T10:39:31.164130+00:00",
+ "updated": "2027-01-02T10:44:30.851471+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "גורם ישראלי: \"המבצע לחיסול מוג'תבא הצליח\". באיראן טוענים מנגד: הוא שרד",
+    "date": "2027-01-02T10:37:47+00:00"
+   },
    {
     "title": "יו\"ר המשותפת: \"איזנקוט מביא מלחמה כבר בחודש הראשון שלו. כולנו נשלם מחיר\"",
     "date": "2027-01-02T09:45:48+00:00"
@@ -21,10 +25,6 @@
    {
     "title": "שני פצועים בזירת נפילה במזרח ירושלים, כל המקומות הקדושים נסגרו למתפללים",
     "date": "2027-01-02T08:51:06+00:00"
-   },
-   {
-    "title": "\"מחכים לתוצאות\": ניסיון החיסול של חמינאי הבן - והפרטים על מטס \"פרא\"",
-    "date": "2027-01-02T08:47:08+00:00"
    },
    {
     "title": "כטב\"מים משוטטים צדים אתרי שיגור | מפת התקיפות באיראן",
@@ -103,12 +103,12 @@
   ],
   "cnbc": [
    {
-    "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-    "date": "2027-01-02T10:35:50+00:00"
+    "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+    "date": "2027-01-02T10:42:00+00:00"
    },
    {
-    "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-    "date": "2027-01-02T10:35:45+00:00"
+    "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+    "date": "2027-01-02T10:35:50+00:00"
    },
    {
     "title": "Oil prices could top $100 again, analysts say, amid fresh U.S. strikes on Iran",
