@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T13:09:39.479393+00:00",
+ "updated": "2027-01-02T13:14:39.362694+00:00",
  "feeds": {
   "ynet": [
    {
@@ -104,7 +104,7 @@
   "cnbc": [
    {
     "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
-    "date": "2027-01-02T12:38:25+00:00"
+    "date": "2027-01-02T13:09:40+00:00"
    },
    {
     "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
@@ -157,6 +157,14 @@
     "date": "2027-01-02T17:01:14+00:00"
    },
    {
+    "title": "Stepping away from alcohol for a month can unlock major benefits, expert says",
+    "date": "2027-01-02T13:00:53+00:00"
+   },
+   {
+    "title": "Democrats ran on affordability. But some governors are sticking parents with the bills",
+    "date": "2027-01-02T13:00:00+00:00"
+   },
+   {
     "title": "What a credit freeze can’t protect you from",
     "date": "2027-01-02T12:47:29+00:00"
    },
@@ -191,14 +199,6 @@
    {
     "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
     "date": "2027-01-02T03:29:27+00:00"
-   },
-   {
-    "title": "Iran unleashes ballistic missile waves under Khamenei war plan: 'We decide when it ends, not you’",
-    "date": "2027-01-02T03:00:56+00:00"
-   },
-   {
-    "title": "ASRA NOMANI: Pro-Cuba protest groups pivot to Iran nine minutes after word of new air strikes",
-    "date": "2027-01-02T02:54:48+00:00"
    }
   ]
  }
