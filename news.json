@@ -1,7 +1,11 @@
 {
- "updated": "2027-01-02T04:29:23.740208+00:00",
+ "updated": "2027-01-02T04:34:23.283504+00:00",
  "feeds": {
   "ynet": [
+   {
+    "title": "טראמפ חשף חומרי מודיעין: אלה ההצדקות שלו לחידוש המלחמה",
+    "date": "2027-01-02T04:33:38+00:00"
+   },
    {
     "title": "גם בביירות: תוכניות ההתקפה של צה״ל - והאזהרה לחיזבאללה",
     "date": "2027-01-02T03:54:34+00:00"
@@ -45,10 +49,6 @@
    {
     "title": "מבוקשת בגרמניה: החשודה בתכנון מתקפת הסייבר ההיסטורית נגד סופרמרקטים באירופה",
     "date": "2027-01-01T21:55:56+00:00"
-   },
-   {
-    "title": "רצח ראשון ב-2027, השר גולן פגש הורים לבן 10 שנורה: \"לא נשלים עם מציאות כזו\"",
-    "date": "2027-01-01T20:54:31+00:00"
    }
   ],
   "ynetnews": [
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "Key Khamenei adviser Saeed Jalili killed in 'surgical targeting' amid US-Israeli strikes",
+    "date": "2027-01-02T04:16:13+00:00"
+   },
+   {
     "title": "'Mother of all bombs’ unleashed on Iran as Trump warns conflict is far from over",
     "date": "2027-01-02T03:29:27+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "Lions linebacker Jack Campbell delivers positive update on neck injury that left teammates in tears",
     "date": "2027-01-01T23:16:00+00:00"
-   },
-   {
-    "title": "'Landman' star Michelle Randolph welcomes the new year with a new bikini photo",
-    "date": "2027-01-01T23:03:00+00:00"
    }
   ]
  }
