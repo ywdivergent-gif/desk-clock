@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T15:19:39.563175+00:00",
+ "updated": "2027-01-02T15:24:39.429693+00:00",
  "feeds": {
   "ynet": [
    {
@@ -103,6 +103,10 @@
   ],
   "cnbc": [
    {
+    "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
+    "date": "2027-01-02T15:22:08+00:00"
+   },
+   {
     "title": "Tesla reports deliveries of 511,000 for fourth quarter and 1.84 million for 2026",
     "date": "2027-01-02T14:44:45+00:00"
    },
@@ -113,10 +117,6 @@
    {
     "title": "Berkshire beats S&P 500 in 2026 by biggest margin in four years",
     "date": "2027-01-02T13:24:12+00:00"
-   },
-   {
-    "title": "Flights across the Middle East disrupted after U.S. and Israel resume Iran strikes",
-    "date": "2027-01-02T10:42:00+00:00"
    },
    {
     "title": "Domain experts: How industry experience can help you land your dream AI job",
