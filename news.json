@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T00:39:23.185478+00:00",
+ "updated": "2027-01-02T00:44:23.297786+00:00",
  "feeds": {
   "ynet": [
    {
@@ -153,6 +153,10 @@
   ],
   "fox": [
    {
+    "title": "BYU came to Atlanta chasing a miracle — Georgia made sure the fairytale ended, and now awaits its next victim",
+    "date": "2027-01-02T00:38:43+00:00"
+   },
+   {
     "title": "Democrats furious, promise swift response after Trump renews Iran strikes",
     "date": "2027-01-02T00:23:08+00:00"
    },
@@ -195,10 +199,6 @@
    {
     "title": "China finally releases 'Dune: Part 3' after sending censorship message",
     "date": "2027-01-01T22:04:11+00:00"
-   },
-   {
-    "title": "Martina Navratilova, Riley Gaines react to Colorado girl being pulled from school after trans volleyball saga",
-    "date": "2027-01-01T22:02:08+00:00"
    }
   ]
  }
